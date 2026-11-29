@@ -62,7 +62,7 @@
  "offers": {
  "@type": "Offer",
  "name": "Standalone macOS",
- "price": "99.00",
+ "price": "69.00",
  "priceCurrency": "EUR",
  "availability": "https://schema.org/InStock",
  "category": "Software License"
@@ -365,7 +365,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
  <div class="section-label" data-i18n="lc_wf_label">Como funciona</div>
  <h2 class="section-h2" data-i18n="lc_wf_title">Em 4 passos até à norma</h2>
- <p class="section-intro" data-i18n="lc_wf_intro">Largue, clique, pronto. O pipeline de duas passagens trabalha em segundo plano, e recebe um ficheiro corrigido e um relatório PDF de confirmação.</p>
+ <p class="section-intro" data-i18n="lc_wf_intro">Largue, clique, pronto. O pipeline de duas passagens trabalha em segundo plano, e recebe um ficheiro corrigido, e a app mostra o resultado medido de novo.</p>
 
  <div class="workflow">
  <div class="workflow-step">
@@ -385,8 +385,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="workflow-step">
  <div class="workflow-num">04</div>
- <h3 data-i18n="lc_w4_h">VERIFY + relatório</h3>
- <p data-i18n="lc_w4_p">A saída é medida de novo. Com |residual| &gt; 0,1 LU, a passagem 2 corre outra vez. Relatório PDF com Source / Target / Result e selo PASS.</p>
+ <h3 data-i18n="lc_w4_h">VERIFY</h3>
+ <p data-i18n="lc_w4_p">A saída é medida de novo. Com |residual| &gt; 0,1 LU, a passagem 2 corre outra vez. A app mostra o resultado e o desvio restante.</p>
  </div>
  </div>
 </section>
@@ -437,7 +437,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
  <div class="section-label" data-i18n="lc_credo_label">O que o torna especial</div>
  <h2 class="section-h2" data-i18n-html="lc_credo_title">Medir com precisão de amostra.<br>Corrigir o ficheiro de forma limpa.</h2>
- <p class="section-intro" data-i18n="lc_credo_p">Limitadores em tempo real precisam de estimar; o loudness CORRECT mede o ficheiro primeiro, planeia a correção, grava de forma limpa, mede de novo e refina se houver desvio. É assim que se acerta no alvo com exatidão, e não mais ou menos. Documentado por relatório PDF, aprovado na entrega, reproduzível.</p>
+ <p class="section-intro" data-i18n="lc_credo_p">Limitadores em tempo real precisam de estimar; o loudness CORRECT mede o ficheiro primeiro, planeia a correção, grava de forma limpa, mede de novo e refina se houver desvio. É assim que se acerta no alvo com exatidão, e não mais ou menos. Reproduzível, com o resultado medido de novo.</p>
 </section>
 
 <footer>
@@ -509,15 +509,15 @@ const i18n = {'pt-PT': {
 "lc_preset_custom_target": "Livre",
 "lc_wf_label": "Como funciona",
 "lc_wf_title": "Em 4 passos até à norma",
-"lc_wf_intro": "Largue, clique, pronto. O pipeline de duas passagens trabalha em segundo plano, e recebe um ficheiro corrigido e um relatório PDF de confirmação.",
+"lc_wf_intro": "Largue, clique, pronto. O pipeline de duas passagens trabalha em segundo plano, e recebe um ficheiro corrigido, e a app mostra o resultado medido de novo.",
 "lc_w1_h": "Largue o ficheiro",
 "lc_w1_p": "WAV, AIFF, FLAC, MP3. Do mono ao 9.1.6, quatro layouts de encaminhamento (ITU, Film, DTS, Raw). No macOS através do seletor de ficheiros, no iPad pela app Ficheiros / iCloud Drive.",
 "lc_w2_h": "Escolha o preset",
 "lc_w2_p": "Um dos 13 alvos de entrega ou Custom com os seus próprios valores de LUFS/TP/LRA. Correção de LRA e limitador TP ativáveis individualmente.",
 "lc_w3_h": "ANALYZE + CORRECT",
 "lc_w3_p": "A passagem 1 mede LUFS-I/S/M, LRA, TP. A passagem 2 grava um novo ficheiro com ganho estático, correção multibanda de LRA opcional e limitador TP.",
-"lc_w4_h": "VERIFY + relatório",
-"lc_w4_p": "A saída é medida de novo. Com |residual| > 0,1 LU, a passagem 2 corre outra vez. Relatório PDF com Source / Target / Result e selo PASS.",
+"lc_w4_h": "VERIFY",
+"lc_w4_p": "A saída é medida de novo. Com |residual| > 0,1 LU, a passagem 2 corre outra vez. A app mostra o resultado e o desvio restante.",
 "lc_specs_label": "Detalhes técnicos",
 "lc_specs_title": "Feito para produção",
 "lc_specs_intro": "Paridade de DSP com o pegelWERK loudness METER PRO: mesmo K-Weighting, mesmo medidor de loudness, mesmo detetor de True Peak.",
@@ -526,7 +526,7 @@ const i18n = {'pt-PT': {
 "lc_specs_io": "Plataforma & I/O",
 "lc_credo_label": "O que o torna especial",
 "lc_credo_title": "Medir com precisão de amostra.<br>Corrigir o ficheiro de forma limpa.",
-"lc_credo_p": "Limitadores em tempo real precisam de estimar; o loudness CORRECT mede o ficheiro primeiro, planeia a correção, grava de forma limpa, mede de novo e refina se houver desvio. É assim que se acerta no alvo com exatidão, e não mais ou menos. Documentado por relatório PDF, aprovado na entrega, reproduzível.",
+"lc_credo_p": "Limitadores em tempo real precisam de estimar; o loudness CORRECT mede o ficheiro primeiro, planeia a correção, grava de forma limpa, mede de novo e refina se houver desvio. É assim que se acerta no alvo com exatidão, e não mais ou menos. Reproduzível, com o resultado medido de novo.",
 "f_shop": "Loja",
 "f_manage": "Gerir licença",
 "f_changelog": "Changelog",

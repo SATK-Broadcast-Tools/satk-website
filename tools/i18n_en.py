@@ -22,7 +22,7 @@ PAGES = {
    "iOS apps for iPhone and iPad on the App Store: loudness METER PRO, voyzSESSION, loudness CORRECT, easy EDITOR and instant PLAYER."),
  "broadcast-meter-pro.html": ("broadcast-meter-pro-en.html", "/broadcast-meter-pro", "/broadcast-meter-pro-en",
    "pegelWERK loudness METER PRO - EBU R128 Metering for Broadcast",
-   "EBU R128 / ITU-R BS.1770-4 / BS.1771 loudness metering: PPM, LUFS, True Peak, FFT, goniometer, speech clarity. macOS, iPad and iPhone."),
+   "EBU R128 / ITU-R BS.1770-4 loudness metering: PPM, LUFS, True Peak, FFT, goniometer, speech clarity. macOS, iPad and iPhone."),
  "loudness-correct.html": ("loudness-correct-en.html", "/loudness-correct", "/loudness-correct-en",
    "pegelWERK loudness CORRECT - EBU R128 / ITU-R BS.1770-4 Loudness Correction",
    "Offline loudness correction to EBU R128, ATSC A/85, OTT, Spotify, YouTube. Two-pass with verify-and-refine to +/-0.1 LU. macOS standalone and iPad."),
@@ -157,8 +157,8 @@ JSONLD_DESC_EN = {
    "EBU R128 / ITU-R BS.1770-4 loudness meter for iPad. Silero VAD speech clarity, live forecast, RTW PPM, goniometer, histograms, MIDI learn and Bluetooth pairing.",
  "Kompakter Loudness-Meter f\u00fcr iPhone. Zwei Swipe-Pages mit Meters und Spectrum. EBU R128 / ITU-R BS.1770-4. Background-Audio. Portrait und Landscape.":
    "Compact loudness meter for iPhone. Two swipe pages with meters and spectrum. EBU R128 / ITU-R BS.1770-4. Background audio. Portrait and landscape.",
- "EBU R128 / ITU-R BS.1770-4 / BS.1771 Loudness-Metering: PPM, LUFS, True Peak, FFT, Goniometer, Sprachklarheit. macOS-, iPad- und iPhone-App.":
-   "EBU R128 / ITU-R BS.1770-4 / BS.1771 loudness metering: PPM, LUFS, true peak, FFT, goniometer, speech clarity. macOS, iPad and iPhone app.",
+ "EBU R128 / ITU-R BS.1770-4 Loudness-Metering: PPM, LUFS, True Peak, FFT, Goniometer, Sprachklarheit. macOS-, iPad- und iPhone-App.":
+   "EBU R128 / ITU-R BS.1770-4 loudness metering: PPM, LUFS, true peak, FFT, goniometer, speech clarity. macOS, iPad and iPhone app.",
  "Audio-Editor f\u00fcr iPhone und iPad. Audio aus der Dateien-App \u00f6ffnen, trimmen, auf EBU R128 -23 LUFS mit True-Peak-Limiter normalisieren, als 24-Bit-WAV exportieren. Round-Trip mit pegelWERK instant PLAYER.":
    "Audio editor for iPhone and iPad. Open audio from the Files app, trim it, normalise to EBU R128 -23 LUFS with a true-peak limiter, export as 24-bit WAV. Round trip with pegelWERK instant PLAYER.",
  "Gratis-Soundboard f\u00fcr iPhone und iPad. 64 Pads in 4 Banks, MULTI/SINGLE-Mode mit Cross-Fade, AUTO-CUE, LOOP, .satkip-Show-Bundle. Round-Trip mit pegelWERK easy EDITOR.":

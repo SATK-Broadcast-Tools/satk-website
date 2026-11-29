@@ -62,7 +62,7 @@
  "offers": {
  "@type": "Offer",
  "name": "Standalone macOS",
- "price": "99.00",
+ "price": "69.00",
  "priceCurrency": "EUR",
  "availability": "https://schema.org/InStock",
  "category": "Software License"
@@ -365,7 +365,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
  <div class="section-label" data-i18n="lc_wf_label">How it works</div>
  <h2 class="section-h2" data-i18n="lc_wf_title">Four steps to spec</h2>
- <p class="section-intro" data-i18n="lc_wf_intro">Drop, click, done. The two-pass pipeline runs in the background, you get a corrected file and a PDF acceptance report.</p>
+ <p class="section-intro" data-i18n="lc_wf_intro">Drop, click, done. The two-pass pipeline runs in the background, you get a corrected file, and the app shows the re-measured result.</p>
 
  <div class="workflow">
  <div class="workflow-step">
@@ -385,8 +385,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="workflow-step">
  <div class="workflow-num">04</div>
- <h3 data-i18n="lc_w4_h">VERIFY + Report</h3>
- <p data-i18n="lc_w4_p">Output is re-measured. If |residual| &gt; 0.1 LU, pass 2 runs again. PDF report with source / target / result and PASS badge.</p>
+ <h3 data-i18n="lc_w4_h">VERIFY</h3>
+ <p data-i18n="lc_w4_p">Output is re-measured. If |residual| &gt; 0.1 LU, pass 2 runs again. The app shows the result and the remaining deviation.</p>
  </div>
  </div>
 </section>
@@ -437,7 +437,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
  <div class="section-label" data-i18n="lc_credo_label">What sets it apart</div>
  <h2 class="section-h2" data-i18n-html="lc_credo_title">Measure with sample accuracy.<br>Correct file-clean.</h2>
- <p class="section-intro" data-i18n="lc_credo_p">Real-time limiters have to guess, loudness CORRECT measures the file first, plans the correction, writes it cleanly, measures again, refines on deviation. That is how you hit targets exactly instead of approximately. Documented via PDF report, acceptance-safe, reproducible.</p>
+ <p class="section-intro" data-i18n="lc_credo_p">Real-time limiters have to guess, loudness CORRECT measures the file first, plans the correction, writes it cleanly, measures again, refines on deviation. That is how you hit targets exactly instead of approximately. Reproducible, with a re-measured result.</p>
 </section>
 
 <footer>
@@ -510,15 +510,15 @@ const i18n = {
  lc_preset_custom_target: 'Frei wählbar',
  lc_wf_label: 'Funktionsweise',
  lc_wf_title: 'In 4 Schritten zur Norm',
- lc_wf_intro: 'Drop, klick, fertig. Die Two-Pass-Pipeline arbeitet im Hintergrund, du bekommst eine korrigierte Datei und einen PDF-Bestätigungs-Report.',
+ lc_wf_intro: 'Drop, klick, fertig. Die Two-Pass-Pipeline arbeitet im Hintergrund, du bekommst eine korrigierte Datei, und die App zeigt das nachgemessene Ergebnis.',
  lc_w1_h: 'Datei droppen',
  lc_w1_p: 'WAV, AIFF, FLAC, MP3. Mono bis 9.1.6, vier Routing-Layouts (ITU, Film, DTS, Raw). Auf macOS via File-Picker, auf iPad via Files-App / iCloud Drive.',
  lc_w2_h: 'Preset wählen',
  lc_w2_p: 'Eines der 13 Delivery-Targets oder Custom mit eigenen LUFS/TP/LRA-Werten. LRA-Korrektur und TP-Limiter individuell zuschaltbar.',
  lc_w3_h: 'ANALYZE + CORRECT',
  lc_w3_p: 'Pass 1 misst LUFS-I/S/M, LRA, TP. Pass 2 schreibt eine neue Datei mit statischem Gain, optionaler LRA-Multiband-Korrektur und TP-Limiter.',
- lc_w4_h: 'VERIFY + Report',
- lc_w4_p: 'Output wird neu gemessen. Bei |Residual| > 0,1 LU läuft Pass 2 erneut. PDF-Report mit Source / Target / Result und PASS-Badge.',
+ lc_w4_h: 'VERIFY',
+ lc_w4_p: 'Output wird neu gemessen. Bei |Residual| > 0,1 LU läuft Pass 2 erneut. Die App zeigt das Ergebnis und die verbleibende Abweichung.',
  lc_specs_label: 'Technische Details',
  lc_specs_title: 'Built for Production',
  lc_specs_intro: 'DSP-Parität zum pegelWERK loudness METER PRO, gleiche K-Weighting, gleicher Loudness-Meter, gleicher True-Peak-Detektor.',
@@ -527,7 +527,7 @@ const i18n = {
  lc_specs_io: 'Plattform & I/O',
  lc_credo_label: 'Was es besonders macht',
  lc_credo_title: 'Sample-genau messen.<br>Datei-sauber korrigieren.',
- lc_credo_p: 'Echtzeit-Limiter müssen schätzen, loudness CORRECT misst die Datei zuerst, plant die Korrektur, schreibt sie sauber, misst nach und refined bei Abweichung. Genau so trifft man Targets exakt, statt sie ungefähr zu treffen. Dokumentiert via PDF-Report, abnahmesicher, reproduzierbar.',
+ lc_credo_p: 'Echtzeit-Limiter müssen schätzen, loudness CORRECT misst die Datei zuerst, plant die Korrektur, schreibt sie sauber, misst nach und refined bei Abweichung. Genau so trifft man Targets exakt, statt sie ungefähr zu treffen. Reproduzierbar, mit nachgemessenem Ergebnis.',
  f_shop: 'Shop',
  f_manage: 'Lizenz verwalten',
  f_changelog: 'Changelog',
@@ -580,15 +580,15 @@ const i18n = {
  lc_preset_custom_target: 'Free choice',
  lc_wf_label: 'How it works',
  lc_wf_title: 'Four steps to spec',
- lc_wf_intro: 'Drop, click, done. The two-pass pipeline runs in the background, you get a corrected file and a PDF acceptance report.',
+ lc_wf_intro: 'Drop, click, done. The two-pass pipeline runs in the background, you get a corrected file, and the app shows the re-measured result.',
  lc_w1_h: 'Drop file',
  lc_w1_p: 'WAV, AIFF, FLAC, MP3. Mono to 9.1.6, four routing layouts (ITU, Film, DTS, Raw). On macOS via file picker, on iPad via Files / iCloud Drive.',
  lc_w2_h: 'Pick preset',
  lc_w2_p: 'One of the 13 delivery targets, or custom with your own LUFS / TP / LRA values. LRA correction and TP limiter individually toggleable.',
  lc_w3_h: 'ANALYZE + CORRECT',
  lc_w3_p: 'Pass 1 measures LUFS-I/S/M, LRA, TP. Pass 2 writes a new file with static gain, optional LRA multi-band correction and TP limiter.',
- lc_w4_h: 'VERIFY + Report',
- lc_w4_p: 'Output is re-measured. If |residual| > 0.1 LU, pass 2 runs again. PDF report with source / target / result and PASS badge.',
+ lc_w4_h: 'VERIFY',
+ lc_w4_p: 'Output is re-measured. If |residual| > 0.1 LU, pass 2 runs again. The app shows the result and the remaining deviation.',
  lc_specs_label: 'Technical Details',
  lc_specs_title: 'Built for Production',
  lc_specs_intro: 'DSP parity with pegelWERK loudness METER PRO, same K-weighting, same loudness meter, same true-peak detector.',
@@ -597,7 +597,7 @@ const i18n = {
  lc_specs_io: 'Platform & I/O',
  lc_credo_label: 'What sets it apart',
  lc_credo_title: 'Measure with sample accuracy.<br>Correct file-clean.',
- lc_credo_p: 'Real-time limiters have to guess, loudness CORRECT measures the file first, plans the correction, writes it cleanly, measures again, refines on deviation. That is how you hit targets exactly instead of approximately. Documented via PDF report, acceptance-safe, reproducible.',
+ lc_credo_p: 'Real-time limiters have to guess, loudness CORRECT measures the file first, plans the correction, writes it cleanly, measures again, refines on deviation. That is how you hit targets exactly instead of approximately. Reproducible, with a re-measured result.',
  f_shop: 'Shop',
  f_manage: 'Manage License',
  f_changelog: 'Changelog',

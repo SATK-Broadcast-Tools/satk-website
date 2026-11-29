@@ -62,7 +62,7 @@
  "offers": {
  "@type": "Offer",
  "name": "Standalone macOS",
- "price": "99.00",
+ "price": "69.00",
  "priceCurrency": "EUR",
  "availability": "https://schema.org/InStock",
  "category": "Software License"
@@ -365,7 +365,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
  <div class="section-label" data-i18n="lc_wf_label">Come funziona</div>
  <h2 class="section-h2" data-i18n="lc_wf_title">In 4 passi alla norma</h2>
- <p class="section-intro" data-i18n="lc_wf_intro">Trascina, clicca, fatto. La pipeline two-pass lavora in background, tu ricevi un file corretto e un report PDF di conferma.</p>
+ <p class="section-intro" data-i18n="lc_wf_intro">Trascina, clicca, fatto. La pipeline two-pass lavora in background, tu ricevi un file corretto, e l’app mostra il risultato rimisurato.</p>
 
  <div class="workflow">
  <div class="workflow-step">
@@ -385,8 +385,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="workflow-step">
  <div class="workflow-num">04</div>
- <h3 data-i18n="lc_w4_h">VERIFY + report</h3>
- <p data-i18n="lc_w4_p">L’output viene rimisurato. Con |Residual| &gt; 0,1 LU il secondo passaggio riparte. Report PDF con Source / Target / Result e badge PASS.</p>
+ <h3 data-i18n="lc_w4_h">VERIFY</h3>
+ <p data-i18n="lc_w4_p">L’output viene rimisurato. Con |Residual| &gt; 0,1 LU il secondo passaggio riparte. L’app mostra il risultato e lo scostamento residuo.</p>
  </div>
  </div>
 </section>
@@ -437,7 +437,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
  <div class="section-label" data-i18n="lc_credo_label">Cosa lo rende speciale</div>
  <h2 class="section-h2" data-i18n-html="lc_credo_title">Misura con precisione al campione.<br>Correggi il file in modo pulito.</h2>
- <p class="section-intro" data-i18n="lc_credo_p">I limiter in tempo reale devono stimare: loudness CORRECT prima misura il file, pianifica la correzione, la scrive in modo pulito, rimisura e rifinisce in caso di scostamento. È così che si centrano i target con esattezza, invece che più o meno. Documentato con report PDF, a prova di collaudo, riproducibile.</p>
+ <p class="section-intro" data-i18n="lc_credo_p">I limiter in tempo reale devono stimare: loudness CORRECT prima misura il file, pianifica la correzione, la scrive in modo pulito, rimisura e rifinisce in caso di scostamento. È così che si centrano i target con esattezza, invece che più o meno. Riproducibile, con il risultato rimisurato.</p>
 </section>
 
 <footer>
@@ -509,15 +509,15 @@ const i18n = {'it': {
 "lc_preset_custom_target": "Liberamente configurabile",
 "lc_wf_label": "Come funziona",
 "lc_wf_title": "In 4 passi alla norma",
-"lc_wf_intro": "Trascina, clicca, fatto. La pipeline two-pass lavora in background, tu ricevi un file corretto e un report PDF di conferma.",
+"lc_wf_intro": "Trascina, clicca, fatto. La pipeline two-pass lavora in background, tu ricevi un file corretto, e l’app mostra il risultato rimisurato.",
 "lc_w1_h": "Trascina il file",
 "lc_w1_p": "WAV, AIFF, FLAC, MP3. Da mono a 9.1.6, quattro layout di routing (ITU, Film, DTS, Raw). Su macOS tramite selettore di file, su iPad tramite app File / iCloud Drive.",
 "lc_w2_h": "Scegli il preset",
 "lc_w2_p": "Uno dei 13 target di consegna oppure Custom con valori LUFS/TP/LRA personalizzati. Correzione LRA e limiter TP attivabili singolarmente.",
 "lc_w3_h": "ANALYZE + CORRECT",
 "lc_w3_p": "Il primo passaggio misura LUFS-I/S/M, LRA, TP. Il secondo scrive un nuovo file con gain statico, correzione LRA multibanda opzionale e limiter TP.",
-"lc_w4_h": "VERIFY + report",
-"lc_w4_p": "L’output viene rimisurato. Con |Residual| > 0,1 LU il secondo passaggio riparte. Report PDF con Source / Target / Result e badge PASS.",
+"lc_w4_h": "VERIFY",
+"lc_w4_p": "L’output viene rimisurato. Con |Residual| > 0,1 LU il secondo passaggio riparte. L’app mostra il risultato e lo scostamento residuo.",
 "lc_specs_label": "Dettagli tecnici",
 "lc_specs_title": "Built for Production",
 "lc_specs_intro": "Parità DSP con pegelWERK loudness METER PRO: stesso K-weighting, stesso loudness meter, stesso rilevatore True Peak.",
@@ -526,7 +526,7 @@ const i18n = {'it': {
 "lc_specs_io": "Piattaforma & I/O",
 "lc_credo_label": "Cosa lo rende speciale",
 "lc_credo_title": "Misura con precisione al campione.<br>Correggi il file in modo pulito.",
-"lc_credo_p": "I limiter in tempo reale devono stimare: loudness CORRECT prima misura il file, pianifica la correzione, la scrive in modo pulito, rimisura e rifinisce in caso di scostamento. È così che si centrano i target con esattezza, invece che più o meno. Documentato con report PDF, a prova di collaudo, riproducibile.",
+"lc_credo_p": "I limiter in tempo reale devono stimare: loudness CORRECT prima misura il file, pianifica la correzione, la scrive in modo pulito, rimisura e rifinisce in caso di scostamento. È così che si centrano i target con esattezza, invece che più o meno. Riproducibile, con il risultato rimisurato.",
 "f_shop": "Shop",
 "f_manage": "Gestisci licenza",
 "f_changelog": "Changelog",

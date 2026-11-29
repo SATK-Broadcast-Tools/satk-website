@@ -23,6 +23,7 @@
 <script>try{var p=localStorage.getItem('satk-lang'),a={"de":"/support","en":"/support-en","fr":"/fr/support","es":"/es/support","it":"/it/support","pt":"/pt/support"};if(p&&p!=='fr'&&a[p])location.replace(a[p]+location.search+location.hash);}catch(e){}</script>
 <script src="/lang-menu.js?v=4" defer></script>
 <!--/LANG-HEAD-->
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Assistance pegelWERK : contact &amp; aide</title>
 <meta name="description" content="Assistance et contact pour pegelWERK loudness METER PRO, voyzSESSION PRO et loudness CORRECT. Assistance par e-mail, directement auprès du développeur.">
@@ -319,7 +320,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="form-row">
  <label class="form-label" for="message" data-i18n="sup_label_message">Description du problème / question</label>
- <textarea class="form-textarea" id="message" name="Nachricht" required></textarea>
+ <textarea class="form-textarea" id="message" name="Nachricht" required minlength="10"></textarea>
  </div>
  <div class="form-row">
  <label class="form-label" for="repro">Reproduktionsschritte <span class="opt" data-i18n="sup_optional3">(facultatif, très utile pour les bugs)</span></label>
@@ -327,6 +328,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  </div>
 
+ <!-- Spam-Schutz (Cloudflare Turnstile). Der Worker prueft das Token, sobald
+      dort TURNSTILE_SECRET gesetzt ist. Der Site-Key ist oeffentlich. -->
+ <div class="cf-turnstile" data-sitekey="TURNSTILE_SITEKEY_FEHLT" data-theme="dark" data-language="auto" style="margin:4px 0 18px 0"></div>
  <button class="form-submit" type="submit" data-i18n="sup_submit">Envoyer</button>
  <p class="form-note" data-i18n="sup_form_note">La demande est envoyée directement par e-mail à info@pegelwerk.com. Vous recevrez une confirmation automatique. Vous pourrez envoyer des pièces jointes (captures d’écran, journaux, audio) en répondant à cet e-mail.</p>
  </form>
@@ -342,7 +346,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  // Baut einen mailto:-Link mit allen Form-Feldern als vorausgefuelltem Body.
  // Wird bei Fehler im Banner aktiv, User kann die Anfrage trotzdem absetzen.
  function buildMailto(fd) {
- var SKIP = ['_subject', '_template', '_captcha', '_autoresponse', '_honey'];
+ var SKIP = ['_subject', '_template', '_captcha', '_autoresponse', '_honey', 'cf-turnstile-response'];
  var lines = [];
  fd.forEach(function(value, key) {
  if (SKIP.indexOf(key) !== -1) return;
@@ -392,6 +396,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  console.error('pegelWERK Support submit error', err);
  btn.disabled = false;
  btn.textContent = origLabel;
+ // Ein Turnstile-Token gilt nur einmal: fuer den naechsten Versuch neu holen
+ try { if (window.turnstile) window.turnstile.reset(); } catch (e2) {}
  // Mailto-Fallback aktivieren mit aktuellen Form-Daten
  if (mailLink) mailLink.href = buildMailto(fd);
  if (errBanner) {

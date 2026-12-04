@@ -29,7 +29,7 @@ Sui Mac Intel e con meno di 16 GB di memoria l'app mostra una sola volta, al pri
 
 ### 1.3 Installazione
 
-1.  Scarica `voyzsession-2.0.dmg` da pegelwerk.com.
+1.  Scarica la versione attuale (`voyzsession-<versione>.dmg`) da pegelwerk.com.
 2.  Apri il DMG e trascina voyzSESSION PRO nella cartella Applicazioni. La videocamera virtuale funziona solo se l'app si trova lì.
 3.  Avvia l'app. macOS chiede l'accesso al microfono. Consentilo, altrimenti non è possibile registrare.
 4.  Alla prima apertura del prompter macOS chiede il permesso per il riconoscimento vocale. Consenti anche questo, così il testo può seguire la tua voce.
@@ -93,26 +93,43 @@ Sotto i pulsanti c'è una riga di avviso in cui l'app segnala l'operazione in co
 
 ### 2.4 Barra di navigazione
 
-Mostri e nascondi la barra di navigazione da Finestra \> Barra di navigazione. Mostra l'intero progetto come forma d'onda. Un clic salta al punto scelto. Nella pagina **EDIT** una cornice indica la porzione visibile, che puoi spostare con il mouse.
+Mostri e nascondi la barra di navigazione da Vista \> Barra di navigazione. Mostra l'intero progetto come forma d'onda. Un clic salta al punto scelto. Nella pagina **EDIT** una cornice indica la porzione visibile, che puoi spostare con il mouse.
 
 A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A destra ci sono i pulsanti per i marker: **MK +** imposta un marker, i pulsanti **MK** con la freccia saltano al marker precedente o successivo, **MARKER** mostra un elenco di tutti i marker. Un progetto può contenere fino a 999 marker.
 
 ### 2.5 Barra dei menu
 
-| Menu            | Voce                                                                                                        | Scorciatoia |
-|-----------------|-------------------------------------------------------------------------------------------------------------|-------------|
-| voyzSESSION PRO | Informazioni su voyzSESSION PRO..., Stream Deck: installa plug-in..., Stream Deck: carica layout, Esci     | Cmd+Q       |
-| voyzSESSION PRO | Manuale                                                                                                     | Cmd+Shift+/ |
-| Archivio        | Importa AAF... ([sezione 3.5](#k3-5))                                                                       |             |
-| Impostazioni    | Generale...                                                                                                 | Cmd+,       |
-| Impostazioni    | Audio/video...                                                                                              |             |
-| Impostazioni    | Dissolvenza incrociata in sovrapposizione (on/off)                                                          |             |
-| Finestra        | Finestra cabina                                                                                             | Cmd+Shift+B |
-| Finestra        | Capitoli                                                                                                    | Cmd+Shift+K |
-| Finestra        | Finestra video                                                                                              | Cmd+9       |
-| Finestra        | Barra di navigazione (on/off)                                                                               |             |
+| Menu            | Voce                                                                                                        | Scorciatoia         |
+|-----------------|-------------------------------------------------------------------------------------------------------------|---------------------|
+| voyzSESSION PRO | Informazioni su pegelWERK voyzSESSION PRO..., Stream Deck: installa plug-in..., Stream Deck: carica layout |                     |
+| voyzSESSION PRO | Manuale                                                                                                     | Cmd+Shift+/         |
+| voyzSESSION PRO | Esci da pegelWERK voyzSESSION PRO                                                                           | Cmd+Q               |
+| Archivio        | Importa AAF... ([sezione 3.5](#k3-5))                                                                       |                     |
+| Archivio        | Reconform... ([sezione 6.13](#k6-13))                                                                       |                     |
+| Archivio        | Coda di esportazione... ([sezione 12.9](#k12-9))                                                            |                     |
+| Modifica        | Annulla, Ripeti                                                                                             | Cmd+Z, Cmd+Shift+Z  |
+| Modifica        | Cronologia annullamenti                                                                                     |                     |
+| Modifica        | Taglia, Copia, Incolla                                                                                      | Cmd+X, Cmd+C, Cmd+V |
+| Modifica        | Elimina                                                                                                     | Canc o Backspace    |
+| Modifica        | Elimina e sposta, Inserisci tempo                                                                           |                     |
+| Modifica        | Seleziona tutto                                                                                             | Cmd+A               |
+| Modifica        | Posiziona..., Blocca posizione, Imposta il punto di sincro al cursore                                       |                     |
+| Modifica        | Aggancia alla griglia (on/off)                                                                              |                     |
+| Vista           | Barra di navigazione (on/off) ([sezione 2.4](#k2-4))                                                        |                     |
+| Vista           | Andamento della loudness (on/off) ([sezione 12.12](#k12-12))                                                |                     |
+| Vista           | Zoom: Zoom avanti, Zoom indietro                                                                            | Cmd+=, Cmd+Meno     |
+| Vista           | Zoom: Zoom sulla selezione, Adatta tutto il progetto                                                        | Z, 0                |
+| Impostazioni    | Generale...                                                                                                 | Cmd+,               |
+| Impostazioni    | Audio/video...                                                                                              |                     |
+| Impostazioni    | Comandi da tastiera... ([sezione 15.5](#k15-5))                                                             | Alt+K               |
+| Impostazioni    | Dissolvenza incrociata in sovrapposizione (on/off)                                                          |                     |
+| Finestra        | Finestra cabina                                                                                             | Cmd+Shift+B         |
+| Finestra        | Capitoli                                                                                                    | Cmd+Shift+K         |
+| Finestra        | Finestra video                                                                                              | Cmd+9               |
 
-Nuovo progetto, Apri, Salva e Modelli si trovano nel pulsante **FILE** della barra superiore, non nel menu Archivio.
+Il menu Modifica è descritto nella [sezione 6.4](#k6-4).
+
+Nuovo progetto, Apri, Salva, Torna alla versione salvata, Backup e Modelli si trovano nel pulsante **FILE** della barra superiore, non nel menu Archivio.
 
 ## 3 Primi passi
 
@@ -130,8 +147,8 @@ Se lavori spesso con la stessa disposizione delle tracce, crea i nuovi progetti 
 ### 3.2 Configurare il dispositivo audio
 
 1.  Nella barra superiore fai clic su **A/V...**.
-2.  In **OUTPUT** scegli l'uscita cuffie o la tua interfaccia, in **INPUT** il tuo microfono.
-3.  Se ti ascolti direttamente tramite l'interfaccia (Direct Monitor sul dispositivo), lascia attivo **Direct hardware monitoring**. Se questa possibilità manca, disattiva l'opzione. In questo caso ti ascolti tramite il software.
+2.  In **USCITA** scegli l'uscita cuffie o la tua interfaccia, in **INGRESSO** il tuo microfono.
+3.  Se ti ascolti direttamente tramite l'interfaccia (Direct Monitor sul dispositivo), lascia attivo **Ascolto hardware diretto (monitor software muto)**. Se questa possibilità manca, disattiva l'opzione. In questo caso ti ascolti tramite il software.
 
 Registra sempre con le cuffie. Con la riproduzione dagli altoparlanti l'audio del video finisce nel microfono.
 
@@ -218,17 +235,37 @@ Si registra su ogni traccia armata. Più tracce possono essere armate contempora
 
 Il tasto I compare solo sulle tracce voce e solo quando il monitoraggio hardware è disattivato.
 
-Con **+ Voice** crei una nuova traccia voce (mono), con **+ Audio** una traccia di playout (stereo) per musica, ambiente e simili.
+Crei nuove tracce con **+ Tracce** sopra le intestazioni delle tracce. Nella finestra **Nuove tracce** scegli **Numero** (da 1 a 16), **Formato** (mono o stereo), **Ruolo** e **Uscita** e fai clic su **Crea**. Le tracce voce sono sempre mono. Nell'impostazione predefinita l'uscita è **Gruppo del ruolo**: le tracce voce vanno nel gruppo VOICE, le tracce con qualsiasi altro ruolo nel gruppo IT. Se questo gruppo manca, la nuova traccia va sul master. Un'altra uscita si sceglie qui solo in modalità Manual ([sezione 8.4](#k8-4)). Ogni nuova traccia riceve il successivo ingresso libero dell'interfaccia. Un progetto ha al massimo 32 tracce.
 
-Con un clic destro sull'intestazione della traccia o con l'icona a ingranaggio raggiungi altri comandi: Rinomina, Sposta su/giù, Voce di riferimento, unione o divisione stereo, Vista ed Elimina traccia. Puoi spostare le tracce anche trascinandone l'intestazione. Con Cmd+clic o Shift+clic selezioni più tracce. L'ultima traccia voce non può essere eliminata. Il colore di una traccia si cambia nel mixer con un doppio clic sul nome della traccia.
+Con un clic destro sull'intestazione della traccia o con l'icona a ingranaggio raggiungi altri comandi:
 
-### 4.2 Pre-roll e post-roll
+- **Rinomina ...**, **Uscita** ([sezione 8.4](#k8-4)), **Sposta su**, **Sposta giù**
+- **Voce di riferimento** (solo tracce voce), unione o divisione stereo, **Vista**
+- **Ruolo:** cambia il ruolo della traccia, anche quello di una traccia voce. Se una traccia voce riceve un altro ruolo, diventa una traccia di playout. Questo non è possibile con la traccia audio di un video. Solo una traccia mono può diventare una traccia voce.
+- **Duplica traccia**, **Disattiva** o **Attiva**, **Nascondi traccia**, **Mostra tutte le tracce**, **Altezza traccia** ([sezione 6.9](#k6-9))
+- **Renderizza sul posto...** (solo in modalità Manual, [sezione 12.11](#k12-11))
+- **Elimina traccia**
+
+Puoi spostare le tracce anche trascinandone l'intestazione. Con Cmd+clic o Shift+clic selezioni più tracce. L'ultima traccia voce non può essere eliminata. Il colore di una traccia si cambia nel mixer con un doppio clic sul nome della traccia.
+
+### 4.2 Pre-roll, conteggio e post-roll
 
 - **PRE** (pre-roll) stabilisce per quanto tempo il video scorre prima del punto di registrazione. Puoi impostare da 0 a 10 secondi, l'impostazione predefinita è 4 secondi. Con un doppio clic sul numero inserisci un valore.
 - **POST** (post-roll) stabilisce per quanto tempo la riproduzione prosegue dopo la fine di una registrazione nell'intervallo.
 - Durante il pre-roll il pulsante esegue un conto alla rovescia (per esempio “**PRE** 3.2s”), poi mostra **STOP REC**. Una nuova pressione interrompe la registrazione.
 - **REC durante la riproduzione** registra subito dalla posizione di riproduzione, senza salto e senza pre-roll (punch-in in corsa). Il pre-roll vale solo per l'avvio da fermo.
-- Se registri sopra un take esistente, la nuova registrazione sostituisce la parte sovrapposta. Ciò che si trova prima e dopo resta invariato.
+- Se registri sopra un take esistente, la nuova registrazione sostituisce la parte sovrapposta. Ciò che si trova prima e dopo resta invariato. Un take coperto interamente dalla nuova registrazione non viene scartato. Finisce nell'elenco dei take ([sezione 4.6](#k4-6)).
+
+**Conteggio e streamer:** con un clic destro su **PRE** scegli come viene annunciato l'attacco.
+
+| Voce                   | Effetto                                                                                                                          |
+|------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+| Clic ogni secondo      | Un clic in ogni secondo del pre-roll (impostazione predefinita)                                                                  |
+| Tre bip (ADR)          | Bip a 1 kHz a 3, 2 e 1 secondo prima dell'attacco, il quarto bip resta muto. Con un pre-roll più breve suonano solo i bip rimanenti. |
+| Nessun conteggio       | Nessun suono nel pre-roll                                                                                                        |
+| Streamer sull'immagine | Una barra bianca scorre da sinistra a destra durante il pre-roll e raggiunge il bordo destro esattamente all'attacco            |
+
+Il conteggio si sente anche nel cue, quindi in cabina e presso lo speaker della registrazione remota. Lo streamer è mostrato dalla finestra cabina e dalla finestra video sopra l'immagine. Nella pagina **VIDEO** scorre nella striscia del timecode sotto l'immagine. La scelta vale per tutti i progetti, come la durata del pre-roll.
 
 ### 4.3 Intervallo, loop e punch
 
@@ -261,6 +298,21 @@ Requisiti: il progetto è salvato, la pagina **VIDEO** è aperta, il trasporto �
 | Trascinare la bandierina          | Sposta il marker                                 |
 | Clic sull'etichetta               | Assegna un nome al marker                        |
 | Doppio clic sulla bandierina      | Elimina il marker (si può annullare)             |
+
+### 4.6 Take per area di registrazione (elenco dei take)
+
+Se registri più volte lo stesso punto, nessun passaggio va perso. Un take coperto interamente da una nuova registrazione finisce nell'elenco dei take. I take coperti solo in parte vengono tagliati come prima. Nella timeline suona sempre solo l'ultimo take scelto.
+
+Con un clic destro sul take apri il sottomenu **Take**. Dopo il nome c'è il numero di take, per esempio “Take (3)”.
+
+- In cima, con il segno di spunta, c'è il take che suona in quel momento. Sotto seguono gli altri take di questa area di registrazione.
+- Un clic su un altro take lo scambia con quello che suona. Il take scelto va nella sua posizione di registrazione, quello precedente va nell'elenco. Si scambia sempre un take intero.
+- **Valutazione** assegna al take che suona da 1 a 5 punti oppure **Nessuna valutazione**. I punti compaiono nell'elenco come stelle dopo il nome.
+- **Elimina gli altri take** elimina dall'elenco gli altri take di questa area di registrazione. I loro file risultano poi inutilizzati (archivio media, gruppo INUTILIZZATI).
+
+Ognuna di queste azioni si può annullare. L'elenco dei take viene salvato con il progetto. Inserisci tempo ed Elimina e sposta portano con sé i take dell'elenco. Duplica traccia riprende solo il take che suona. Finché una traccia ha un elenco dei take, non può essere unita in una traccia stereo né divisa. Elimina prima gli altri take.
+
+Se un take più corto è stato scambiato con uno più lungo, dopo di esso può restare un vuoto, perché il take più lungo aveva già tagliato lì la registrazione precedente.
 
 ## 5 Prompter, Script Editor e finestra cabina
 
@@ -308,58 +360,151 @@ La pagina **EDIT** mostra tutte le tracce in una timeline. Qui tagli i take, li 
 
 La metà superiore e la metà inferiore di un take reagiscono in modo diverso:
 
-| Zona                            | Trascinando                                  |
-|---------------------------------|----------------------------------------------|
-| Metà inferiore                  | Sposti il take                               |
-| Metà superiore                  | Selezioni un'area gialla nel take            |
-| Bordo sinistro o destro         | Accorci o allunghi il take (trim)            |
-| Maniglia del fade nell'angolo   | Imposti il fade-in o il fade-out             |
+| Zona                            | Trascinando                                                     |
+|---------------------------------|-----------------------------------------------------------------|
+| Metà inferiore                  | Sposti il take                                                  |
+| Metà superiore                  | Selezioni un'area gialla nel take                               |
+| Bordo sinistro o destro         | Accorci o allunghi il take (trim)                               |
+| Maniglia del fade nell'angolo   | Imposti il fade-in o il fade-out                                |
+| Area libera di una traccia      | Crei un intervallo di tempo su più tracce ([sezione 6.3](#k6-3)) |
 
 - Cmd+clic aggiunge take alla selezione, Cmd+A seleziona tutti i take.
 - Con il tasto Control o Shift premuto un take trascinato cambia solo traccia, la posizione temporale resta invariata. Nel righello compare “TEMPO BLOCCATO”.
-- Con il tasto Alt premuto il trascinamento non si aggancia.
+- Trascinando, il take si aggancia alla griglia ([sezione 6.5](#k6-5)). Con il tasto Alt premuto non si aggancia.
 - Cmd+freccia su o giù sposta il take sulla traccia adiacente, con Shift ne crea una copia.
 - Freccia sinistra o destra sposta la selezione di un fotogramma, con Shift di un secondo.
+- Un take con posizione bloccata non si può spostare ([sezione 6.6](#k6-6)).
 
 ### 6.2 Tagliare, eliminare, copiare
 
 | Comando                                                        | Scorciatoia           |
 |----------------------------------------------------------------|-----------------------|
 | Dividere alla testina o ritagliare l'area selezionata          | Cmd+E                 |
+| Tagliare                                                       | Cmd+X                 |
+| Copiare, incollare                                             | Cmd+C, Cmd+V          |
 | Eliminare                                                      | Canc o Backspace      |
-| Copiare, incollare alla testina                                | Cmd+C, Cmd+V          |
 | Duplicare                                                      | Cmd+D                 |
 | Silenziare il take                                             | M                     |
 | AutoCut (rimuove il silenzio)                                  | S                     |
 | Annullare, ripetere                                            | Cmd+Z, Cmd+Shift+Z    |
 
-I pezzi divisi ricevono nomi progressivi, per esempio “Take 3-01” e “Take 3-02”. Il clic destro su un take offre tra l'altro: Rename..., Replace audio..., Rimuovi selezione, Mantieni solo selezione, Abilita lo stretch (poi trascina il bordo per allungare o accorciare il take nel tempo), Fade / Crossfade e Reimposta correzione clip gain. Un clic destro su un punto vuoto offre “Inserisci audio qui...”.
+- **Copia** e **Taglia** agiscono su un intervallo di tempo, se ne è selezionato uno, altrimenti su tutti i take selezionati. Di un intervallo di tempo viene ripreso solo il pezzo che si trova nell'intervallo. Più take mantengono la loro posizione reciproca, anche su più tracce.
+- **Taglia** ed **Elimina** rimuovono il pezzo nell'intervallo di tempo. Il vuoto resta, nulla si sposta. Se non è selezionato alcun intervallo di tempo, Canc elimina i take selezionati.
+- **Incolla** inserisce il contenuto all'inizio dell'intervallo di tempo selezionato, altrimenti nella posizione di riproduzione. La traccia di destinazione è la traccia più in alto dell'intervallo di tempo, altrimenti la traccia selezionata, altrimenti la traccia del take selezionato. I contenuti di più tracce occupano le tracce visibili sottostanti nello stesso ordine. Ciò che viene incollato sovrascrive quello che si trova sotto. Se le tracce non bastano, l'app segnala “Non ci sono abbastanza tracce sotto la traccia di destinazione per incollare”.
 
-### 6.3 Fade e crossfade
+I pezzi divisi ricevono nomi progressivi, per esempio “Take 3-01” e “Take 3-02”.
+
+Il clic destro su un take offre tra l'altro: **Rinomina ...**, **Sostituisci audio...**, **Esporta clip come file...** ([sezione 12.10](#k12-10)), **Silenzia**, **Rimuovi silenzi (AutoCut)**, **Rimuovi selezione**, **Mantieni solo selezione**, **Fade / Crossfade (F)**, **Dividi qui**, **Abilita lo stretch - poi trascina il bordo**, i comandi del clip gain ([sezione 6.8](#k6-8)), **Take** ([sezione 4.6](#k4-6)), **Posiziona...**, **Sposta al timestamp originale**, **Cerca canali del registratore da campo...**, **Blocca posizione**, **Imposta qui il punto di sincro**, le forme dei fade, **Sposta take**, **Copia take** ed **Elimina**. Un clic destro su un punto vuoto offre “Inserisci audio qui...”.
+
+### 6.3 Intervallo di tempo su più tracce
+
+Se trascini su un punto libero di una traccia, si crea un intervallo di tempo. Se mentre trascini ti sposti verso l'alto o verso il basso su altre tracce, l'intervallo vale per tutte queste tracce. Anche l'area gialla selezionata in un take si può trascinare su altre tracce. Diventa allora un intervallo di tempo su più tracce. L'intervallo appare in giallo su tutta l'altezza della traccia.
+
+- Un breve clic senza trascinare imposta solo la posizione di riproduzione.
+- Shift+clic estende l'intervallo fino al punto e alla traccia cliccati.
+- Qualsiasi altro clic annulla l'intervallo.
+- Le tracce nascoste non fanno parte dell'intervallo.
+- Inizio e fine si agganciano alla griglia, con Alt no.
+
+Un clic destro nell'intervallo apre un menu con **Taglia**, **Copia**, **Elimina**, **Elimina e sposta** e **Inserisci tempo**. Gli stessi comandi si trovano nel menu Modifica.
+
+**Elimina e sposta** rimuove l'intervallo di tempo dall'intera sessione. Tutto ciò che segue si sposta verso l'inizio, su tutte le tracce, anche se l'intervallo è stato tracciato solo su alcune tracce. Si spostano anche take, curve di automazione di tracce, gruppi, bus AUX, master e VCA, automazione dei plug-in, marker e capitoli. Un marker all'interno dell'intervallo rimosso si sposta al suo inizio.
+
+**Inserisci tempo** è l'operazione opposta. Al bordo iniziale dell'intervallo viene inserito silenzio della lunghezza dell'intervallo, anche qui per l'intera sessione. I take che superano il bordo iniziale vengono divisi lì, la parte destra si sposta verso la fine. Automazione, marker, capitoli e i take dell'elenco dei take si spostano insieme.
+
+Ciascuno dei due comandi è un singolo passo di annullamento. Il video non si sposta, l'app lo segnala. Se dopo il bordo iniziale ci sono take con posizione bloccata, l'app non esegue il comando e segnala “... regioni bloccate verrebbero spostate - sbloccale prima”. Se non è selezionato alcun intervallo, segnala “Seleziona prima un intervallo - trascina sulle tracce”. Anche un'area gialla selezionata all'interno di un take conta come intervallo di tempo.
+
+### 6.4 Menu Modifica e cronologia annullamenti
+
+Il menu **Modifica** nella barra dei menu contiene gli stessi comandi dei tasti. Menu e tasti attivano la stessa funzione.
+
+- **Annulla** e **Ripeti** indicano il passo interessato, per esempio “Annulla: Sposta regione”. I passi senza un nome proprio si chiamano “Modifica”.
+- **Cronologia annullamenti** elenca i passi numerati, il più recente in alto. Un clic su una voce annulla tutti i passi fino a questa compresa. Sotto, in “Annullato - fai clic per ripetere”, si trovano i passi annullati. Un clic li ripristina fino a quella voce.
+- **Taglia**, **Copia**, **Incolla** ed **Elimina** agiscono come descritto nella [sezione 6.2](#k6-2). **Incolla** è grigio finché non è stato copiato nulla.
+- **Elimina e sposta** e **Inserisci tempo** sono attivi solo con un intervallo di tempo selezionato ([sezione 6.3](#k6-3)).
+- **Seleziona tutto** seleziona tutti i take.
+- **Posiziona...**, **Blocca posizione** e **Imposta il punto di sincro al cursore** agiscono sul take selezionato ([sezione 6.6](#k6-6)).
+- **Aggancia alla griglia** attiva e disattiva la griglia ([sezione 6.5](#k6-5)).
+
+### 6.5 Griglia e aggancio
+
+In alto sopra le intestazioni delle tracce, accanto a **BUS**, c'è il pulsante della griglia. Mostra il tipo di griglia: **SEC** per i secondi, **FRM** per i fotogrammi. Se la griglia è attiva, la scritta è blu, altrimenti grigia. Un clic apre il menu:
+
+| Voce                          | Effetto                                                                                                                                                                                                 |
+|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Aggancia                      | Griglia on o off                                                                                                                                                                                        |
+| Secondi e bordi delle regioni | Spostando, il take si aggancia a un secondo intero, alla posizione di riproduzione o al bordo di un altro take della stessa traccia, se si trova nelle vicinanze. È l'impostazione predefinita. |
+| Fotogrammi (25)               | Spostamento, trim e intervalli di tempo si agganciano a fotogrammi interi. Il numero è il frame rate del progetto.                                                                                      |
+
+La scelta di un tipo di griglia attiva contemporaneamente la griglia. Con il tasto Alt premuto trascini liberamente, senza griglia. Se un take ha un punto di sincro, spostandolo si aggancia il punto di sincro e non l'inizio del take. L'impostazione viene salvata con il progetto.
+
+### 6.6 Posizionare, bloccare la posizione, punto di sincro e ora originale
+
+**Posizionare:** con un clic destro sul take e **Posiziona...** oppure con Modifica \> **Posiziona...** apri la finestra “Posiziona regione”. In **Inizio** inserisci la nuova posizione nel formato del contatore di posizione e conferma con **OK**. Se il take ha un punto di sincro, c'è in più il campo **Punto di sincro**. Se modifichi questo campo, il punto di sincro si trova poi al tempo inserito. Il take posizionato sovrascrive ciò che si trova sotto nella nuova posizione.
+
+**Ora originale (timestamp BWF):** un file WAV o BWF importato con timestamp ricorda l'ora del giorno in cui è stato registrato il suo primo campione. Il file viene comunque collocato come prima nella posizione di riproduzione.
+
+- La finestra “Posiziona regione” mostra allora “Timestamp originale:” con l'ora. Il pulsante **Ora originale** sposta lì il take.
+- Nel menu del clic destro sul take compare **Sposta al timestamp originale**.
+- La posizione viene calcolata dal timecode iniziale del progetto (pulsante **PROGETTO...**, [sezione 15.3](#k15-3)). Se il timestamp è precedente all'inizio del progetto, l'app segnala “Il timestamp originale si trova prima dell'inizio del progetto.” e la voce è grigia.
+
+**Blocca posizione:** **Blocca posizione** nel menu del clic destro o nel menu Modifica blocca la posizione temporale del take. Davanti al nome compare un lucchetto. Un take bloccato non si può trascinare, né spostare con i tasti freccia, né posizionare, né spostare all'ora originale. Elimina e sposta, Inserisci tempo e Reconform non vengono eseguiti finché dovrebbero spostarsi take bloccati. Un nuovo clic su **Blocca posizione** toglie il blocco. Se sono selezionati più take e uno di essi è libero, il comando nel menu Modifica li blocca tutti. Se sono tutti bloccati, li sblocca tutti.
+
+**Punto di sincro:** il punto di sincro segna un punto preciso nel take, per esempio l'attacco di una parola. Impostalo con un clic destro nel punto desiderato e **Imposta qui il punto di sincro** oppure con Modifica \> **Imposta il punto di sincro al cursore**. Nel secondo caso la posizione di riproduzione deve trovarsi nel take. Il punto di sincro appare come una linea verticale con un triangolo sul bordo superiore. Resta nel suo punto dell'audio anche se fai il trim del take. Puoi rimuoverlo con un clic destro e **Rimuovi il punto di sincro**.
+
+Posizionamento, blocco e punto di sincro si possono annullare e vengono salvati con il progetto.
+
+### 6.7 Fade e crossfade
 
 - **Tasto F:** seleziona un'area all'inizio o alla fine di un take e premi F. Si crea un fade. Se la selezione si trova sul confine tra due take, si crea un crossfade.
 - **Sovrapposizione:** se trascini un take sopra un altro, sulla sovrapposizione si crea automaticamente un crossfade. Se si trova interamente all'interno di un altro take, entrambi i bordi ricevono un crossfade di 50 ms. Disattivi questa funzione in Impostazioni \> Dissolvenza incrociata in sovrapposizione. Il take trascinato sovrascrive allora quello sottostante.
 - Cambi la lunghezza di un crossfade trascinando i bordi del riquadro del crossfade.
+- **Forma del fade:** se un take ha un fade, con un clic destro scegli la curva in **Forma della dissolvenza in entrata** o **Forma della dissolvenza in uscita**: **Standard**, **Lineare**, **Potenza costante**, **Esponenziale** o **Logaritmica**. In un crossfade la forma vale per entrambi i lati. Riproduzione ed esportazione usano la stessa forma, e la timeline la disegna così.
 
-### 6.4 Clip gain
+### 6.8 Clip gain
 
 In basso a sinistra in ogni take c'è un piccolo controllo. Trascinandolo verso l'alto o verso il basso alzi o abbassi il volume dell'intero take, con Shift a passi fini. Un doppio clic azzera la correzione.
 
-Sulla linea di clip gain nel take imposti dei punti con un clic, li trascini al livello desiderato e li elimini con un doppio clic. Così puoi alzare o abbassare il volume di singole parole. La linea di AUTO MIX e la tua correzione si sovrappongono come due livelli.
+Sulla linea di clip gain nel take imposti dei punti con un clic, li trascini al livello desiderato e li elimini con un doppio clic. Così puoi alzare o abbassare il volume di singole parole. La linea di AUTO MIX e la tua correzione si sovrappongono come due livelli. Con un clic destro sul take, **Reimposta correzione clip gain** reimposta la tua correzione, **Rimuovi clip gain AUTO MIX** rimuove il livello di AUTO MIX.
 
-### 6.5 Zoom e vista
+**Normalizzare il clip gain:** con un clic destro e **Normalizza guadagno clip...** porti un take a un valore obiettivo.
+
+1.  Scegli il **Metodo**: **Picco (dBFS)** o **Loudness (LUFS)**.
+2.  In **Obiettivo** inserisci il valore tra -60 e 0. Vengono proposti -1 dBFS o -23 LUFS. In seguito la finestra propone l'ultimo valore usato.
+3.  Se il take cliccato fa parte di una selezione di più take, il comando agisce su tutti. In **Modalità** scegli allora **Ogni regione singolarmente** o **Tutte le regioni insieme**. Insieme modifica tutti i take della stessa quantità, il loro rapporto di volume resta invariato.
+4.  Conferma con **OK**.
+
+Il take viene misurato come suona prima del channel strip e del fader, quindi compresa la linea di clip gain. I fade non contano. Il risultato viene scritto come tua correzione, appare poi sul controllo e si può annullare o rimuovere con **Reimposta correzione clip gain**. AUTO MIX la lascia invariata. I take muti o troppo corti per una misura di loudness vengono saltati. Se il margine della linea di clip gain non basta, l'app segnala “limitato dall'intervallo del guadagno clip”.
+
+Il menu compare solo nella vista forma d'onda della traccia. Nella vista Volume il clic destro offre solo il ripristino dell'automazione.
+
+### 6.9 Duplicare, nascondere e disattivare tracce, altezza traccia
+
+I seguenti comandi si trovano con un clic destro sull'intestazione della traccia.
+
+- **Duplica traccia** crea direttamente sotto la traccia una copia con tutte le impostazioni e tutti i take. La copia ha lo stesso nome dell'originale con “.dup” alla fine. L'elenco dei take non viene copiato.
+- **Disattiva** rende muta la traccia in riproduzione, nell'esportazione e in AUTO MIX. La traccia viene scurita e porta la scritta “DISATTIVATA”. Una traccia disattivata non può essere armata. **Attiva** annulla l'operazione. Entrambe le cose si possono annullare anche con Cmd+Z.
+- **Nascondi traccia** toglie la traccia dalla timeline. La traccia continua a suonare. Sotto la traccia precedente una linea blu indica che lì c'è una traccia nascosta. **Mostra tutte le tracce** le mostra di nuovo. Tra parentesi è indicato quante tracce sono nascoste.
+- **Altezza traccia** imposta l'altezza di questa sola traccia: **Piccola**, **Media**, **Grande** o **Molto grande**. **Altezza comune** segue di nuovo l'altezza di tutte le tracce ([sezione 6.10](#k6-10)).
+
+Nascondere e cambiare l'altezza modificano solo la vista e non sono passi di annullamento. Tutte e quattro le impostazioni vengono salvate con il progetto.
+
+### 6.10 Zoom e vista
 
 | Funzione                    | Comando                                                                              |
 |-----------------------------|--------------------------------------------------------------------------------------|
 | Zoom dell'asse temporale    | Interruttore a bilanciere a sinistra nella barra di trasporto, Cmd+= e Cmd+Meno, Cmd+rotella del mouse |
 | Mostrare l'intero progetto  | Tasto 0                                                                              |
 | Zoom sulla selezione        | Tasto Z                                                                              |
-| Altezza traccia             | Secondo interruttore a bilanciere, Control+Alt+freccia su/giù, Alt+rotella del mouse |
+| Altezza di tutte le tracce  | Secondo interruttore a bilanciere, Control+Alt+freccia su/giù, Alt+rotella del mouse |
+| Altezza di una traccia      | Clic destro sull'intestazione della traccia, Altezza traccia                         |
 | Ingrandire la forma d'onda  | Cmd+Alt+freccia su/giù, Shift+Alt+rotella del mouse                                  |
 | All'inizio, alla fine       | Return, Fine                                                                         |
 | Avvolgere                   | Virgola, punto (1 secondo ciascuno)                                                  |
 
-### 6.6 Archivio media
+Sotto le tracce puoi mostrare la corsia **Andamento della loudness**, che indica quanto è forte il mix finito nel corso del tempo ([sezione 12.12](#k12-12)).
+
+### 6.11 Archivio media
 
 **MEDIA** nella barra superiore apre l'archivio media (elenco clip). Contiene tutto il materiale del progetto nei gruppi IMPORTATO, AUDIO VIDEO, REGISTRAZIONI e INUTILIZZATI.
 
@@ -370,6 +515,38 @@ Sulla linea di clip gain nel take imposti dei punti con un clic, li trascini al 
 - **Con il clic destro:** Importa nella traccia selezionata, Mostra nel Finder, Rimuovi dall'elenco clip, Rimuovi inutilizzati.
 
 Anche senza l'archivio puoi procedere così: seleziona la traccia e premi il tasto I. Il file scelto viene inserito nella posizione di riproduzione.
+
+### 6.12 Cercare i canali del registratore da campo
+
+Nei reportage e nei documentari spesso un registratore da campo registra accanto alla videocamera, per esempio radiomicrofoni e microfono su asta come BWF multicanale. voyzSESSION PRO trova i canali che appartengono a un take tramite il timestamp BWF e li crea come tracce proprie.
+
+1.  Fai clic destro sul take e scegli **Cerca canali del registratore da campo...**. La voce compare solo per i take con timestamp BWF ([sezione 6.6](#k6-6)). Per i take con stretch è grigia.
+2.  Nella finestra “Scegli la cartella con i file del registratore da campo” indica la cartella. L'app la esamina in background insieme alle sottocartelle. La ricerca si può interrompere.
+3.  Vengono trovati i file WAV e BWF il cui tempo di registrazione copre almeno metà del take. La finestra “Canali del registratore da campo” mostra per ogni file il nome con nastro, scena e take, sotto per ogni canale una casella con il nome del canale preso dal file. Se manca un nome, compare “File canale 1” ecc.
+4.  Seleziona i canali desiderati e fai clic su **Crea tracce**.
+
+Ogni canale scelto diventa una traccia mono direttamente sotto la traccia del take. Il suo clip copre esattamente il periodo del take ed è allineato al campione. L'audio viene salvato con il progetto. L'intera operazione è un singolo passo di annullamento. I file con una frequenza di campionamento diversa da quella del progetto vengono esclusi con un messaggio. Se l'app non trova un file adatto, segnala “Nessun file del registratore copre questa regione”.
+
+### 6.13 Reconform: adattare il progetto a un montaggio modificato
+
+Se il montaggio video cambia dopo che hai già registrato, Reconform adatta il progetto alla nuova versione. Per farlo ti serve la EDL video della vecchia e della nuova versione in formato CMX3600.
+
+1.  Scegli Archivio \> **Reconform...**.
+2.  Scegli prima la vecchia EDL video, poi quella nuova.
+3.  La finestra “Reconform” riassume le modifiche: quanti eventi video hanno le due versioni, quanti segmenti si spostano e quanti di questi cambiano ordine, quanto è stato rimosso dal montaggio e quanti punti sono nuovi.
+4.  Fai clic su **Applica** oppure chiudi senza modifiche con **Annulla**.
+
+L'abbinamento avviene tramite il materiale sorgente: nastro, nome del clip e timecode sorgente. Scene accorciate, allungate, eliminate, inserite e riordinate vengono quindi trattate allo stesso modo.
+
+- Take, automazione di tutte le tracce e dei bus, marker e capitoli si spostano con la loro immagine nella nuova posizione.
+- I take che si trovano su un punto di taglio modificato vengono divisi lì.
+- Il materiale nei segmenti rimossi dal montaggio viene rimosso.
+- Ogni nuovo punto del montaggio riceve un marker “Nuovo nel montaggio”. Lì bisogna registrare di nuovo.
+- L'audio del montaggio, cioè l'audio del video e le tracce del file video, non viene spostato. Carica poi la nuova versione del video: il suo audio viene ripreso di nuovo.
+
+Al termine l'app indica quanti clip sono stati spostati, divisi e rimossi e quanti marker sono nuovi. Reconform è un singolo passo di annullamento.
+
+Requisiti: timecode iniziale e frame rate del progetto corrispondono alla EDL (pulsante **PROGETTO...**). Se i tempi non corrispondono, l'app segnala “I tempi della EDL non corrispondono al timecode iniziale del progetto - controllalo nella finestra del progetto”. Se ci sono take con posizione bloccata d'intralcio, Reconform si interrompe con un messaggio. Durante una registrazione o il salvataggio Reconform non è possibile. Un file AAF come ingresso non è ancora supportato.
 
 ## 7 Modalità Assist e AUTO MIX
 
@@ -402,7 +579,7 @@ In **PROGETTO...** \> Profilo di loudness stabilisci per quale norma consegni. I
 | Podcast / talk           | PODCAST           |
 | Audiolibro / radiodramma | AUDIOLIBRO        |
 
-L'impostazione predefinita è **Servizio / magazine**. Lo stile di mix imposta i valori di partenza, per esempio quanto il tappeto sta sotto la voce. Con **Trailer / promo** musica ed effetti guidano il mix, la voce sta sopra in modo più compatto e sotto la voce la musica cede solo nella gamma di frequenze della voce. Bassi e medio-bassi restano invariati.
+L'impostazione predefinita è **Servizio / magazine**. Lo stile di mix imposta i valori di partenza, per esempio quanto il tappeto sta sotto la voce. Con **Trailer / promo** musica ed effetti guidano il mix, la voce sta sopra in modo più compatto e sotto la voce la musica cede solo nella gamma di frequenze della voce. Bassi e medio-bassi restano invariati. Per questo AUTO MIX crea il bus AUX “Chiave speaker” e assegna alle tracce di musica e ambiente bande EQ dinamiche che ascoltano questo bus ([sezione 8.6](#k8-6)).
 
 I progetti salvati con i precedenti profili Trailer, Documentario, Sport, Podcast o Audiolibro si aprono con il profilo di loudness e lo stile di mix corrispondenti.
 
@@ -416,8 +593,8 @@ Ogni traccia ha inoltre bisogno di un ruolo. Il ruolo comunica all'automatismo c
 | Effetti                   | FX    | 4 LU più bassi             | Vengono abbassati                                                                       |
 | Ambiente                  | ATMO  | 16 LU più basso            | Viene abbassato                                                                         |
 | Stadio                    | STAD  | 5 LU più basso             | I salti di livello vengono compensati, ma la traccia non viene mai abbassata            |
-| Premix IT                 | PRE   | invariato                  | Per un premix già pronto dal montaggio, si comporta come “Non classificato”             |
-| Non classificato (Auto)   | AUTO  | invariato                  | Nessuna elaborazione                                                                    |
+| Premix IT                 | IT    | invariato                  | Per un premix già pronto dal montaggio, si comporta come “Nessun ruolo”                 |
+| Nessun ruolo              | RUOLO | invariato                  | Nessuna elaborazione                                                                    |
 
 Le nuove tracce hanno il ruolo Voce. Una traccia di playout mono diventa traccia voce con la voce di menu “Voce - rendi questa una traccia voce”.
 
@@ -448,9 +625,10 @@ I progetti della versione 1.6 richiedono un nuovo **AUTO MIX**, perché nella ve
 
 ### 7.4 Possibilità di regolazione in modalità Assist
 
-- I fader delle tracce si possono muovere. I fader del gruppo voce e del master sono fissi in modalità Assist (indicazione **FIXED**).
+- I fader delle tracce si possono muovere. I fader del gruppo VOICE e del master sono fissi in modalità Assist (indicazione **FIXED**).
 - I tasti nel channel strip si limitano ad attivare e disattivare i moduli. L'impostazione dei moduli la gestisce l'automatismo.
 - Gli slot insert per i plug-in sono visibili, ma attivi solo in modalità Manual.
+- Uscite, send, gruppi e bus AUX si possono vedere, ma si modificano solo in modalità Manual.
 
 Chi vuole fare il mix da sé passa con **MANUAL** alla modalità Manual. Il mix di AUTO MIX viene ripreso integralmente come punto di partenza ([capitolo 8](#k8)).
 
@@ -470,7 +648,9 @@ Procedura abituale: registra in modalità Assist ed esegui **AUTO MIX**, poi pas
 | Tasti nel channel strip        | solo on/off                        | on/off, apre il modulo per la modifica                       |
 | Slot insert (plug-in)          | visibili, inattivi                 | attivi                                                       |
 | Automazione                    | off (indicazione AUTO in grigio)   | Read, Touch, Latch, Write, Trim                              |
-| Fader gruppo voce e master     | fissi (indicazione FIXED)          | liberi                                                       |
+| Fader VOICE e master           | fissi (indicazione FIXED)          | liberi                                                       |
+| Uscite, send, gruppi, AUX      | visualizzare                       | modificare                                                   |
+| Polarità (Ø) e BYP             | visibili, non utilizzabili         | utilizzabili                                                 |
 | Saturate e riverbero           | non udibili                        | udibili                                                      |
 | Normalizzazione                | sempre, tramite AUTO MIX           | solo con la spunta “Normalizza” nella finestra di esportazione |
 
@@ -478,20 +658,40 @@ Se il mix in modalità Manual va in saturazione, un limitatore sull'uscita prote
 
 ### 8.2 Mixer
 
-Apri il mixer con **MIXER** nella barra superiore. Ogni traccia ha un channel strip con le seguenti zone, dall'alto in basso:
+Apri il mixer con **MIXER** nella barra superiore. Da sinistra a destra ci sono le tracce, i gruppi (prima VOICE e IT, poi i tuoi), i bus AUX e i VCA. Quest'area si può scorrere lateralmente. A destra stanno fissi il master e il channel strip CUE.
+
+Ogni traccia ha un channel strip con le seguenti zone, dall'alto in basso:
 
 1.  **Tasti DSP:** i nove moduli audio integrati ([capitolo 9](#k9))
-2.  Ingresso
-3.  **Insert:** cinque slot per plug-in ([capitolo 10](#k10))
-4.  **Send:** cinque slot, nella versione 2.0 ancora senza funzione
-5.  **Uscita:** solo indicazione
+2.  **INGRESSO:** ingresso dell'interfaccia. A destra nel titolo c'è il tasto **Ø** per la polarità.
+3.  **INSERTS:** cinque slot per plug-in ([capitolo 10](#k10)). A destra nel titolo c'è il tasto **BYP**.
+4.  **SENDS:** cinque slot per send verso bus AUX ([sezione 8.5](#k8-5))
+5.  **USCITA:** destinazione della traccia, selezionabile con un clic ([sezione 8.4](#k8-4))
 6.  Modalità di automazione ([capitolo 11](#k11))
-7.  **Pan:** posizione nell'immagine stereo
-8.  Fader con indicatore di livello, intervallo da meno infinito a +12 dB. Il fader usa tutta l'altezza libera della finestra.
-9.  **S, M e tasto di registrazione:** solo, mute, armamento per la registrazione
-10. Ruolo e nome
+7.  **PAN:** posizione nell'immagine stereo, sulle tracce stereo **BAL**
+8.  **LINK** e **VCA** ([sezione 8.7](#k8-7))
+9.  Fader con indicatore di livello, intervallo da meno infinito a +12 dB. Il fader usa tutta l'altezza libera della finestra.
+10. **S**, **M**, tasto di registrazione e **I:** solo, mute, armamento per la registrazione, ascolto dell'ingresso
+11. Ruolo e nome
 
-Con il menu contestuale del channel strip mostri o nascondi singole zone, per esempio gli insert o i send. Lì unisci anche due tracce mono in una traccia stereo o le dividi di nuovo.
+In entrambe le modalità il fader agisce dopo i moduli audio e i plug-in della traccia.
+
+- **Ø** inverte la polarità della traccia. È il primo stadio del channel strip, prima ancora della riduzione del rumore. Si può commutare solo in modalità Manual.
+- **BYP** esclude in una volta sola tutti i plug-in del channel strip. Un altro clic li riattiva. Il tasto si può usare solo in modalità Manual e solo se è caricato un plug-in.
+- **I** corrisponde al tasto I nell'intestazione della traccia ([sezione 4.1](#k4-1)). Alt+clic agisce su tutte le tracce.
+- **Protezione solo:** Cmd+clic su **S**. Gli altri solo non silenziano più questa traccia. Il tasto mostra (S).
+- **Protezione registrazione:** Cmd+clic sul tasto di registrazione. La traccia non può più essere armata, nemmeno con Alt+clic, dall'intestazione della traccia o dalla superficie di controllo. Il tasto mostra il suo simbolo tra parentesi.
+- **Ruolo:** un clic sul ruolo in basso nel channel strip lo cambia, come nell'intestazione della traccia.
+
+Polarità, protezione solo e protezione registrazione si possono annullare e vengono salvate con il progetto.
+
+Con un clic destro su un channel strip o su un punto libero del mixer raggiungi:
+
+- **Vista channel strip:** mostra o nasconde zone in tutti i channel strip. Puoi scegliere tra Tasti DSP, Inserts, Send, Ingresso / uscita, Modalità automazione, Pan e Link / VCA.
+- **Tipi di canale visibili:** mostra o nasconde singolarmente tracce, gruppi, AUX, VCA e master e cue. **Mostra tutto** mostra di nuovo tutto. I channel strip nascosti continuano ad agire.
+- **I membri del VCA seguono il VCA** ([sezione 8.7](#k8-7))
+
+L'app ricorda queste impostazioni per tutti i progetti. Nel menu contestuale di un channel strip unisci anche due tracce mono in una traccia stereo o le dividi di nuovo.
 
 Accanto al fader una barra color ciano mostra la riduzione di livello (gain reduction) del compressore, con tacche a 6 e 12 dB.
 
@@ -509,13 +709,88 @@ Ogni channel strip ha una griglia di nove tasti. Nel senso di lettura corrispond
 - **Cambiare l'ordine:** EQ, TAME, DES, CMP, BRTH e SAT si possono trascinare in un'altra posizione come gli insert. Un asterisco blu indica che l'ordine è stato modificato. Clic destro \> Ordine standard lo ripristina. REPR e NR stanno fissi all'inizio, REV fisso alla fine. Questi tasti portano un piccolo punto.
 - Un tasto grigio con l'avviso “Solo in modalità Manual” agisce solo in modalità Manual.
 
-Le tracce di playout (musica, ambiente, presa diretta ecc.) hanno la stessa griglia, con due limitazioni. Con il ruolo “Non classificato” la maggior parte dei tasti è bloccata finché non scegli un ruolo. NR e BRTH non esistono ancora sulle tracce di playout, il de-esser agisce solo con presa diretta e voce.
+Le tracce di playout (musica, ambiente, presa diretta ecc.) hanno la stessa griglia. Con il ruolo “Nessun ruolo” REPR, EQ, TAME, DES, CMP e SAT sono bloccati finché non scegli un ruolo. L'avviso dice “Imposta prima un ruolo - senza ruolo la traccia non ha un channel strip”. **NR** esiste su ogni traccia, in entrambe le modalità e anche senza ruolo. Nell'impostazione predefinita NR è disattivato. BRTH non esiste ancora sulle tracce di playout. Il de-esser agisce solo sul parlato (ruoli presa diretta e voce). Sulle tracce di playout REPR contiene solo De-Click, non De-Plosive.
 
-### 8.4 Gruppi: voce e IT
+### 8.4 Gruppi e uscite
 
-Accanto alle tracce ci sono due channel strip di gruppo. Il gruppo voce riunisce tutte le tracce voce, il gruppo IT tutte le tracce di playout (la colonna internazionale senza voce). Entrambi i gruppi hanno fader, automazione, insert e una griglia con EQ, TAME, CMP e REV, attiva solo in modalità Manual. Durante la riproduzione il fader del gruppo IT mostra come lavora il ducking.
+Ogni traccia, ogni gruppo e ogni bus AUX ha un'uscita. Un gruppo raccoglie le tracce la cui uscita punta su di esso. Un bus AUX viene alimentato tramite send ([sezione 8.5](#k8-5)). Gruppi e bus AUX hanno lo stesso channel strip: fader, modalità di automazione, **S** e **M**, cinque slot insert, send, uscita, il campo **VCA** e una griglia con **EQ**, **TAME**, **CMP** e **REV**, attiva solo in modalità Manual.
 
-### 8.5 Master
+**VOICE e IT:** un nuovo progetto ha due gruppi. In VOICE vanno le tracce voce, in IT tutte le altre tracce, cioè la colonna internazionale senza voce. Nel mixer compaiono come VOICE e IT/FX. Entrambi sono gruppi normali: si possono reindirizzare ed eliminare come qualsiasi altro. In modalità Assist il fader di VOICE è fisso (indicazione **FIXED**).
+
+**Scegliere l'uscita di una traccia:** nel channel strip fai clic sul campo sotto **USCITA**, oppure nel menu contestuale dell'intestazione della traccia scegli **Uscita**. Puoi scegliere tra:
+
+- **Master**
+- ogni gruppo e ogni bus AUX
+- **Nuovo gruppo** e **Nuovo AUX:** crea il bus e vi instrada la traccia
+- **Nessuna uscita:** la traccia non entra nel mix.
+
+Le destinazioni che chiuderebbero un anello sono bloccate e portano l'aggiunta “(chiuderebbe un anello)”. Se la traccia cliccata fa parte di più tracce selezionate, la scelta vale per tutte quelle selezionate. Così con **Nuovo gruppo** metti più tracce su un nuovo gruppo in un solo passo. Le uscite si cambiano solo in modalità Manual. In modalità Assist la prima voce **Modifica in Manual** passa alla modalità Manual. Ogni modifica si può annullare.
+
+**Gruppo nel gruppo:** anche gruppi e bus AUX hanno un campo sotto **USCITA**. Con esso instradi un gruppo in un altro gruppo o in un bus AUX. Un bus con **Nessuna uscita** non suona nel mix.
+
+**Ruolo e uscita:** una nuova traccia segue il gruppo del suo ruolo. Se cambi il ruolo di una traccia che andava nel gruppo del ruolo precedente, l'uscita passa al gruppo del nuovo ruolo. Un'uscita scelta diversamente resta invariata.
+
+**S e M su gruppi e bus AUX:** **M** silenzia l'uscita e i send del bus. **S** mette il bus in solo. Le tracce e i bus che vi confluiscono restano udibili.
+
+**Rinominare ed eliminare:** un clic sul nome di un channel strip di gruppo o AUX apre un menu con **Rinomina gruppo...** o **Rinomina AUX...** ed **Elimina gruppo** o **Elimina AUX**. L'eliminazione è possibile solo in modalità Manual. VOICE e IT non si possono rinominare. Se il bus è ancora in uso, una richiesta di conferma elenca le uscite, i send e i sidechain che puntano su di esso. Dopo l'eliminazione queste uscite sono su **Nessuna uscita**. Le tracce interessate sono quindi mute finché non scegli una nuova uscita. I send e i sidechain verso il bus vengono rimossi. Annulla (Cmd+Z) ripristina tutto, anche un gruppo VOICE o IT eliminato. Le nuove tracce di un ruolo il cui gruppo manca vanno sul master.
+
+Un progetto può avere fino a 32 gruppi e bus AUX propri. VOICE e IT non vengono contati.
+
+### 8.5 Bus AUX e send
+
+Un send deriva una parte del segnale di una traccia verso un bus AUX, in aggiunta all'uscita. Un esempio tipico è un riverbero comune: più tracce inviano una quota a un bus AUX su cui si trova il riverbero, come **REV** o come plug-in.
+
+**Creare un send:** nella zona **SENDS** fai clic su uno slot vuoto. Il menu mostra i bus AUX e i tuoi gruppi, oltre a **Nuovo AUX**. Un nuovo bus AUX si chiama “AUX 1”, “AUX 2” ecc. e va sul master. Poi si apre la finestra del send. Un nuovo send parte da -inf, così il suono non cambia finché non lo alzi.
+
+**Uso sullo slot:** lo slot mostra destinazione e livello. Una P davanti indica pre-fader. Trascinando verso l'alto o il basso cambi il livello. Sotto -60 dB il send passa a -inf. Alt+clic lo porta a 0 dB, un clic apre la finestra del send.
+
+| Elemento             | Funzione                                                                                         |
+|----------------------|--------------------------------------------------------------------------------------------------|
+| Livello              | Da -inf a +12 dB, doppio clic imposta 0 dB                                                       |
+| Pan                  | Posizione nell'immagine stereo della destinazione, solo se “Pan segue la traccia” è disattivato |
+| Pre-fader            | Prelievo prima del fader della traccia. Disattivato nell'impostazione predefinita (dopo il fader). |
+| Pan segue la traccia | Il send riprende il pan della traccia. Attivo nell'impostazione predefinita.                     |
+| Send muto            | Silenzia il send                                                                                 |
+| Destinazione...      | Sceglie un altro bus                                                                             |
+| Rimuovi send         | Elimina il send                                                                                  |
+
+Anche un send pre-fader tace quando la traccia è in mute. In modalità Assist la finestra mostra i valori bloccati, con il pulsante **Modifica in Manual**. Le modifiche ai send si possono annullare.
+
+**Send sui bus:** anche gruppi e bus AUX hanno cinque slot send. La loro destinazione può essere qualsiasi altro gruppo e qualsiasi altro bus AUX, anche VOICE e IT.
+
+### 8.6 Sidechain
+
+Tramite un sidechain un plug-in o una banda EQ reagisce a un segnale diverso dal proprio. Un esempio: la musica si abbassa solo quando qualcuno parla. La sorgente è sempre il segnale che entra in un bus AUX o in un tuo gruppo. Una procedura tipica:
+
+1.  Sulla traccia voce crea un send con **Nuovo AUX** e alzalo.
+2.  Imposta l'uscita del nuovo bus AUX su **Nessuna uscita**. Così non suona nel mix e serve solo come sorgente.
+3.  Nel plug-in o nella banda EQ della traccia musicale scegli questo bus AUX come sidechain.
+
+**Plug-in:** nella finestra di un plug-in su una traccia c'è in alto la riga **Sidechain**. Lì scegli **Nessun sidechain** o un bus. Se il plug-in non ha un ingresso sidechain, la selezione è bloccata. I bus che chiuderebbero un anello sono bloccati e portano l'aggiunta “(chiuderebbe un anello)”. La scelta si può annullare.
+
+**Bande EQ:** campane e shelf nel modulo EQ di una traccia hanno il tasto **SC**. Il tasto sceglie che cosa ascolta il rilevatore della banda: **Segnale proprio della banda** o un bus. Il sidechain agisce insieme a **DYN** ([sezione 9.3](#k9-3)). Nel menu **ANALYZER** la voce **SC** mostra lo spettro del sidechain come linea tratteggiata nel colore della banda, sulla stessa scala della soglia. **SC** si imposta solo in modalità Manual. Su gruppi, bus AUX e master il tasto non c'è.
+
+Se un bus viene eliminato, tutti i plug-in e le bande EQ che lo ascoltano perdono il loro sidechain. Nelle bande EQ si disattiva anche **DYN**.
+
+**Trailer:** con lo stile di mix **Trailer / promo** AUTO MIX crea il bus AUX “Chiave speaker” senza uscita. Tutte le tracce voce e di presa diretta lo alimentano con un send pre-fader a 0 dB. Sulle tracce di musica e ambiente AUTO MIX assegna nel modulo EQ quattro campane dinamiche a 500 Hz, 1 kHz, 2 kHz e 4 kHz, che ascoltano questo bus. Le tracce di effetti non ricevono queste bande. In modalità Assist vedi le bande con clic destro su **EQ** \> **Visualizza...**, in modalità Manual puoi modificarle. Con un altro stile di mix il successivo AUTO MIX rimuove le bande. Il bus AUX resta finché non lo elimini.
+
+### 8.7 VCA e Link
+
+**VCA:** un fader VCA cambia insieme il volume di più channel strip, ma non porta audio proprio. Il suo livello e la sua automazione si aggiungono al fader di ogni membro. I membri possono essere tracce, gruppi e bus AUX.
+
+- **Assegnare:** nel channel strip fai clic sul campo **VCA** e scegli **Nessun VCA**, un VCA esistente o **Nuovo VCA**. Un nuovo VCA si chiama “VCA 1”, “VCA 2” ecc. Un progetto ha fino a otto VCA.
+- **Channel strip VCA:** si trova dopo i bus AUX e ha fader, **S**, **M** e modalità di automazione. Sopra il fader c'è il numero di membri. **S** e **M** agiscono su tutti i membri. Con un clic destro scegli **Rinomina VCA...** o **Elimina VCA**. Dopo l'eliminazione i membri suonano senza la quota del VCA.
+- **I membri del VCA seguono il VCA:** questa voce si trova nel menu contestuale del mixer. Nell'impostazione predefinita è attiva. Il fader di un membro mostra allora la somma del proprio valore e del VCA, e trascinandolo cambi il proprio valore. Se la voce è disattivata, il fader resta sul proprio valore e un segno indica la somma. Alla fine della corsa del fader e con un VCA su -inf questo vale anche con la voce attiva.
+- **Timeline:** nella vista Volume di un membro una linea blu con la scritta VCA mostra che cosa agisce alla fine: curva propria, valore del VCA e curva del VCA. Serve solo come indicazione. Si modifica la curva propria.
+- Se il gruppo VOICE è membro di un VCA, il fader di questo VCA è fisso in modalità Assist, come il fader di VOICE.
+
+**Link:** un Link collega tracce in modo che volume, mute, solo e armamento per la registrazione reagiscano insieme. Nel channel strip di una traccia fai clic sul campo **LINK** e scegli **Nessun Link**, un Link esistente o **Nuovo Link**. Un nuovo Link si chiama “Link 1”, “Link 2” ecc. Un progetto ha fino a 16 Link. Nel sottomenu **Impostazioni di ...** trovi **Link attivo**, **Collega volume**, **Collega mute**, **Collega solo**, **Collega registrazione**, **Rinomina Link...** ed **Elimina Link**.
+
+- I fader si muovono in modo relativo: ogni membro cambia dello stesso valore in dB.
+- Tieni premuto Control per sospendere il Link per un singolo comando. **Sospendi tutti i Link (frizione)** disattiva temporaneamente tutti i Link. La frizione non viene salvata.
+- I Link agiscono nel mixer, nell'intestazione della traccia e sulla superficie MCU. Una traccia con protezione registrazione non viene armata nemmeno tramite un Link.
+
+### 8.8 Master
 
 Il master è la somma che viene esportata.
 
@@ -525,44 +800,76 @@ Il master è la somma che viene esportata.
 - **Indicatori di livello:** livello di picco sinistro e destro e loudness in LUFS come valore momentaneo, a breve termine e integrato. Il valore grande LUFS I è verde se si scosta al massimo di 1 LU dall'obiettivo, arancione fino a 3 LU e rosso oltre.
 - **LRA**: la gamma di loudness, cioè quanto varia la loudness nel corso del programma.
 - Indicatore **CLIP**: si accende dopo una saturazione. Un clic sul channel strip lo azzera.
+- **MONO** e **DIM** in basso nel channel strip master: **MONO** riproduce il mix in mono sugli altoparlanti (L+R), **DIM** abbassa gli altoparlanti di 20 dB. Entrambi agiscono solo sugli altoparlanti, non sull'esportazione e sugli indicatori di livello, e non vengono salvati.
 
 Il channel strip dedicato **CUE** alimenta il percorso delle cuffie (**CUFFIE**) e ha uno slot insert.
 
 ## 9 I moduli audio
 
-Ognuno dei nove moduli audio ha una propria finestra con i controlli. La visualizzazione nel modulo si basa sugli stessi valori con cui calcolano anche l'ascolto e l'esportazione.
+Ognuno dei nove moduli audio ha una propria finestra. Tutte le finestre hanno la stessa struttura, così ti orienti subito in ogni modulo. La visualizzazione si basa sugli stessi valori con cui calcolano anche l'ascolto e l'esportazione.
 
-Per tutti i moduli vale:
+**Struttura delle finestre**
 
-- La riga di stato mostra “Valori da AUTO MIX”, “Modificato (diverso da **AUTO MIX**)” o “Nessun AUTO MIX ancora - mostra la riproduzione”.
-- **Reimposta ad AUTO MIX** ripristina i valori dell'automatismo.
-- In modalità Assist clic destro \> **Visualizza...** apre il modulo bloccato con l'avviso “Impostato da **AUTO MIX**”. Il pulsante **Modifica in Manual** passa alla modalità Manual e sblocca il modulo.
-- **Preset:** preset di fabbrica per categorie, inoltre “Utente”, “Salva preset...” e “Mostra cartella preset”. I preset propri si trovano in `~/Library/SATK/Presets/`. I preset si possono caricare solo in modalità Manual.
-- Cmd+Z, Cmd+S e la barra spaziatrice funzionano anche quando una finestra di modulo è in primo piano.
+- **Riga di intestazione:** a sinistra il pulsante on/off, accanto il nome del modulo e il nome della traccia. Segue lo stato con un punto colorato. A destra, a seconda del modulo, ci sono il menu dei preset, altri menu e **Reimposta ad AUTO MIX**.
+- **Grafico:** mostra che cosa fa il modulo. La curva efficace è chiara, ciò che viene misurato (spettro, andamento del livello) appare come superficie blu-viola, la riduzione di livello in ciano. Bande e sezioni hanno colori propri. A destra del grafico molti moduli hanno indicatori di livello, per esempio IN, OUT e GR.
+- **Barra dei chip** sotto il grafico: modalità di funzionamento, tasti di ascolto e in alcuni moduli un tasto con un valore in dB che imposta l'intervallo di visualizzazione del grafico. Una riga informativa indica la latenza e le proprietà fisse del modulo.
+- **Barra dei controlli:** i controlli in gruppi con un titolo, per esempio LEVEL, TIME e OUTPUT.
+
+Le scritte di controlli, interruttori, schede e gruppi sono in inglese in ogni lingua. Stato, legende, avvisi e menu compaiono nella lingua dell'app.
+
+**Stato nella riga di intestazione**
+
+- “Valori da AUTO MIX” (punto blu)
+- “Modificato (diverso da AUTO MIX)” (punto arancione)
+- “Nessun AUTO MIX ancora - mostra la riproduzione”
+- “Non ancora analizzato - registra un take o esegui AUTO MIX”
+- “Assist: solo lettura - modifica in Manual”
+
+**Reimposta ad AUTO MIX** ripristina i valori dell'automatismo. Questo pulsante c'è in EQ, COMP, DE-ESS, TAME e SATURATE.
+
+**Uso**
+
+- I controlli si regolano trascinando in verticale. In EQ, COMP, DE-ESS, TAME e SATURATE un clic senza trascinare apre un campo in cui digiti il valore.
+- Le finestre restano davanti alla finestra principale, anche durante la riproduzione. Le loro dimensioni si possono cambiare, solo la finestra del riverbero ha dimensioni fisse.
+- Cmd+Z, Cmd+Shift+Z, Cmd+S e la barra spaziatrice funzionano anche quando una finestra di modulo è in primo piano.
+
+**In modalità Assist** clic destro sul tasto nel channel strip \> **Visualizza...** apre il modulo bloccato. I controlli sono scuriti e mostrano i valori con cui calcola l'ascolto. Sotto il modulo compaiono “Impostato da **AUTO MIX**” e “Assist: solo visualizzazione”. Il pulsante **Modifica in Manual** passa alla modalità Manual e sblocca il modulo. Per EQ e COMP su gruppi e master l'avviso dice “Gruppi e master: funziona solo in modalità Manual”.
+
+**Preset** (EQ, DE-ESS, TAME, SATURATE, REPAIR e REVERB): il pulsante mostra il nome del preset a cui corrisponde l'impostazione. Dopo una modifica compare un asterisco. Il menu contiene i preset di fabbrica per categorie, inoltre “Utente”, “Salva preset...” e “Mostra cartella preset”. I preset propri si trovano in `~/Library/SATK/Presets/`. In modalità Assist i preset non si possono caricare. Il compressore ha un proprio menu dei preset (vedi [9.6](#k9-6)), NR e DE-BREATH non hanno preset.
 
 ### 9.1 REPR: Riparazione (De-Click e De-Plosive)
 
-De-Click rimuove clic e schiocchi della bocca, De-Plosive attenua le esplosive di P e B sotto i 240 Hz.
+De-Click rimuove clic e schiocchi della bocca, De-Plosive abbassa le esplosive di P e B sotto i 240 Hz. La finestra si chiama REPAIR.
 
 [[IMG:repr.png|Il modulo REPAIR con De-Click e De-Plosive]]
 
-| Controllo            | Intervallo     | Impostazione predefinita | Funzione                                               |
-|----------------------|----------------|--------------------------|--------------------------------------------------------|
-| SENSIBILITÀ          | da 0 a 10      | 4                        | Sensibilità del rilevamento dei clic                   |
-| BARICENTRO FREQ.     | da -10 a +10   | 0                        | Sposta il rilevamento verso clic gravi o acuti         |
-| ESTENSIONE CLIC      | da 0 a 10 ms   | 4 ms                     | Ampiezza dell'area riparata attorno a un clic          |
+Il grafico mostra in alto l'intera traccia e sotto una lente attorno alla posizione di riproduzione. I clic trovati compaiono come punti sopra la forma d'onda. La legenda distingue “Registrazione” e “Rimosso dal de-click” (ciano). La riga informativa indica la latenza (0 ms) e il numero di clic riparati, anche al minuto.
 
-**SOLO CLIC** riproduce solo ciò che è stato rimosso. Così puoi verificare se viene rimosso troppo. De-Click lavora senza ritardo. I clic nelle pause del parlato vengono rimossi sull'intera banda di frequenze. De-Plosive lavora con impostazioni fisse. In modalità Assist REPR è disattivato, in modalità Manual si può attivare.
+La barra dei controlli ha due gruppi, ciascuno con un proprio pulsante on/off nel titolo: **DE-CLICK** e **DE-PLOSIVE**.
+
+| Controllo      | Intervallo   | Impostazione predefinita | Funzione                                                                     |
+|----------------|--------------|--------------------------|------------------------------------------------------------------------------|
+| SENSITIVITY    | da 0 a 10    | 4                        | Quanti clic vengono rilevati, un valore più alto include anche clic più deboli |
+| FREQUENCY SKEW | da -10 a +10 | 0                        | Sposta rilevamento e riparazione verso frequenze più basse o più alte        |
+| CLICK WIDENING | da 0 a 10 ms | 4 ms                     | Prolunga la riparazione attorno a ogni clic, per clic con una coda           |
+
+Un doppio clic riporta un controllo all'impostazione predefinita, con il tasto Shift premuto regoli in modo fine. **CLICKS ONLY** riproduce solo ciò che De-Click rimuove. Agisce solo in riproduzione e mai nell'esportazione. De-Plosive lavora dal vivo e senza latenza con impostazioni fisse. Agisce solo sulle tracce voce.
+
+REPAIR non ha preset di fabbrica, i preset propri si possono salvare. In modalità Assist De-Click non lavora sulle tracce voce. Lo stato dice “Assist: impostazioni fisse, attiva con REPR”. In modalità Manual attivi De-Click e De-Plosive nel modulo.
 
 ### 9.2 NR: Riduzione del rumore
 
 NR rimuove rumori di fondo costanti come ventole, ronzio o rumore ambientale. Una rete neurale separa la voce dal rumore.
 
-[[IMG:nr.png|Il modulo NR con il controllo Quantità]]
+[[IMG:nr.png|Il modulo NR con il controllo AMOUNT]]
 
-Il modulo ha un solo controllo, **QUANTITÀ** (da 0 a 100). Un segmento sull'anello attiva e disattiva NR, un doppio clic porta il valore a 100. Nel cerchio viene mostrato lo spettro misurato. NR è disattivato nell'impostazione predefinita e nemmeno AUTO MIX lo attiva. Nella versione 2.0 NR è disponibile sulle tracce voce.
+Il pulsante on/off si trova, come in tutti i moduli, a sinistra nella riga di intestazione. Lo stato dice “Attivo dal vivo in ascolto ed esportazione”, “NR disattivato - attivalo in alto a sinistra”, “Nessun NR durante l'ascolto dell'ingresso (traccia armata)” o “Parte con la riproduzione”.
 
-Valori più alti rimuovono più rumore, ma possono alterare le S. Durante la regolazione fai attenzione alle S.
+Durante la riproduzione il grafico mostra lo spettro: l'ingresso come linea, l'uscita come superficie e ciò che viene rimosso in ciano. Senza riproduzione compare “Avvia la riproduzione per vedere i livelli”.
+
+Il gruppo **REDUCTION** ha un solo controllo, **AMOUNT** (da 0 a 100, impostazione predefinita 100). Un doppio clic lo porta a 100, con il tasto Shift premuto regoli in modo fine. La modifica agisce subito sull'ascolto.
+
+NR è disponibile su tutte le tracce, sulle tracce voce e su tutte le tracce di playout. È disattivato nell'impostazione predefinita e nemmeno AUTO MIX lo attiva. In modalità Assist il tasto NR si limita ad attivare e disattivare NR, in modalità Manual apre il modulo.
 
 ### 9.3 EQ: Equalizzatore
 
@@ -570,17 +877,32 @@ L'EQ modifica il suono di una traccia, per esempio per rendere una voce più bri
 
 [[IMG:eq.png|Il modulo EQ con analizzatore, bande e controlli della dinamica]]
 
-L'EQ ha nove bande: taglio bassi (passa-alto, da 20 Hz a 1 kHz), campane da 1 a 5, high shelf, taglio alti (da 1 a 20 kHz, disattivato nell'impostazione predefinita) e aria (8 kHz).
+Nella riga di intestazione, oltre agli elementi consueti, ci sono il menu dei preset e il pulsante **ANALYZER**. Sotto il grafico ci sono nove pulsanti delle bande con frequenza e guadagno: Low cut (passa-alto, da 20 Hz a 1 kHz, 12 dB/oct), da Bell 1 a Bell 5, High shelf, High cut (passa-basso, da 1 a 20 kHz, 12 dB/oct, disattivato nell'impostazione predefinita) e Air (shelf, 8 kHz, disattivato nell'impostazione predefinita). Una “D” sul pulsante della banda indica una banda dinamica, una “S” una banda ascoltata in solo. I punti delle bande si possono trascinare nel grafico. La rotella del mouse sopra un punto cambia il Q. Il grafico disegna ogni curva di banda con una linea sottile e la curva complessiva in chiaro. A destra IN e OUT mostrano il livello prima e dopo l'EQ.
 
-| Controllo              | Intervallo                                                          |
-|------------------------|---------------------------------------------------------------------|
-| FREQ                   | Frequenza in Hz                                                     |
-| GAIN                   | da -18 a +18 dB                                                     |
-| Q (larghezza di banda) | Campane da 0,15 a 14, shelf da 0,1 a 10, tagli da 0,3 a 4           |
+La barra dei controlli vale per la banda scelta. Gruppo **BAND**:
 
-Campane e shelf si possono rendere dinamici (**DYN**). La banda reagisce allora al livello e abbassa una frequenza, per esempio, solo quando diventa troppo forte. Controlli: **RANGE** (da -24 a +24 dB), **THRESHOLD** (da -80 a 0 dB), **ATTACK** (da 0,1 a 500 ms), **RELEASE** (da 5 ms a 5 s o AUTO).
+| Controllo | Intervallo                                                |
+|-----------|-----------------------------------------------------------|
+| FREQ (Hz) | Frequenza in Hz                                           |
+| GAIN (dB) | da -18 a +18 dB                                           |
+| Q         | Campane da 0,15 a 14, shelf da 0,1 a 10, tagli da 0,3 a 4 |
 
-**SOLO** sulla banda (o Alt+clic su un punto della banda) riproduce solo la gamma di frequenze di questa banda. Funziona anche in modalità Assist e non influisce mai sull'esportazione. L'analizzatore mostra lo spettro prima e dopo l'EQ. Nel menu **ANALYZER** imposti **POST**, **PRE**+**POST** o OFF, inoltre risoluzione, velocità, intervallo, inclinazione e congelamento.
+Si aggiungono il pulsante on/off della banda e **SOLO**. SOLO (oppure Opzione+clic su un punto della banda, finché lo tieni premuto) riproduce solo la gamma di frequenze di questa banda. Funziona anche in modalità Assist e non influisce mai sull'esportazione.
+
+Gruppo **DYNAMICS**: con **DYN** campane e shelf diventano dinamici. La banda reagisce allora al livello e abbassa una frequenza, per esempio, solo quando diventa troppo forte. Controlli: **RANGE** (da -24 a +24 dB), **THRESHOLD** (da -80 a 0 dB), **ATTACK** (da 0,1 a 500 ms), **RELEASE** (da 5 ms a 5 s). Con **AUTO** il tempo di rilascio si adatta al materiale e il controllo RELEASE resta inattivo.
+
+**Sidechain:** con **SC** la banda dinamica ascolta un bus AUX invece del proprio segnale. Il menu offre “Segnale proprio della banda” e i bus AUX esistenti. Un bus che chiuderebbe un anello è bloccato e porta l'aggiunta “(chiuderebbe un anello)”. Senza bus AUX compare “Nessun bus AUX”. SC agisce insieme a DYN. La riga accanto ai controlli dice allora per esempio “Il rilevatore ascolta ... (sidechain)”. Nell'analizzatore il livello del sidechain compare come linea tratteggiata nel colore della banda, con la scritta SC. Il sidechain esiste sulle tracce, non su gruppi e master. Come si crea un bus AUX è spiegato nel capitolo 8.
+
+**Analizzatore:** mostra livelli di banda a 1/6 di ottava. Il menu **ANALYZER** offre:
+
+- Visualizzazione: **POST** (dopo l'EQ), **PRE+POST** (prima dell'EQ come linea, dopo l'EQ come superficie, enfasi in chiaro, attenuazione in ciano), **OFF** e **SC** (linea del sidechain).
+- Risoluzione: da Bassa (1024) a Massima (8192).
+- Velocità: da Molto lento a Molto veloce.
+- Intervallo: 60, 90 o 120 dB.
+- Tilt: OFF, 3.0 o 4.5 dB/oct.
+- Freeze (mantiene i picchi). Un trattino blu sul pulsante indica che Freeze è attivo.
+
+La legenda in basso a sinistra nel grafico indica che cosa viene mostrato.
 
 ### 9.4 TAME: Risonanza
 
@@ -588,101 +910,144 @@ TAME riconosce singoli toni fastidiosi, taglienti o rimbombanti e li abbassa sol
 
 [[IMG:tame.png|Il modulo TAME (risonanza)]]
 
-| Controllo        | Intervallo         | Funzione                                         |
-|------------------|--------------------|--------------------------------------------------|
-| SOFT / HARD      |                    | Funzionamento morbido o deciso                   |
-| DEPTH            | da 0 a 10          | Entità dell'abbassamento                         |
-| DETAIL           | da 0 a 10          | Quanto finemente vengono separati i singoli toni |
-| ATTACK, RELEASE  | da 0 a 10          | Tempo di attacco e di rilascio                   |
-| MIX              | da 0 a 100 %       | Quota del segnale elaborato                      |
-| MAX CUT          | da off a 24 dB     | Abbassamento massimo                             |
-| OUT, WET TRIM    | da -18 a +18 dB    | Livello di uscita                                |
+Il grafico mostra lo spettro di ingresso come superficie (asse delle frequenze in alto). L'attenuazione taglia la superficie dall'alto sotto forma di valli sotto la linea dello zero. **MAX CUT** è lì una linea tratteggiata che si può trascinare con la maniglia a sinistra. “MAX” indica l'attenuazione massima. Nella riga di intestazione due pulsanti a freccia a sinistra nel campo dei preset scorrono i preset.
 
-Con fino a otto bande di sensibilità (campana, shelf, taglio, tilt e altre) stabilisci in quali gamme di frequenza TAME lavora con maggiore precisione. **DELTA** riproduce solo ciò che è stato rimosso. Ci sono 16 preset di fabbrica nei gruppi Generale, Parlato, Mix e Musica.
+**Bande di sensibilità:** con fino a otto bande stabilisci in quali gamme di frequenza TAME lavora in modo più o meno marcato. Forme: Low cut, Low shelf, Bell, Band pass, Band reject, Tilt, High shelf, High cut.
+
+- Un doppio clic su un punto libero crea una banda (al bordo sinistro Low cut, al bordo destro High cut, altrimenti Bell). Un doppio clic sul punto di una banda la attiva o la disattiva.
+- Clic destro su un punto libero: “Aggiungi ...” con la forma. Clic destro sul punto di una banda: scelta della forma, “Bypass banda” o “Attiva banda”, “Elimina banda”.
+- Per la banda scelta compare nel grafico un riquadro della banda: on/off, le otto forme, **FREQ**, **DEPTH** e, a seconda della forma, **Q** o **SLOPE**, più un cestino. La rotella del mouse sopra un punto cambia Q o SLOPE.
+
+| Controllo        | Intervallo         | Funzione                                                        |
+|------------------|--------------------|-----------------------------------------------------------------|
+| DEPTH            | da 0 a 10          | Entità dell'abbassamento                                        |
+| DETAIL           | da 0 a 10          | Quanto finemente vengono separati i singoli toni                |
+| ATTACK, RELEASE  | da 0 a 10          | Tempo di attacco e di rilascio                                  |
+| TILT, LO e HI    | da 0,1 a 10        | DETAIL, ATTACK e RELEASE separati per frequenze basse e alte    |
+| MAX CUT          | da OFF a 24 dB     | Abbassamento massimo                                            |
+| WET TRIM         | da -18 a +18 dB    | Livello del segnale elaborato                                   |
+| MIX              | da 0 a 100         | Quota del segnale elaborato                                     |
+| OUT              | da -18 a +18 dB    | Livello di uscita                                               |
+
+I gruppi si chiamano AMOUNT (DEPTH, DETAIL), TIME (ATTACK, RELEASE), TILT, SCALE (MAX CUT, WET TRIM) e OUTPUT (MIX, OUT).
+
+Barra dei chip: **SOFT** / **HARD** (funzionamento morbido o deciso), **BYPASS** (come il pulsante on/off), **DELTA** (riproduce solo ciò che è stato rimosso), **LOW LATENCY** e l'intervallo di visualizzazione. La riga informativa indica la latenza. Senza LOW LATENCY può comparire l'aggiunta “bassa latenza mentre la traccia è in ascolto”.
+
+Ci sono 15 preset di fabbrica nelle categorie Generale, Parlato, Mix e Musica, per esempio “Voce - punto di partenza”.
 
 ### 9.5 DES: De-esser
 
-Il de-esser ammorbidisce i suoni taglienti di S, SC e Z senza rendere la voce opaca.
+Il de-esser ammorbidisce i suoni taglienti di S, SC e Z senza rendere la voce opaca. La finestra si chiama DE-ESS.
 
 [[IMG:deesser.png|Il modulo DE-ESS]]
 
-| Controllo                 | Intervallo                  | Funzione                                                           |
-|---------------------------|-----------------------------|--------------------------------------------------------------------|
-| SINGLE VOCAL / ALLROUND   |                             | Voce singola o materiale misto                                     |
-| WIDE / SPLIT              |                             | Abbassa l'intero segnale o solo la gamma di frequenze tagliente    |
-| THRESHOLD                 | da meno infinito a 0 dB     | Soglia di intervento                                               |
-| RANGE                     | da 0 a 24 dB                | Abbassamento massimo                                               |
-| LOOKAHEAD                 | da 0 a 15 ms, on/off        | Interviene già poco prima della S                                  |
-| HIGH-PASS, LOW-PASS       | da 2 a 20 kHz               | Gamma di frequenze a cui reagisce il de-esser                      |
+Nella barra dei chip sotto il grafico ci sono i commutatori **SINGLE VOCAL** / **ALLROUND** (voce singola o materiale misto) e **WIDE** / **SPLIT** (abbassa l'intero segnale o solo la gamma di frequenze tagliente).
 
-**TRIGGER** riproduce il segnale a cui reagisce il de-esser, **RIMOSSO** ciò che è stato rimosso. AUTO MIX misura la sibilanza di ogni voce e imposta il de-esser di conseguenza. Ci sono otto preset di fabbrica, per esempio per voci maschili e femminili.
+Il grafico ha due parti. A sinistra **DETECTOR BAND** mostra la gamma di frequenze a cui reagisce il de-esser (con SPLIT: DETECTOR BAND - SPLIT REDUCTION). Lì si possono trascinare i limiti. A destra c'è l'andamento del livello: livello del rilevatore come superficie, ingresso come linea, abbassamento in ciano. La soglia è una linea che si può trascinare. Accanto, a destra, DET e GR mostrano il livello del rilevatore e l'abbassamento.
+
+| Controllo | Intervallo                | Funzione                                     |
+|-----------|---------------------------|----------------------------------------------|
+| THRESHOLD | da -INF a 0 dB            | Soglia di intervento                         |
+| RANGE     | da 0 a 24 dB              | Abbassamento massimo                         |
+| HIGH-PASS | da 2 a 20 kHz             | Limite inferiore della banda del rilevatore  |
+| LOW-PASS  | da 2 a 20 kHz             | Limite superiore della banda del rilevatore  |
+| LOOKAHEAD | da 0 a 15 ms, ON o OFF    | Interviene già poco prima della S            |
+
+I gruppi si chiamano LEVEL, DETECTOR e TIME. **TRIGGER** e **REMOVED** in alto nel grafico di sinistra riproducono il segnale a cui reagisce il de-esser o ciò che è stato rimosso. Durante l'ascolto il relativo avviso compare nel grafico. La riga informativa indica la latenza attuale. In modalità Assist RANGE si regola in base alla voce misurata. Ci sono otto preset di fabbrica nelle categorie Voce e Mix, per esempio “Voce maschile - banda larga”.
 
 ### 9.6 CMP: Compressore
 
-Il compressore bilancia i passaggi forti e quelli deboli, così la voce suona uniforme e presente. Il modulo mostra la curva caratteristica, l'andamento del livello e la riduzione di livello (in ciano).
+Il compressore bilancia i passaggi forti e quelli deboli, così la voce suona uniforme e presente. La finestra si chiama COMP.
 
 [[IMG:comp.png|Il modulo compressore con curva caratteristica e andamento del livello]]
 
-Ci sono tre modi di funzionamento: **CLEAN** (orientato ai picchi, per il parlato), **SMOOTH** (morbido, orientato al valore medio) e **BUS** (per gruppi e master).
+Nella barra dei chip sotto il grafico scegli il modo di funzionamento: **SMOOTH** (morbido, orientato al valore medio), **CLEAN** (orientato ai picchi, per il parlato) o **BUS** (orientato ai picchi, stereo collegato, per gruppi e master). La riga informativa accanto descrive che cosa è impostato in modo fisso nel modo di funzionamento scelto.
 
-| Controllo          | Intervallo                                       | Funzione                                                                                                     |
-|--------------------|--------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
-| THRESHOLD          | da -60 a 0 dB                                    | Livello a partire dal quale si comprime                                                                      |
-| RATIO              | da 1:1 a 100:1                                   | Entità della compressione                                                                                    |
-| KNEE               | da 0 a 24 dB                                     | Intervento morbido o netto                                                                                   |
-| ATTACK             | da 0,1 a 250 ms                                  | Tempo di attacco                                                                                             |
-| RELEASE            | da 5 ms a 2,5 s o AUTO                           | Tempo di rilascio. Con AUTO si adatta alle pause del parlato e il valore impostato non ha effetto.           |
-| MAKEUP             | da -12 a +24 dB (AUTO solo con CLEAN)            | Compensa la riduzione di livello                                                                             |
-| MIX                | da 0 a 100 %                                     | Compressione parallela                                                                                       |
-| HOLD, RANGE, DRY   | da 0 a 500 ms, da 0 a 60 dB, da off a +36 dB     | Regolazione fine, senza effetto con SMOOTH                                                                   |
+Il grafico mostra a sinistra la curva caratteristica (TRANSFER CURVE). A destra scorre l'andamento del livello: ingresso come superficie, uscita come linea, riduzione di livello in ciano. La soglia è una linea con il suo valore e si può trascinare nel grafico. A destra IN, OUT e GR mostrano i livelli.
 
-Preset di fabbrica: Parlato - broadcast, Parlato - delicato, Musica - bus glue, Musica - tappeto denso, Ambiente - pad, Effetti - contieni i picchi. Per gruppi e master ci sono preset dedicati. Un preset imposta modo di funzionamento, ratio, knee, tempi e mix, ma non threshold e makeup.
+| Controllo | Intervallo                 | Funzione                                   |
+|-----------|----------------------------|--------------------------------------------|
+| THRESHOLD | da -60 a 0 dB              | Livello a partire dal quale si comprime    |
+| RATIO     | da 1:1 a 100:1             | Entità della compressione                  |
+| KNEE      | da 0 a 24 dB               | Intervento morbido o netto                 |
+| RANGE     | da 0 a 60 dB (60 = OFF)    | Riduzione di livello massima               |
+| ATTACK    | da 0,1 a 250 ms            | Tempo di attacco                           |
+| RELEASE   | da 5 ms a 2,5 s, AUTO      | Tempo di rilascio                          |
+| HOLD      | da 0 a 500 ms              | Tempo di mantenimento prima del rilascio   |
+| MAKEUP    | da -12 a +24 dB, AUTO      | Compensa la riduzione di livello           |
+| MIX       | da 0 a 100 %               | Quota del segnale compresso                |
+
+I gruppi si chiamano LEVEL, TIME e OUTPUT. HOLD e RANGE agiscono solo con CLEAN e BUS. Con SMOOTH non mostrano alcun valore. **AUTO** sotto RELEASE adatta il tempo di rilascio al materiale. Con SMOOTH varia tra 0,75 e 1,5 volte il valore impostato, le estremità della scala del controllo mostrano questo intervallo. **AUTO** sotto MAKEUP esiste con CLEAN e BUS. Il pulsante mostra la compensazione in dB.
+
+Il pulsante dei preset nella riga di intestazione indica il preset a cui corrisponde l'impostazione. Se dopo c'è un asterisco, ratio e soglia sono misurati dalla voce. Un preset imposta modo di funzionamento, ratio, knee, tempi e mix, ma non threshold e makeup. Preset di fabbrica per le tracce: Parlato - broadcast, Parlato - delicato, Musica - bus glue, Musica - tappeto denso, Ambiente - pad, Effetti - contieni i picchi. Per gruppi e master: Master - glue, Master - densità, Master - controllo picchi, Gruppo - dialoghi, Gruppo - musica. “Valori AUTO MIX” ripristina l'impostazione dell'automatismo.
 
 ### 9.7 BRTH: De-Breath
 
-De-Breath abbassa i rumori del respiro tra le frasi senza alterare il parlato. I respiri vengono riconosciuti dal suono, non solo dal volume.
+De-Breath abbassa i rumori del respiro tra le frasi senza alterare il parlato. I respiri vengono riconosciuti dal suono, non solo dal volume. La finestra si chiama DE-BREATH.
 
 [[IMG:debreath.png|Il modulo DE-BREATH con panoramica e lente]]
 
-| Controllo             | Intervallo                     | Impostazione predefinita |
-|-----------------------|--------------------------------|--------------------------|
-| RANGE (abbassamento)  | da 0 a 24 dB                   | 12 dB                    |
-| Sensibilità           | PRUDENTE, NORMALE, ACCURATO    | NORMALE                  |
+Il grafico mostra in alto l'intera traccia e sotto una lente attorno alla testina con la forma d'onda prima e dopo l'elaborazione. La legenda distingue “Registrazione”, “Attenuato” e “Incerto”.
 
-In alto il modulo mostra l'intera traccia, sotto una lente attorno alla testina con la forma d'onda prima e dopo l'elaborazione. Un clic su un respiro lo esclude dall'elaborazione o lo include di nuovo. Con Alt+trascinamento segni un respiro a mano. **BREATHS ONLY** riproduce solo i respiri. La riga di stato indica il numero di respiri trovati, impostati a mano e incerti. In modalità Assist De-Breath è attivo nell'impostazione predefinita. Agisce in riproduzione ed esportazione, ma non durante la registrazione.
+- Un clic su un respiro rilevato lo esclude dall'elaborazione, un altro clic lo include di nuovo.
+- Un clic su un respiro incerto lo abbassa.
+- Tenendo premuto il tasto Opzione trascini su un respiro e lo segni a mano.
+
+Quando il mouse passa sopra un respiro, un avviso ne indica lo stato e che cosa fa un clic.
+
+Barra dei chip: la sensibilità cambia a ogni clic: **NORMAL**, **THOROUGH** (prende anche respiri brevi e deboli), **CAREFUL** (abbassa solo i respiri evidenti). In modalità Assist è fissa su NORMAL. **BREATHS ONLY** riproduce solo i respiri, solo nell'ascolto e mai nell'esportazione. La riga informativa indica la latenza (0 ms) e per esempio “Respiri trovati: 12, 2 a mano, 1 incerti”.
+
+Nel gruppo **REDUCTION** il controllo **RANGE** imposta di quanto viene abbassato ogni respiro rilevato (da 0 a 24 dB, impostazione predefinita 12 dB). Un doppio clic sul controllo apre un campo di inserimento. Il gruppo **HELP** riassume l'uso.
+
+De-Breath agisce nel punto della catena in cui si trova BRTH (standard: dopo il compressore). Agisce in riproduzione ed esportazione, ma non durante la registrazione, e solo sulle tracce voce. In modalità Assist De-Breath è attivo nell'impostazione predefinita e si attiva e disattiva con il tasto BRTH.
 
 ### 9.8 SAT: Saturate
 
-Saturate aggiunge una saturazione dal suono analogico, simile a una valvola o a un nastro. Il modulo agisce solo in modalità Manual ed è disattivato nell'impostazione predefinita.
+Saturate aggiunge una saturazione come quella prodotta da una valvola o da un nastro. Il modulo agisce solo in modalità Manual ed è disattivato nell'impostazione predefinita. La finestra si chiama SATURATE.
 
 [[IMG:sat.png|Il modulo SATURATE con curva caratteristica e spettro]]
 
-Come tipo scegli **TUBE** o **TAPE**, ciascuno combinabile con **WARM**. Ne risultano Tube, Tape, Warm Tube e Warm Tape. Controlli: **DRIVE** (da 0 a 100), **MIX** (da 0 a 100), **OUTPUT** (da -24 a +24 dB). Ci sono preset di fabbrica come Clean e diverse varianti Tube e Tape.
+Nella barra dei chip sotto il grafico scegli **TUBE** o **TAPE**, ciascuno combinabile con **WARM**. Il grafico mostra a sinistra la curva caratteristica (TRANSFER CURVE) e a destra lo spettro, con l'ingresso (IN) come linea e l'uscita (OUT) come superficie. A destra IN e OUT mostrano il livello di picco. Sopra 0 dBFS l'indicazione diventa rossa.
+
+| Controllo | Intervallo        | Funzione                        |
+|-----------|-------------------|---------------------------------|
+| DRIVE     | da 0 a 100        | Intensità della saturazione     |
+| MIX       | da 0 a 100        | Quota del segnale saturato      |
+| OUTPUT    | da -24 a +24 dB   | Livello di uscita               |
+
+I gruppi si chiamano AMOUNT (DRIVE, MIX) e OUTPUT. Sotto DRIVE è indicato quanto cambia il livello con un segnale debole, per esempio “Livello +1.5 dB”. La riga informativa indica la latenza. Ci sono nove preset di fabbrica nelle categorie Generale, Valvola, Nastro e Warm, per esempio “Pulito” o “Valvola - colore delicato”.
 
 ### 9.9 REV: Riverbero
 
-Il riverbero colloca una voce in un ambiente, dalla piccola cabina dello speaker alla grande sala. Agisce solo in modalità Manual ed è l'ultimo anello della catena. Una traccia voce diventa stereo a partire dal riverbero e la coda di riverbero è inclusa nell'esportazione.
+Il riverbero colloca una voce in un ambiente, dalla piccola cabina dello speaker alla grande sala. Agisce solo in modalità Manual ed è l'ultimo anello della catena. Una traccia voce diventa stereo a partire dal riverbero e la coda di riverbero è inclusa nell'esportazione. La finestra si chiama REVERB.
 
 [[IMG:rev.png|Il modulo riverbero (REVERB)]]
 
+Nella riga di intestazione ci sono il pulsante on/off (come il tasto REV nel channel strip), il menu dei preset e **Salva**. Salva memorizza l'impostazione attuale come preset proprio.
+
+Il grafico mostra lo spettro dell'uscita e le curve delle bande. Con le schede **DECAY TIME** e **POST EQ** scegli quali bande modificare. Un clic nel grafico crea una banda. Ogni scheda ha fino a sei bande. Una banda ha on/off, forma, **FREQ**, **Q** e
+
+- con DECAY TIME **RATE**: cambia il tempo di riverbero in questa gamma di frequenze (forme Bell, Low Shelf, High Shelf, Notch);
+- con POST EQ **GAIN** e la pendenza: cambia il suono del riverbero (forme Bell, Low Shelf, Low Cut, High Shelf, High Cut).
+
 | Controllo     | Intervallo      | Impostazione predefinita | Funzione                               |
 |---------------|-----------------|--------------------------|----------------------------------------|
+| DISTANCE      | da 0 a 100 %    | 50 %                     | Distanza percepita della voce          |
+| BRIGHTNESS    | da 0 a 100 %    | 50 %                     | Brillante o scuro                      |
+| CHARACTER     | da 0 a 100 %    | 30 %                     | Colore timbrico dell'ambiente          |
 | SPACE         | da 0,2 a 10 s   | 2,5 s                    | Tempo di riverbero, dimensione dell'ambiente |
-| DECAY RATE    | da 0,5 a 2      | 1                        | Velocità di decadimento                |
-| DISTANCE      | da 0 a 1        | 0,5                      | Distanza percepita della voce          |
-| BRIGHTNESS    | da 0 a 1        | 0,5                      | Brillante o scuro                      |
-| CHARACTER     | da 0 a 1        | 0,3                      | Colore timbrico dell'ambiente          |
-| STEREO WIDTH  | da 0 a 1,2      | 0,7                      | Ampiezza stereo                        |
-| MIX           | da 0 a 1        | 0,3                      | Quota del riverbero                    |
-| PREDELAY      | da 0 a 500 ms   | 0                        | Distanza tra voce e riverbero          |
+| DECAY RATE    | da 50 a 200 %   | 100 %                    | Velocità di decadimento                |
+| STEREO WIDTH  | da 0 a 120 %    | 70 %                     | Ampiezza stereo                        |
+| MIX           | da 0 a 100 %    | 30 %                     | Quota del riverbero                    |
+| PREDELAY      | da 0 a 500 ms   | 0 ms                     | Distanza tra voce e riverbero          |
 
-A questi si aggiungono livello di ingresso e di uscita, pan e due schede EQ (DECAY EQ e **POST** EQ). Ci sono circa 30 preset di fabbrica nei gruppi Ambience, Small, Medium, Large, Very Large e Voice, per esempio Vocal Booth, Narrator Polish e Radio Studio.
+I gruppi si chiamano ROOM (DISTANCE, BRIGHTNESS, CHARACTER), DECAY (SPACE, DECAY RATE) e OUTPUT (STEREO WIDTH, MIX). In basso ci sono INPUT e OUTPUT (da -60 a +12 dB), ciascuno con un PAN. Ci sono 29 preset di fabbrica nei gruppi Ambience, Small, Medium, Large, Very Large e Voice, per esempio Vocal Booth, Narrator Polish e Radio Studio.
 
 ## 10 Plug-in e slot insert
 
 Negli slot insert carichi plug-in di altri produttori nei formati Audio Unit (AU, anche AUv3) e VST3. Gli strumenti virtuali non vengono proposti. I plug-in sono attivi solo in modalità Manual. In modalità Assist gli slot sono visibili, ma senza effetto.
 
-Ogni traccia, il gruppo voce, il gruppo IT e il master hanno cinque slot ciascuno, il channel strip CUE ne ha uno. I plug-in lavorano nell'ordine dall'alto in basso e seguono i moduli integrati.
+Ogni traccia, ogni gruppo, ogni bus AUX e il master hanno cinque slot ciascuno, il channel strip CUE ne ha uno. I plug-in lavorano nell'ordine dall'alto in basso e seguono i moduli integrati.
 
 ### 10.1 Inserire un plug-in
 
@@ -696,15 +1061,17 @@ Ogni traccia, il gruppo voce, il gruppo IT e il master hanno cinque slot ciascun
 | Clic sul nome                     | Apre la finestra del plug-in                                                   |
 | Simbolo on/off o Cmd+clic         | Bypass (esclude il plug-in)                                                    |
 | x al passaggio del mouse          | Rimuove il plug-in (Cmd+Z lo ripristina)                                       |
-| Clic destro                       | Menu per aprire l'editor, bypass, rimozione e nuova scansione dei plug-in      |
+| Clic destro                       | Menu con Apri editor, Bypass, Rimuovi e Rianalizza plugin...                   |
+
+Il tasto **BYP** a destra nel titolo **INSERTS** di un channel strip di traccia esclude tutti i plug-in in una volta ([sezione 8.2](#k8-2)). I plug-in sulle tracce possono ascoltare un sidechain ([sezione 8.6](#k8-6)).
 
 Se una finestra di plug-in è in primo piano, l'app continua a passare al trasporto la barra spaziatrice (Play/Stop), il tasto R (registrazione) e Home.
 
 ### 10.3 Elenco dei plug-in e nuova scansione
 
-All'avvio l'app controlla i plug-in installati. Ogni plug-in viene testato in un proprio processo ausiliario. Se un plug-in va in crash, finisce in una lista di blocco e non mette a rischio l'app. Dopo l'installazione di nuovi plug-in o l'aggiornamento di un plug-in, scegli nel menu dello slot **Rescan plugins...**. In questo modo si svuota anche la lista di blocco e i plug-in non più presenti scompaiono dall'elenco.
+All'avvio l'app controlla i plug-in installati. Ogni plug-in viene testato in un proprio processo ausiliario. Se un plug-in va in crash, finisce in una lista di blocco e non mette a rischio l'app. Dopo l'installazione di nuovi plug-in o l'aggiornamento di un plug-in, scegli nel menu dello slot **Rianalizza plugin...**. In questo modo si svuota anche la lista di blocco e i plug-in non più presenti scompaiono dall'elenco.
 
-Il ritardo (latenza) dei plug-in viene compensato automaticamente, anche su gruppi e master.
+Il ritardo (latenza) dei plug-in viene compensato automaticamente, anche su gruppi, bus AUX e master e su tutti i percorsi formati da uscite e send.
 
 ## 11 Automazione
 
@@ -712,10 +1079,10 @@ L'automazione registra i movimenti dei controlli e li ripete a ogni riproduzione
 
 ### 11.1 Parametri automatizzabili
 
-- Volume (fader) su tracce, gruppo voce, gruppo IT e master
+- Volume (fader) su tracce, gruppi, bus AUX, VCA e master
 - Pan
 - Mute
-- **Parametri dei plug-in:** ogni controllo di un plug-in che muovi durante la registrazione dell'automazione
+- **Parametri dei plug-in:** ogni controllo di un plug-in che muovi durante la registrazione dell'automazione, sulle tracce come su gruppi, bus AUX e master
 
 Il channel strip CUE non ha automazione.
 
@@ -737,6 +1104,8 @@ Automazione del mute: in **TOUCH** il tasto Mute funziona come un pulsante momen
 
 Nell'intestazione della traccia commuti la vista tra forma d'onda e Volume. Alt+clic commuta tutte le tracce. Nella vista Volume vedi la curva e puoi impostare, spostare ed eliminare punti (selezionali e premi Canc). Anche il ducking di AUTO MIX è visibile qui come curva.
 
+In modalità Manual i gruppi, i bus AUX e il master hanno ciascuno una propria corsia sotto le tracce. Lì modifichi la curva del volume oppure, con **Scegli parametro ...**, un parametro di un plug-in sul bus. Il pulsante **BUS** sopra le intestazioni delle tracce apre l'elenco **Tracce bus**, in cui mostri o nascondi ogni corsia. Un asterisco dopo il nome indica che il bus contiene automazione. Una corsia nascosta continua ad agire. **Mostra tutte le tracce bus** le mostra di nuovo tutte.
+
 Le modalità di automazione vengono salvate con il progetto.
 
 ## 12 Esportazione
@@ -747,9 +1116,13 @@ Con **EXPORT** nella barra di trasporto crei i file di consegna: il mix finito, 
 
 1.  In modalità Assist esegui **AUTO MIX** ([capitolo 7](#k7)), in modalità Manual completa il mix.
 2.  Premi **EXPORT**. Si apre la finestra di esportazione.
-3.  Nel campo **Nome** inserisci un nome per la consegna. Se resta vuoto, viene usato il nome del progetto.
-4.  Scegli quali file devono essere creati (dalla [sezione 12.2](#k12-2) alla 12.4).
+3.  Nel campo **Nome** inserisci un nome per la consegna. Se resta vuoto, viene usato il nome del progetto. Sotto, la riga “Cartella e file:” mostra come si chiameranno la cartella di consegna e i file.
+4.  Scegli quali file devono essere creati ([sezioni 12.2](#k12-2), [12.4](#k12-4) e [12.8](#k12-8)). Se va consegnata solo una parte del progetto, metti la spunta nel gruppo **INTERVALLO** ([sezione 12.7](#k12-7)).
 5.  Fai clic su **EXPORT** o premi Return. Se **Destinazione** è impostata su “Chiedi a ogni esportazione”, scegli ora la cartella di destinazione, altrimenti l'app scrive direttamente nella destinazione scelta.
+
+Invece di esportare subito, con **Aggiungi alla coda** puoi raccogliere più esportazioni ed eseguirle una dopo l'altra ([sezione 12.9](#k12-9)).
+
+La finestra di esportazione è suddivisa in gruppi: **NOME E DESTINAZIONE**, **INTERVALLO**, **VIDEO**, **AUDIO**, **PER ALTRI PROGRAMMI** e **LOUDNESS**. Se una casella è bloccata, accanto è indicato il motivo, per esempio “Nessun video nel progetto”, “Intervallo impostato - solo audio” o “Solo con una sorgente MXF”.
 
 **Destinazione:** nella riga **Destinazione** della finestra di esportazione scegli “Chiedi a ogni esportazione”, una delle ultime destinazioni usate oppure **Scegli cartella...**, per esempio una cartella su un server. La destinazione viene salvata nel progetto e quindi anche nei modelli. Se al momento dell'esportazione non è raggiungibile, per esempio perché l'unità del server non è connessa, o se mancano i permessi di scrittura, l'esportazione si interrompe con un messaggio invece di salvare i file in un altro posto. Nella finestra compare allora “Destinazione non raggiungibile - il server è connesso?”.
 
@@ -761,8 +1134,7 @@ Nella cartella di destinazione viene creata una sottocartella con il nome della 
 |-------------------------------------------------|---------------------------------------------------------------------------------------------------------|--------------------------|
 | Mix audio                                       | Mix finito (stereo)                                                                                     | on, WAV 24 bit           |
 | Stem voce                                       | Solo la voce o le voci, per esempio per un nuovo mix in seguito                                         | off                      |
-| Tracce voce separate                            | Un file per ogni traccia voce senza effetti, disponibile solo con almeno due tracce voce                | off                      |
-| Lista di montaggio per altre DAW (AES31, .adl)  | Per aprire il progetto in Pro Tools, Nuendo e altre DAW. Il progetto deve essere salvato.               | off                      |
+| Ogni traccia separatamente (un file per traccia, prima di gruppi e master) | Un file per traccia con fader, pan e automazione della traccia, ma senza gruppi, master e normalizzazione. Formato come per lo stem voce | off |
 
 Formati disponibili: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC e Opus.
 
@@ -773,6 +1145,10 @@ Formati disponibili: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC e 
 | Bitrate (MP3, AAC, MP2, Opus)         | 128, 192, 256 o 320 kbit/s                    | 384 kbit/s solo con MP2                              |
 
 I file WAV ricevono un timestamp secondo lo standard BWF, a partire dal timecode iniziale del progetto.
+
+**Ogni traccia separatamente:** i file si trovano nella stessa cartella di consegna e portano il numero e il nome della traccia, per esempio `Servizio_2026-12-04_v1_01_Voce.wav`. Tutti i file hanno la stessa lunghezza e iniziano all'inizio della timeline. Per questo in un altro programma si possono allineare direttamente uno sotto l'altro. I file delle tracce non vengono limitati. Se una traccia supera 0 dBFS, dopo l'esportazione l'app segnala che i file delle tracce sono in saturazione. In questo caso scegli per lo stem voce WAV a 32 bit float.
+
+La lista di montaggio per altre DAW si trova nel gruppo **PER ALTRI PROGRAMMI** ([sezione 12.8](#k12-8)).
 
 ### 12.3 Normalizzare
 
@@ -785,11 +1161,11 @@ La spunta “Normalizza a -23 LUFS (...)” porta il file alla loudness di desti
 
 ### 12.4 Video e MXF
 
-In **USCITE** scegli **Video (MOV/MP4)** o **MXF (broadcast)**. È attiva l'opzione adatta al video caricato. L'immagine viene ripresa invariata e viene inserito il nuovo audio.
+Nel gruppo **VIDEO** scegli **Video (MOV/MP4)** o **MXF (broadcast)**. È attiva l'opzione adatta al video caricato. L'immagine viene ripresa invariata e viene inserito il nuovo audio. Se è scelto un intervallo ([sezione 12.7](#k12-7)), entrambe le opzioni sono bloccate.
 
 Per l'MXF ci sono impostazioni aggiuntive:
 
-- **Profilo di delivery:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. Se il profilo di loudness del progetto non corrisponde al profilo di delivery, compare un avviso rosso.
+- **Profilo di delivery:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. Se la normalizzazione è attiva ([sezione 12.3](#k12-3)), nell'esportazione MXF il profilo di loudness segue il profilo di delivery. Nella finestra compare allora “Il profilo di loudness segue il profilo di delivery: ...” e la riga della normalizzazione indica già il nuovo obiettivo. Durante l'esportazione l'app cambia di conseguenza il profilo di loudness del progetto e indica il cambio nel messaggio dopo l'esportazione. Con Annulla revochi il cambio. Livelli dei take, linee di AUTO MIX e livelli dei clip restano invariati.
 - **Numero di tracce:** 8 o 16 tracce audio. I profili di delivery JP ARIB - RDD9 e FR CST - AS-10 consentono solo 8 tracce audio. Con questi profili l'app imposta 8 tracce e lo segnala.
 - Preimpostazione per le tracce audio, per esempio “Mix 1+2, voce 7+8”. In “I miei preset” trovi le assegnazioni che hai salvato.
 - **Assegnazione tracce:** per ogni traccia (da T1 a T8 o T16) stabilisci che cosa contiene (mix L o R, voce, muto o un canale della sorgente). Il nome di una traccia è solo un nome e non ne cambia il contenuto.
@@ -812,17 +1188,126 @@ All'esportazione il mix riceve i tag ID3 e i capitoli. Inoltre viene creato un f
 
 Esporti i sottotitoli nello Script Editor della pagina **AUDIO** con **TEXT EXPORT**. Sono disponibili SubRip (.srt), WebVTT (.vtt), testo semplice (.txt) e JSON (Podcast 2.0).
 
+### 12.7 Esportare solo un intervallo
+
+Invece dell'intero progetto puoi esportare l'intervallo nel righello ([sezione 4.3](#k4-3)):
+
+1.  Imposta un intervallo nel righello.
+2.  Nella finestra di esportazione, nel gruppo **INTERVALLO**, metti la spunta “Solo l'intervallo nel righello: ...”. Dopo sono indicati inizio e fine dell'intervallo come tempo a partire dal timecode iniziale. Se **LOOP** è attivo, la spunta è già messa.
+3.  Fai clic su **EXPORT**.
+
+Se non è impostato alcun intervallo, la casella dice “Solo un intervallo (imposta prima un intervallo nel righello)” e non si può selezionare.
+
+- Un intervallo fornisce solo audio. Video, MXF, lista di montaggio e AAF sono allora bloccati, perché descrivono l'intero progetto.
+- Viene tagliato il mix finito, cioè esattamente ciò che senti in quel punto, compresa una coda di riverbero che inizia prima dell'intervallo. Oltre la fine dell'intervallo non si sente alcuna coda.
+- Loudness e normalizzazione si riferiscono all'intero programma, non al segmento. Il messaggio dopo l'esportazione lo ricorda.
+- Il nome del mix e dello stem voce contiene l'intervallo, per esempio `_range-10h00m05s-10h00m35s`. Così una consegna parziale non sembra mai quella completa.
+- **Ogni traccia separatamente** e l'elenco musiche considerano solo l'intervallo.
+
+Un'esportazione tramite Stream Deck o OSC fornisce sempre l'intero progetto, anche se nel righello è impostato un intervallo.
+
+### 12.8 Per altri programmi: lista di montaggio, AAF ed elenco musiche
+
+Nel gruppo **PER ALTRI PROGRAMMI** scegli gli allegati alla consegna.
+
+| Casella                                        | Risultato                                                                               | Requisito                           |
+|------------------------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------|
+| Lista di montaggio per altre DAW (AES31, .adl) | Lista di montaggio per aprire il progetto in un'altra DAW                               | Progetto salvato, nessun intervallo |
+| Elenco musiche (CSV e PDF)                     | Elenco di tutti i brani musicali come tabella (CSV) e come PDF                          | almeno un brano musicale            |
+| Sessione per altre DAW con media (AAF, .aaf)   | File AAF con tutte le tracce e i clip più una cartella con le copie dei file audio      | Progetto salvato, nessun intervallo |
+
+**Sessione con media (AAF):** vengono creati il file `<Nome>.aaf` e accanto la cartella `<Nome>_AAF_Media` con le copie dei file audio usati. L'AAF rimanda a queste copie, quindi la cartella di consegna è completa.
+
+L'AAF contiene:
+
+- ogni traccia con i suoi clip: posizione, punto di ingresso nel file sorgente e lunghezza;
+- il livello del clip compresa la linea di clip gain;
+- fade e crossfade;
+- timecode iniziale e frame rate del progetto.
+
+Le tracce stereo vengono scritte come due tracce mono (sinistra e destra). Le forme di fade che AAF non conosce escono come fade lineari.
+
+Nell'AAF non ci sono fader, pan, automazione, plug-in e l'elaborazione integrata (moduli audio). Il mix si fa nel programma che riceve il file. Mancano i clip silenziati e i clip con una frequenza di campionamento diversa da quella del progetto. Ciò che è stato escluso o adattato è indicato nel messaggio dopo l'esportazione, per esempio “AAF scritto - 2 regioni escluse (mute, non salvate o con altra frequenza)”. Se il progetto non è ancora salvato, compare “Salva prima il progetto: l'AAF rimanda ai suoi file audio.”
+
+**Elenco musiche:** elenca ogni brano musicale in ordine cronologico, per esempio per la dichiarazione a una società di gestione collettiva. Viene contato ogni clip su una traccia con il ruolo Musica. Le tracce mute o disattivate e i clip silenziati vengono esclusi. Silenziamenti tramite automazione, il solo di altre tracce e i punti coperti da altri clip non vengono considerati. Nel dubbio l'elenco può quindi contenere un brano in più di quanto si sente.
+
+| Colonna                                                              | Contenuto                                                                  |
+|----------------------------------------------------------------------|----------------------------------------------------------------------------|
+| N.                                                                   | Numero progressivo                                                         |
+| Titolo, Interprete, Compositore, Editore, Album, ISRC, Copyright     | Dati dal file musicale. Se manca il titolo, compare il nome del file       |
+| File sorgente                                                        | Nome del file importato                                                    |
+| Traccia                                                              | Nome della traccia                                                         |
+| Inizio, Fine                                                         | Timecode a partire dal timecode iniziale del progetto                      |
+| Durata                                                               | Minuti:secondi                                                             |
+
+L'app legge i dati dal file durante l'importazione di un file audio e durante l'importazione AAF, per esempio dai tag ID3 di un MP3 o dai dati di un file M4A, AIFF o WAV. I dati restano sul clip, anche se il file nel progetto è stato convertito in un altro formato. Le modifiche successive al file originale non raggiungono il progetto.
+
+Vengono creati `<Nome>_music_report.csv` e `<Nome>_music_report.pdf`. Il file CSV usa il punto e virgola e si apre nei comuni programmi di fogli di calcolo con le lettere accentate corrette. Il PDF in formato A4 orizzontale indica in alto il numero dei brani musicali e la loro durata complessiva, per esempio “Brani musicali: 4, totale 3:12”. L'elenco musiche non richiede un progetto salvato. Con un intervallo ([sezione 12.7](#k12-7)) contiene solo i brani nell'intervallo, accorciati all'intervallo. Se il progetto non contiene musica, non viene scritto alcun file e il messaggio dopo l'esportazione lo indica.
+
+### 12.9 Coda di esportazione
+
+Con la coda crei più esportazioni con impostazioni diverse e le fai eseguire una dopo l'altra, per esempio un mix WAV, un mix MP3 e un MXF.
+
+1.  Nella finestra di esportazione scegli le impostazioni per la prima esportazione e fai clic su **Aggiungi alla coda**. Si apre la finestra **Coda di esportazione**, la finestra di esportazione resta aperta.
+2.  Cambia le impostazioni per l'esportazione successiva e fai di nuovo clic su **Aggiungi alla coda**.
+3.  Nella finestra **Coda di esportazione** fai clic su **Avvia coda**.
+
+Puoi aprire la finestra in qualsiasi momento con Archivio \> **Coda di esportazione...**. Ogni lavoro mostra nome, uscite e cartella di destinazione e il suo stato: in attesa, in corso, completato, completato con avvisi, non riuscito o annullato. **Rimuovi** elimina il lavoro scelto, **Rimuovi completati** tutti quelli che non sono più in attesa. Alla fine l'app segnala “Coda di esportazione terminata: ... eseguiti, ... non eseguiti.”
+
+- Vengono salvate le impostazioni della finestra di esportazione: uscite e formati, nome, destinazione, normalizzazione, gamma di loudness e un intervallo scelto. Durante l'elaborazione si calcola ogni volta con lo stato attuale del progetto. Ogni lavoro fornisce gli stessi file della stessa esportazione tramite **EXPORT**.
+- Se **Destinazione** è su “Chiedi a ogni esportazione”, un lavoro usa l'ultima cartella di esportazione usata. Non viene chiesto nulla.
+- Se la cartella di destinazione di un lavoro non è raggiungibile, il lavoro viene saltato con “non riuscito: destinazione non raggiungibile” e gli altri proseguono.
+
+### 12.10 Esportare un clip come file
+
+Un clic destro su un clip e **Esporta clip come file...** salva l'audio di questo clip come file a sé. Nome del file e cartella si scelgono nella finestra successiva. Vengono proposti il nome del clip e l'ultima cartella di esportazione usata.
+
+- Viene esportato l'audio che si sente nel clip, cioè entro i suoi limiti nella timeline.
+- Formato: WAV 24 bit alla frequenza di campionamento del clip. Un clip mono resta mono.
+- Clip gain, fade e l'elaborazione della traccia non vengono inclusi. Se ti serve il risultato sonoro, esporta con **Ogni traccia separatamente** e un intervallo ([sezione 12.7](#k12-7)) oppure usa Renderizza sul posto ([sezione 12.11](#k12-11)).
+- Il file porta un timestamp BWF con la posizione del clip nella timeline, a partire dal timecode iniziale del progetto.
+
+### 12.11 Renderizza sul posto
+
+Renderizza sul posto calcola una traccia con channel strip e insert in una nuova traccia audio. Così risparmi potenza di calcolo o fissi un risultato sonoro. La funzione esiste solo in modalità Manual.
+
+1.  Clic destro sull'intestazione della traccia e scegli **Renderizza sul posto...**.
+2.  Nella finestra **Renderizza sul posto** imposta:
+    - **Nome della nuova traccia:** è proposto il nome della traccia con l'estensione `.rnd`.
+    - **Renderizza:** **Canale e insert** o **Uscita traccia con fader e pan**.
+    - **Traccia sorgente:** **Disattiva** (impostazione predefinita), **Silenzia** o **Mantieni**.
+3.  Fai clic su **Renderizza**.
+
+La nuova traccia viene creata direttamente sotto la traccia sorgente. Non ha ruolo, insert né moduli audio, perché il suono è già nel file. L'operazione è un singolo passo di annullamento.
+
+| Renderizza                     | Cosa viene calcolato                              | Nuova traccia                                                                                                      |
+|--------------------------------|---------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
+| Canale e insert                | Segnale prima del fader                           | Riprende fader, pan, automazione, send, uscita, VCA e Link della traccia sorgente e suona quindi come questa        |
+| Uscita traccia con fader e pan | Uscita della traccia con fader, pan e automazione | Fader a 0 dB, pan al centro, nessuna automazione. Uscita e send come nella traccia sorgente                        |
+
+Se sulla traccia hai selezionato un intervallo di tempo ([sezione 6.3](#k6-3)), viene renderizzato solo questo intervallo. La finestra lo indica e la riga **Traccia sorgente** si chiama allora **Clip nell'intervallo sulla traccia sorgente**: solo i clip nell'intervallo vengono disattivati o silenziati.
+
+La traccia deve essere attiva e udibile, quindi non in mute, e il solo sulle altre tracce deve essere disattivato. Se una traccia mono diventa stereo attraverso il suo channel strip e il suo pan non è al centro, renderizza l'uscita della traccia. In questo caso l'app lo segnala.
+
+### 12.12 Andamento della loudness
+
+L'andamento della loudness mostra, come corsia propria “LOUDNESS” sotto le tracce e le corsie dei bus, quanto è forte nel tempo il mix renderizzato. Lo attivi e disattivi con Vista \> **Andamento della loudness** o nel menu del pulsante **BUS** della timeline. L'impostazione resta dopo un riavvio.
+
+- Viene misurato il mix che scrive l'esportazione, non l'ascolto in corso. Prima del primo **AUTO MIX** o della prima esportazione e dopo ogni modifica che rende superato il mix, la corsia è grigia e mostra “AUTO MIX o l'esportazione misurano il mix”.
+- La linea sottile è la loudness momentanea (400 ms), quella spessa la loudness a breve termine (3 s), misurate ogni 100 ms secondo EBU R128.
+- A sinistra ci sono la loudness integrata dell'intero programma e il valore obiettivo del profilo di loudness.
+- La linea verde indica il valore obiettivo, la fascia verde la tolleranza di 1 LU sopra e sotto. La linea rossa si trova 5 LU sopra l'obiettivo. I punti in cui la loudness a breve termine la supera hanno lo sfondo rosso.
+
 ## 13 Registrazione remota, videocamera virtuale e cue
 
 Nella registrazione remota lo speaker si trova in un altro luogo ed è collegato tramite un servizio via browser o di videoconferenza. Per questo voyzSESSION PRO include un proprio dispositivo audio virtuale e una videocamera virtuale. Lo speaker vede la tua immagine, sente il video e la regia e parla direttamente nella tua traccia di registrazione.
 
 ### 13.1 Configurazione una tantum
 
-1.  **Installare il driver audio:** Impostazioni \> Audio/video..., lì in “Virtual audio device” fai clic su **Install**. Poi riavvia l'app. Si creano due dispositivi: voyzSESSION Send (uscita dall'app) e voyzSESSION Return (ingresso nell'app).
+1.  **Installare il driver audio:** Impostazioni \> Audio/video..., lì nel dispositivo audio virtuale fai clic su **Installa**. Poi riavvia l'app. Si creano due dispositivi: voyzSESSION Send (uscita dall'app) e voyzSESSION Return (ingresso nell'app).
 2.  **Installare la videocamera:** nel menu dell'app scegli **Installa videocamera virtuale...**. L'app deve trovarsi nella cartella Applicazioni. macOS richiede un'autorizzazione in Impostazioni di Sistema \> Generali \> Elementi di login ed estensioni \> Estensioni videocamera. In alcuni casi è necessario un riavvio. **Stato videocamera virtuale...** indica se la videocamera è attiva.
-3.  Nelle impostazioni A/V attiva **Virtual camera (video to browsers)**.
+3.  Nelle impostazioni A/V attiva **Videocamera virtuale (video ai browser)**.
 
-Nella versione 2.0 la finestra delle impostazioni A/V è ancora in inglese, anche se l'app è impostata in italiano.
 
 ### 13.2 Svolgere una sessione
 
@@ -852,30 +1337,32 @@ voyzSESSION PRO si può comandare con un Elgato Stream Deck, una superficie di c
 
 1.  Nel menu dell'app scegli **Stream Deck: installa plug-in...**. Il software Elgato acquisisce il plug-in.
 2.  In **Stream Deck: carica layout** scegli il modello adatto: Stream Deck (15 tasti), Stream Deck MK.2 (15 tasti), Stream Deck Mini (6 tasti), Stream Deck XL (32 tasti) o Stream Deck + (manopole).
-3.  Nelle impostazioni A/V attiva **OSC remote control**. Il plug-in comunica con l'app tramite OSC.
+3.  Nelle impostazioni A/V attiva **Controllo remoto OSC**. Il plug-in comunica con l'app tramite OSC.
 
 I tasti mostrano lo stato dell'app, per esempio on/off o i valori correnti. I tasti del channel strip sono nello stesso ordine del mixer e commutano anche le tracce di playout.
 
 ### 14.2 Superficie Mackie Control (MCU)
 
-Nelle impostazioni A/V, in **MCU FADER CONTROLLER (MIDI)**, scegli la porta MIDI della tua superficie. L'indicazione **RECEIVING** mostra che arrivano dati dalla superficie.
+Nelle impostazioni A/V, in **CONTROLLER FADER MCU (MIDI)**, scegli la porta MIDI della tua superficie. L'indicazione **IN RICEZIONE** mostra che arrivano dati dalla superficie.
 
 | Elemento della superficie           | Funzione                                                   |
 |-------------------------------------|------------------------------------------------------------|
-| 8 fader (sensibili al tocco)        | Volume delle tracce, come il fader sullo schermo           |
+| 8 fader (sensibili al tocco)        | Volume dei canali, come il fader sullo schermo             |
 | V-Pot, pressione del V-Pot          | Pan, pan al centro                                         |
 | REC, SOLO, MUTE, SELECT             | Per canale (REC solo sulle tracce voce)                    |
 | PLAY, STOP, RECORD                  | Trasporto (STOP da fermo salta all'inizio)                 |
 | CYCLE                               | Loop                                                       |
 | Riavvolgimento, avanzamento rapido  | Avvolgimento                                               |
-| BANK, CHANNEL                       | Sposta il banco di fader di 8 o di 1 traccia               |
+| BANK, CHANNEL                       | Sposta il banco di fader di 8 o di 1 canale                |
 
-Il fader master della superficie controlla il master, il display del timecode della superficie segue la riproduzione.
+Il banco di fader contiene prima le tracce, poi i tuoi gruppi e bus AUX, i fader VCA, i gruppi VOICE e IT, se presenti, e infine il master. Il display del timecode della superficie segue la riproduzione.
 
 ### 14.3 OSC e display nel browser
 
-- **OSC:** l'app riceve sulla porta 8000 e restituisce gli stati, nell'impostazione predefinita a 127.0.0.1:9000 (modificabile in **OSC REPLY TO**). Via OSC sono accessibili trasporto, funzioni di traccia (arm, solo, mute, modalità di automazione), montaggio, marker, viste, **AUTO MIX**, salvataggio, esportazione e talkback.
-- **Display della console nel browser:** attiva **Console displays (web)**, copia gli indirizzi con **COPY URLS** e aprili su un tablet o su un secondo computer nella stessa rete (porta 8422, con chiave di accesso nell'indirizzo).
+- **OSC:** con **Controllo remoto OSC** l'app riceve sulla porta 8000. Nell'impostazione predefinita accetta solo comandi da programmi sullo stesso computer, per esempio dallo Stream Deck. Per una superficie di controllo o uno script su un altro computer attiva **Accetta OSC da altri computer**. In questo caso qualsiasi dispositivo nella rete può controllare l'app, perché OSC non ha password. L'interruttore ha effetto subito e si può usare solo con il controllo remoto OSC attivo. Se OSC era già attivo prima dell'aggiornamento alla versione 2.1, la ricezione dalla rete resta attiva.
+- **Risposte:** l'app restituisce gli stati, nell'impostazione predefinita a 127.0.0.1:9000 (modificabile in **RISPOSTA OSC A**, per esempio `192.168.1.42:9000` per un altro computer).
+- Via OSC sono accessibili trasporto, funzioni di traccia (arm, solo, mute, modalità di automazione, polarità), montaggio, marker, viste, mono e dim dell'ascolto, **AUTO MIX**, salvataggio, esportazione e talkback. Un'esportazione via OSC fornisce sempre l'intero progetto ([sezione 12.7](#k12-7)).
+- **Display della console nel browser:** attiva **Display della console (web)**, copia gli indirizzi con **COPIA URL** e aprili su un tablet o su un secondo computer nella stessa rete (porta 8422, con chiave di accesso nell'indirizzo).
 
 ## 15 Impostazioni, progetti, salvataggio e ripristino
 
@@ -887,17 +1374,20 @@ Il fader master della superficie controlla il master, il display del timecode de
 | Lingua del prompter  | Lingua in cui il riconoscimento vocale segue il testo                                                                               |
 | Controllo livello    | “Mostra il controllo livello all'avvio” on o off. Disattivato nell'impostazione predefinita.                                        |
 | Suggerimenti         | “Mostra di nuovo i suggerimenti” mostra di nuovo gli avvisi che compaiono una sola volta                                            |
+| Backup del progetto  | Quante versioni precedenti del file di progetto vengono conservate: Disattivato, 3, 5, 10, 20 o 50. Nell'impostazione predefinita 10 ([sezione 15.4](#k15-4)) |
 
 Direttamente nel menu Impostazioni si trova l'interruttore **Dissolvenza incrociata in sovrapposizione** (attivo nell'impostazione predefinita, vedi [capitolo 6](#k6)).
 
 ### 15.2 Impostazioni > Audio/video (pulsante A/V...)
 
-- **OUTPUT e INPUT:** dispositivo di uscita e di ingresso, selezionabili indipendentemente l'uno dall'altro, per esempio un microfono USB insieme a un'interfaccia.
-- **SAMPLE RATE e BUFFER SIZE:** dimensione del buffer da 32 a 1024 campioni. Un buffer piccolo riduce il ritardo in cuffia, ma aumenta il carico di calcolo. Sotto è indicato il ritardo complessivo misurato (Round trip).
-- **Direct hardware monitoring:** lascialo attivo se ti ascolti tramite l'interfaccia (impostazione predefinita). L'ascolto via software è allora muto, così non ti senti due volte.
-- **RECORDING DELAY:** sposta i nuovi take di alcuni campioni, se l'interfaccia li registra sfasati.
-- **Low latency monitoring:** sulle tracce in ascolto esclude i plug-in con un ritardo troppo alto. Questi plug-in vengono segnati in arancione. L'esportazione non ne è influenzata.
-- **Inoltre:** superficie MCU, dispositivo audio virtuale, display nel browser, OSC e videocamera virtuale ([capitoli 13](#k13) e 14).
+La finestra è suddivisa nei gruppi **DISPOSITIVO AUDIO**, **INSTRADAMENTO**, **ASCOLTO E REGISTRAZIONE** e **CONTROLLO**.
+
+- **USCITA e INGRESSO:** dispositivo di uscita e di ingresso, selezionabili indipendentemente l'uno dall'altro, per esempio un microfono USB insieme a un'interfaccia.
+- **FREQUENZA DI CAMPIONAMENTO e DIMENSIONE BUFFER:** dimensione del buffer da 32 a 1024 campioni. Un buffer piccolo riduce il ritardo in cuffia, ma aumenta il carico di calcolo. Sotto è indicato il ritardo complessivo misurato (“Andata e ritorno ... ms”).
+- **Ascolto hardware diretto (monitor software muto):** lascialo attivo se ti ascolti tramite l'interfaccia (impostazione predefinita). L'ascolto via software è allora muto, così non ti senti due volte.
+- **RITARDO DI REGISTRAZIONE:** sposta i nuovi take di alcuni campioni, se l'interfaccia li registra sfasati.
+- **Ascolto a bassa latenza - sulle tracce armate / in ascolto:** riduce il ritardo di ascolto durante la registrazione. Sulle tracce armate e in ascolto i plug-in vengono esclusi non appena il loro ritardo complessivo supera il valore **Limite** (da 0 a 30 ms, impostazione predefinita 5 ms). Questi plug-in vengono segnati in arancione. Inoltre queste tracce escono dalla compensazione della latenza dei gruppi e dei bus AUX, così il loro ingresso si sente senza ritardo aggiuntivo. L'esportazione non ne è influenzata. Dopo ogni avvio l'interruttore è disattivato. L'app ricorda il valore **Limite**.
+- **Inoltre:** superficie MCU, dispositivo audio virtuale, display della console nel browser, OSC e videocamera virtuale ([capitoli 13](#k13) e 14).
 
 ### 15.3 Impostazioni del progetto (pulsante PROGETTO...)
 
@@ -911,86 +1401,111 @@ Le modifiche hanno effetto subito.
 ### 15.4 Salvataggio, modelli, ripristino
 
 - Salva con Cmd+S, Salva con nome con Cmd+Shift+S oppure tramite il pulsante **FILE**. Un progetto è una cartella con l'estensione `.satkproj`. Le registrazioni vengono salvate direttamente nella sottocartella `audio` del progetto salvato. Per questo conviene salvare un nuovo progetto prima della prima registrazione.
+- **Backup del progetto:** a ogni salvataggio l'app archivia il file di progetto salvato fino a quel momento nella sottocartella `Backups` del progetto. Si tratta solo del file di progetto, senza audio. Quanti backup conservare lo imposti in Impostazioni \> **Generale...** (impostazione predefinita 10). Quando il numero è raggiunto, il backup più vecchio viene eliminato.
+- **Tornare a una versione precedente:** nel pulsante **FILE**, **Torna alla versione salvata** apre il progetto come è stato salvato l'ultima volta. Tutte le modifiche dall'ultimo salvataggio vanno perse e questo non si può annullare. In **Torna a un backup** ci sono i backup con data e ora, il più recente per primo. Il backup scelto viene aperto, il progetto salvato resta invariato finché non salvi. Dopo il salvataggio diventa esso stesso un backup. Entrambi i comandi chiedono conferma e sono disponibili solo con un progetto salvato.
 - Cmd+S durante un **AUTO MIX** viene messo in coda ed eseguito al termine.
 - **Modelli:** **FILE** \> **Salva l'attuale come modello...** salva tracce, impostazioni, insert, profilo e testo del prompter, ma non registrazioni, video, capitoli e marker. Crei poi i nuovi progetti con **FILE** \> **Nuovo da modello**. Nel modello le tracce di playout mantengono il loro ruolo e la loro assegnazione alle tracce audio del video. Alla successiva importazione di un video l'app riempie queste tracce ([sezione 3.4](#k3-4)). Anche la destinazione di esportazione viene salvata nel modello.
 - **Salvataggio automatico:** in caso di modifiche l'app salva ogni 30 secondi uno stato di ripristino. Dopo un crash, al successivo avvio chiede se ripristinare o scartare questo stato.
 - **Registrazione interrotta:** se una registrazione in corso è stata interrotta da un crash, alla successiva apertura l'app segnala “Trovata registrazione interrotta”. **Ripristina** la crea come take, **Scarta** sposta i file nel Cestino. **Più tardi**, Esc o la chiusura della finestra li lasciano invariati, e l'app chiede di nuovo alla successiva apertura.
 - **Uscire:** se ci sono modifiche non salvate, l'app chiede se salvare, scartare o annullare. La stessa domanda compare con Nuovo e Apri.
 
+### 15.5 Impostazioni > Comandi da tastiera (Alt+K)
+
+In Impostazioni \> **Comandi da tastiera...** assegni i tasti dell'app come preferisci. La finestra **Comandi da tastiera** elenca i comandi ordinati per aree, per esempio Trasporto, Modifica, Archivio e Vista. Accanto a ogni comando ci sono i suoi tasti.
+
+- **Aggiungere un tasto:** fai clic sul segno più accanto al comando e premi il tasto o la combinazione di tasti desiderata.
+- **Cambiare o rimuovere un tasto:** fai clic sul tasto e scegli **Cambia questo tasto** o **Rimuovi questo tasto**.
+- **Conflitti:** se il tasto è già assegnato a un altro comando, l'app chiede se assegnarlo invece al nuovo comando (**Riassegna**).
+- **Impostazioni di fabbrica** riporta, dopo una richiesta di conferma, tutti i tasti all'assegnazione di base ([appendice A](#anhang-a)).
+
+L'assegnazione viene salvata subito e vale per tutti i progetti. Un tasto che togli a un comando non attiva più quel comando.
+
 ## Appendice
 
 ### A Scorciatoie da tastiera
 
-I tasti senza Cmd, Alt o Control non hanno effetto finché è attivo un campo di testo.
+La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da tastiera...** (Alt+K) puoi cambiare i tasti ([sezione 15.5](#k15-5)). I tasti senza Cmd, Alt o Control non hanno effetto finché è attivo un campo di testo.
 
-| Area       | Tasto                               | Funzione                                                     |
-|------------|-------------------------------------|--------------------------------------------------------------|
-| Trasporto  | Barra spaziatrice                   | Riproduzione, stop                                           |
-| Trasporto  | R                                   | Avvia o termina la registrazione                             |
-| Trasporto  | L                                   | Loop on o off                                                |
-| Trasporto  | Return, Fine, Home                  | All'inizio, alla fine, alla posizione 0                      |
-| Trasporto  | Virgola, punto                      | 1 secondo indietro o avanti                                  |
-| Marker     | Alt+M                               | Imposta un marker                                            |
-| Marker     | da 1 a 9, da Shift+1 a Shift+9      | Imposta un marker, salta al marker                           |
-| Marker     | Alt+virgola, Alt+punto              | Marker precedente o successivo                               |
-| Modifica   | Cmd+Z, Cmd+Shift+Z                  | Annulla, ripeti                                              |
-| Modifica   | Cmd+E                               | Dividi                                                       |
-| Modifica   | Cmd+C, Cmd+V, Cmd+D                 | Copia, incolla, duplica                                      |
-| Modifica   | Cmd+A                               | Seleziona tutti i take                                       |
-| Modifica   | Canc                                | Elimina la selezione                                         |
-| Modifica   | M                                   | Silenzia il take                                             |
-| Modifica   | S                                   | AutoCut                                                      |
-| Modifica   | F                                   | Fade o crossfade                                             |
-| Modifica   | I                                   | Importa audio nella posizione di riproduzione                |
-| Modifica   | Cmd+freccia su/giù                  | Sposta il take sulla traccia adiacente, con Shift copia      |
-| Modifica   | Freccia sinistra/destra             | Sposta la selezione di 1 fotogramma, con Shift di 1 secondo  |
-| Vista      | Cmd+=, Cmd+Meno                     | Zoom                                                         |
-| Vista      | 0, Z                                | Intero progetto, selezione                                   |
-| Vista      | Control+Alt+freccia su/giù          | Altezza traccia                                              |
-| Vista      | Cmd+Alt+freccia su/giù              | Altezza della forma d'onda                                   |
-| Mix        | Cmd+M                               | AUTO MIX                                                     |
-| Progetto   | Cmd+S, Cmd+Shift+S                  | Salva, Salva con nome                                        |
-| Finestra   | Cmd+,                               | Impostazioni \> Generale                                     |
-| Finestra   | Cmd+9                               | Finestra video                                               |
-| Finestra   | Cmd+Shift+B                         | Finestra cabina                                              |
-| Finestra   | Cmd+Shift+K                         | Capitoli                                                     |
-| Prompter   | Cmd+Più, Cmd+Meno, Cmd+0            | Dimensione del carattere                                     |
-| Aiuto      | Cmd+Shift+/                         | Manuale                                                      |
+| Area       | Tasto                               | Funzione                                                                  |
+|------------|-------------------------------------|---------------------------------------------------------------------------|
+| Trasporto  | Barra spaziatrice                   | Riproduzione, stop                                                        |
+| Trasporto  | R                                   | Avvia o termina la registrazione                                          |
+| Trasporto  | L                                   | Loop on o off                                                             |
+| Trasporto  | Return, Fine, Home                  | All'inizio, alla fine, alla posizione 0                                   |
+| Trasporto  | Virgola, punto                      | 1 secondo indietro o avanti                                               |
+| Marker     | Alt+M                               | Imposta un marker                                                         |
+| Marker     | da 1 a 9, da Shift+1 a Shift+9      | Imposta un marker, salta al marker                                        |
+| Marker     | Alt+virgola, Alt+punto              | Marker precedente o successivo                                            |
+| Modifica   | Cmd+Z, Cmd+Shift+Z                  | Annulla, ripeti                                                           |
+| Modifica   | Cmd+E                               | Dividi                                                                    |
+| Modifica   | Cmd+X                               | Taglia                                                                    |
+| Modifica   | Cmd+C, Cmd+V, Cmd+D                 | Copia, incolla, duplica                                                   |
+| Modifica   | Cmd+A                               | Seleziona tutti i take                                                    |
+| Modifica   | Canc o Backspace                    | Elimina la selezione (intervallo di tempo, take o tracce selezionate)     |
+| Modifica   | M                                   | Silenzia il take                                                          |
+| Modifica   | S                                   | AutoCut                                                                   |
+| Modifica   | F                                   | Fade o crossfade                                                          |
+| Modifica   | I                                   | Importa audio nella posizione di riproduzione                             |
+| Modifica   | Cmd+freccia su/giù                  | Sposta il take sulla traccia adiacente, con Shift copia                   |
+| Modifica   | Freccia sinistra/destra             | Sposta la selezione di 1 fotogramma, con Shift di 1 secondo               |
+| Vista      | Cmd+=, Cmd+Meno                     | Zoom                                                                      |
+| Vista      | 0, Z                                | Intero progetto, selezione                                                |
+| Vista      | Control+Alt+freccia su/giù          | Altezza traccia                                                           |
+| Vista      | Cmd+Alt+freccia su/giù              | Altezza della forma d'onda                                                |
+| Mix        | Cmd+M                               | AUTO MIX                                                                  |
+| Progetto   | Cmd+S, Cmd+Shift+S                  | Salva, Salva con nome                                                     |
+| Finestra   | Cmd+,                               | Impostazioni \> Generale                                                  |
+| Finestra   | Alt+K                               | Impostazioni \> Comandi da tastiera                                       |
+| Finestra   | Cmd+9                               | Finestra video                                                            |
+| Finestra   | Cmd+Shift+B                         | Finestra cabina                                                           |
+| Finestra   | Cmd+Shift+K                         | Capitoli                                                                  |
+| Prompter   | Cmd+Più, Cmd+Meno, Cmd+0            | Dimensione del carattere                                                  |
+| Aiuto      | Cmd+Shift+/                         | Manuale                                                                   |
 
 ### B Glossario
 
 | Termine                           | Significato                                                                               |
 |-----------------------------------|-------------------------------------------------------------------------------------------|
 | AUTO MIX                          | Mix automatico in modalità Assist                                                         |
+| Bus AUX                           | Canale collettore alimentato tramite send, per esempio per un riverbero comune             |
 | Bounce                            | Scrivere il mix in un file così come si sente                                             |
 | Clip gain                         | Volume direttamente sul take, prima del channel strip                                     |
 | Crossfade                         | Dissolvenza incrociata tra due take                                                       |
 | Ducking                           | Abbassamento automatico di musica o ambiente mentre si parla                              |
 | Fader                             | Cursore per il volume                                                                     |
+| Gruppo                            | Canale collettore in cui le tracce confluiscono tramite la loro uscita, per esempio VOICE e IT |
 | Insert                            | Slot per un plug-in nel channel strip                                                     |
 | IT (colonna internazionale)       | Tutti gli elementi tranne la voce: presa diretta, musica, ambiente, effetti               |
-| LUFS, LU                          | Unità di misura della loudness percepita. -23 LUFS è la norma televisiva in Europa.       |
+| Link                              | Collegamento di tracce i cui fader, mute, solo e armamento per la registrazione reagiscono insieme |
 | LRA                               | Gamma di loudness, cioè quanto varia la loudness nel corso del programma                  |
+| LUFS, LU                          | Unità di misura della loudness percepita. -23 LUFS è la norma televisiva in Europa.       |
 | Presa diretta                     | Audio originale del video, per esempio un'intervista                                      |
+| Polarità                          | Orientamento dell'oscillazione. Se invertita, si annulla con l'originale.                 |
+| Pre-fader, post-fader             | Prelievo di un send prima o dopo il fader                                                 |
 | Pre-roll, post-roll               | Tempo di avvio prima di una registrazione e tempo di coda dopo                            |
 | Punch                             | Registrazione solo in un intervallo stabilito, per sostituire un punto                    |
+| Reconform                         | Adattamento del progetto a un montaggio video modificato                                  |
 | Ruolo                             | Tipo di contenuto di una traccia (voce, musica ecc.), guida l'automatismo                 |
 | Armare                            | Preparare una traccia per la registrazione                                                |
+| Send                              | Derivazione di un segnale verso un bus AUX, in aggiunta all'uscita                        |
+| Sidechain                         | Segnale esterno a cui reagisce un plug-in o una banda EQ                                  |
 | Stem                              | Singolo elemento del mix come file separato, per esempio solo la voce                     |
+| Punto di sincro                   | Punto segnato in un take, determinante per lo spostamento e il posizionamento             |
 | Take, regione                     | Pezzo di audio registrato o importato su una traccia                                      |
 | True peak (dBTP)                  | Valore di picco massimo effettivo del segnale                                             |
+| VCA                               | Fader senza audio proprio che cambia insieme il volume dei suoi membri                    |
 
 ### C Risoluzione dei problemi
 
 | Problema                                                          | Soluzione                                                                                                                                                                                  |
 |-------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Il Controllo livello mostra “Nessun segnale”                      | Controlla il microfono nel Controllo livello e in A/V... \> INPUT. Verifica inoltre che macOS consenta l'accesso al microfono (Impostazioni di Sistema \> Privacy e sicurezza \> Microfono). |
+| Il Controllo livello mostra “Nessun segnale”                      | Controlla il microfono nel Controllo livello e in A/V... \> INGRESSO. Verifica inoltre che macOS consenta l'accesso al microfono (Impostazioni di Sistema \> Privacy e sicurezza \> Microfono). |
 | REC non avvia la registrazione                                    | Deve essere armata una traccia (R). Senza traccia armata l'app segnala “Nessuna traccia armata”. Un nuovo progetto deve essere prima salvato.                                              |
-| La propria voce si sente doppia o con eco                         | La voce arriva contemporaneamente dall'interfaccia e dal software. In A/V... attiva Direct hardware monitoring oppure disattiva il Direct Monitor sull'interfaccia.                        |
+| La propria voce si sente doppia o con eco                         | La voce arriva contemporaneamente dall'interfaccia e dal software. In A/V... attiva Ascolto hardware diretto oppure disattiva il Direct Monitor sull'interfaccia.                        |
 | AUTO MIX non parte                                                | Disattiva il Solo, termina la registrazione in corso, passa alla modalità Assist. Deve esserci almeno un take.                                                                             |
 | AUTO MIX è illuminato in blu                                      | Il mix salvato non corrisponde più al progetto. Esegui di nuovo AUTO MIX.                                                                                                                  |
 | Messaggio che l'esportazione andrebbe in clipping (modalità Manual) | Abbassa il fader del master o attiva “Normalizza” all'esportazione.                                                                                                                      |
-| Un plug-in manca nell'elenco                                      | Nel menu dello slot esegui Rescan plugins. Gli strumenti virtuali non vengono mai proposti.                                                                                                |
+| Un plug-in manca nell'elenco                                      | Nel menu dello slot scegli Rianalizza plugin... Gli strumenti virtuali non vengono mai proposti.                                                                                                |
 | Un plug-in fa andare in crash l'app                               | Al successivo avvio il plug-in finisce nella lista di blocco. Dopo un aggiornamento del plug-in esegui una nuova scansione.                                                                |
 | Il prompter non segue la voce                                     | Consenti il riconoscimento vocale in macOS e attiva la funzione di dettatura. Con LANG imposta la lingua del testo.                                                                        |
 | Lo Script Editor resta vuoto                                      | Premi Trascrivi. Le tracce di playout non vengono trascritte.                                                                                                                              |
@@ -999,9 +1514,15 @@ I tasti senza Cmd, Alt o Control non hanno effetto finché è attivo un campo di
 | Il frame rate è mostrato in rosso                                 | Video e progetto hanno frame rate diversi. In PROGETTO... scegli “Prendi dal video”.                                                                                                       |
 | L'esportazione si interrompe: destinazione non raggiungibile     | Connetti l'unità del server o nella finestra di esportazione scegli un'altra cartella in Destinazione.                                                                                    |
 | Importazione AAF: file multimediali non trovati                  | Fai clic su **Scegli cartella...** e indica la cartella con i media del montaggio. L'app cerca anche nelle sottocartelle.                                                                  |
+| Un take non si può spostare                                       | La sua posizione è bloccata (lucchetto davanti al nome). Con un clic destro disattiva Blocca posizione. |
+| Inserisci tempo o Elimina e sposta non fanno nulla                | Trascina prima un intervallo di tempo sulle tracce. Se l'app segnala regioni bloccate, sbloccale. |
+| Incolla non inserisce tutto                                       | Sotto la traccia di destinazione mancano tracce per un contenuto su più tracce. Crea altre tracce o incolla più in alto. |
+| Sposta al timestamp originale manca o è grigio                    | Il file non ha un timestamp BWF, oppure il timestamp è precedente al timecode iniziale del progetto. Controlla il timecode iniziale in PROGETTO... |
+| Reconform: i tempi non corrispondono al timecode iniziale         | Adatta timecode iniziale e frame rate in PROGETTO... alla sequenza ed esegui di nuovo Reconform. |
+| Una traccia è sparita dopo l'apertura                             | È nascosta. Una linea blu sotto la traccia precedente indica il punto. Clic destro su un'intestazione di traccia, Mostra tutte le tracce. |
+| Una traccia è muta dopo l'eliminazione di un gruppo               | La sua uscita è su Nessuna uscita. Nel channel strip, sotto USCITA, scegli una nuova destinazione o annulla l'eliminazione con Cmd+Z. |
 | L'app è andata in crash                                           | Al successivo avvio scegli il ripristino. In caso di modifiche l'app salva ogni 30 secondi.                                                                                                |
 | Lingua dell'interfaccia errata                                    | Scegli Impostazioni \> Generale \> Lingua e riavvia l'app.                                                                                                                                 |
-| La finestra delle impostazioni A/V è in inglese                   | Questa finestra non è ancora tradotta nella versione 2.0. Il resto dell'app segue la lingua scelta.                                                                                        |
 
 ### D Marchi
 

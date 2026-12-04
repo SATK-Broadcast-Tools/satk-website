@@ -93,7 +93,7 @@ Unter den Knöpfen liegt eine Hinweiszeile, in der die App den aktuellen Vorgang
 
 ### 2.4 Navigationszeile
 
-Die Navigationszeile blenden Sie über Fenster \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Auf der Seite **EDIT** markiert ein Rahmen den sichtbaren Ausschnitt, den Sie mit der Maus verschieben können.
+Die Navigationszeile blenden Sie über Ansicht \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Auf der Seite **EDIT** markiert ein Rahmen den sichtbaren Ausschnitt, den Sie mit der Maus verschieben können.
 
 Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts liegen die Knöpfe für Marken: **MK +** setzt eine Marke, die Knöpfe **MK** mit Pfeil springen zur vorigen oder nächsten Marke, **MARKER** zeigt eine Liste aller Marken. Ein Projekt kann bis zu 999 Marken enthalten.
 
@@ -115,6 +115,10 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Bearbeiten      | Alles auswählen                                                                              | Cmd+A               |
 | Bearbeiten      | Spotten..., Position sperren, Sync-Punkt am Abspielkopf setzen                               |                     |
 | Bearbeiten      | Am Raster einrasten (ein/aus)                                                                |                     |
+| Ansicht         | Navigationszeile (ein/aus) ([Abschnitt 2.4](#k2-4))                                          |                     |
+| Ansicht         | Lautheitsverlauf (ein/aus) ([Abschnitt 12.12](#k12-12))                                      |                     |
+| Ansicht         | Zoom: Einzoomen, Auszoomen                                                                   | Cmd+=, Cmd+Minus    |
+| Ansicht         | Zoom: Auf Auswahl zoomen, Ganzes Projekt zeigen                                              | Z, 0                |
 | Einstellungen   | Allgemein...                                                                                 | Cmd+,               |
 | Einstellungen   | Audio/Video...                                                                               |                     |
 | Einstellungen   | Tastaturbefehle... ([Abschnitt 15.5](#k15-5))                                                | Alt+K               |
@@ -122,8 +126,6 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Fenster         | Kabinenfenster                                                                               | Cmd+Shift+B         |
 | Fenster         | Kapitel                                                                                      | Cmd+Shift+K         |
 | Fenster         | Videofenster                                                                                 | Cmd+9               |
-| Fenster         | Navigationszeile (ein/aus)                                                                   |                     |
-| Fenster         | Lautheitsverlauf (ein/aus) ([Abschnitt 12.12](#k12-12))                                      |                     |
 
 Das Menü Bearbeiten beschreibt [Abschnitt 6.4](#k6-4).
 
@@ -1289,7 +1291,7 @@ Die Spur muss aktiv und hörbar sein, darf also nicht stumm sein, und Solo auf a
 
 ### 12.12 Lautheitsverlauf
 
-Der Lautheitsverlauf zeigt als eigene Bahn „LAUTHEIT“ unter den Spuren und Bus-Bahnen, wie laut die gerenderte Mischung über die Zeit ist. Sie schalten ihn über Fenster \> **Lautheitsverlauf** oder im Menü des Knopfs **BUS** der Zeitleiste ein und aus. Die Einstellung bleibt über einen Neustart erhalten.
+Der Lautheitsverlauf zeigt als eigene Bahn „LAUTHEIT“ unter den Spuren und Bus-Bahnen, wie laut die gerenderte Mischung über die Zeit ist. Sie schalten ihn über Ansicht \> **Lautheitsverlauf** oder im Menü des Knopfs **BUS** der Zeitleiste ein und aus. Die Einstellung bleibt über einen Neustart erhalten.
 
 - Gemessen wird die Mischung, die der Export schreibt, nicht die laufende Abhöre. Vor dem ersten **AUTO MIX** oder Export und nach jeder Änderung, die die Mischung veraltet, ist die Bahn grau und zeigt „AUTO MIX oder Export misst die Mischung“.
 - Die dünne Linie ist die Momentan-Lautheit (400 ms), die dicke die Kurzzeit-Lautheit (3 s), gemessen alle 100 ms nach EBU R128.

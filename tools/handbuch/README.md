@@ -33,6 +33,19 @@ Angelegt 19.11.2026. Live unter `/voyzsession-handbuch/` (de), `/voyzsession-han
 - Anrede: de "Sie" (Website duzt, offen), en "you", fr "vous", es "tu", it "tu", pt dritte Person.
 - Fett = Bedienelement; in Tabellen keine Fettschrift (setzt der Generator).
 
+## PDF
+
+`python3 tools/build-handbuch-pdf.py <ausgabeordner> [de en fr es it pt]` erzeugt je Sprache ein PDF mit Titelseite,
+Inhaltsverzeichnis und Seitenzahlen (pandoc, dann Google Chrome ohne Fenster). Querverweise zeigen auf dieselben
+Kennungen wie online. Titel und Versionszeile kommen aus der Tabelle `S` in `build-handbuch.py`.
+
+## Modulbilder
+
+Die neun Bilder in `voyzsession-handbuch/img/` kommen aus den Snapshot-Werkzeugen der App
+(`tools/*_module_snapshot.cpp`, `reverb_editor_snapshot.cpp`, gebaut mit `-DSATK_BUILD_TOOLS=ON`). Stand 04.12.2026:
+neu erzeugt fuer 2.1 mit `s1.wav` aus dem Pruefmaterial, Position 30 s; Hall mit `reverb_editor_snapshot module` in
+doppelter Aufloesung.
+
 ## Offen (Stand 19.11.2026)
 
 - Sechs Bildschirmfotos fehlen (Hauptfenster VIDEO, Script Editor, Seite EDIT, Zeitleiste nach AUTO MIX, Mixer, Export-Fenster).

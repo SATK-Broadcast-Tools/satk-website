@@ -581,6 +581,16 @@ Em **PROJETO...** \> Perfil de loudness define para que norma entrega. O perfil 
 
 A predefinição é **Reportagem / magazine**. O estilo de mistura define os valores iniciais, por exemplo a que distância o fundo fica por baixo da voz. Em **Trailer / promo**, a música e os efeitos estão em primeiro plano, o locutor fica mais próximo por cima, e por baixo do locutor a música só cede na gama de frequências da voz. Os graves e os médios graves mantêm-se. Para isso, o AUTO MIX cria o bus AUX «Chave do locutor» e coloca nas faixas de música e de ambiente bandas de EQ dinâmicas que reagem a ele ([secção 8.6](#k8-6)).
 
+**Estilo de mistura próprio:** se um estilo de mistura serve no essencial, mas corriges os mesmos faders depois de cada AUTO MIX, guarda essa correção como estilo de mistura próprio. Guarda apenas as relações de nível entre as funções, não o som: o EQ, o compressor e o resto do processamento continuam a vir das funções e do estilo de mistura em que se baseia.
+
+1. Escolhe o estilo de mistura mais próximo do que pretendes e clica em **AUTO MIX**.
+2. Move os faders até o equilíbrio estar certo, por exemplo locutor e som direto +2,5 dB, efeitos −2 dB.
+3. Clica no botão do estilo de mistura e escolhe **Guardar como estilo de mistura próprio...**. A janela mostra para cada função a média dos seus faders; aí ainda podes alterar os valores. Escreve um nome e clica em **Guardar**.
+
+No modo Assist, os faders recuam depois esse valor, normalmente até 0: essa parte está agora no estilo de mistura e o AUTO MIX aplica-a. No modo Manual, os faders ficam onde estão; o estilo de mistura próprio aplica-se no próximo AUTO MIX no modo Assist.
+
+Os estilos de mistura próprios aparecem em **Estilos de mistura próprios** na lista do botão ao lado de **AUTO MIX** e em **PROJETO...**, na linha **Estilo de mistura**. O botão mostra então o seu nome. O projeto guarda uma cópia dos valores e por isso soa igual noutro computador. **Mostrar estilos de mistura próprios no Finder** abre a pasta com os ficheiros; daí podes passá-los para outro computador ou eliminá-los. Se guardares com um nome que já existe, a app pergunta se o deve substituir.
+
 Os projetos guardados com os antigos perfis Trailer, Documentário, Desporto, Podcast ou Audiolivro abrem com o perfil de loudness e o estilo de mistura correspondentes.
 
 Cada faixa precisa ainda de uma função. Esta indica à automação o que está na faixa. Escolhe a função através do botão de função no cabeçalho da faixa ou no mixer.

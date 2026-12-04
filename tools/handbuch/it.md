@@ -581,6 +581,16 @@ In **PROGETTO...** \> Profilo di loudness stabilisci per quale norma consegni. I
 
 L'impostazione predefinita è **Servizio / magazine**. Lo stile di mix imposta i valori di partenza, per esempio quanto il tappeto sta sotto la voce. Con **Trailer / promo** musica ed effetti guidano il mix, la voce sta sopra in modo più compatto e sotto la voce la musica cede solo nella gamma di frequenze della voce. Bassi e medio-bassi restano invariati. Per questo AUTO MIX crea il bus AUX “Chiave speaker” e assegna alle tracce di musica e ambiente bande EQ dinamiche che ascoltano questo bus ([sezione 8.6](#k8-6)).
 
+**Stile di mix personale:** se uno stile di mix va bene nel complesso, ma dopo ogni AUTO MIX correggi sempre gli stessi fader, salva questa correzione come stile di mix personale. Conserva solo i rapporti di livello tra i ruoli, non il suono: EQ, compressore e il resto dell'elaborazione continuano a venire dai ruoli e dallo stile di mix su cui si basa.
+
+1. Scegli lo stile di mix più vicino a quello che vuoi e fai clic su **AUTO MIX**.
+2. Sposta i fader finché il bilanciamento è giusto, per esempio speaker e presa diretta +2,5 dB, effetti −2 dB.
+3. Fai clic sul tasto dello stile di mix e scegli **Salva come stile di mix personale...**. La finestra mostra per ogni ruolo la media dei suoi fader; lì puoi ancora cambiare i valori. Inserisci un nome e fai clic su **Salva**.
+
+In modalità Assist i fader tornano poi indietro di quel valore, di solito a 0: quella parte ora sta nello stile di mix e AUTO MIX la applica. In modalità Manual i fader restano dove sono; lo stile di mix personale ha effetto al prossimo AUTO MIX in modalità Assist.
+
+Gli stili di mix personali compaiono sotto **Stili di mix personali** nell'elenco del tasto accanto ad **AUTO MIX** e in **PROGETTO...** nella riga **Stile di mix**. Il tasto mostra allora il loro nome. Il progetto salva una copia dei valori e quindi suona uguale anche su un altro computer. **Mostra stili di mix personali nel Finder** apre la cartella con i file; da lì puoi passarli a un altro computer o eliminarli. Se salvi con un nome già esistente, l'app chiede se sostituirlo.
+
 I progetti salvati con i precedenti profili Trailer, Documentario, Sport, Podcast o Audiolibro si aprono con il profilo di loudness e lo stile di mix corrispondenti.
 
 Ogni traccia ha inoltre bisogno di un ruolo. Il ruolo comunica all'automatismo che cosa c'è sulla traccia. Scegli il ruolo con il tasto del ruolo nell'intestazione della traccia o nel mixer.

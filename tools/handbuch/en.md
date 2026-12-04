@@ -581,6 +581,16 @@ Under **PROJECT...** \> Loudness profile you specify which standard you deliver 
 
 The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, the voice sits closer on top, and under the voice the music only gives way in the voice's frequency range. Bass and low mids stay in place. For this the AUTO MIX creates the AUX bus "Speaker key" and assigns dynamic EQ bands to the music and atmosphere tracks that listen to it ([Section 8.6](#k8-6)).
 
+**Own mix style:** If a mix style is basically right but you correct the same faders after every AUTO MIX, save that correction as an own mix style. It only keeps the level ratios between the roles, not the sound: EQ, compressor and the rest of the processing still come from the roles and from the mix style it builds on.
+
+1. Choose the mix style closest to what you want and click **AUTO MIX**.
+2. Move the faders until the balance is right, for example speaker and production sound +2.5 dB, effects −2 dB.
+3. Click the mix style button and choose **Save as own mix style...**. The window shows the average fader value per role; you can still change the values there. Enter a name and click **Save**.
+
+In Assist mode the faders then go back by that value, usually to 0: the share is now part of the mix style, and AUTO MIX applies it. In Manual mode the faders stay where they are; the own mix style takes effect at the next AUTO MIX in Assist mode.
+
+Own mix styles are listed under **Own mix styles** in the list of the button next to **AUTO MIX** and under **PROJECT...** in the **Mix style** row. The button then shows their name. The project stores a copy of the values, so it sounds the same on another computer. **Show own mix styles in Finder** opens the folder with the files; from there you can pass them on to another computer or delete them. If you save under an existing name, the app asks whether to replace it.
+
 Projects saved with the earlier profiles Trailer, Documentary, Sports, Podcast or Audiobook open with the matching loudness profile and the matching mix style.
 
 Each track also needs a role. It tells the automatic mix what is on the track. You choose the role with the role button in the track header or in the mixer.

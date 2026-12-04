@@ -581,6 +581,16 @@ Unter **PROJEKT...** \> Lautheitsprofil legen Sie fest, für welche Norm Sie lie
 
 Die Grundeinstellung ist **Beitrag / Magazin**. Die Mischart setzt die Startwerte, etwa wie weit das Bett unter der Stimme liegt. Bei **Trailer / Promo** führen Musik und Effekte, der Sprecher sitzt dichter darüber, und die Musik gibt unter dem Sprecher nur in dessen Frequenzbereich nach. Bass und tiefe Mitten bleiben stehen. Dafür legt der AUTO MIX den AUX-Bus „Sprecher-Key“ an und belegt Musik- und Atmo-Spuren mit dynamischen EQ-Bändern, die auf ihn hören ([Abschnitt 8.6](#k8-6)).
 
+**Eigene Mischart:** Passt eine Mischart im Grunde, korrigieren Sie aber nach jedem AUTO MIX dieselben Fader, sichern Sie diese Korrektur als eigene Mischart. Sie hält nur die Pegelverhältnisse zwischen den Rollen fest, nicht den Klang: EQ, Kompressor und die übrige Bearbeitung kommen weiter aus den Rollen und aus der Mischart, auf der sie aufbaut.
+
+1. Wählen Sie die Mischart, die Ihnen am nächsten kommt, und klicken Sie **AUTO MIX**.
+2. Ziehen Sie die Fader, bis die Balance stimmt, zum Beispiel Sprecher und O-Ton +2,5 dB, Effekte −2 dB.
+3. Klicken Sie die Taste der Mischart und wählen Sie **Als eigene Mischart sichern...**. Das Fenster zeigt je Rolle den Mittelwert ihrer Fader; Sie können die Werte dort noch ändern. Geben Sie einen Namen ein und klicken Sie **Sichern**.
+
+Im Assist-Modus gehen die Fader danach um diesen Wert zurück, meist auf 0: Der Anteil steckt jetzt in der Mischart, und der AUTO MIX rechnet ihn ein. Im Manual-Modus bleiben die Fader stehen; die eigene Mischart wirkt beim nächsten AUTO MIX im Assist-Modus.
+
+Eigene Mischarten stehen unter **Eigene Mischarten** in der Liste der Taste neben **AUTO MIX** und unter **PROJEKT...** in der Zeile **Mischart**. Die Taste zeigt dann ihren Namen. Das Projekt speichert eine Kopie der Werte und klingt deshalb auch auf einem anderen Rechner gleich. **Eigene Mischarten im Finder zeigen** öffnet den Ordner mit den Dateien; von dort können Sie sie an einen anderen Rechner weitergeben oder löschen. Sichern Sie unter einem vorhandenen Namen, fragt die App, ob sie ihn ersetzen soll.
+
 Projekte, die mit den früheren Profilen Trailer, Doku, Sport, Podcast oder Hörbuch gespeichert wurden, öffnen mit dem passenden Lautheitsprofil und der passenden Mischart.
 
 Jede Spur braucht außerdem eine Rolle. Sie teilt der Automatik mit, was auf der Spur liegt. Die Rolle wählen Sie über die Rollentaste im Spurkopf oder im Mixer.

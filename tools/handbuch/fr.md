@@ -581,6 +581,16 @@ Sous **PROJET...** \> Profil de sonie, vous définissez la norme pour laquelle v
 
 Le réglage par défaut est **Reportage / magazine**. Le style de mixage fixe les valeurs de départ, par exemple la distance entre le tapis et la voix. Avec **Bande-annonce / promo**, la musique et les effets mènent, la voix se place plus près au-dessus, et sous la voix, la musique ne cède que dans la plage de fréquences de la voix. Les basses et le bas-médium restent en place. Pour cela, l'AUTO MIX crée le bus AUX « Clé du speaker » et dote les pistes de musique et d'ambiance de bandes d'EQ dynamiques qui l'écoutent ([section 8.6](#k8-6)).
 
+**Style de mixage personnel :** si un style de mixage vous convient dans l'ensemble, mais que vous corrigez les mêmes faders après chaque AUTO MIX, enregistrez cette correction comme style de mixage personnel. Il ne retient que les rapports de niveau entre les rôles, pas le son : l'égaliseur, le compresseur et le reste du traitement viennent toujours des rôles et du style de mixage sur lequel il repose.
+
+1. Choisissez le style de mixage le plus proche de ce que vous voulez et cliquez sur **AUTO MIX**.
+2. Déplacez les faders jusqu'à ce que l'équilibre soit bon, par exemple narrateur et son direct +2,5 dB, effets −2 dB.
+3. Cliquez sur la touche du style de mixage et choisissez **Enregistrer comme style de mixage personnel...**. La fenêtre indique pour chaque rôle la moyenne de ses faders ; vous pouvez encore modifier les valeurs. Saisissez un nom et cliquez sur **Enregistrer**.
+
+En mode Assist, les faders reculent ensuite de cette valeur, le plus souvent jusqu'à 0 : la part se trouve désormais dans le style de mixage, et l'AUTO MIX l'applique. En mode Manual, les faders restent en place ; le style de mixage personnel s'applique au prochain AUTO MIX en mode Assist.
+
+Les styles de mixage personnels figurent sous **Styles de mixage personnels** dans la liste de la touche à côté de **AUTO MIX** et sous **PROJET...** à la ligne **Style de mixage**. La touche affiche alors leur nom. Le projet enregistre une copie des valeurs et sonne donc de la même façon sur un autre ordinateur. **Afficher les styles de mixage personnels dans le Finder** ouvre le dossier des fichiers ; de là, vous pouvez les transmettre à un autre ordinateur ou les supprimer. Si vous enregistrez sous un nom existant, l'app demande s'il faut le remplacer.
+
 Les projets enregistrés avec les anciens profils Trailer, Documentaire, Sport, Podcast ou Livre audio s'ouvrent avec le profil de sonie et le style de mixage correspondants.
 
 Chaque piste a en outre besoin d'un rôle. Il indique à l'automatisme ce qui se trouve sur la piste. Vous choisissez le rôle avec la touche de rôle dans l'en-tête de piste ou dans la console de mixage.

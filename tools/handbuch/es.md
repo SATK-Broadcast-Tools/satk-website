@@ -581,6 +581,16 @@ En **PROYECTO...** \> Perfil de sonoridad fijas para qué norma entregas. El per
 
 El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, el locutor queda más denso por encima y, bajo el locutor, la música solo cede en su rango de frecuencias. Los graves y los medios bajos se mantienen. Para ello, el AUTO MIX crea el bus AUX "Clave del locutor" y equipa las pistas de música y ambiente con bandas de EQ dinámicas que lo escuchan ([sección 8.6](#k8-6)).
 
+**Estilo de mezcla propio:** si un estilo de mezcla te sirve en lo esencial, pero corriges los mismos faders después de cada AUTO MIX, guarda esa corrección como estilo de mezcla propio. Solo conserva las relaciones de nivel entre los roles, no el sonido: el ecualizador, el compresor y el resto del procesado siguen viniendo de los roles y del estilo de mezcla en el que se basa.
+
+1. Elige el estilo de mezcla más cercano a lo que buscas y haz clic en **AUTO MIX**.
+2. Mueve los faders hasta que el equilibrio sea el correcto, por ejemplo locutor y sonido directo +2,5 dB, efectos −2 dB.
+3. Haz clic en el botón del estilo de mezcla y elige **Guardar como estilo de mezcla propio...**. La ventana muestra para cada rol la media de sus faders; ahí todavía puedes cambiar los valores. Escribe un nombre y haz clic en **Guardar**.
+
+En el modo Assist, los faders retroceden después ese valor, normalmente hasta 0: esa parte está ahora en el estilo de mezcla y AUTO MIX la aplica. En el modo Manual los faders se quedan donde están; el estilo de mezcla propio se aplica en el próximo AUTO MIX en el modo Assist.
+
+Los estilos de mezcla propios aparecen en **Estilos de mezcla propios** en la lista del botón junto a **AUTO MIX** y en **PROYECTO...**, en la fila **Estilo de mezcla**. El botón muestra entonces su nombre. El proyecto guarda una copia de los valores y por eso suena igual en otro ordenador. **Mostrar estilos de mezcla propios en el Finder** abre la carpeta con los archivos; desde ahí puedes pasarlos a otro ordenador o eliminarlos. Si guardas con un nombre que ya existe, la app pregunta si debe reemplazarlo.
+
 Los proyectos guardados con los antiguos perfiles Trailer, Documental, Deportes, Podcast o Audiolibro se abren con el perfil de sonoridad y el estilo de mezcla correspondientes.
 
 Además, cada pista necesita un rol. El rol indica al automatismo qué hay en la pista. Lo eliges con el botón de rol de la cabecera de pista o en el mezclador.

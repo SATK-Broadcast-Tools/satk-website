@@ -25,81 +25,76 @@ ROOT  = pathlib.Path(__file__).resolve().parent.parent
 PRESS = ROOT / "press"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-VERSION  = "2.0"
-VTAG     = "200"                      # Cache-Buster in den Links: ?v=200
-DATE_DE  = "18. November 2026"
-DATE_EN  = "18 November 2026"
-MONTH_DE = "November 2026"
-MONTH_EN = "November 2026"
+VERSION  = "2.1"
+VTAG     = "210"                      # Cache-Buster in den Links: ?v=210
+DATE_DE  = "6. Dezember 2026"
+DATE_EN  = "6 December 2026"
+MONTH_DE = "Dezember 2026"
+MONTH_EN = "December 2026"
 
 # ---------------------------------------------------------------- Inhalte ----
 # Eine Quelle für PDF, Textfassung, Kit-Beilagen UND press.html. Wer hier
 # etwas ändert, ändert es ueberall -- vorher liefen die Fassungen auseinander.
+# 2.1 (06.12.2026) neu geschrieben, Fakten am Code und an RELEASE-NOTES-2.1.0.md belegt.
 # 2.0 (16./17.11.2026): keine fremden Produktnamen im Text (Nutzerregel 13.10.);
 # Schnittstellen-Namen (Stream Deck, MCU) bleiben, sie beschreiben Kompatibilitaet.
 
 DE = {
  "kicker": "PRESSEMITTEILUNG",
- "headline": f"voyzSESSION PRO {VERSION}: Die komplette Sprachproduktion in einer Anwendung, vom Prompter bis zum <span style=\"white-space:nowrap\">Sende-MXF</span>",
- "lead": "voyzSESSION PRO 2.0 bündelt, was in der Sprachproduktion sonst auf mehrere Programme und "
-         "Plugin-Pakete verteilt ist. Die Anwendung reicht von der Aufnahme gegen Bild und Skript über die "
-         "Klangbearbeitung und eine automatische Mischung, die jede Stimme vorher vermisst, bis zur "
-         "sendefertigen Datei.",
+ "headline": f"voyzSESSION PRO {VERSION}: Gruppen, AUX-Busse und Sidechain für die Sprachproduktion, Auslieferung in Stems und Einzelspuren",
+ "lead": "Version 2.1 erweitert die DAW für Sprachproduktion um freies Routing mit Gruppen, AUX-Bussen und "
+         "Seitenkette, ein vollständiges Menü Bearbeiten und eine Auslieferung, die Mischung, Stems und "
+         "Einzelspuren in einem Durchgang schreibt. Der AUTO MIX nutzt das neue Routing selbst: Er macht dem "
+         "Sprecher mit dynamischen EQ-Bändern Platz, die im Manual-Modus sichtbar und änderbar sind.",
  "body": [
   f"<b>Siegburg, {DATE_DE}</b> &ndash; pegelWERK veröffentlicht Version {VERSION} von voyzSESSION PRO, der "
-  "DAW für Sprachproduktion. Für einen vertonten Beitrag, einen Podcast oder ein Hörspiel braucht man bisher "
-  "in der Regel mehrere Werkzeuge: eine DAW, Plugin-Pakete für den Klang, einen Teleprompter, einen "
-  "Transkriptionsdienst und ein Programm für die Auslieferung. voyzSESSION PRO 2.0 vereint diese Aufgaben in "
-  "einer Anwendung. Alle dafür nötigen Klangbausteine sind enthalten, Software von Drittanbietern wird nicht "
-  "gebraucht. Wer eigene Plugins einsetzen möchte, kann das trotzdem tun.",
+  "DAW für Sprachproduktion. Die Anwendung reicht von der Aufnahme gegen Bild und Skript über die "
+  "Klangbearbeitung und eine automatische Mischung, die jede Stimme vorher vermisst, bis zur sendefertigen "
+  "Datei. Alle dafür nötigen Klangbausteine sind enthalten. Version 2.1 erweitert vor allem die Arbeit im "
+  "Manual-Modus, den Tonprofis zum Editieren und Mischen nutzen, und die Auslieferung.",
 
-  "Bei der Aufnahme läuft der Prompter per Spracherkennung mit dem Sprecher mit. Ein Kabinenfenster zeigt ihm "
-  "Text, Bild und Timecode. Verspricht er sich, findet die Funktion V-PUNCH anhand des Gesprochenen die "
-  "Stelle, an der er neu einsetzt. Aufgenommen wird gegen das Video und direkt in den Projektordner.",
+  "Jede Spur und jeder Bus lässt sich jetzt frei auf den Master, eine Gruppe oder einen AUX-Bus schalten. "
+  "Gruppen dürfen in Gruppen laufen, Sends führen auf AUX-Busse mit eigenem Kanalzug und eigenen "
+  "Insert-Plätzen, und die Laufzeiten aller Wege gleicht die Anwendung aus. Dazu kommen VCA-Fader, "
+  "verknüpfte Spuren, MONO und DIM am Master, Polaritätsumkehr sowie Solo- und Aufnahmeschutz. Ein "
+  "Lautheitsverlauf unter den Spuren zeigt Momentan- und Kurzzeitlautheit der Mischung gegen das Ziel "
+  "des Lautheitsprofils.",
 
-  "Für den Klang hat jede Spur einen Kanalzug mit neun eigenen Modulen, von der Restauration über "
-  "Entrauschen, EQ, De-Esser und Kompressor bis zum Hall. Die Module zeigen die Werte, mit denen sie "
-  "tatsächlich arbeiten, denn Kurven und Anzeigen werden aus denselben Daten berechnet wie der Klang. Die "
-  "Reihenfolge der Module lässt sich ändern, und es gibt Werks- und eigene Presets.",
+  "Der Eingang eines AUX-Busses kann als Seitenkette dienen, für Plugins ebenso wie für die dynamischen "
+  "Bänder des eingebauten EQ. Der AUTO MIX nutzt das: In den Mischarten Trailer und Beitrag gibt er Musik "
+  "und Atmo dynamische EQ-Bänder, die nur in den Frequenzen der Stimme nachgeben, solange Sprecher oder "
+  "O-Ton zu hören sind. Die Musik bleibt dadurch voller. Im Manual-Modus stehen diese Bänder als "
+  "gewöhnliche Einstellung im EQ und lassen sich ändern. Wer nach dem AUTO MIX die Fader nach Gehör "
+  "zieht, kann das Ergebnis als eigene Mischart sichern.",
 
-  "Im Mittelpunkt steht der AUTO MIX. Er misst vor dem Mischen jede Stimme einzeln aus, also ihre "
-  "Klangfarbe, ihr Pegelverhalten und wie scharf ihre S-Laute sind. Danach stellt er EQ, Kompressor und "
-  "De-Esser passend zu dieser Stimme ein, beim Sprecher ebenso wie beim O-Ton. Beim Sprecher behandelt er "
-  "außerdem Atmer und Klicks an den Stellen, an denen sie vorkommen. Der AUTO MIX arbeitet auch mit "
-  "ungepegeltem Rohmaterial. Jede Spurart hat ein eigenes Pegelziel, Sprecher und O-Ton stehen im "
-  "Vordergrund, Musik und Atmo werden darunter gemischt, und eine eigene Einstellung für Stadionatmo hält "
-  "diese gleichmäßig. Das Ergebnis ist eine sendefertige Mischung nach dem gewählten Lautheitsprofil.",
+  "Neu ist außerdem ein vollständiges Menü Bearbeiten mit Undo-Verlauf, Ausschneiden, Bereichen über "
+  "mehrere Spuren, Zeit einfügen und nachrücken, Einrasten in Sekunden oder Frames, Blendenformen, "
+  "Spotten und Render in Place. Tastaturbefehle lassen sich frei belegen. Für die Nachvertonung gibt es "
+  "einen Vorzähler mit Pieptönen und einen Streamer im Bild sowie eine Take-Liste je Einsatz mit "
+  "Bewertung. Rauschminderung steht jetzt auf jeder Spur zur Verfügung.",
 
-  "voyzSESSION PRO hat zwei Arbeitsweisen. Im Assist-Modus erreichen auch Anwender ohne Erfahrung im Ton ein "
-  "professionelles Ergebnis. Der Manual-Modus richtet sich an Tonprofis und arbeitet wie eine "
-  "professionelle DAW, mit Master-Fader, Automation und einem Trim-Modus für gezielte Korrekturen an "
-  "einzelnen Stellen. Was der AUTO MIX ermittelt hat, ist dort als Einstellung im jeweiligen Modul "
-  "sichtbar und kann weiterbearbeitet werden. Auch die Pegelkurve der Stimme und das Absenken der Musik "
-  "unter der Sprache liegen sichtbar auf den Spuren.",
+  "Beim Export schreibt voyzSESSION PRO neben der Mischung auf Wunsch jede Spur einzeln, mit wählbarem "
+  "Abgriff vom unbearbeiteten Schnitt bis zum Spurausgang, und jede Gruppe und jeden AUX-Bus als Stem. "
+  "Gruppen und Busse lassen sich in der MXF-Belegung als eigene Tonspur ausgeben, bei bis zu 16 Tonspuren "
+  "und Lieferprofilen unter anderem für ARD und ZDF. Eine Export-Warteschlange arbeitet mehrere Projekte "
+  "nacheinander ab. Für den Austausch mit Schnitt und Mischung kommen ein AAF-Export mit Medien, eine "
+  "Musikmeldung als CSV und PDF, das Lesen von BWF-Zeitstempeln, die Suche nach passenden "
+  "Feldrekorder-Kanälen und ein Reconform nach geändertem Bildschnitt hinzu.",
 
-  "Für die Auslieferung schreibt voyzSESSION PRO MXF-Dateien mit acht Tonspuren, unter anderem nach den "
-  "Lieferprofilen von ARD und ZDF. Das Bild wird dabei unverändert übernommen, und Tonspuren der Quelle, "
-  "die nicht ersetzt werden, bleiben bitgleich erhalten. Daneben stehen die gängigen Audioformate zur "
-  "Verfügung, MP3 mit Kapitelmarken für Podcasts, Untertitel aus der Transkription und Schnittlisten im "
-  "AES31-Format. Alle Berechnungen laufen auf dem eigenen Rechner, es werden keine Daten in eine Cloud "
-  "geladen.",
-
-  "Neu in Version 2.0 sind außerdem sechs Sprachen für die Bedienoberfläche (Deutsch, Englisch, "
-  "Französisch, Spanisch, Italienisch und Portugiesisch), Spuren, die sich umsortieren lassen, eine "
-  "Navigationszeile und Projekteinstellungen für Abtastrate, Bildrate und Startzeitcode. voyzSESSION PRO "
-  "2.0 läuft ab macOS 14 Sonoma. Empfohlen wird ein Mac mit Apple-Prozessor (M1 oder neuer) und "
-  "mindestens 16 GB Arbeitsspeicher, weil AUTO MIX, Entrauschen und Transkription dort deutlich schneller "
-  "laufen.",
+  "Alle Berechnungen laufen auf dem eigenen Rechner, es werden keine Daten in eine Cloud geladen. "
+  "voyzSESSION PRO 2.1 läuft ab macOS 14 Sonoma. Empfohlen wird ein Mac mit Apple-Prozessor (M1 oder "
+  "neuer) und mindestens 16 GB Arbeitsspeicher, weil AUTO MIX, Entrauschen und Transkription dort "
+  "deutlich schneller laufen.",
  ],
  "bullets_h": f"NEU IN {VERSION}",
  "bullets": [
-  "Alles in einer Anwendung: Prompter, Aufnahme gegen Bild, Klangbearbeitung, AUTO MIX, Transkription und Sende-Auslieferung, ohne Drittanbieter-Software",
-  "Kanalzug mit neun Modulen: Restauration, Entrauschen, EQ, Resonanz, De-Esser, Kompressor, De-Breath, Saturate, Hall; Werks- und eigene Presets, Reihenfolge änderbar",
-  "Analyse vor dem Mischen: EQ, Kompressor und De-Esser je Stimme aus Klangfarbe, Dynamik und S-Schärfe eingestellt, für Sprecher und O-Ton",
-  "AUTO MIX für ungepegeltes Rohmaterial mit Pegelziel je Rolle; Sprecher und O-Ton führen, Musik und Atmo ordnen sich unter",
-  "Manual-Modus nach DAW-Standard mit Master-Fader, Automation und Trim-Modus; alle Werte des AUTO MIX sichtbar und änderbar",
-  "MXF-Auslieferung mit unverändertem Bild und Lieferprofilen unter anderem für ARD und ZDF",
-  "Sechs Sprachen, Spuren umsortieren, Navigationszeile, Projekteinstellungen mit Abtastrate, Bildrate und Startzeitcode",
+  "Freies Routing: Ausgang jeder Spur und jedes Busses wählbar, Gruppen in Gruppen, AUX-Busse mit Sends, Laufzeitausgleich über alle Wege",
+  "Sidechain aus einem AUX-Bus für Plugins und für die dynamischen Bänder des eingebauten EQ",
+  "AUTO MIX macht dem Sprecher mit dynamischen EQ-Bändern Platz, im Manual-Modus sichtbar und änderbar; eigene Mischarten aus den Fadern",
+  "Mixer mit VCA-Fadern, verknüpften Spuren, MONO und DIM, Polarität, Solo- und Aufnahmeschutz und Lautheitsverlauf als Bahn",
+  "Menü Bearbeiten mit Undo-Verlauf, Bereichen über mehrere Spuren, Zeit einfügen, Einrasten, Blendenformen, Render in Place und freien Tastaturbefehlen",
+  "Auslieferung in Stems und Einzelspuren mit wählbarem Abgriff, Gruppen in der MXF-Belegung, Export-Warteschlange über mehrere Projekte",
+  "Austausch: AAF-Export mit Medien, Musikmeldung, BWF-Zeitstempel, Feldrekorder-Kanäle, Reconform",
  ],
   "avail_h": "VERFÜGBARKEIT",
  "avail": f"voyzSESSION PRO {VERSION} steht ab sofort auf pegelwerk.com zum Download bereit. Für Bestandskunden "
@@ -124,31 +119,40 @@ DE = {
               "16 GB Arbeitsspeicher, 32 GB für lange Projekte mit 4K-Video &middot; Intel-Macs laufen weiterhin "
               "&middot; iPadOS als eigene App"),
   ("Arbeitsweisen", "Assist-Modus mit Auto Edit, Auto DSP und AUTO MIX &middot; Manual-Modus mit Kanalzügen, "
-                    "Gruppen, Master-Fader und Automation in Read, Touch, Latch, Write und Trim"),
+                    "Gruppen, AUX-Bussen, VCA-Fadern, Master-Fader und Automation in Read, Touch, Latch, Write und Trim"),
+  ("Routing", "Ausgang jeder Spur und jedes Busses frei wählbar (Master, Gruppe, AUX-Bus) &middot; Gruppen in "
+              "Gruppen &middot; Sends &middot; Sidechain aus einem AUX-Bus &middot; Laufzeitausgleich über alle Wege"),
   ("Kanalzug", "Neun Module: Restauration (De-Click, De-Plosive), Entrauschen, EQ mit dynamischen Bändern, "
                "Resonanz, De-Esser, Kompressor, De-Breath, Saturate, Hall &middot; Werks- und eigene Presets "
-               "&middot; Signalfolge änderbar &middot; Referenzstimme je Sprecher"),
+               "&middot; Signalfolge änderbar &middot; Rauschminderung auf jeder Spur &middot; Referenzstimme je Sprecher"),
   ("AUTO MIX", "Analysiert jede Stimme vor dem Mischen (Klangfarbe, Dynamik, S-Schärfe, Atmer, Klicks) und "
                "stellt EQ, Kompressor und De-Esser je Sprecher und O-Ton ein, beim Sprecher zusätzlich De-Breath und "
                "De-Click &middot; für "
                "ungepegeltes Rohmaterial &middot; Pegelziel je Rolle (Sprecher, O-Ton, Musik, Atmo, Stadion u. a.) "
-               "&middot; Ritt der Stimme als Linie am Take, Ducks als Automation"),
+               "&middot; Mischarten Beitrag, Trailer, Doku, Sport, Podcast, Hörbuch und eigene &middot; dynamische "
+               "EQ-Bänder mit Seitenkette für Musik und Atmo &middot; Ritt der Stimme als Linie am Take, Ducks als Automation"),
   ("Aufnahme", "Direkt in den Projektordner, 32 Bit Fließkomma &middot; Overdub gegen Video oder Skript &middot; "
                "V-PUNCH, der sprachgesteuerte Ein- und Ausstieg &middot; sprachsynchroner Prompter, auch für "
                "PDF-Skripte &middot; Mehrspur &middot; Kabinenfenster für den Monitor beim Sprecher &middot; "
                "Auto Input, Software- und Hardware-Monitoring"),
-  ("Bearbeitung", "Medienablage mit Suche und Vorhören auf Zielpegel &middot; Spuren umsortieren &middot; "
-                  "Navigationszeile &middot; Take auf eine Bildlücke dehnen &middot; Sitzungsvorlagen &middot; "
-                  "Kapitel für Podcasts"),
-  ("Plugins", "AU und VST3, fünf Insert-Plätze je Kanal, dazu Voice-, IT- und Master-Gruppe"),
+  ("Bearbeitung", "Menü Bearbeiten mit Undo-Verlauf &middot; Bereiche über mehrere Spuren, Zeit einfügen und "
+                  "nachrücken &middot; Einrasten in Sekunden oder Frames &middot; Blendenformen &middot; Spotten, "
+                  "Sync-Punkt, Render in Place &middot; freie Tastaturbefehle &middot; Medienablage mit Suche und "
+                  "Vorhören auf Zielpegel &middot; Take auf eine Bildlücke dehnen &middot; Takes je Einsatz &middot; "
+                  "Sitzungsvorlagen &middot; Kapitel für Podcasts"),
+  ("Plugins", "AU und VST3, Insert-Plätze auf jeder Spur, jeder Gruppe, jedem AUX-Bus und dem Master &middot; "
+              "Sidechain-Eingang aus einem AUX-Bus"),
   ("Transkription", "Offline und wortgenau, Sprachmodell im Programm &middot; Script-Editor mit korrigierbarem "
                     "Transkript &middot; Untertitel als SubRip (.srt) und WebVTT (.vtt)"),
-  ("Format-Profile", "EBU R128, ATSC A/85, ARIB TR-B32, OP-59, CST-RT-040 &middot; Podcast (-16 LUFS), YouTube "
+  ("Lautheitsprofile", "EBU R128, ATSC A/85, ARIB TR-B32, OP-59, CST-RT-040 &middot; Podcast (-16 LUFS), YouTube "
                      "(-14 LUFS), Hörbuch, Doku, Sport &middot; Studio 0 dB ohne Normalisierung"),
-  ("Auslieferung", "MXF mit acht Sound-Tracks, Bild unverändert durchgereicht, nicht ersetzte Tonspuren der "
-                   "Quelle bitgleich &middot; Profile für ARD/ZDF HDF01a, ARIB RDD9 und CST AS-10 &middot; "
-                   "Video-Mux &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 und Opus &middot; MP3 mit Kapitelmarken "
-                   "&middot; AES31-3-Schnittliste (ADL)"),
+  ("Auslieferung", "MXF mit 8 oder 16 Tonspuren und freier Belegung, Bild unverändert durchgereicht, nicht "
+                   "ersetzte Tonspuren der Quelle bitgleich &middot; Profile für ARD/ZDF HDF01a, ARIB RDD9 und "
+                   "CST AS-10 &middot; Stems je Gruppe und AUX-Bus, jede Spur einzeln mit wählbarem Abgriff "
+                   "&middot; Export-Warteschlange &middot; Video-Mux &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 "
+                   "und Opus &middot; MP3 mit Kapitelmarken &middot; Musikmeldung (CSV, PDF)"),
+  ("Austausch", "AAF-Import und AAF-Export mit Medien &middot; AES31-3-Schnittliste (ADL) &middot; "
+                "BWF-Zeitstempel &middot; Feldrekorder-Kanäle suchen &middot; Reconform aus Bild-EDL"),
   ("Schnittstellen", "Virtuelle Kamera und virtuelles Audiogerät &middot; Mackie MCU &middot; Elgato Stream Deck "
                      "&middot; OSC"),
   ("Sprachen", "Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch"),
@@ -160,71 +164,64 @@ DE = {
   ("Hersteller", "pegelWERK &ndash; Sascha Hömske, Siegburg, Deutschland"),
   ("Web", "pegelwerk.com &middot; info@pegelwerk.com"),
  ],
- "card_summary": f"Stand {MONTH_DE}, Version {VERSION}. Die komplette Sprachproduktion in einer Anwendung: ein Kanalzug mit "
-                 "neun Modulen, ein Manual-Modus nach DAW-Standard mit Master-Fader und Trim, und ein AUTO MIX "
-                 "für ungepegeltes Rohmaterial mit sichtbarer Pegelarbeit. Sechs Sprachen, ab macOS 14, "
-                 "empfohlen auf Macs mit Apple-Prozessor. Kostenloses Update für Bestandskunden.",
+ "card_summary": f"Stand {MONTH_DE}, Version {VERSION}. Die DAW für Sprachproduktion mit freiem Routing über "
+                 "Gruppen und AUX-Busse, Sidechain, einem vollständigen Menü Bearbeiten und Auslieferung in Stems und "
+                 "Einzelspuren. Der AUTO MIX macht dem Sprecher mit dynamischen EQ-Bändern Platz, die im "
+                 "Manual-Modus sichtbar bleiben. Ab macOS 14, kostenloses Update für Bestandskunden.",
 }
 
 EN = {
  "kicker": "PRESS RELEASE",
- "headline": f"voyzSESSION PRO {VERSION}: The complete voice production in one application, from prompter to broadcast MXF",
- "lead": "voyzSESSION PRO 2.0 brings together what voice production otherwise spreads across several "
-         "programs and plugin bundles. The application covers recording against picture and script, sound "
-         "processing, an automatic mix that measures every voice first, and the finished broadcast file.",
+ "headline": f"voyzSESSION PRO {VERSION}: Groups, AUX buses and sidechain for voice production, delivery in stems and single tracks",
+ "lead": "Version 2.1 adds free routing with groups, AUX buses and sidechain to the DAW for voice production, "
+         "together with a complete Edit menu and a delivery that writes the mix, stems and single tracks in one "
+         "pass. AUTO MIX uses the new routing itself: it makes room for the narrator with dynamic EQ bands that "
+         "are visible and editable in manual mode.",
  "body": [
   f"<b>Siegburg, {DATE_EN}</b> &ndash; pegelWERK releases version {VERSION} of voyzSESSION PRO, the DAW for "
-  "voice production. A voiced report, a podcast or a radio drama has so far usually required several tools: "
-  "a DAW, plugin bundles for the sound, a teleprompter, a transcription service and a program for delivery. "
-  "voyzSESSION PRO 2.0 handles these tasks in one application. All the sound processors the work needs are "
-  "included, and no third-party software is required. Users who want to add their own plugins can still do "
-  "so.",
+  "voice production. The application covers recording against picture and script, sound processing and an "
+  "automatic mix that measures every voice first, all the way to the finished broadcast file. Every sound "
+  "processor the work needs is included. Version 2.1 mainly extends manual mode, which sound professionals "
+  "use for editing and mixing, and the delivery.",
 
-  "During recording the prompter follows the narrator via speech recognition. A booth window shows the "
-  "narrator text, picture and timecode. After a slip of the tongue, the V-PUNCH function uses what was said "
-  "to find the point where the narrator picks up again. Recording runs against the video and goes straight "
-  "into the project folder.",
+  "Every track and every bus can now be routed freely to the master, a group or an AUX bus. Groups may feed "
+  "groups, sends go to AUX buses with their own channel strip and insert slots, and the application "
+  "compensates the delay of every path. Also new are VCA faders, linked tracks, MONO and DIM on the master, "
+  "polarity invert, and solo and record safe. A loudness history below the tracks shows the momentary and "
+  "short-term loudness of the mix against the target of the loudness profile.",
 
-  "For the sound, every track has a channel strip with nine in-house modules, from restoration through noise "
-  "reduction, EQ, de-esser and compressor to reverb. The modules show the values they actually work with, "
-  "because curves and displays are computed from the same data as the sound. The order of the modules can "
-  "be changed, and there are factory and user presets.",
+  "The input of an AUX bus can serve as a sidechain, for plugins as well as for the dynamic bands of the "
+  "built-in EQ. AUTO MIX makes use of this: in the trailer and report mix styles it gives music and ambience "
+  "dynamic EQ bands that only give way in the frequencies of the voice while the narrator or original sound "
+  "is speaking. The music stays fuller as a result. In manual mode these bands are an ordinary EQ setting "
+  "and can be changed. Anyone who adjusts the faders by ear after AUTO MIX can save the result as their own "
+  "mix style.",
 
-  "At the centre is AUTO MIX. Before mixing, it measures every voice on its own, meaning its timbre, its "
-  "level behaviour and how sharp its sibilants are. It then sets EQ, compressor and de-esser to suit this "
-  "voice, for the narrator as well as for original sound. On the narrator it also treats breaths and clicks "
-  "where they occur. AUTO MIX also works with unlevelled raw material. Every kind of track has its own level "
-  "target, narrator and original sound stay in front, music and ambience are mixed below them, and a "
-  "dedicated setting for stadium atmosphere keeps it steady. The result is a broadcast-ready mix to the "
-  "chosen loudness profile.",
+  "Also new is a complete Edit menu with undo history, cut, ranges across several tracks, insert and ripple "
+  "delete time, snap to seconds or frames, fade shapes, spotting and render in place. Keyboard shortcuts "
+  "can be assigned freely. For ADR there is a count-in with beeps and a streamer on the picture, plus a take "
+  "list per cue with rating. Noise reduction is now available on every track.",
 
-  "voyzSESSION PRO offers two ways of working. In Assist mode, users without audio experience still reach a "
-  "professional result. Manual mode is aimed at audio professionals and works like a professional DAW, with "
-  "a master fader, automation and a trim mode for targeted corrections at individual spots. Whatever AUTO "
-  "MIX has determined is visible there as a setting in the relevant module and can be edited further. The "
-  "level curve of the voice and the lowering of the music under speech are also shown on the tracks.",
+  "On export, voyzSESSION PRO can write every track on its own next to the mix, with a selectable tap from "
+  "the unprocessed edit to the track output, and every group and AUX bus as a stem. Groups and buses can be "
+  "placed in the MXF allocation as their own sound track, with up to 16 sound tracks and delivery profiles "
+  "for ARD and ZDF among others. An export queue works through several projects in a row. For exchange with "
+  "editing and mixing there is AAF export with media, a music cue sheet as CSV and PDF, reading of BWF time "
+  "stamps, a search for matching field recorder channels and reconform after a changed picture edit.",
 
-  "For delivery, voyzSESSION PRO writes MXF files with eight audio tracks, including to the delivery "
-  "profiles of German public broadcasters ARD and ZDF. The picture is carried over unchanged, and source "
-  "audio tracks that are not replaced stay bit-identical. The common audio formats are also available, plus "
-  "MP3 with chapter marks for podcasts, subtitles from the transcription and AES31 edit lists. All "
-  "processing runs on the user's own machine, and no data is uploaded to a cloud.",
-
-  "Also new in version 2.0 are six interface languages (German, English, French, Spanish, Italian and "
-  "Portuguese), reorderable tracks, a navigation bar and project settings for sample rate, frame rate and "
-  "start timecode. voyzSESSION PRO 2.0 runs on macOS 14 Sonoma or later. A Mac with Apple silicon (M1 or "
-  "newer) and at least 16 GB of memory is recommended, because AUTO MIX, noise reduction and transcription "
-  "run much faster there.",
+  "All processing runs on your own machine, no data is uploaded to a cloud. voyzSESSION PRO 2.1 runs on "
+  "macOS 14 Sonoma or later. A Mac with Apple silicon (M1 or newer) and at least 16 GB of memory is "
+  "recommended, because AUTO MIX, noise reduction and transcription run much faster there.",
  ],
  "bullets_h": f"NEW IN {VERSION}",
  "bullets": [
-  "Everything in one application: prompter, recording to picture, sound processing, AUTO MIX, transcription and broadcast delivery, no third-party software needed",
-  "Channel strip with nine modules: restoration, noise reduction, EQ, resonance, de-esser, compressor, de-breath, saturate, reverb; factory and user presets, order can be changed",
-  "Analysis before mixing: EQ, compressor and de-esser set per voice from timbre, dynamics and sibilance, for narrator and original sound",
-  "AUTO MIX for unlevelled raw material with a level target per role; narrator and original sound lead, music and ambience sit below",
-  "Manual mode to DAW standard with master fader, automation and trim mode; every AUTO MIX value visible and editable",
-  "MXF delivery with the picture unchanged and delivery profiles including ARD and ZDF",
-  "Six languages, reorderable tracks, navigation bar, project settings with sample rate, frame rate and start timecode",
+  "Free routing: output of every track and bus selectable, groups into groups, AUX buses with sends, delay compensation across all paths",
+  "Sidechain from an AUX bus for plugins and for the dynamic bands of the built-in EQ",
+  "AUTO MIX makes room for the narrator with dynamic EQ bands, visible and editable in manual mode; your own mix styles from the faders",
+  "Mixer with VCA faders, linked tracks, MONO and DIM, polarity, solo and record safe, and the loudness history as a lane",
+  "Edit menu with undo history, ranges across several tracks, insert time, snap, fade shapes, render in place and free keyboard shortcuts",
+  "Delivery in stems and single tracks with a selectable tap, groups in the MXF allocation, export queue across several projects",
+  "Exchange: AAF export with media, music cue sheet, BWF time stamps, field recorder channels, reconform",
  ],
   "avail_h": "AVAILABILITY",
  "avail": f"voyzSESSION PRO {VERSION} is available for download at pegelwerk.com. The update is free for existing "
@@ -248,30 +245,41 @@ EN = {
               "memory, 32 GB for long projects with 4K video &middot; Intel Macs still run &middot; iPadOS as a "
               "separate app"),
   ("Modes", "Assist mode with auto edit, auto DSP and AUTO MIX &middot; manual mode with channel strips, groups, "
-            "master fader and automation in read, touch, latch, write and trim"),
+            "AUX buses, VCA faders, master fader and automation in read, touch, latch, write and trim"),
+  ("Routing", "Output of every track and bus freely selectable (master, group, AUX bus) &middot; groups into "
+              "groups &middot; sends &middot; sidechain from an AUX bus &middot; delay compensation across all paths"),
   ("Channel strip", "Nine modules: restoration (de-click, de-plosive), noise reduction, EQ with dynamic bands, "
                     "resonance, de-esser, compressor, de-breath, saturate, reverb &middot; factory and user presets "
-                    "&middot; signal order can be changed &middot; reference voice per narrator"),
+                    "&middot; signal order can be changed &middot; noise reduction on every track &middot; reference voice per narrator"),
   ("AUTO MIX", "Analyses every voice before mixing (timbre, dynamics, sibilance, breaths, clicks) and sets EQ, "
                "compressor and de-esser per narrator and original sound, plus de-breath and de-click on the narrator "
                "&middot; for "
                "unlevelled raw material &middot; level target per role (narrator, original sound, music, ambience, "
-               "stadium and more) &middot; voice ride as a line on the take, ducks as automation"),
+               "stadium and more) &middot; mix styles report, trailer, documentary, sport, podcast, audiobook and your own "
+               "&middot; dynamic EQ bands with sidechain for music and ambience &middot; voice ride as a line on the "
+               "take, ducks as automation"),
   ("Recording", "Straight into the project folder, 32-bit float &middot; overdub against video or script &middot; "
                 "V-PUNCH, the voice-driven punch in and out &middot; speech-synced prompter, PDF scripts included "
                 "&middot; multitrack &middot; booth window for the narrator's monitor &middot; auto input, "
                 "software and hardware monitoring"),
-  ("Editing", "Media pool with search and auditioning at target level &middot; reorder tracks &middot; navigation "
-              "bar &middot; fit a take to a picture gap &middot; session templates &middot; podcast chapters"),
-  ("Plugins", "AU and VST3, five insert slots per channel, plus voice, IT and master group"),
+  ("Editing", "Edit menu with undo history &middot; ranges across several tracks, insert and ripple delete time "
+              "&middot; snap to seconds or frames &middot; fade shapes &middot; spot, sync point, render in place "
+              "&middot; free keyboard shortcuts &middot; media pool with search and auditioning at target level "
+              "&middot; fit a take to a picture gap &middot; takes per cue &middot; session templates &middot; "
+              "podcast chapters"),
+  ("Plugins", "AU and VST3, insert slots on every track, group, AUX bus and the master &middot; sidechain input "
+              "from an AUX bus"),
   ("Transcription", "Offline and word-accurate, speech model built in &middot; script editor with correctable "
                     "transcript &middot; subtitles as SubRip (.srt) and WebVTT (.vtt)"),
   ("Loudness profiles", "EBU R128, ATSC A/85, ARIB TR-B32, OP-59, CST-RT-040 &middot; podcast (-16 LUFS), YouTube "
                         "(-14 LUFS), audiobook, documentary, sport &middot; studio 0 dB without normalisation"),
-  ("Delivery", "MXF with eight sound tracks, picture passed through unchanged, source tracks not replaced stay "
-               "bit-identical &middot; profiles for ARD/ZDF HDF01a, ARIB RDD9 and CST AS-10 &middot; video mux "
-               "&middot; WAV, AIFF, FLAC, AAC, MP3, MP2 and Opus &middot; MP3 with chapter marks &middot; "
-               "AES31-3 edit list (ADL)"),
+  ("Delivery", "MXF with 8 or 16 sound tracks and free allocation, picture passed through unchanged, source "
+               "tracks not replaced stay bit-identical &middot; profiles for ARD/ZDF HDF01a, ARIB RDD9 and CST "
+               "AS-10 &middot; stems per group and AUX bus, every track on its own with a selectable tap &middot; "
+               "export queue &middot; video mux &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 and Opus &middot; MP3 "
+               "with chapter marks &middot; music cue sheet (CSV, PDF)"),
+  ("Exchange", "AAF import and AAF export with media &middot; AES31-3 edit list (ADL) &middot; BWF time stamps "
+               "&middot; find field recorder channels &middot; reconform from picture EDL"),
   ("Interfaces", "Virtual camera and virtual audio device &middot; Mackie MCU &middot; Elgato Stream Deck "
                  "&middot; OSC"),
   ("Languages", "German, English, French, Spanish, Italian, Portuguese"),
@@ -283,10 +291,10 @@ EN = {
   ("Vendor", "pegelWERK &ndash; Sascha Hömske, Siegburg, Germany"),
   ("Web", "pegelwerk.com &middot; info@pegelwerk.com"),
  ],
- "card_summary": f"As of {MONTH_EN}, version {VERSION}. The complete voice production in one application: a channel "
-                 "strip with nine modules, a manual mode built to DAW standard with master fader and trim, and "
-                 "an AUTO MIX for unlevelled raw material with visible level work. Six languages, macOS 14 or "
-                 "later, recommended on Macs with Apple silicon. Free update for existing customers.",
+ "card_summary": f"As of {MONTH_EN}, version {VERSION}. The DAW for voice production with free routing through "
+                 "groups and AUX buses, sidechain, a complete Edit menu and delivery in stems and single tracks. "
+                 "AUTO MIX makes room for the narrator with dynamic EQ bands that stay visible in manual mode. "
+                 "macOS 14 or later, free update for existing customers.",
 }
 
 # ------------------------------------------------------------- Gestaltung ----

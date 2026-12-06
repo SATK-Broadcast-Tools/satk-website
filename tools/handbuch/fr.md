@@ -1304,7 +1304,7 @@ La piste doit être active et audible, donc pas en mute, et le solo doit être d
 La courbe de loudness montre, sur une piste propre « LOUDNESS » sous les pistes et pistes de bus, l'intensité du mixage rendu au fil du temps. Vous l'activez et la désactivez via Affichage \> **Courbe de loudness** ou dans le menu du bouton **BUS** de la timeline. Le réglage est conservé après un redémarrage.
 
 - C'est le mixage que l'export écrit qui est mesuré, pas l'écoute en cours. Avant le premier **AUTO MIX** ou export et après chaque modification qui rend le mixage obsolète, la piste est grise et affiche « AUTO MIX ou l'export mesure le mix ».
-- La ligne fine est la loudness momentanée (400 ms), la ligne épaisse la loudness à court terme (3 s), mesurées toutes les 100 ms selon EBU R128.
+- La ligne bleue est la loudness momentanée (Momentary, 400 ms), la ligne blanche la loudness à court terme (Short-Term, 3 s), mesurées toutes les 100 ms selon EBU R128.
 - À gauche figurent la loudness intégrée de tout le programme et la valeur cible du profil de sonie.
 - La ligne verte indique la valeur cible, la bande verte la tolérance de 1 LU au-dessus et au-dessous. La ligne rouge se situe 5 LU au-dessus de la cible. Les passages où la loudness à court terme la dépasse sont sur fond rouge.
 
@@ -1372,7 +1372,7 @@ La banque de faders contient d'abord les pistes, puis vos groupes et bus AUX, le
 - **OSC :** avec **Commande à distance OSC**, l'app reçoit sur le port 8000. Par défaut, elle n'accepte que les commandes de programmes situés sur le même ordinateur, par exemple du Stream Deck. Pour une surface de contrôle ou un script sur un autre ordinateur, activez **Accepter l'OSC d'autres ordinateurs**. Tout appareil du réseau peut alors piloter l'app, car OSC n'a pas de mot de passe. L'interrupteur agit immédiatement et n'est utilisable que si la commande à distance OSC est activée. Si OSC était déjà activé avant la mise à jour vers la version 2.1, la réception depuis le réseau reste activée.
 - **Retours :** l'app renvoie les états, par défaut à 127.0.0.1:9000 (modifiable sous **RÉPONSE OSC VERS**, par exemple `192.168.1.42:9000` pour un autre ordinateur).
 - Par OSC, vous accédez au transport, aux fonctions de piste (Arm, Solo, Mute, mode d'automation, polarité), au montage, aux marqueurs, aux affichages, au mono et au dim de l'écoute, à l'**AUTO MIX**, à la sauvegarde, à l'export et au talkback. Un export via OSC livre toujours tout le projet ([section 12.7](#k12-7)).
-- **Affichages de console dans le navigateur :** activer **Affichages de console (web)**, copier les adresses avec **COPIER LES URL** et les ouvrir sur une tablette ou un second ordinateur du même réseau (port 8422, avec une clé d'accès dans l'adresse).
+- **Affichages de console dans le navigateur :** activer **Affichages de console (web)**, copier les adresses avec **COPIER LES URL** et les ouvrir sur une tablette ou un second ordinateur du même réseau (port 8422, avec une clé d'accès dans l'adresse). La connexion n'est pas chiffrée : toute personne capable de lire le trafic réseau voit la clé d'accès et peut aussi ouvrir les affichages. Le projet et le mixage ne peuvent pas être modifiés ainsi, seulement consultés ; la tuile tactile peut en plus faire défiler et zoomer la vue de la timeline.
 
 ## 15 Réglages, projets, sauvegarde et restauration
 

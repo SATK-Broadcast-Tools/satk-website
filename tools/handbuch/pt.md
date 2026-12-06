@@ -1304,7 +1304,7 @@ A faixa tem de estar ativa e audível, ou seja, não pode estar silenciada, e o 
 A curva de loudness mostra, como pista própria «LOUDNESS» por baixo das faixas e das pistas de bus, o volume da mistura renderizada ao longo do tempo. Liga-se e desliga-se em Visualização \> **Curva de loudness** ou no menu do botão **BUS** da timeline. A definição mantém-se depois de reiniciar.
 
 - É medida a mistura que a exportação escreve, não a monitorização em curso. Antes do primeiro **AUTO MIX** ou exportação e depois de cada alteração que torne a mistura desatualizada, a pista fica cinzenta e mostra «AUTO MIX ou a exportação medem a mistura».
-- A linha fina é a loudness momentânea (400 ms), a grossa a loudness de curto prazo (3 s), medidas a cada 100 ms segundo a EBU R128.
+- A linha azul é a loudness momentânea (Momentary, 400 ms), a branca a loudness de curto prazo (Short-Term, 3 s), medidas a cada 100 ms segundo a EBU R128.
 - À esquerda estão a loudness integrada do programa inteiro e o valor-alvo do perfil de loudness.
 - A linha verde mostra o valor-alvo, a faixa verde a tolerância de 1 LU acima e abaixo. A linha vermelha fica 5 LU acima do alvo. Os trechos em que a loudness de curto prazo está acima dela têm fundo vermelho.
 
@@ -1372,7 +1372,7 @@ O banco de faders contém primeiro as faixas, depois os seus grupos e buses AUX,
 - **OSC:** com **Controlo remoto OSC**, a app recebe na porta 8000. Na predefinição só aceita comandos de programas no mesmo computador, por exemplo do Stream Deck. Para uma superfície de controlo ou um script noutro computador, ligue **Aceitar OSC de outros computadores**. Nesse caso, qualquer aparelho na rede pode controlar a app, porque o OSC não tem palavra-passe. O interruptor atua de imediato e só pode ser usado com o controlo remoto OSC ligado. Se o OSC já estava ligado antes da atualização para a versão 2.1, a receção a partir da rede mantém-se ligada.
 - **Respostas:** a app devolve estados, na predefinição para 127.0.0.1:9000 (alterável em **RESPOSTA OSC PARA**, por exemplo `192.168.1.42:9000` para outro computador).
 - Por OSC são acessíveis o transporte, as funções de faixa (Arm, Solo, Mute, modo de automação, polaridade), a edição, os marcadores, as visualizações, Mono e Dim da monitorização, o **AUTO MIX**, guardar, a exportação e o talkback. Uma exportação por OSC fornece sempre o projeto inteiro ([secção 12.7](#k12-7)).
-- **Indicadores da consola no browser:** ligar **Ecrãs da consola (web)**, copiar os endereços com **COPIAR URL** e abri-los num tablet ou num segundo computador na mesma rede (porta 8422, com chave de acesso no endereço).
+- **Indicadores da consola no browser:** ligar **Ecrãs da consola (web)**, copiar os endereços com **COPIAR URL** e abri-los num tablet ou num segundo computador na mesma rede (porta 8422, com chave de acesso no endereço). A ligação não é cifrada: quem conseguir ler o tráfego da rede vê a chave de acesso e pode também abrir os indicadores. O projeto e a mistura não podem ser alterados assim, apenas vistos; o painel tátil pode ainda deslocar e ampliar a vista da linha de tempo.
 
 ## 15 Definições, projetos, guardar e recuperar
 

@@ -1304,7 +1304,7 @@ La pista tiene que estar activa y audible, es decir, no puede estar silenciada, 
 La curva de sonoridad muestra, como carril propio "SONORIDAD" bajo las pistas y los carriles de bus, lo fuerte que suena la mezcla renderizada a lo largo del tiempo. La activas y desactivas con Vista \> **Curva de sonoridad** o en el menú del botón **BUS** de la línea de tiempo. El ajuste se mantiene tras reiniciar.
 
 - Se mide la mezcla que escribe la exportación, no la escucha en curso. Antes del primer **AUTO MIX** o de la primera exportación, y tras cada cambio que deja la mezcla desactualizada, el carril aparece en gris y muestra "AUTO MIX o la exportación miden la mezcla".
-- La línea fina es la sonoridad momentánea (400 ms) y la gruesa, la sonoridad a corto plazo (3 s), medidas cada 100 ms según EBU R128.
+- La línea azul es la sonoridad momentánea (Momentary, 400 ms) y la blanca, la sonoridad a corto plazo (Short-Term, 3 s), medidas cada 100 ms según EBU R128.
 - A la izquierda aparecen la sonoridad integrada de todo el programa y el valor objetivo del perfil de sonoridad.
 - La línea verde muestra el valor objetivo y la banda verde, la tolerancia de 1 LU por encima y por debajo. La línea roja está 5 LU por encima del objetivo. Los puntos en los que la sonoridad a corto plazo la supera aparecen con fondo rojo.
 
@@ -1372,7 +1372,7 @@ El banco de faders contiene primero las pistas, luego tus grupos y buses AUX, lo
 - **OSC:** con **Control remoto OSC**, la app recibe en el puerto 8000. Por defecto solo acepta comandos de programas del mismo ordenador, por ejemplo del Stream Deck. Para una superficie de control o un script en otro ordenador, activa **Aceptar OSC de otros ordenadores**. Entonces cualquier dispositivo de la red puede controlar la app, porque OSC no tiene contraseña. El conmutador actúa de inmediato y solo se puede usar con el control remoto OSC activado. Si OSC ya estaba activado antes de actualizar a la versión 2.1, la recepción desde la red sigue activada.
 - **Respuestas:** la app devuelve los estados, por defecto a 127.0.0.1:9000 (modificable en **RESPUESTA OSC A**, por ejemplo `192.168.1.42:9000` para otro ordenador).
 - Por OSC se puede acceder al transporte, a las funciones de pista (arm, solo, mute, modo de automatización, polaridad), a la edición, los marcadores, las vistas, mono y dim de la escucha, **AUTO MIX**, guardar, exportar y talkback. Una exportación por OSC entrega siempre todo el proyecto ([sección 12.7](#k12-7)).
-- **Visualizaciones de consola en el navegador:** activa **Pantallas de consola (web)**, copia las direcciones con **COPIAR URL** y ábrelas en una tableta o en un segundo ordenador de la misma red (puerto 8422, con clave de acceso en la dirección).
+- **Visualizaciones de consola en el navegador:** activa **Pantallas de consola (web)**, copia las direcciones con **COPIAR URL** y ábrelas en una tableta o en un segundo ordenador de la misma red (puerto 8422, con clave de acceso en la dirección). La conexión no está cifrada: quien pueda leer el tráfico de la red ve la clave de acceso y también puede abrir las visualizaciones. El proyecto y la mezcla no se pueden modificar así, solo ver; la tesela táctil puede además desplazar y ampliar la vista de la línea de tiempo.
 
 ## 15 Ajustes, proyectos, guardar y recuperar
 

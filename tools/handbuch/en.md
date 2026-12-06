@@ -1304,7 +1304,7 @@ The track must be active and audible, so it must not be muted, and solo on other
 The loudness lane shows, as a lane of its own labeled "LOUDNESS" below the tracks and bus lanes, how loud the rendered mix is over time. You switch it on and off via View \> **Loudness lane** or in the menu of the timeline's **BUS** button. The setting is kept across a restart.
 
 - What is measured is the mix that the export writes, not the running monitoring. Before the first **AUTO MIX** or export and after every change that makes the mix outdated, the lane is gray and shows "Run AUTO MIX or export to measure the mix".
-- The thin line is the momentary loudness (400 ms), the thick one the short-term loudness (3 s), measured every 100 ms according to EBU R128.
+- The blue line is the momentary loudness (400 ms), the white one the short-term loudness (3 s), measured every 100 ms according to EBU R128.
 - On the left are the integrated loudness of the whole program and the target value of the loudness profile.
 - The green line shows the target value, the green band the tolerance of 1 LU above and below. The red line lies 5 LU above the target. Passages where the short-term loudness lies above it have a red background.
 
@@ -1372,7 +1372,7 @@ The fader bank contains first the tracks, then your groups and AUX buses, the VC
 - **OSC:** With **OSC remote control** the app receives on port 8000. By default it only accepts commands from programs on the same computer, for example from the Stream Deck. For a control surface or script on another computer, switch on **Accept OSC from other computers**. Then any device in the network can control the app, because OSC has no password. The switch takes effect immediately and can only be operated when OSC remote control is switched on. If OSC was already switched on before the update to version 2.1, reception from the network stays switched on.
 - **Replies:** The app reports states back, by default to 127.0.0.1:9000 (changeable under **OSC REPLY TO**, for example `192.168.1.42:9000` for another computer).
 - Via OSC you can reach transport, track functions (arm, solo, mute, automation mode, polarity), editing, markers, views, mono and dim of the monitoring, **AUTO MIX**, save, export and talkback. An export via OSC always delivers the whole project ([Section 12.7](#k12-7)).
-- **Console displays in the browser:** Switch on **Console displays (web)**, copy the addresses with **COPY URLS** and open them on a tablet or second computer in the same network (port 8422, with an access key in the address).
+- **Console displays in the browser:** Switch on **Console displays (web)**, copy the addresses with **COPY URLS** and open them on a tablet or second computer in the same network (port 8422, with an access key in the address). The connection is not encrypted: anyone who can read the network traffic sees the access key and can open the displays too. The project and the mix cannot be changed this way, only viewed; the touch tile can also scroll and zoom the timeline view.
 
 ## 15 Settings, projects, saving and recovery
 

@@ -1304,7 +1304,7 @@ La traccia deve essere attiva e udibile, quindi non in mute, e il solo sulle alt
 L'andamento della loudness mostra, come corsia propria “LOUDNESS” sotto le tracce e le corsie dei bus, quanto è forte nel tempo il mix renderizzato. Lo attivi e disattivi con Vista \> **Andamento della loudness** o nel menu del pulsante **BUS** della timeline. L'impostazione resta dopo un riavvio.
 
 - Viene misurato il mix che scrive l'esportazione, non l'ascolto in corso. Prima del primo **AUTO MIX** o della prima esportazione e dopo ogni modifica che rende superato il mix, la corsia è grigia e mostra “AUTO MIX o l'esportazione misurano il mix”.
-- La linea sottile è la loudness momentanea (400 ms), quella spessa la loudness a breve termine (3 s), misurate ogni 100 ms secondo EBU R128.
+- La linea blu è la loudness momentanea (Momentary, 400 ms), quella bianca la loudness a breve termine (Short-Term, 3 s), misurate ogni 100 ms secondo EBU R128.
 - A sinistra ci sono la loudness integrata dell'intero programma e il valore obiettivo del profilo di loudness.
 - La linea verde indica il valore obiettivo, la fascia verde la tolleranza di 1 LU sopra e sotto. La linea rossa si trova 5 LU sopra l'obiettivo. I punti in cui la loudness a breve termine la supera hanno lo sfondo rosso.
 
@@ -1372,7 +1372,7 @@ Il banco di fader contiene prima le tracce, poi i tuoi gruppi e bus AUX, i fader
 - **OSC:** con **Controllo remoto OSC** l'app riceve sulla porta 8000. Nell'impostazione predefinita accetta solo comandi da programmi sullo stesso computer, per esempio dallo Stream Deck. Per una superficie di controllo o uno script su un altro computer attiva **Accetta OSC da altri computer**. In questo caso qualsiasi dispositivo nella rete può controllare l'app, perché OSC non ha password. L'interruttore ha effetto subito e si può usare solo con il controllo remoto OSC attivo. Se OSC era già attivo prima dell'aggiornamento alla versione 2.1, la ricezione dalla rete resta attiva.
 - **Risposte:** l'app restituisce gli stati, nell'impostazione predefinita a 127.0.0.1:9000 (modificabile in **RISPOSTA OSC A**, per esempio `192.168.1.42:9000` per un altro computer).
 - Via OSC sono accessibili trasporto, funzioni di traccia (arm, solo, mute, modalità di automazione, polarità), montaggio, marker, viste, mono e dim dell'ascolto, **AUTO MIX**, salvataggio, esportazione e talkback. Un'esportazione via OSC fornisce sempre l'intero progetto ([sezione 12.7](#k12-7)).
-- **Display della console nel browser:** attiva **Display della console (web)**, copia gli indirizzi con **COPIA URL** e aprili su un tablet o su un secondo computer nella stessa rete (porta 8422, con chiave di accesso nell'indirizzo).
+- **Display della console nel browser:** attiva **Display della console (web)**, copia gli indirizzi con **COPIA URL** e aprili su un tablet o su un secondo computer nella stessa rete (porta 8422, con chiave di accesso nell'indirizzo). La connessione non è cifrata: chi può leggere il traffico di rete vede la chiave di accesso e può aprire anch'esso i display. Progetto e mix non si possono modificare in questo modo, solo visualizzare; il riquadro touch può inoltre scorrere e ingrandire la vista della timeline.
 
 ## 15 Impostazioni, progetti, salvataggio e ripristino
 

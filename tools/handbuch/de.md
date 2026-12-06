@@ -1304,7 +1304,7 @@ Die Spur muss aktiv und hörbar sein, darf also nicht stumm sein, und Solo auf a
 Der Lautheitsverlauf zeigt als eigene Bahn „LAUTHEIT“ unter den Spuren und Bus-Bahnen, wie laut die gerenderte Mischung über die Zeit ist. Sie schalten ihn über Ansicht \> **Lautheitsverlauf** oder im Menü des Knopfs **BUS** der Zeitleiste ein und aus. Die Einstellung bleibt über einen Neustart erhalten.
 
 - Gemessen wird die Mischung, die der Export schreibt, nicht die laufende Abhöre. Vor dem ersten **AUTO MIX** oder Export und nach jeder Änderung, die die Mischung veraltet, ist die Bahn grau und zeigt „AUTO MIX oder Export misst die Mischung“.
-- Die dünne Linie ist die Momentan-Lautheit (400 ms), die dicke die Kurzzeit-Lautheit (3 s), gemessen alle 100 ms nach EBU R128.
+- Die blaue Linie ist die Momentan-Lautheit (Momentary, 400 ms), die weiße die Kurzzeit-Lautheit (Short-Term, 3 s), gemessen alle 100 ms nach EBU R128.
 - Links stehen die integrierte Lautheit des ganzen Programms und der Zielwert des Lautheitsprofils.
 - Die grüne Linie zeigt den Zielwert, das grüne Band die Toleranz von 1 LU darüber und darunter. Die rote Linie liegt 5 LU über dem Ziel. Stellen, an denen die Kurzzeit-Lautheit darüber liegt, sind rot hinterlegt.
 
@@ -1372,7 +1372,7 @@ Die Fader-Bank enthält zuerst die Spuren, dann Ihre Gruppen und AUX-Busse, die 
 - **OSC:** Mit **OSC-Fernsteuerung** empfängt die App auf Port 8000. In der Grundeinstellung nimmt sie nur Befehle von Programmen auf demselben Computer an, etwa vom Stream Deck. Für ein Bedienpult oder Skript auf einem anderen Rechner schalten Sie **OSC von anderen Computern annehmen** ein. Dann kann jedes Gerät im Netzwerk die App steuern, denn OSC hat kein Passwort. Der Schalter wirkt sofort und ist nur bei eingeschalteter OSC-Fernsteuerung bedienbar. War OSC vor dem Update auf Version 2.1 bereits eingeschaltet, bleibt der Empfang aus dem Netzwerk eingeschaltet.
 - **Rückmeldungen:** Die App meldet Zustände zurück, in der Grundeinstellung an 127.0.0.1:9000 (änderbar unter **OSC-ANTWORT AN**, zum Beispiel `192.168.1.42:9000` für einen anderen Rechner).
 - Über OSC sind Transport, Spurfunktionen (Arm, Solo, Mute, Automationsmodus, Polarität), Schnitt, Marken, Ansichten, Mono und Dim der Abhöre, **AUTO MIX**, Speichern, Export und Talkback erreichbar. Ein Export über OSC liefert immer das ganze Projekt ([Abschnitt 12.7](#k12-7)).
-- **Konsolen-Anzeigen im Browser:** **Konsolen-Anzeigen (Web)** einschalten, mit **URLS KOPIEREN** die Adressen kopieren und auf einem Tablet oder zweiten Rechner im selben Netzwerk öffnen (Port 8422, mit Zugangsschlüssel in der Adresse).
+- **Konsolen-Anzeigen im Browser:** **Konsolen-Anzeigen (Web)** einschalten, mit **URLS KOPIEREN** die Adressen kopieren und auf einem Tablet oder zweiten Rechner im selben Netzwerk öffnen (Port 8422, mit Zugangsschlüssel in der Adresse). Die Verbindung ist unverschlüsselt: Wer den Netzwerkverkehr mitliest, sieht den Zugangsschlüssel und kann die Anzeigen ebenfalls öffnen. Projekt und Mischung lassen sich darüber nicht verändern, nur ansehen; die Touch-Kachel kann zusätzlich die Ansicht der Zeitleiste verschieben und zoomen.
 
 ## 15 Einstellungen, Projekte, Speichern und Wiederherstellen
 

@@ -234,6 +234,23 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="product-name">pegelWERK voyzSESSION PRO <span class="product-status" data-i18n="cl_st_live">Live</span></div>
 
  <div class="release">
+ <span class="release-version">2.1.0</span><span class="release-date">2026-12-06</span>
+ <div class="release-title" data-i18n="cl_od_210_t">Gruppen, AUX-Busse und Sidechain, Menü Bearbeiten, Stems und Einzelspuren im Export</div>
+ <ul class="release-list">
+ <li data-i18n="cl_od_210_1">Routing: AUX-Busse mit Sends, der Ausgang jeder Spur und jedes Busses ist frei wählbar (Master, Gruppe, AUX), Gruppen dürfen in Gruppen laufen, die Laufzeiten aller Wege werden ausgeglichen. VOICE und IT sind gewöhnliche Gruppen.</li>
+ <li data-i18n="cl_od_210_2">Sidechain: der Eingang eines AUX-Busses speist den Detektor von Plugins und von dynamischen EQ-Bändern (Taste SC je Band).</li>
+ <li data-i18n="cl_od_210_3">AUTO MIX: in Trailer und Beitrag macht die Musik dem Sprecher mit vier dynamischen EQ-Bändern Platz, im Manual sichtbar und änderbar. Die Stimme bleibt hinter ihrem Kanalzug unter Vollaussteuerung. Eigene Mischarten lassen sich aus den Fadern sichern.</li>
+ <li data-i18n="cl_od_210_4">Mixer: VCA-Fader und Links, MONO und DIM am Master, Polarität je Spur, Solo- und Aufnahmeschutz, Mute und Solo am Kanalausgang, Spurmeter an fester Stelle und der Lautheitsverlauf als Bahn unter den Spuren.</li>
+ <li data-i18n="cl_od_210_5">Kanalzug: Rauschminderung auf jeder Spur, neu gestaltete Modulfenster für alle neun Bausteine, Low-Latency-Monitoring umgeht auch Gruppen und AUX-Busse.</li>
+ <li data-i18n="cl_od_210_6">Bearbeiten: Menü Bearbeiten mit Undo-Verlauf, Ausschneiden, Bereich über mehrere Spuren, Zeit einfügen und nachrücken, Einrasten in Sekunden oder Frames, Blendenformen, Spotten, Sync-Punkt, Render in Place und frei belegbare Tastaturbefehle.</li>
+ <li data-i18n="cl_od_210_7">Export: nur der Bereich im Lineal, jede Spur einzeln mit wählbarem Abgriff (roh, Kanalzug, hinter dem Fader, Spurausgang), jede Gruppe und jeder AUX als Stem, Gruppen und AUX in der MXF-Belegung, Clip als Datei, Export-Warteschlange über mehrere Projekte, AAF-Export mit Medien und Musikmeldung als CSV und PDF.</li>
+ <li data-i18n="cl_od_210_8">Nachvertonung und Import: Vorzähler mit Pieptönen und Streamer im Bild, Takes je Cue mit Bewertung, BWF-Zeitstempel beim Import, Feldrekorder-Kanäle suchen und Reconform aus alter und neuer Bild-EDL.</li>
+ <li data-i18n="cl_od_210_9">Projekte: neue Projekte starten leer, die Projekte der Schicht stehen mit ihrem Lieferstand in der Kopfleiste (Ctrl+Tab), jedes Sichern legt ein Backup ab. Die Werkzeuge für Video und MXF sind neu gebaut, OSC nimmt ab Werk nur Befehle vom eigenen Rechner an.</li>
+ <li data-i18n="cl_od_210_10">Hinweis: gespeicherte Mischungen klingen gleich, bis AUTO MIX neu gerechnet wird. Ausnahmen: ein Spurfader im Assist, der nicht auf 0 dB steht, wirkt jetzt hinter dem Kanalzug; der DRY-Regler des Kompressors entfällt; eine stumme Spur ist samt Hall, Plugins und Sends still.</li>
+ </ul>
+ </div>
+
+ <div class="release">
  <span class="release-version">2.0.1</span><span class="release-date">2026-11-24</span>
  <div class="release-title" data-i18n="cl_od_201_t">AAF-Import aus dem Schnitt, Mischarten neben AUTO MIX, 16 Tonspuren, Handbuch in der App</div>
  <ul class="release-list">
@@ -612,6 +629,17 @@ const i18n = {
  cl_lc_100_2: 'Two-Pass mit automatischem Refine: Pass 1 misst, Pass 2 korrigiert, Pass 3 verifiziert. Bei Residualwerten über 0,1 LU läuft die Korrektur automatisch nochmal mit getrimmter Verstärkung.',
  cl_lc_100_3: '3-Band LRA-Processor (Linkwitz-Riley 4. Ordnung mit perfekter Rekonstruktion) bringt jede LRA in den Sendekorridor, ohne Pumpen, ohne Phasen-Artefakte.',
  cl_lc_100_4: 'Mono bis 9.1.6 mit BS.1770-konformem LFE-Gewicht. DSP-Engine byte-identisch zum pegelWERK loudness METER PRO, Messen und Korrigieren mit derselben Wahrheit.',
+cl_od_210_t: 'Gruppen, AUX-Busse und Sidechain, Menü Bearbeiten, Stems und Einzelspuren im Export',
+cl_od_210_1: 'Routing: AUX-Busse mit Sends, der Ausgang jeder Spur und jedes Busses ist frei wählbar (Master, Gruppe, AUX), Gruppen dürfen in Gruppen laufen, die Laufzeiten aller Wege werden ausgeglichen. VOICE und IT sind gewöhnliche Gruppen.',
+cl_od_210_2: 'Sidechain: der Eingang eines AUX-Busses speist den Detektor von Plugins und von dynamischen EQ-Bändern (Taste SC je Band).',
+cl_od_210_3: 'AUTO MIX: in Trailer und Beitrag macht die Musik dem Sprecher mit vier dynamischen EQ-Bändern Platz, im Manual sichtbar und änderbar. Die Stimme bleibt hinter ihrem Kanalzug unter Vollaussteuerung. Eigene Mischarten lassen sich aus den Fadern sichern.',
+cl_od_210_4: 'Mixer: VCA-Fader und Links, MONO und DIM am Master, Polarität je Spur, Solo- und Aufnahmeschutz, Mute und Solo am Kanalausgang, Spurmeter an fester Stelle und der Lautheitsverlauf als Bahn unter den Spuren.',
+cl_od_210_5: 'Kanalzug: Rauschminderung auf jeder Spur, neu gestaltete Modulfenster für alle neun Bausteine, Low-Latency-Monitoring umgeht auch Gruppen und AUX-Busse.',
+cl_od_210_6: 'Bearbeiten: Menü Bearbeiten mit Undo-Verlauf, Ausschneiden, Bereich über mehrere Spuren, Zeit einfügen und nachrücken, Einrasten in Sekunden oder Frames, Blendenformen, Spotten, Sync-Punkt, Render in Place und frei belegbare Tastaturbefehle.',
+cl_od_210_7: 'Export: nur der Bereich im Lineal, jede Spur einzeln mit wählbarem Abgriff (roh, Kanalzug, hinter dem Fader, Spurausgang), jede Gruppe und jeder AUX als Stem, Gruppen und AUX in der MXF-Belegung, Clip als Datei, Export-Warteschlange über mehrere Projekte, AAF-Export mit Medien und Musikmeldung als CSV und PDF.',
+cl_od_210_8: 'Nachvertonung und Import: Vorzähler mit Pieptönen und Streamer im Bild, Takes je Cue mit Bewertung, BWF-Zeitstempel beim Import, Feldrekorder-Kanäle suchen und Reconform aus alter und neuer Bild-EDL.',
+cl_od_210_9: 'Projekte: neue Projekte starten leer, die Projekte der Schicht stehen mit ihrem Lieferstand in der Kopfleiste (Ctrl+Tab), jedes Sichern legt ein Backup ab. Die Werkzeuge für Video und MXF sind neu gebaut, OSC nimmt ab Werk nur Befehle vom eigenen Rechner an.',
+cl_od_210_10: 'Hinweis: gespeicherte Mischungen klingen gleich, bis AUTO MIX neu gerechnet wird. Ausnahmen: ein Spurfader im Assist, der nicht auf 0 dB steht, wirkt jetzt hinter dem Kanalzug; der DRY-Regler des Kompressors entfällt; eine stumme Spur ist samt Hall, Plugins und Sends still.',
 cl_od_201_t: 'AAF-Import aus dem Schnitt, Mischarten neben AUTO MIX, 16 Tonspuren, Handbuch in der App',
 cl_od_201_1: 'AAF-Import: eine Sequenz aus dem Schnitt kommt mit Clips, Pegeln, Blenden, Clipnamen, Panorama und Stereopaaren in die offene Sitzung. Rollen werden aus Spurnamen und Inhalt vorgeschlagen, fehlende Medien lassen sich aus einem Ordner neu verknüpfen.',
 cl_od_201_2: 'Neben AUTO MIX wählt man die Mischart: Beitrag, Trailer, Doku, Sport, Podcast oder Hörbuch. Das Lautheitsprofil (früher Format-Profil) bestimmt nur noch, wie laut geliefert wird.',
@@ -802,6 +830,17 @@ cl_od_161_2: 'Behoben: ein gescheiterter Transkriptionslauf wurde als leeres Erg
  cl_lc_100_2: 'Two-pass with automatic refine: pass 1 measures, pass 2 corrects, pass 3 verifies. If the residual is above 0.1 LU, correction runs again with trimmed gain.',
  cl_lc_100_3: '3-band LRA processor (Linkwitz-Riley 4th order with perfect reconstruction) pulls every LRA into the broadcast corridor, no pumping, no phase artefacts.',
  cl_lc_100_4: 'Mono to 9.1.6 with BS.1770-compliant LFE weighting. DSP engine byte-identical to pegelWERK loudness METER PRO, measure and correct with the same truth.',
+cl_od_210_t: 'Groups, AUX buses and sidechain, an Edit menu, stems and single tracks in the export',
+cl_od_210_1: 'Routing: AUX buses with sends, the output of every track and bus is freely selectable (master, group, AUX), groups may feed groups, and the delay of every path is compensated. VOICE and IT are ordinary groups.',
+cl_od_210_2: 'Sidechain: the input of an AUX bus feeds the detector of plugins and of dynamic EQ bands (SC key per band).',
+cl_od_210_3: 'AUTO MIX: in trailer and report the music makes room for the speaker with four dynamic EQ bands, visible and editable in Manual. The voice stays below full scale behind its channel strip. Your own mix styles can be saved from the faders.',
+cl_od_210_4: 'Mixer: VCA faders and links, MONO and DIM on the master, polarity per track, solo and record safe, mute and solo at the channel output, track meters at a fixed point and the loudness history as a lane below the tracks.',
+cl_od_210_5: 'Channel strip: noise reduction on every track, redesigned module windows for all nine processors, low latency monitoring now also bypasses groups and AUX buses.',
+cl_od_210_6: 'Editing: an Edit menu with undo history, cut, range across several tracks, insert and ripple delete time, snap to seconds or frames, fade shapes, spot, sync point, render in place and freely assignable keyboard shortcuts.',
+cl_od_210_7: 'Export: just the ruler range, every track on its own with a selectable tap (raw, channel strip, post fader, track output), every group and AUX as a stem, groups and AUX in the MXF allocation, clip as file, an export queue across several projects, AAF export with media and a music cue sheet as CSV and PDF.',
+cl_od_210_8: 'ADR and import: count-in with beeps and a streamer on the picture, takes per cue with rating, BWF time stamps on import, find field recorder channels and reconform from the old and new picture EDL.',
+cl_od_210_9: 'Projects: new projects start empty, the projects of the shift show in the header with their delivery state (Ctrl+Tab), every save keeps a backup. The video and MXF tools are rebuilt, OSC accepts commands only from this computer by default.',
+cl_od_210_10: 'Note: saved mixes sound the same until AUTO MIX is run again. Exceptions: a track fader in Assist that is not at 0 dB now acts behind the channel strip; the compressor has no DRY control any more; a muted track is silent including reverb, plugins and sends.',
 cl_od_201_t: 'AAF import from the edit, mix styles next to AUTO MIX, 16 sound tracks, user guide in the app',
 cl_od_201_1: 'AAF import: a sequence from the edit arrives in the open session with clips, levels, fades, clip names, pan and stereo pairs. Roles are suggested from track names and content, missing media can be relinked from a folder.',
 cl_od_201_2: 'Next to AUTO MIX you choose the mix style: report, trailer, documentary, sports, podcast or audiobook. The loudness profile (formerly format profile) now only decides how loud the delivery is.',

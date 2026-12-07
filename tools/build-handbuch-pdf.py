@@ -78,7 +78,7 @@ def prepare(md):
             out.append(f"## {head} {{#{tid}}}")
         elif mi:
             f, cap = mi.group(1), mi.group(2)
-            cls = ' class="small"' if f == "nr.png" else ""
+            cls = ""   # NR hat seit 27.11. die Familiengroesse wie die anderen Module
             out.append(f'\n<figure{cls}><img src="file://{os.path.join(IMGDIR, f)}" alt="{html.escape(cap)}">'
                        f"<figcaption>{html.escape(cap)}</figcaption></figure>\n")
         else:

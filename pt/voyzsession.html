@@ -122,11 +122,11 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
    overflow:hidden keine Kante schneidet. */
 .field{position:relative;isolation:isolate;overflow:hidden;background:var(--bg)}
 .field::before{content:"";position:absolute;inset:-6% -5%;z-index:-2;pointer-events:none;background:
- radial-gradient(880px 620px at 78% 6%, rgba(18,208,255,.30) 0%, rgba(18,208,255,0) 70%),
- radial-gradient(820px 700px at 6% 30%, rgba(43,75,216,.34) 0%, rgba(43,75,216,0) 72%),
- radial-gradient(680px 540px at 94% 70%, rgba(79,185,154,.14) 0%, rgba(79,185,154,0) 72%);
- -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 80%,rgba(0,0,0,0) 100%);
- mask-image:linear-gradient(180deg,#000 0%,#000 80%,rgba(0,0,0,0) 100%)}
+ radial-gradient(880px 620px at 78% 8%, rgba(18,208,255,.34) 0%, rgba(18,208,255,0) 70%),
+ radial-gradient(820px 700px at 6% 46%, rgba(43,75,216,.34) 0%, rgba(43,75,216,0) 72%),
+ radial-gradient(680px 540px at 94% 88%, rgba(79,185,154,.16) 0%, rgba(79,185,154,0) 72%);
+ -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 78%,rgba(0,0,0,0) 100%);
+ mask-image:linear-gradient(180deg,#000 0%,#000 78%,rgba(0,0,0,0) 100%)}
 
 .eyebrow{font-family:'Arimo',sans-serif;font-weight:700;font-size:clamp(11px,1.15vw,14px);
  letter-spacing:.22em;text-transform:uppercase;color:var(--ac);text-align:center}
@@ -134,9 +134,23 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  line-height:1.02;letter-spacing:-.8px;color:var(--tx);text-align:center}
 .subline{font-size:clamp(15px,1.7vw,20px);color:var(--mu);text-align:center}
 
-/* ── Hero: Text oben, darunter die Videoseite der App ───────────────── */
-.hero{padding:64px 0 0}
-.hero-copy{position:relative;z-index:2;max-width:900px;margin:0 auto;padding:0 24px;text-align:center}
+/* ── Hero: gekippte Flaeche (Videoseite der App) ueber dem Text ─────── */
+.hero{padding-bottom:40px}
+/* Die Flaeche ist bereits perspektivisch gekippt und traegt ihren Schatten
+   (Marketing/IBC-Postkarte/make_hero.py im App-Repo, 4-Punkt-Projektion) -
+   deshalb kein CSS-transform noetig. Der obere Rand wird beschnitten wie auf
+   der Karte. */
+.hero-art{position:relative;display:block;max-width:1120px;margin:0 auto;padding:0 32px;
+ aspect-ratio:2.3/1;max-height:58vh;cursor:zoom-in}
+/* Statt eines Deck-Verlaufs wird die Flaeche selbst ausgeblendet - so laeuft
+   das Farbfeld ohne sichtbare Kante weiter. */
+.hero-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 82%;
+ -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 34%,rgba(0,0,0,.55) 62%,rgba(0,0,0,0) 96%);
+ mask-image:linear-gradient(180deg,#000 0%,#000 34%,rgba(0,0,0,.55) 62%,rgba(0,0,0,0) 96%)}
+.hero-art:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.hero-copy{position:relative;z-index:2;max-width:900px;margin:-18px auto 0;padding:0 24px;text-align:center}
+@media(max-width:900px){.hero-copy{margin-top:-8px}}
+@media(max-width:760px){.hero-art{aspect-ratio:1.7/1}}
 .lockup{display:flex;align-items:center;justify-content:center;gap:14px;margin:16px 0 0}
 /* Wortmarke als Text (H1 traegt den Produktnamen fuer Suchmaschinen); die vier
    Eckklammern des Lockups kommen aus acht Gradienten. */
@@ -175,10 +189,6 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  border-radius:999px;padding:4px 10px;font-weight:700;white-space:nowrap}
 .pill::after{content:"→";color:var(--ac)}
 
-/* Das Bild der Videoseite: grosses Fenster mit Lichtkante */
-.hero-shot{position:relative;max-width:1240px;margin:56px auto 0;padding:0 32px}
-.hero-shot::before{content:"";position:absolute;left:12%;right:12%;top:8%;bottom:-4%;z-index:-1;
- background:radial-gradient(closest-side,rgba(18,208,255,.30),rgba(43,75,216,.18) 55%,rgba(0,0,0,0));filter:blur(30px)}
 .shot{display:block;position:relative;border-radius:14px;overflow:hidden;
  border:1px solid rgba(255,255,255,.10);background:#111216;
  box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 1px rgba(18,208,255,.06);cursor:zoom-in}
@@ -190,7 +200,6 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  transition:opacity .2s,transform .2s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .shot:hover .zoom-ic,.shot:focus-visible .zoom-ic{opacity:1;transform:none}
 .shot:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
-.hero-cap{max-width:1240px;margin:14px auto 0;padding:0 32px;color:var(--mu);font-size:13px;text-align:center}
 
 /* ── Sektionen ───────────────────────────────────────────────────────── */
 .section{max-width:1120px;margin:0 auto;padding:112px 32px 0}
@@ -310,8 +319,6 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  .features,.workflow{grid-template-columns:1fr}
  .section{padding:80px 20px 0}
  .modes-body{padding:80px 20px 72px}
- .hero{padding-top:44px}
- .hero-shot,.hero-cap{padding:0 16px}
 }
 @media(max-width:620px){.mods{grid-template-columns:1fr}}
 @media(max-width:600px){
@@ -385,6 +392,12 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <!-- ╔══ Hero: Text, darunter die Videoseite der App ═══════════════════╗ -->
 <div class="field">
 <header class="hero">
+ <a class="hero-art" href="/img-voyz-video-2560.webp?v=1" data-lb="hero" data-cap="#cap-video">
+ <img src="/img-voyz-hero-video-1056.webp?v=1" width="1056" height="576"
+      srcset="/img-voyz-hero-video-640.webp?v=1 640w, /img-voyz-hero-video-900.webp?v=1 900w, /img-voyz-hero-video-1056.webp?v=1 1056w, /img-voyz-hero-video-2112.webp?v=1 2112w"
+      sizes="(max-width: 1120px) calc(100vw - 64px), 1056px" fetchpriority="high"
+      alt="voyzSESSION PRO, página VIDEO: prompter com guião, imagem de vídeo com timecode, faixas na timeline">
+ </a>
  <div class="hero-copy">
  <p class="eyebrow">A DAW made for broadcast voice production</p>
  <h1 class="lockup">
@@ -399,17 +412,6 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <a class="btn-ghost" href="#tour" data-i18n="cta_more">O que tem dentro</a>
  </div>
  <a class="pill" href="/changelog"><b>NEW · 2.1.0</b><span data-i18n="hero_new">Grupos, buses AUX, sidechain e entrega em stems</span></a>
- </div>
-
- <div class="hero-shot">
- <a class="shot" href="/img-voyz-video-2560.webp?v=1" data-lb="hero" data-cap="#cap-hero">
- <img src="/img-voyz-video-1920.webp?v=1" width="1920" height="1048"
-      srcset="/img-voyz-video-1280.webp?v=1 1280w, /img-voyz-video-1920.webp?v=1 1920w, /img-voyz-video-2560.webp?v=1 2560w"
-      sizes="(max-width: 1240px) calc(100vw - 32px), 1176px" fetchpriority="high"
-      alt="voyzSESSION PRO, página VIDEO: prompter com guião, imagem de vídeo com timecode, faixas na timeline">
- <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
- </a>
- <p class="hero-cap" id="cap-hero" data-i18n="hero_cap">A página VIDEO: guião, imagem e timeline num só ecrã. O prompter segue a sua voz.</p>
  </div>
 </header>
 
@@ -830,7 +832,6 @@ const i18n = {'pt-PT': {
 "hero_sub": "Sem exageros. Só fluxo de trabalho.",
 "hero_tag": "A DAW para produção de voz em emissão e pós-produção: locução, peça jornalística, trailer, podcast, radiodrama. Você fala, o voyzSESSION mistura - voz, som original, música e ambiente prontos para emissão com um clique, mesmo quando o material chega da montagem sem mistura.",
 "hero_new": "Grupos, buses AUX, sidechain e entrega em stems",
-"hero_cap": "A página VIDEO: guião, imagem e timeline num só ecrã. O prompter segue a sua voz.",
 "cta_trial": "Transferir – experimente grátis durante 7 dias",
 "cta_more": "O que tem dentro",
 "cta_manual": "Manual",

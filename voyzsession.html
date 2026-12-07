@@ -536,7 +536,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="feature">
  <div class="feature-icon">Edit</div>
  <h3 data-i18n="n3_h">Menü Bearbeiten</h3>
- <p data-i18n="n3_p">Rückgängig und Wiederholen arbeiten mit benanntem Verlauf; Ausschneiden, Kopieren und Einfügen funktionieren für mehrere Clips und für Bereiche über mehrere Spuren. Wird an einer Stelle Zeit eingefügt, rutscht alles dahinter nach hinten; wird ein Bereich gelöscht, rückt der Rest nach. Clips, Automation und Marker bleiben dabei synchron. Dazu kommen ein Raster in Sekunden oder Frames, fünf Blendenformen und frei belegbare Tastaturbefehle.</p>
+ <p data-i18n="n3_p">Jeder Bearbeitungsschritt erscheint mit seinem Namen im Undo-Verlauf; ein Klick dort nimmt alles bis zu diesem Schritt zurück. Ausschneiden, Kopieren und Einfügen funktionieren für mehrere Clips und für Bereiche über mehrere Spuren. Wird an einer Stelle Zeit eingefügt, rutscht alles dahinter nach hinten; wird ein Bereich gelöscht, rückt der Rest nach. Clips, Automation und Marker bleiben dabei synchron. Dazu kommen ein Raster in Sekunden oder Frames, fünf Blendenformen und frei belegbare Tastaturbefehle.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Stems</div>
@@ -858,7 +858,7 @@ const i18n = {
  n2_h: 'Sidechain für Plugins und EQ',
  n2_p: 'Das Eingangssignal eines AUX-Busses steuert den Detektor eines Plugins oder ein dynamisches EQ-Band. In den Mischarten Trailer und Beitrag legt AUTO MIX dafür einen Sprecher-Key an, sodass Musik und Atmo nur in den Frequenzbereichen von Sprecher und O-Ton nachgeben.',
  n3_h: 'Menü Bearbeiten',
- n3_p: 'Rückgängig und Wiederholen arbeiten mit benanntem Verlauf; Ausschneiden, Kopieren und Einfügen funktionieren für mehrere Clips und für Bereiche über mehrere Spuren. Wird an einer Stelle Zeit eingefügt, rutscht alles dahinter nach hinten; wird ein Bereich gelöscht, rückt der Rest nach. Clips, Automation und Marker bleiben dabei synchron. Dazu kommen ein Raster in Sekunden oder Frames, fünf Blendenformen und frei belegbare Tastaturbefehle.',
+ n3_p: 'Jeder Bearbeitungsschritt erscheint mit seinem Namen im Undo-Verlauf; ein Klick dort nimmt alles bis zu diesem Schritt zurück. Ausschneiden, Kopieren und Einfügen funktionieren für mehrere Clips und für Bereiche über mehrere Spuren. Wird an einer Stelle Zeit eingefügt, rutscht alles dahinter nach hinten; wird ein Bereich gelöscht, rückt der Rest nach. Clips, Automation und Marker bleiben dabei synchron. Dazu kommen ein Raster in Sekunden oder Frames, fünf Blendenformen und frei belegbare Tastaturbefehle.',
  n4_h: 'Stems und Einzelspuren',
  n4_p: 'Ein Export erzeugt die Mischung, einen Stem je Gruppe und AUX-Bus und auf Wunsch jede Spur einzeln, wahlweise roh, mit Kanalzug oder mit Fader und Pan. Im MXF können Gruppen und AUX-Busse eine eigene Tonspur belegen. Die Export-Warteschlange arbeitet Aufträge aus mehreren Projekten nacheinander ab.',
  n5_h: 'Mixer',
@@ -1006,7 +1006,7 @@ const i18n = {
  n2_h: 'Sidechain for plugins and EQ',
  n2_p: 'The input of an AUX bus drives the detector of a plugin or a dynamic EQ band. In the Trailer and Report mix styles, AUTO MIX sets up a voice key for this, so that music and ambience give way only in the frequency ranges of voice and original sound.',
  n3_h: 'Edit menu',
- n3_p: 'Undo and redo work with a named history; cut, copy and paste work for several clips and for ranges across several tracks. When time is inserted at a point, everything after it moves later; when a range is deleted, the rest moves up. Clips, automation and markers stay in sync. Added to that: a grid in seconds or frames, five fade shapes and freely assignable keyboard shortcuts.',
+ n3_p: 'Every edit appears by name in the undo history; one click there takes everything back up to that step. Cut, copy and paste work for several clips and for ranges across several tracks. When time is inserted at a point, everything after it moves later; when a range is deleted, the rest moves up. Clips, automation and markers stay in sync. Added to that: a grid in seconds or frames, five fade shapes and freely assignable keyboard shortcuts.',
  n4_h: 'Stems and single tracks',
  n4_p: 'One export creates the mix, a stem per group and AUX bus and, if required, every track on its own: raw, with its channel strip or with fader and pan. In the MXF, groups and AUX buses can occupy a sound track of their own. The export queue processes jobs from several projects one after another.',
  n5_h: 'Mixer',

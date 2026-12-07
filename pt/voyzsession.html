@@ -143,7 +143,9 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 74%,rgba(0,0,0,0) 100%);
  mask-image:linear-gradient(180deg,#000 0%,#000 74%,rgba(0,0,0,0) 100%)}
 .hero-art:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
-.hero-copy{position:relative;z-index:2;max-width:900px;margin:-18px auto 0;padding:0 24px;text-align:center}
+/* Breit: der Text setzt ABSTAND unter dem Bild, statt auf seinen Auslauf zu rutschen (Nutzer 07.12.:
+   "klebt zu sehr am Hero"). Schmal bleibt die leichte Ueberlappung, dort ist der Auslauf kurz. */
+.hero-copy{position:relative;z-index:2;max-width:900px;margin:40px auto 0;padding:0 24px;text-align:center}
 @media(max-width:900px){.hero-copy{margin-top:-8px}}
 @media(max-width:900px){.hero-art{margin-top:16px;padding:0 16px}}
 .lockup{display:flex;align-items:center;justify-content:center;margin:16px 0 0}

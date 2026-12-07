@@ -127,6 +127,19 @@ PLACEHOLDER_EN = {"z. B.": "e.g.", "Name und Version": "name and version"}
 # Bild-Alternativtexte. Auf einer englischen Seite darf kein deutscher alt-Text
 # stehen - er zaehlt fuer Screenreader und die Bildersuche.
 ALT_EN = {
+ "voyzSESSION PRO, Seite VIDEO: Prompter mit Skript, Videobild mit Timecode, Spuren in der Zeitleiste": "voyzSESSION PRO, VIDEO page: prompter with script, video picture with timecode, tracks in the timeline",
+ "voyzSESSION PRO, Seite AUDIO: Script Editor mit transkribierter Aufnahme über der Zeitleiste": "voyzSESSION PRO, AUDIO page: Script Editor with the transcribed recording above the timeline",
+ "voyzSESSION PRO, Seite EDIT: Spuren mit Rollen, Wellenformen und Lautheitsverlauf der Mischung": "voyzSESSION PRO, EDIT page: tracks with roles, waveforms and the loudness lane of the mix",
+ "voyzSESSION PRO, Seite MIXER: Kanalzüge mit Klangmodulen, Inserts, Sends, Gruppen, Master und Lautheitsmessung": "voyzSESSION PRO, MIXER page: channel strips with sound modules, inserts, sends, groups, master and loudness metering",
+ "Klangmodul REPAIR": "Sound module REPAIR",
+ "Klangmodul NR": "Sound module NR",
+ "Klangmodul EQ": "Sound module EQ",
+ "Klangmodul TAME": "Sound module TAME",
+ "Klangmodul DE-ESS": "Sound module DE-ESS",
+ "Klangmodul COMP": "Sound module COMP",
+ "Klangmodul DE-BREATH": "Sound module DE-BREATH",
+ "Klangmodul SATURATE": "Sound module SATURATE",
+ "Klangmodul REVERB": "Sound module REVERB",
  "pegelWERK loudness METER PRO auf iPad": "pegelWERK loudness METER PRO on iPad",
  "loudness METER auf iPhone, Meters-Page": "loudness METER on iPhone, meters page",
  "loudness METER auf iPhone, Spectrum-Page": "loudness METER on iPhone, spectrum page",

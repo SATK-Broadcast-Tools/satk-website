@@ -48,9 +48,15 @@
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Voice Recording & Broadcast Mixing",
  "operatingSystem": "macOS 14+",
+ "softwareVersion": "2.1.0",
  "url": "https://pegelwerk.com/voyzsession",
- "image": "https://pegelwerk.com/img-voyzsession-pro.webp?v=2",
- "screenshot": "https://pegelwerk.com/img-voyzsession-pro.webp?v=2",
+ "image": "https://pegelwerk.com/img-voyz-video-1920.webp?v=1",
+ "screenshot": [
+  "https://pegelwerk.com/img-voyz-video-1920.webp?v=1",
+  "https://pegelwerk.com/img-voyz-mixer-1920.webp?v=1",
+  "https://pegelwerk.com/img-voyz-edit-1920.webp?v=1",
+  "https://pegelwerk.com/img-voyz-audio-1920.webp?v=1"
+ ],
  "offers": [
  {
  "@type": "Offer",
@@ -82,7 +88,7 @@
 </script>
 <style>
 :root{
- --bg:#0a0a0b;--sf:#101114;--bd:#1a1a20;--ac:#12d0ff;--haus:#4fb99a;--tx:#e8e8ec;--mu:#9a9aa8;--mu2:#d4d4dc;
+ --bg:#0a0a0b;--sf:#101114;--sf2:#0d0e12;--bd:#1a1a20;--ac:#12d0ff;--haus:#4fb99a;--tx:#e8e8ec;--mu:#9a9aa8;--mu2:#d4d4dc;
  --bl:#2b4bd8;--gr:#4fb99a;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -101,28 +107,18 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .nav-platforms a{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;color:var(--mu2);text-decoration:none;transition:all .2s}
 .nav-platforms a.active{background:var(--haus);color:#0a0a0b}
 .nav-platforms a:hover:not(.active){color:var(--tx);background:rgba(255,255,255,.04)}
-.lang-sw{display:flex;align-items:center;gap:6px}
-.lang{font-size:10px;letter-spacing:1px;color:var(--mu);cursor:pointer;transition:color .2s}
-.lang:hover{color:var(--tx)}
-.lang.active{color:var(--haus)}
-.lang-sep{color:var(--mu);font-size:11px}
 
-/* ── Postkarten-Grundelemente ────────────────────────────────────────── */
-/* Farbfeld statt Schwarz: drei weiche Blasen ueber #0a0a0b, wie auf der
-   IBC-Karte (Cyan oben rechts, Tiefblau links, pegelWERK-Gruen unten rechts). */
+/* ── Farbfeld (wie die IBC-Karte) ────────────────────────────────────── */
+/* Drei weiche Blasen ueber #0a0a0b. Absolute Groessen, damit sie gleich gross
+   bleiben, egal wie hoch das Feld ist; unten ausgeblendet, damit das
+   overflow:hidden keine Kante schneidet. */
 .field{position:relative;isolation:isolate;overflow:hidden;background:var(--bg)}
-/* Die Blasen in ABSOLUTEN Groessen, nicht in Prozent der Sektionshoehe: nur so
-   bleiben sie gleich gross, egal wie hoch das gemeinsame Feld gerade ist. Hero
-   und ASSIST/MANUAL teilen sich EIN .field - zwei getrennte Felder liessen die
-   Verlaeufe an der Grenze neu anfangen, und genau das ergab dort eine Kante. */
 .field::before{content:"";position:absolute;inset:-6% -5%;z-index:-2;pointer-events:none;background:
- radial-gradient(880px 620px at 78% 8%, rgba(18,208,255,.34) 0%, rgba(18,208,255,0) 70%),
- radial-gradient(820px 700px at 6% 46%, rgba(43,75,216,.34) 0%, rgba(43,75,216,0) 72%),
- radial-gradient(680px 540px at 94% 88%, rgba(79,185,154,.16) 0%, rgba(79,185,154,0) 72%);
- /* Unten ausblenden: sonst schneidet das overflow:hidden des Feldes die untere
-    Blase glatt ab und es entsteht dort dieselbe Kante wie vorher in der Mitte. */
- -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 78%,rgba(0,0,0,0) 100%);
- mask-image:linear-gradient(180deg,#000 0%,#000 78%,rgba(0,0,0,0) 100%)}
+ radial-gradient(880px 620px at 78% 6%, rgba(18,208,255,.30) 0%, rgba(18,208,255,0) 70%),
+ radial-gradient(820px 700px at 6% 30%, rgba(43,75,216,.34) 0%, rgba(43,75,216,0) 72%),
+ radial-gradient(680px 540px at 94% 70%, rgba(79,185,154,.14) 0%, rgba(79,185,154,0) 72%);
+ -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 80%,rgba(0,0,0,0) 100%);
+ mask-image:linear-gradient(180deg,#000 0%,#000 80%,rgba(0,0,0,0) 100%)}
 
 .eyebrow{font-family:'Arimo',sans-serif;font-weight:700;font-size:clamp(11px,1.15vw,14px);
  letter-spacing:.22em;text-transform:uppercase;color:var(--ac);text-align:center}
@@ -130,25 +126,12 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  line-height:1.02;letter-spacing:-.8px;color:var(--tx);text-align:center}
 .subline{font-size:clamp(15px,1.7vw,20px);color:var(--mu);text-align:center}
 
-/* ── Hero ────────────────────────────────────────────────────────────── */
-.hero{padding-bottom:40px}
-/* Die Flaeche ist bereits perspektivisch gekippt und traegt ihren Schatten
-   (make_hero.py, 4-Punkt-Projektion) - deshalb kein CSS-transform noetig.
-   Der obere Rand wird beschnitten wie auf der Karte (dort hy = -26 mm). */
-.hero-art{position:relative;max-width:1120px;margin:0 auto;padding:0 32px;
- aspect-ratio:2.3/1;max-height:58vh}
-/* Statt eines Deck-Verlaufs wird die Flaeche selbst ausgeblendet - so laeuft
-   das Farbfeld ohne sichtbare Kante weiter (Bildunterkante = kein Absatz). */
-.hero-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 82%;
- -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 34%,rgba(0,0,0,.55) 62%,rgba(0,0,0,0) 96%);
- mask-image:linear-gradient(180deg,#000 0%,#000 34%,rgba(0,0,0,.55) 62%,rgba(0,0,0,0) 96%)}
-.hero-copy{position:relative;z-index:2;max-width:900px;margin:-18px auto 0;padding:0 24px;text-align:center}
-@media(max-width:900px){.hero-copy{margin-top:-8px}}
+/* ── Hero: Text oben, darunter die Videoseite der App ───────────────── */
+.hero{padding:64px 0 0}
+.hero-copy{position:relative;z-index:2;max-width:900px;margin:0 auto;padding:0 24px;text-align:center}
 .lockup{display:flex;align-items:center;justify-content:center;gap:14px;margin:16px 0 0}
-/* Wortmarke als Text statt als PNG. Der Produktname stand vorher nur im
-   alt-Attribut, damit war die H1 fuer Suchmaschinen praktisch leer - alle
-   anderen Produktseiten fuehren ihren Namen als Text. Die vier Eckklammern
-   des Lockups kommen aus acht Gradienten, ohne Zusatz-Markup. */
+/* Wortmarke als Text (H1 traegt den Produktnamen fuer Suchmaschinen); die vier
+   Eckklammern des Lockups kommen aus acht Gradienten. */
 .wm{font-family:'Arimo',sans-serif;font-weight:700;line-height:1;letter-spacing:-.01em;
  font-size:clamp(30px,5.2vw,62px);padding:.34em .46em;display:inline-block;
  background:
@@ -166,7 +149,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  color:var(--bg);background:var(--ac);border-radius:8px;padding:.16em .42em;line-height:1}
 .hero-copy .claim{margin-top:26px}
 .hero-copy .subline{margin-top:12px}
-.tagline{max-width:660px;margin:22px auto 0;color:var(--mu2);font-size:15px;line-height:1.75;text-align:center;text-wrap:balance}
+.tagline{max-width:680px;margin:22px auto 0;color:var(--mu2);font-size:15px;line-height:1.75;text-align:center;text-wrap:balance}
 .cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px}
 .btn-primary,.btn-ghost{display:inline-block;font-family:'Arimo',sans-serif;font-weight:700;font-size:14px;
  letter-spacing:.05em;padding:14px 28px;border-radius:10px;text-decoration:none;transition:all .15s}
@@ -174,18 +157,40 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .btn-primary:hover{opacity:.85}
 .btn-ghost{color:var(--mu2);border:1px solid var(--bd)}
 .btn-ghost:hover{color:var(--tx);border-color:rgba(18,208,255,.35)}
-/* Ehrlicher Vorlauf-Hinweis: die Seite beschreibt das kommende Update. */
-.notice{max-width:640px;margin:30px auto 0;padding:13px 22px;border:1px solid rgba(18,208,255,.32);
- border-radius:10px;background:rgba(18,208,255,.06);color:var(--mu2);font-size:13px;line-height:1.65;text-align:center}
-.notice b{color:var(--ac);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-family:'Arimo',sans-serif}
+
+/* Versionshinweis: fuehrt zum Changelog */
+.pill{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:6px 14px 6px 6px;border-radius:999px;
+ border:1px solid rgba(18,208,255,.30);background:rgba(18,208,255,.06);color:var(--mu2);font-size:13px;
+ text-decoration:none;transition:border-color .2s,background .2s}
+.pill:hover{border-color:rgba(18,208,255,.6);background:rgba(18,208,255,.1)}
+.pill b{font-family:'Arimo',sans-serif;font-size:11px;letter-spacing:.12em;color:var(--bg);background:var(--ac);
+ border-radius:999px;padding:4px 10px;font-weight:700;white-space:nowrap}
+.pill::after{content:"→";color:var(--ac)}
+
+/* Das Bild der Videoseite: grosses Fenster mit Lichtkante */
+.hero-shot{position:relative;max-width:1240px;margin:56px auto 0;padding:0 32px}
+.hero-shot::before{content:"";position:absolute;left:12%;right:12%;top:8%;bottom:-4%;z-index:-1;
+ background:radial-gradient(closest-side,rgba(18,208,255,.30),rgba(43,75,216,.18) 55%,rgba(0,0,0,0));filter:blur(30px)}
+.shot{display:block;position:relative;border-radius:14px;overflow:hidden;
+ border:1px solid rgba(255,255,255,.10);background:#111216;
+ box-shadow:0 40px 90px -30px rgba(0,0,0,.85),0 0 0 1px rgba(18,208,255,.06);cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto}
+.shot::after{content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.zoom-ic{position:absolute;right:14px;bottom:14px;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;
+ background:rgba(10,10,11,.72);border:1px solid rgba(255,255,255,.14);color:var(--tx);opacity:0;transform:translateY(4px);
+ transition:opacity .2s,transform .2s;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.shot:hover .zoom-ic,.shot:focus-visible .zoom-ic{opacity:1;transform:none}
+.shot:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.hero-cap{max-width:1240px;margin:14px auto 0;padding:0 32px;color:var(--mu);font-size:13px;text-align:center}
 
 /* ── Sektionen ───────────────────────────────────────────────────────── */
-.section{max-width:1120px;margin:0 auto;padding:104px 32px 0}
+.section{max-width:1120px;margin:0 auto;padding:112px 32px 0}
 .section-h2{font-family:'Arimo',sans-serif;font-size:clamp(26px,3.5vw,40px);font-weight:700;letter-spacing:-.5px;line-height:1.1;text-align:center;margin:16px 0 14px}
-.section-intro{color:var(--mu2);font-size:15px;line-height:1.75;text-align:center;max-width:700px;margin:0 auto 56px;text-wrap:balance}
+.section-intro{color:var(--mu2);font-size:15px;line-height:1.75;text-align:center;max-width:720px;margin:0 auto 52px;text-wrap:balance}
 
 /* ── Zwei-Spalten-Vergleich ASSIST / MANUAL ──────────────────────────── */
-.modes-body{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:104px 32px 96px}
+.modes-body{position:relative;z-index:2;max-width:1120px;margin:0 auto;padding:112px 32px 96px}
 .modes-rule{height:1px;background:rgba(18,208,255,.45);margin:22px 0 40px}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:0}
 .mode{padding:0 44px}
@@ -215,18 +220,73 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .band-row dd{color:var(--mu2);font-size:14px;line-height:1.6}
 .band-row dd a{color:var(--ac);text-decoration:none;border-bottom:1px solid rgba(18,208,255,.35)}
 .band-row dd a:hover{border-bottom-color:var(--ac)}
-@media(max-width:720px){
- .band-row{grid-template-columns:1fr;gap:6px}
-}
+@media(max-width:720px){.band-row{grid-template-columns:1fr;gap:6px}}
 
-/* ── Feature-Karten ──────────────────────────────────────────────────── */
+/* ── Rundgang: vier Seiten der App ───────────────────────────────────── */
+.tour-tabs{display:flex;justify-content:center;gap:4px;margin:0 auto 26px;padding:4px;width:max-content;max-width:100%;
+ background:rgba(255,255,255,.03);border:1px solid var(--bd);border-radius:12px}
+.tour-tab{font-family:'Arimo',sans-serif;font-weight:700;font-size:12px;letter-spacing:.14em;color:var(--mu2);
+ background:none;border:0;border-radius:9px;padding:10px 20px;cursor:pointer;transition:background .2s,color .2s}
+.tour-tab:hover{color:var(--tx);background:rgba(255,255,255,.04)}
+.tour-tab[aria-selected="true"]{background:rgba(18,208,255,.14);color:var(--ac);box-shadow:inset 0 -2px 0 var(--ac)}
+.tour-tab:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.tour-panel[hidden]{display:none}
+.tour-panel .shot{animation:fade .35s ease}
+.tour-cap{max-width:760px;margin:18px auto 0;color:var(--mu2);font-size:15px;line-height:1.7;text-align:center;text-wrap:balance}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media(max-width:520px){.tour-tab{padding:9px 12px;font-size:11px;letter-spacing:.08em}}
+
+/* ── Karten (Neu in 2.1 / Highlights) ────────────────────────────────── */
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .feature{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:32px 28px;transition:transform .3s ease,border-color .3s ease}
 .feature:hover{transform:translateY(-3px);border-color:rgba(18,208,255,.22)}
 .feature-icon{font-family:'Arimo',sans-serif;font-size:11px;font-weight:700;letter-spacing:.22em;color:var(--ac);margin-bottom:14px;text-transform:uppercase}
 .feature h3{font-family:'Arimo',sans-serif;font-size:19px;font-weight:700;letter-spacing:-.2px;margin-bottom:10px;color:var(--tx)}
 .feature p{font-size:14px;color:var(--mu2);line-height:1.7}
+.features.new .feature{background:linear-gradient(180deg,rgba(18,208,255,.06),rgba(18,208,255,0) 60%),var(--sf);border-color:rgba(18,208,255,.16)}
 
+/* ── Klangmodule: Galerie mit Vergroesserung ─────────────────────────── */
+.chain{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 4px;margin:-22px auto 44px;
+ font-family:'Arimo',sans-serif;font-weight:700;font-size:11px;letter-spacing:.14em;color:var(--mu)}
+.chain span{padding:5px 10px;border:1px solid var(--bd);border-radius:6px;background:var(--sf);color:var(--mu2)}
+.chain i{font-style:normal;color:rgba(18,208,255,.55);padding:0 2px}
+.mods{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.mod{display:flex;flex-direction:column;background:var(--sf);border:1px solid var(--bd);border-radius:14px;overflow:hidden;
+ transition:border-color .25s,transform .25s}
+.mod:hover{border-color:rgba(18,208,255,.28);transform:translateY(-3px)}
+.mod-shot{position:relative;display:block;aspect-ratio:16/10;background:var(--sf2);cursor:zoom-in;overflow:hidden;
+ border-bottom:1px solid var(--bd)}
+.mod-shot img{width:100%;height:100%;object-fit:contain;padding:10px;transition:transform .35s ease}
+.mod:hover .mod-shot img{transform:scale(1.035)}
+.mod-shot:hover .zoom-ic,.mod-shot:focus-visible .zoom-ic{opacity:1;transform:none}
+.mod-shot:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
+.mod-txt{padding:18px 20px 22px}
+.mod-txt h3{font-family:'Arimo',sans-serif;font-weight:700;font-size:15px;letter-spacing:.14em;color:var(--tx);margin-bottom:6px}
+.mod-txt h3 small{font-size:10px;letter-spacing:.14em;color:var(--ac);margin-right:8px}
+.mod-txt p{font-size:13.5px;color:var(--mu2);line-height:1.65}
+
+/* ── Lightbox ────────────────────────────────────────────────────────── */
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;
+ background:rgba(6,6,8,.94);color:var(--tx);overscroll-behavior:contain}
+.lb::backdrop{background:rgba(6,6,8,.6)}
+.lb[open]{display:grid;grid-template-rows:auto 1fr auto}
+.lb-top{display:flex;justify-content:space-between;align-items:center;padding:14px 18px}
+.lb-count{font-family:'Arimo',sans-serif;font-weight:700;font-size:12px;letter-spacing:.18em;color:var(--mu)}
+.lb-stage{position:relative;display:flex;align-items:center;justify-content:center;min-height:0;padding:0 72px}
+.lb-stage img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:10px;
+ box-shadow:0 30px 80px rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.08)}
+.lb-cap{padding:16px 24px 22px;text-align:center;color:var(--mu2);font-size:14px;line-height:1.6;max-width:880px;margin:0 auto;min-height:56px}
+.lb-cap b{font-family:'Arimo',sans-serif;letter-spacing:.14em;color:var(--tx);margin-right:8px}
+.lb-btn{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;cursor:pointer;color:var(--tx);
+ background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:background .2s,border-color .2s}
+.lb-btn:hover{background:rgba(18,208,255,.14);border-color:rgba(18,208,255,.4)}
+.lb-btn:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%)}
+.lb-prev{left:14px}
+.lb-next{right:14px}
+.lb.single .lb-prev,.lb.single .lb-next,.lb.single .lb-count{visibility:hidden}
+@media(max-width:700px){.lb-stage{padding:0 8px}.lb-prev,.lb-next{top:auto;bottom:-58px;transform:none}.lb-prev{left:18px}.lb-next{right:18px}
+ .lb-cap{padding-left:76px;padding-right:76px;font-size:13px}}
 
 /* ── Workflow ────────────────────────────────────────────────────────── */
 .workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
@@ -235,33 +295,34 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .workflow-step h3{font-family:'Arimo',sans-serif;font-size:14px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px;color:var(--tx)}
 .workflow-step p{font-size:13px;color:var(--mu2);line-height:1.7}
 
-@media(max-width:760px){
- .hero-art{aspect-ratio:1.7/1}
-}
+@media(max-width:980px){.mods{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
  nav{padding:14px 20px}
  .nav-links{gap:18px}
  .features,.workflow{grid-template-columns:1fr}
- .section{padding:72px 20px 0}
- .modes-body{padding:72px 20px 72px}
+ .section{padding:80px 20px 0}
+ .modes-body{padding:80px 20px 72px}
+ .hero{padding-top:44px}
+ .hero-shot,.hero-cap{padding:0 16px}
 }
+@media(max-width:620px){.mods{grid-template-columns:1fr}}
 @media(max-width:600px){
  .nav-links a{display:none}
  .lockup{flex-direction:row;gap:10px}
 }
 
-.feature,.workflow-step{opacity:0;animation:rise .6s ease forwards}
-.feature:nth-child(1),.workflow-step:nth-child(1){animation-delay:.06s}
-.feature:nth-child(2),.workflow-step:nth-child(2){animation-delay:.13s}
-.feature:nth-child(3),.workflow-step:nth-child(3){animation-delay:.2s}
-.feature:nth-child(4),.workflow-step:nth-child(4){animation-delay:.27s}
-.feature:nth-child(5){animation-delay:.34s}
-.feature:nth-child(6){animation-delay:.41s}
-.feature:nth-child(7){animation-delay:.48s}
-.feature:nth-child(8){animation-delay:.55s}
-.feature:nth-child(9){animation-delay:.62s}
+.feature,.workflow-step,.mod{opacity:0;animation:rise .6s ease forwards}
+.feature:nth-child(1),.workflow-step:nth-child(1),.mod:nth-child(1){animation-delay:.06s}
+.feature:nth-child(2),.workflow-step:nth-child(2),.mod:nth-child(2){animation-delay:.12s}
+.feature:nth-child(3),.workflow-step:nth-child(3),.mod:nth-child(3){animation-delay:.18s}
+.feature:nth-child(4),.workflow-step:nth-child(4),.mod:nth-child(4){animation-delay:.24s}
+.feature:nth-child(5),.mod:nth-child(5){animation-delay:.3s}
+.feature:nth-child(6),.mod:nth-child(6){animation-delay:.36s}
+.feature:nth-child(7),.mod:nth-child(7){animation-delay:.42s}
+.feature:nth-child(8),.mod:nth-child(8){animation-delay:.48s}
+.feature:nth-child(9),.mod:nth-child(9){animation-delay:.54s}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-@media(prefers-reduced-motion:reduce){.feature,.workflow-step{opacity:1;animation:none}}
+@media(prefers-reduced-motion:reduce){.feature,.workflow-step,.mod{opacity:1;animation:none}.tour-panel .shot{animation:none}}
 
 /* ── Footer (3-spaltig) ──────────────────────────────────────────────── */
 footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255,255,.06);background:#15161a;text-align:left}
@@ -279,9 +340,7 @@ footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255
 
 h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
-/* Kopfzeile: gleiche Masse auf jeder Seite, auch unterhalb 900 px.
-   Die Uebersichtsseiten hatten diese Stufen, die Produktseiten nicht --
-   dadurch wuchsen die Mac/iOS-Pillen beim Wechsel auf eine Produktseite. */
+/* Kopfzeile: gleiche Masse auf jeder Seite, auch unterhalb 900 px. */
 @media(max-width:900px){nav{padding:14px 20px;gap:12px}.nav-platforms a{font-size:9px;padding:6px 12px;letter-spacing:1px}}
 @media(max-width:600px){nav{padding:12px 16px;gap:8px}.nav-platforms a{font-size:8px;padding:5px 10px;letter-spacing:.8px}}
 </style>
@@ -315,28 +374,34 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
 </nav>
 
-<!-- ╔══ Hero: gekippte Flaeche ueber dem Farbfeld ═══════════════════════╗ -->
+<!-- ╔══ Hero: Text, darunter die Videoseite der App ═══════════════════╗ -->
 <div class="field">
 <header class="hero">
- <div class="hero-art">
- <img src="img-voyz-hero-mixer-1056.webp?v=5" width="1056" height="662"
-      srcset="img-voyz-hero-mixer-640.webp?v=5 640w, img-voyz-hero-mixer-900.webp?v=5 900w, img-voyz-hero-mixer-1056.webp?v=5 1056w, img-voyz-hero-mixer-2112.webp?v=5 2112w"
-      sizes="(max-width: 1120px) calc(100vw - 64px), 1056px"
-      alt="voyzSESSION PRO: Mischpult mit Voice-, Audio- und Gruppenkanaelen, Timeline mit Wellenformen">
- </div>
  <div class="hero-copy">
- <p class="eyebrow">A DAW made for voice productions</p>
+ <p class="eyebrow">A DAW made for broadcast voice production</p>
  <h1 class="lockup">
  <span class="wm"><span class="a">voyz</span><span class="b">SESSION</span></span>
  <span class="chip">PRO</span>
  </h1>
  <p class="claim">Record. Auto Mix. Deliver.</p>
  <p class="subline" data-i18n="hero_sub">Kein Overkill. Nur Workflow.</p>
- <p class="tagline" data-i18n="hero_tag">Die DAW für Sprachproduktion: Voice-over, Beitrag, Podcast, Hörspiel. Du sprichst, voyzSESSION mischt - Stimme, O-Ton, Musik und Atmo mit einem Klick sendefertig, auch wenn das Material ungemischt aus dem Schnitt kommt.</p>
+ <p class="tagline" data-i18n="hero_tag">Die DAW für Sprachproduktion in Sender und Postproduktion: Voice-over, Beitrag, Trailer, Podcast, Hörspiel. Du sprichst, voyzSESSION mischt - Stimme, O-Ton, Musik und Atmo mit einem Klick sendefertig, auch wenn das Material ungemischt aus dem Schnitt kommt.</p>
  <div class="cta-row">
  <a class="btn-primary" href="/mac" data-i18n="cta_trial">Download – kostenlos 7 Tage testen</a>
- <a class="btn-ghost" href="#modes" data-i18n="cta_more">Was drinsteckt</a>
+ <a class="btn-ghost" href="#tour" data-i18n="cta_more">Was drinsteckt</a>
  </div>
+ <a class="pill" href="/changelog"><b>NEW · 2.1.0</b><span data-i18n="hero_new">Gruppen, AUX-Busse, Sidechain und Auslieferung in Stems</span></a>
+ </div>
+
+ <div class="hero-shot">
+ <a class="shot" href="img-voyz-video-2560.webp?v=1" data-lb="hero" data-cap="#cap-hero">
+ <img src="img-voyz-video-1920.webp?v=1" width="1920" height="1048"
+      srcset="img-voyz-video-1280.webp?v=1 1280w, img-voyz-video-1920.webp?v=1 1920w, img-voyz-video-2560.webp?v=1 2560w"
+      sizes="(max-width: 1240px) calc(100vw - 32px), 1176px" fetchpriority="high"
+      alt="voyzSESSION PRO, Seite VIDEO: Prompter mit Skript, Videobild mit Timecode, Spuren in der Zeitleiste">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="hero-cap" id="cap-hero" data-i18n="hero_cap">Die Seite VIDEO: Skript, Bild und Zeitleiste auf einem Schirm. Der Prompter folgt deiner Stimme.</p>
  </div>
 </header>
 
@@ -352,7 +417,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <p class="mode-sub" data-i18n="m_assist_sub">Klang formen, normgerecht abliefern</p>
  <ul>
  <li data-i18n="m_a1">Intelligenter AUTO MIX aus bis zu 32 Spuren, auch aus ungemischtem Rohmaterial</li>
- <li data-i18n="m_a2">Smarte Effekte je Spur: neun Bausteine, vom AUTO MIX eingestellt</li>
+ <li data-i18n="m_a2">Sechs Mischarten von Beitrag bis Hörbuch, dazu eigene Mischarten nach Gehör</li>
  <li data-i18n="m_a3">Sendefertig nach R128 · A/85 · TR-B32 · OP-59</li>
  <li data-i18n="m_a4">Intelligenter Prompter, der der Stimme folgt</li>
  <li data-i18n="m_a5">V-PUNCH: Versprecher sprachgesteuert neu einsprechen</li>
@@ -364,10 +429,10 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <p class="mode-sub" data-i18n="m_manual_sub">Editieren und Mischen nach DAW-Standard</p>
  <ul>
  <li data-i18n="m_m1">Volle Kontrolle über jedes Modul - der AUTO MIX liefert den Startpunkt</li>
- <li data-i18n="m_m2">Fades, Crossfades, Regionen und Automation wie in jeder DAW</li>
- <li data-i18n="m_m3">AU, AUv3 und VST3 auf jedem Kanal</li>
- <li data-i18n="m_m4">MXF: auf jede gewünschte Spur einbetten</li>
- <li data-i18n="m_m5">Hardware-Konsole und Stream Deck anschließen</li>
+ <li data-i18n="m_m2">Gruppen, AUX-Busse, Sends und Sidechain mit freiem Routing</li>
+ <li data-i18n="m_m3">AU, AUv3 und VST3 auf jeder Spur, jeder Gruppe und jedem AUX</li>
+ <li data-i18n="m_m4">Undo-Verlauf, Bereich über mehrere Spuren, Raster, Blendenformen und Automation</li>
+ <li data-i18n="m_m5">Hardware-Konsole, Mackie Control und Stream Deck anschließen</li>
  <li data-i18n="m_m6">Fernaufnahme ohne Aggregat-Gerät</li>
  </ul>
  </div>
@@ -376,11 +441,15 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <dl class="band">
  <div class="band-row">
  <dt>International Delivery</dt>
- <dd data-i18n="b_delivery">MXF mit 8 Sound-Tracks, M&amp;E der Quelle bleibt erhalten · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · WAV · SRT/VTT</dd>
+ <dd data-i18n="b_delivery">MXF mit bis zu 16 Tonspuren nach eigener Belegung, M&amp;E der Quelle bleibt erhalten · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · Stems je Gruppe und AUX · WAV · SRT/VTT</dd>
+ </div>
+ <div class="band-row">
+ <dt>Interchange</dt>
+ <dd data-i18n="b_exchange">AAF aus dem Schnitt importieren, AAF mit Medien zurückgeben, Reconform aus alter und neuer Bild-EDL</dd>
  </div>
  <div class="band-row">
  <dt>Plugins</dt>
- <dd data-i18n="b_plugins">AU, AUv3 und VST3, fünf Insert-Plätze je Kanal, dazu Voice-, IT/FX- und Master-Gruppe (macOS)</dd>
+ <dd data-i18n="b_plugins">AU, AUv3 und VST3, fünf Insert-Plätze je Spur, Gruppe, AUX und Master, Sidechain aus jedem AUX (macOS)</dd>
  </div>
  <div class="band-row">
  <dt>Remote Session</dt>
@@ -395,6 +464,178 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </section>
 </div>
 
+<!-- ╔══ Rundgang: VIDEO / AUDIO / EDIT / MIXER ═════════════════════════╗ -->
+<section class="section" id="tour">
+ <p class="eyebrow" data-i18n="t_label">Rundgang</p>
+ <h2 class="section-h2" data-i18n="t_title">Vier Seiten, eine Session</h2>
+ <p class="section-intro" data-i18n="t_intro">Vom ersten Wort bis zur fertigen Lieferung bleibst du in derselben Session. Klick auf ein Bild für die große Ansicht.</p>
+
+ <div class="tour-tabs" role="tablist">
+ <button class="tour-tab" role="tab" id="tab-video" aria-controls="pan-video" aria-selected="false" tabindex="-1">VIDEO</button>
+ <button class="tour-tab" role="tab" id="tab-audio" aria-controls="pan-audio" aria-selected="false" tabindex="-1">AUDIO</button>
+ <button class="tour-tab" role="tab" id="tab-edit" aria-controls="pan-edit" aria-selected="true">EDIT</button>
+ <button class="tour-tab" role="tab" id="tab-mixer" aria-controls="pan-mixer" aria-selected="false" tabindex="-1">MIXER</button>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-video" aria-labelledby="tab-video" hidden>
+ <a class="shot" href="img-voyz-video-2560.webp?v=1" data-lb="tour" data-cap="#cap-video">
+ <img src="img-voyz-video-1280.webp?v=1" width="1280" height="699" loading="lazy"
+      srcset="img-voyz-video-1280.webp?v=1 1280w, img-voyz-video-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, Seite VIDEO: Prompter mit Skript, Videobild mit Timecode, Spuren in der Zeitleiste">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-video" data-i18n="t_video">VIDEO: Skript, Bild und Zeitleiste auf einer Seite. Der Prompter folgt deiner Stimme in jeder Sprache, die dein Mac erkennt, Timecode und Spuren laufen mit.</p>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-audio" aria-labelledby="tab-audio" hidden>
+ <a class="shot" href="img-voyz-audio-2560.webp?v=1" data-lb="tour" data-cap="#cap-audio">
+ <img src="img-voyz-audio-1280.webp?v=1" width="1280" height="692" loading="lazy"
+      srcset="img-voyz-audio-1280.webp?v=1 1280w, img-voyz-audio-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, Seite AUDIO: Script Editor mit transkribierter Aufnahme über der Zeitleiste">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-audio" data-i18n="t_audio">AUDIO: der Script Editor. Die Aufnahme als Text, offline transkribiert. Wort anklicken, um hinzuspringen, Wort löschen, um es herauszuschneiden.</p>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-edit" aria-labelledby="tab-edit">
+ <a class="shot" href="img-voyz-edit-2560.webp?v=1" data-lb="tour" data-cap="#cap-edit">
+ <img src="img-voyz-edit-1280.webp?v=1" width="1280" height="697" loading="lazy"
+      srcset="img-voyz-edit-1280.webp?v=1 1280w, img-voyz-edit-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, Seite EDIT: Spuren mit Rollen, Wellenformen und Lautheitsverlauf der Mischung">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-edit" data-i18n="t_edit">EDIT: die Zeitleiste. Jede Spur trägt ihre Rolle (O-Ton, Atmo, Musik, Sprecher), darunter der Lautheitsverlauf der Mischung mit Ziel und Toleranz.</p>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-mixer" aria-labelledby="tab-mixer" hidden>
+ <a class="shot" href="img-voyz-mixer-2560.webp?v=1" data-lb="tour" data-cap="#cap-mixer">
+ <img src="img-voyz-mixer-1280.webp?v=1" width="1280" height="695" loading="lazy"
+      srcset="img-voyz-mixer-1280.webp?v=1 1280w, img-voyz-mixer-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, Seite MIXER: Kanalzüge mit Klangmodulen, Inserts, Sends, Gruppen, Master und Lautheitsmessung">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-mixer" data-i18n="t_mixer">MIXER: Kanalzüge mit Klangmodulen, Inserts, Sends und frei wählbarem Ausgang. Gruppen und AUX-Busse sind eigene Kanalzüge, der Master misst die Lautheit.</p>
+ </div>
+</section>
+
+<!-- ╔══ Neu in 2.1 ═════════════════════════════════════════════════════╗ -->
+<section class="section" id="new">
+ <p class="eyebrow" data-i18n="n_label">Neu in Version 2.1</p>
+ <h2 class="section-h2" data-i18n="n_title">Routing, Bearbeiten, Auslieferung</h2>
+ <p class="section-intro" data-i18n="n_intro">2.1 routet jede Spur frei, mischt mit Seitenkette, schneidet über mehrere Spuren und liefert Mischung, Stems und Einzelspuren in einem Durchgang.</p>
+
+ <div class="features new">
+ <div class="feature">
+ <div class="feature-icon">Routing</div>
+ <h3 data-i18n="n1_h">Gruppen und AUX-Busse</h3>
+ <p data-i18n="n1_p">Jede Spur und jeder Bus wählt seinen Ausgang: Master, Gruppe, AUX oder keiner. Gruppen laufen in Gruppen, Busse haben eigene Sends, die Laufzeiten aller Wege gleicht die App aus.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Sidechain</div>
+ <h3 data-i18n="n2_h">Platz für die Stimme</h3>
+ <p data-i18n="n2_p">Der Eingang eines AUX speist den Detektor eines Plugins oder ein dynamisches EQ-Band. Im Trailer und im Beitrag legt AUTO MIX dafür selbst einen Sprecher-Key an: Musik und Atmo geben nur in den Frequenzen der Stimme nach.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Edit</div>
+ <h3 data-i18n="n3_h">Ein Menü Bearbeiten</h3>
+ <p data-i18n="n3_p">Undo-Verlauf mit Namen, Ausschneiden, Bereich über mehrere Spuren, Zeit einfügen und nachrücken, Raster in Sekunden oder Frames, fünf Blendenformen, Spotten und Sync-Punkt. Tastaturbefehle frei belegbar.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Stems</div>
+ <h3 data-i18n="n4_h">Alles in einem Durchgang</h3>
+ <p data-i18n="n4_p">Mischung, Stems je Gruppe und AUX und jede Spur einzeln, roh oder mit Kanalzug. Gruppen auch als eigene Tonspur im MXF. Die Export-Warteschlange arbeitet die Projekte einer ganzen Schicht ab.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Mixer</div>
+ <h3 data-i18n="n5_h">Wie am großen Pult</h3>
+ <p data-i18n="n5_p">VCA-Fader und Links, MONO und DIM am Master, Polarität je Spur, Solo- und Aufnahmeschutz. Der Lautheitsverlauf der Mischung läuft als eigene Bahn unter den Spuren.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Interchange</div>
+ <h3 data-i18n="n6_h">Hand in Hand mit dem Schnitt</h3>
+ <p data-i18n="n6_p">AAF-Export mit Medien, Reconform aus alter und neuer EDL, BWF-Zeitstempel beim Import, Feldrekorder-Kanäle per Zeitstempel finden. Dazu Vorzähler mit Streamer im Bild und Takes je Cue für die Nachvertonung.</p>
+ </div>
+ </div>
+</section>
+
+<!-- ╔══ Klangmodule ════════════════════════════════════════════════════╗ -->
+<section class="section" id="modules">
+ <p class="eyebrow" data-i18n="mod_label">Klangmodule</p>
+ <h2 class="section-h2" data-i18n="mod_title">Neun Bausteine auf jeder Spur</h2>
+ <p class="section-intro" data-i18n="mod_intro">Im Assist stellt AUTO MIX jeden Baustein selbst ein. Im Manual öffnest du ihn und siehst die Werte, mit denen Abhöre und Export wirklich rechnen. Klick auf ein Modul für die große Ansicht.</p>
+ <p class="chain" aria-hidden="true"><span>REPAIR</span><i>›</i><span>NR</span><i>›</i><span>EQ</span><i>›</i><span>TAME</span><i>›</i><span>DE-ESS</span><i>›</i><span>COMP</span><i>›</i><span>DE-BREATH</span><i>›</i><span>SATURATE</span><i>›</i><span>REVERB</span></p>
+
+ <ul class="mods">
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-repr.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-repr-720.webp?v=1" width="720" height="432" loading="lazy" alt="Klangmodul REPAIR">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>01</small>REPAIR</h3><p data-i18n="mod_repr">De-Click und De-Plosive: entfernt Klicks und senkt Popplaute ab, ohne Latenz.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-nr.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-nr-720.webp?v=1" width="720" height="758" loading="lazy" alt="Klangmodul NR">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>02</small>NR</h3><p data-i18n="mod_nr">Neuronale Rauschminderung mit einem Regler, live in Abhöre und Export, auf jeder Spur.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-eq.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-eq-720.webp?v=1" width="720" height="452" loading="lazy" alt="Klangmodul EQ">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>03</small>EQ</h3><p data-i18n="mod_eq">Acht Bänder mit Analyzer, jedes auch dynamisch und mit Seitenkette aus einem AUX.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-tame.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-tame-720.webp?v=1" width="720" height="461" loading="lazy" alt="Klangmodul TAME">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>04</small>TAME</h3><p data-i18n="mod_tame">Dynamische Resonanzen zähmen: glättet harte und dröhnende Stellen genau dann, wenn sie auftreten.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-deesser.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-deesser-720.webp?v=1" width="720" height="461" loading="lazy" alt="Klangmodul DE-ESS">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>05</small>DE-ESS</h3><p data-i18n="mod_des">De-Esser mit Lookahead und frei einstellbarem Detektorband, in den Modi Single Vocal und Allround.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-comp.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-comp-720.webp?v=1" width="720" height="424" loading="lazy" alt="Klangmodul COMP">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>06</small>COMP</h3><p data-i18n="mod_comp">Kompressor in drei Stilen (Smooth, Clean, Bus), Kennlinie und Pegelverlauf immer im Blick.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-debreath.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-debreath-720.webp?v=1" width="720" height="440" loading="lazy" alt="Klangmodul DE-BREATH">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>07</small>DE-BREATH</h3><p data-i18n="mod_brth">Findet Atmer am Klang und senkt sie ab. Einzelne Atmer holst du per Klick zurück.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-sat.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-sat-720.webp?v=1" width="720" height="432" loading="lazy" alt="Klangmodul SATURATE">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>08</small>SATURATE</h3><p data-i18n="mod_sat">Sättigung in drei Charakteren (Tube, Tape, Warm), mit 32-facher Überabtastung.</p></div>
+ </li>
+ <li class="mod">
+ <a class="mod-shot" href="img-voyz-mod-rev.webp?v=1" data-lb="mods">
+ <img src="img-voyz-mod-rev-720.webp?v=1" width="720" height="510" loading="lazy" alt="Klangmodul REVERB">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <div class="mod-txt"><h3><small>09</small>REVERB</h3><p data-i18n="mod_rev">Hall mit Distanz, Helligkeit und Charakter, eigenem EQ für die Nachhallzeit und Presets.</p></div>
+ </li>
+ </ul>
+</section>
+
 <!-- ╔══ Highlights ═════════════════════════════════════════════════════╗ -->
 <section class="section" id="features">
  <p class="eyebrow" data-i18n="f_label">Highlights</p>
@@ -405,12 +646,12 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="feature">
  <div class="feature-icon">Auto Mix</div>
  <h3 data-i18n="f1_h">Ein Klick, sendefertig</h3>
- <p data-i18n="f1_p">Stimme, O-Ton, Musik und Atmo in Balance - aus bis zu 32 Spuren, auch aus ungemischtem Rohmaterial. Normgerecht nach EBU R128, ATSC A/85, ARIB TR-B32 oder OP-59, dazu Profile für Podcast, YouTube und Hörbuch.</p>
+ <p data-i18n="f1_p">Stimme, O-Ton, Musik und Atmo in Balance, aus bis zu 32 Spuren, auch aus ungemischtem Rohmaterial. Die Mischart bestimmt, wie gemischt wird, das Lautheitsprofil, wie laut: EBU R128, ATSC A/85, ARIB TR-B32, OP-59, dazu Podcast, YouTube und Hörbuch.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Auto DSP</div>
  <h3 data-i18n="f2_h">Studioklang auf jeder Spur</h3>
- <p data-i18n="f2_p">Restauration, Entrauschen, EQ, Resonanz, De-Esser, Kompressor, De-Breath, Saturate und Hall - auf jeder Spur. AUTO MIX stellt alles ein, im Manual-Modus greifst du selbst ein.</p>
+ <p data-i18n="f2_p">Neun Klangmodule von Restauration bis Hall, auf jeder Spur. AUTO MIX stellt alles ein, im Manual-Modus greifst du selbst ein und bestimmst auch die Reihenfolge.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Prompter</div>
@@ -435,7 +676,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="feature">
  <div class="feature-icon">Inserts</div>
  <h3 data-i18n="f5_h">Deine Plugins, dein Sound</h3>
- <p data-i18n="f5_p">AU, AUv3 und VST3 - fünf Inserts je Kanal, dazu eigene Ketten für Voice-, IT/FX- und Master-Gruppe. Was du beim Mischen hörst, klingt im Export identisch. macOS.</p>
+ <p data-i18n="f5_p">AU, AUv3 und VST3 - fünf Inserts auf jeder Spur, jeder Gruppe, jedem AUX und dem Master, mit Sidechain aus jedem AUX. Was du beim Mischen hörst, klingt im Export identisch. macOS.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Remote</div>
@@ -445,10 +686,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="feature">
  <div class="feature-icon">Delivery</div>
  <h3 data-i18n="f6_h">International abliefern</h3>
- <p data-i18n="f6_p">MXF mit acht Sound-Tracks, das M&amp;E der Quelle bleibt erhalten. Fertige Profile für ARD/ZDF HDF01a, ARIB RDD9 und CST AS-10 - dazu Video mit neuem Ton, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus und AES31.</p>
+ <p data-i18n="f6_p">MXF mit bis zu 16 Tonspuren nach eigener Belegung, das M&amp;E der Quelle bleibt erhalten. Fertige Profile für ARD/ZDF HDF01a, ARIB RDD9 und CST AS-10 - dazu Video mit neuem Ton, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 und AAF.</p>
  </div>
  </div>
-
 </section>
 
 <!-- ╔══ Workflow ═══════════════════════════════════════════════════════╗ -->
@@ -460,7 +700,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="workflow-step">
  <div class="workflow-num">01</div>
  <h3 data-i18n="w1_h">Video laden</h3>
- <p data-i18n="w1_p">Per Drag & Drop: MP4, MOV, M4V oder MXF. Die Tonspuren liegen sofort bereit.</p>
+ <p data-i18n="w1_p">Per Drag & Drop: MP4, MOV, M4V oder MXF, oder die Sequenz als AAF aus dem Schnitt. Die Tonspuren liegen sofort bereit.</p>
  </div>
  <div class="workflow-step">
  <div class="workflow-num">02</div>
@@ -475,7 +715,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="workflow-step">
  <div class="workflow-num">04</div>
  <h3 data-i18n="w4_h">Fertig machen</h3>
- <p data-i18n="w4_p">AUTO MIX klicken, im Export die gewünschten Formate anhaken, fertig.</p>
+ <p data-i18n="w4_p">AUTO MIX klicken, im Export Mischung, Stems und Formate anhaken, fertig.</p>
  </div>
  </div>
 </section>
@@ -487,23 +727,28 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <p class="section-intro" data-i18n="s_intro">Nativ in C++. Alles läuft lokal auf deinem Rechner: kein Cloud-Sync, kein Upload, kein Streaming.</p>
 
  <dl class="band" style="margin-top:0">
+ <div class="band-row"><dt>Version</dt><dd>2.1.0</dd></div>
  <div class="band-row"><dt>Loudness</dt><dd>ITU-R BS.1770-4 · EBU R128 · ATSC A/85 · ARIB TR-B32 · OP-59</dd></div>
  <div class="band-row"><dt>Targets</dt><dd>-23 LUFS / -1 dBTP (R128) · -24 LKFS (A/85, TR-B32, OP-59) · -16 LUFS Podcast · -14 LUFS YouTube</dd></div>
  <div class="band-row"><dt>True Peak</dt><dd data-i18n="s_tp">4-fach überabgetasteter FIR-Limiter</dd></div>
  <div class="band-row"><dt>Denoiser</dt><dd data-i18n="s_nr">DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) als klassische Stufe</dd></div>
- <div class="band-row"><dt>Channel Strip</dt><dd>Repair (De-Click, De-Plosive) · Denoise · EQ (8 bands, dynamic) · Resonance · De-Esser · Compressor · De-Breath · Saturate · Reverb · SmartLeveler · order adjustable</dd></div>
- <div class="band-row"><dt>Ducker</dt><dd data-i18n="s_duck">SmartDucker, Mehrband, mit Look-ahead</dd></div>
- <div class="band-row"><dt>Editing</dt><dd data-i18n="s_edit">Fades und Crossfades (Taste F, beim Überlappen automatisch, Kanten ziehbar) · Regionen mit eigenen Namen · Medienablage mit Regionen · Spuren verschieben · Undo</dd></div>
- <div class="band-row"><dt>Inserts</dt><dd data-i18n="s_ins">5 × AU/AUv3/VST3 je Kanal, dazu Voice-, IT/FX- und Master-Gruppe (macOS)</dd></div>
+ <div class="band-row"><dt>Channel Strip</dt><dd>Polarity · Repair (De-Click, De-Plosive) · Denoise · EQ (8 bands, dynamic, sidechain) · Resonance · De-Esser · Compressor · De-Breath · Saturate · Reverb · SmartLeveler · order adjustable</dd></div>
+ <div class="band-row"><dt>Routing</dt><dd data-i18n="s_route">Gruppen und AUX-Busse mit frei wählbarem Ausgang, Gruppen in Gruppen, Sends auf Spuren und Bussen, Sidechain aus jedem AUX, Laufzeitausgleich über alle Wege · VCA-Fader und Links · MONO und DIM am Master</dd></div>
+ <div class="band-row"><dt>Ducker</dt><dd data-i18n="s_duck">Absenken unter Sprecher und O-Ton als bearbeitbare Automation, in Trailer und Beitrag dazu dynamische EQ-Bänder mit Seitenkette</dd></div>
+ <div class="band-row"><dt>Editing</dt><dd data-i18n="s_edit">Undo-Verlauf · Ausschneiden, Kopieren, Einfügen · Bereich über mehrere Spuren · Zeit einfügen und löschen mit Nachrücken · Raster in Sekunden oder Frames · Fades und Crossfades in fünf Blendenformen · Spotten, Position sperren, Sync-Punkt · Clip-Gain normalisieren · Render in Place · Tastaturbefehle frei belegbar</dd></div>
+ <div class="band-row"><dt>Inserts</dt><dd data-i18n="s_ins">5 × AU/AUv3/VST3 je Spur, Gruppe, AUX und Master, Sidechain-Eingang aus jedem AUX (macOS)</dd></div>
  <div class="band-row"><dt>Transcription</dt><dd data-i18n="s_tr">Whisper auf dem Gerät, wortgenaue Zeitmarken, offline</dd></div>
  <div class="band-row"><dt>Prompter</dt><dd data-i18n="s_pr">Apple-Spracherkennung, Sprache frei wählbar und unabhängig von der App-Sprache</dd></div>
+ <div class="band-row"><dt>Post / ADR</dt><dd data-i18n="s_adr">Vorzähler mit drei Pieptönen und Streamer im Bild · Takes je Cue mit Bewertung · V-PUNCH</dd></div>
  <div class="band-row"><dt>Controller</dt><dd data-i18n="s_ctl">Mackie MCU · Elgato Stream Deck · OSC · Web-Konsole für MakePro X (macOS)</dd></div>
  <div class="band-row"><dt>Remote</dt><dd data-i18n="s_rem">Cue-Ausgang und Talkback auf eigenen Ausgängen - kein Aggregat-Gerät nötig</dd></div>
  <div class="band-row"><dt>Virtual Camera</dt><dd data-i18n="s_cam">Eigene Systemerweiterung im App-Bundle, meldet sich auf Wunsch selbst beim System an; Bild mit Timecode und Vorlaufzähler (macOS)</dd></div>
  <div class="band-row"><dt>Video In</dt><dd>MP4 · MOV · M4V · MXF</dd></div>
- <div class="band-row"><dt>MXF Delivery</dt><dd data-i18n="s_mxf">8 Sound-Tracks, Kanalziel wählbar, M&amp;E der Quelle bleibt erhalten · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10</dd></div>
- <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 Bit, 24 Bit, 32 Bit Float · Mix, Voice-Stem und Stems je Spur</dd></div>
+ <div class="band-row"><dt>Interchange</dt><dd data-i18n="s_aaf">AAF-Import aus dem Schnitt mit Rollenvorschlag · AAF-Export mit Medien · Reconform aus alter und neuer Bild-EDL · BWF-Zeitstempel · Feldrekorder-Kanäle suchen</dd></div>
+ <div class="band-row"><dt>MXF Delivery</dt><dd data-i18n="s_mxf">Bis zu 16 Tonspuren mit freier Belegung (RDD 9 und AS-10: bis 8), Belegungsblatt, Gruppen und AUX als eigene Tonspur, M&amp;E der Quelle bleibt erhalten · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10</dd></div>
+ <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 Bit, 24 Bit, 32 Bit Float · Mischung, Stems je Gruppe und AUX, jede Spur einzeln · Bereichsexport · Export-Warteschlange · Musikmeldung (CSV, PDF)</dd></div>
  <div class="band-row"><dt>Subtitles</dt><dd>SubRip (.srt) · WebVTT (.vtt)</dd></div>
+ <div class="band-row"><dt>Projects</dt><dd data-i18n="s_proj">Projekte der Schicht mit Lieferstand · Backup bei jedem Sichern · Sitzungsvorlagen</dd></div>
  <div class="band-row"><dt>macOS</dt><dd data-i18n="s_mac">14 Sonoma oder neuer · Empfohlen: Mac mit Apple-Prozessor (M1 oder neuer), deutlich schneller als Intel · mindestens 16 GB Arbeitsspeicher (32 GB für lange Projekte mit 4K-Video)</dd></div>
  <div class="band-row"><dt>iPad</dt><dd data-i18n-html="s_ipad">Eigenes Produkt: <a href="/voyzsession-ios">voyzSESSION für iPad</a>, iPadOS 16 oder neuer - ebenfalls mit Prompter</dd></div>
  </dl>
@@ -552,6 +797,20 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
 </footer>
 
+<!-- Grosse Ansicht fuer Bilder mit data-lb (Gruppe = Wert von data-lb) -->
+<dialog class="lb" id="lb" aria-label="Bildansicht">
+ <div class="lb-top">
+ <span class="lb-count" id="lb-count"></span>
+ <button class="lb-btn lb-close" type="button" id="lb-close"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l10 10M14 4 4 14"/></svg></button>
+ </div>
+ <div class="lb-stage">
+ <button class="lb-btn lb-prev" type="button" id="lb-prev"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 3 5 9l6 6"/></svg></button>
+ <img id="lb-img" src="data:," alt="">
+ <button class="lb-btn lb-next" type="button" id="lb-next"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m7 3 6 6-6 6"/></svg></button>
+ </div>
+ <p class="lb-cap" id="lb-cap"></p>
+</dialog>
+
 <script>
 const i18n = {
  de: {
@@ -563,74 +822,122 @@ const i18n = {
  nav_ios: 'iOS Apps',
 
  hero_sub: 'Kein Overkill. Nur Workflow.',
- hero_tag: 'Die DAW für Sprachproduktion: Voice-over, Beitrag, Podcast, Hörspiel. Du sprichst, voyzSESSION mischt - Stimme, O-Ton, Musik und Atmo mit einem Klick sendefertig, auch wenn das Material ungemischt aus dem Schnitt kommt.',
+ hero_tag: 'Die DAW für Sprachproduktion in Sender und Postproduktion: Voice-over, Beitrag, Trailer, Podcast, Hörspiel. Du sprichst, voyzSESSION mischt - Stimme, O-Ton, Musik und Atmo mit einem Klick sendefertig, auch wenn das Material ungemischt aus dem Schnitt kommt.',
+ hero_new: 'Gruppen, AUX-Busse, Sidechain und Auslieferung in Stems',
+ hero_cap: 'Die Seite VIDEO: Skript, Bild und Zeitleiste auf einem Schirm. Der Prompter folgt deiner Stimme.',
  cta_trial: 'Download – kostenlos 7 Tage testen',
  cta_more: 'Was drinsteckt',
  cta_manual: 'Benutzerhandbuch',
 
  m_assist_sub: 'Klang formen, normgerecht abliefern',
  m_a1: 'Intelligenter AUTO MIX aus bis zu 32 Spuren, auch aus ungemischtem Rohmaterial',
- m_a2: 'Smarte Effekte je Spur: neun Bausteine, vom AUTO MIX eingestellt',
+ m_a2: 'Sechs Mischarten von Beitrag bis Hörbuch, dazu eigene Mischarten nach Gehör',
  m_a3: 'Sendefertig nach R128 · A/85 · TR-B32 · OP-59',
  m_a4: 'Intelligenter Prompter, der der Stimme folgt',
  m_a5: 'V-PUNCH: Versprecher sprachgesteuert neu einsprechen',
  m_a6: 'Script-Editing: Schneiden direkt im Text',
  m_manual_sub: 'Editieren und Mischen nach DAW-Standard',
  m_m1: 'Volle Kontrolle über jedes Modul - der AUTO MIX liefert den Startpunkt',
- m_m2: 'Fades, Crossfades, Regionen und Automation wie in jeder DAW',
- m_m3: 'AU, AUv3 und VST3 auf jedem Kanal',
- m_m4: 'MXF: auf jede gewünschte Spur einbetten',
- m_m5: 'Hardware-Konsole und Stream Deck anschließen',
+ m_m2: 'Gruppen, AUX-Busse, Sends und Sidechain mit freiem Routing',
+ m_m3: 'AU, AUv3 und VST3 auf jeder Spur, jeder Gruppe und jedem AUX',
+ m_m4: 'Undo-Verlauf, Bereich über mehrere Spuren, Raster, Blendenformen und Automation',
+ m_m5: 'Hardware-Konsole, Mackie Control und Stream Deck anschließen',
  m_m6: 'Fernaufnahme ohne Aggregat-Gerät',
 
- b_delivery: 'MXF mit 8 Sound-Tracks, M&E der Quelle bleibt erhalten · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · WAV · SRT/VTT',
- b_plugins: 'AU, AUv3 und VST3, fünf Insert-Plätze je Kanal, dazu Voice-, IT/FX- und Master-Gruppe (macOS)',
+ b_delivery: 'MXF mit bis zu 16 Tonspuren nach eigener Belegung, M&E der Quelle bleibt erhalten · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · Stems je Gruppe und AUX · WAV · SRT/VTT',
+ b_exchange: 'AAF aus dem Schnitt importieren, AAF mit Medien zurückgeben, Reconform aus alter und neuer Bild-EDL',
+ b_plugins: 'AU, AUv3 und VST3, fünf Insert-Plätze je Spur, Gruppe, AUX und Master, Sidechain aus jedem AUX (macOS)',
  b_camera: 'Alles an Bord, was eine Remote-Session braucht: Aufnahme über jede Konferenz-App, Mix-Minus-Rückweg, Talkback und Bild mit Timecode und Vorlaufzähler für den Sprecher (macOS)',
  b_controller: 'MakePro X (MPX), Mackie MCU, Elgato Stream Deck, OSC',
+
+ t_label: 'Rundgang',
+ t_title: 'Vier Seiten, eine Session',
+ t_intro: 'Vom ersten Wort bis zur fertigen Lieferung bleibst du in derselben Session. Klick auf ein Bild für die große Ansicht.',
+ t_video: 'VIDEO: Skript, Bild und Zeitleiste auf einer Seite. Der Prompter folgt deiner Stimme in jeder Sprache, die dein Mac erkennt, Timecode und Spuren laufen mit.',
+ t_audio: 'AUDIO: der Script Editor. Die Aufnahme als Text, offline transkribiert. Wort anklicken, um hinzuspringen, Wort löschen, um es herauszuschneiden.',
+ t_edit: 'EDIT: die Zeitleiste. Jede Spur trägt ihre Rolle (O-Ton, Atmo, Musik, Sprecher), darunter der Lautheitsverlauf der Mischung mit Ziel und Toleranz.',
+ t_mixer: 'MIXER: Kanalzüge mit Klangmodulen, Inserts, Sends und frei wählbarem Ausgang. Gruppen und AUX-Busse sind eigene Kanalzüge, der Master misst die Lautheit.',
+
+ n_label: 'Neu in Version 2.1',
+ n_title: 'Routing, Bearbeiten, Auslieferung',
+ n_intro: '2.1 routet jede Spur frei, mischt mit Seitenkette, schneidet über mehrere Spuren und liefert Mischung, Stems und Einzelspuren in einem Durchgang.',
+ n1_h: 'Gruppen und AUX-Busse',
+ n1_p: 'Jede Spur und jeder Bus wählt seinen Ausgang: Master, Gruppe, AUX oder keiner. Gruppen laufen in Gruppen, Busse haben eigene Sends, die Laufzeiten aller Wege gleicht die App aus.',
+ n2_h: 'Platz für die Stimme',
+ n2_p: 'Der Eingang eines AUX speist den Detektor eines Plugins oder ein dynamisches EQ-Band. Im Trailer und im Beitrag legt AUTO MIX dafür selbst einen Sprecher-Key an: Musik und Atmo geben nur in den Frequenzen der Stimme nach.',
+ n3_h: 'Ein Menü Bearbeiten',
+ n3_p: 'Undo-Verlauf mit Namen, Ausschneiden, Bereich über mehrere Spuren, Zeit einfügen und nachrücken, Raster in Sekunden oder Frames, fünf Blendenformen, Spotten und Sync-Punkt. Tastaturbefehle frei belegbar.',
+ n4_h: 'Alles in einem Durchgang',
+ n4_p: 'Mischung, Stems je Gruppe und AUX und jede Spur einzeln, roh oder mit Kanalzug. Gruppen auch als eigene Tonspur im MXF. Die Export-Warteschlange arbeitet die Projekte einer ganzen Schicht ab.',
+ n5_h: 'Wie am großen Pult',
+ n5_p: 'VCA-Fader und Links, MONO und DIM am Master, Polarität je Spur, Solo- und Aufnahmeschutz. Der Lautheitsverlauf der Mischung läuft als eigene Bahn unter den Spuren.',
+ n6_h: 'Hand in Hand mit dem Schnitt',
+ n6_p: 'AAF-Export mit Medien, Reconform aus alter und neuer EDL, BWF-Zeitstempel beim Import, Feldrekorder-Kanäle per Zeitstempel finden. Dazu Vorzähler mit Streamer im Bild und Takes je Cue für die Nachvertonung.',
+
+ mod_label: 'Klangmodule',
+ mod_title: 'Neun Bausteine auf jeder Spur',
+ mod_intro: 'Im Assist stellt AUTO MIX jeden Baustein selbst ein. Im Manual öffnest du ihn und siehst die Werte, mit denen Abhöre und Export wirklich rechnen. Klick auf ein Modul für die große Ansicht.',
+ mod_repr: 'De-Click und De-Plosive: entfernt Klicks und senkt Popplaute ab, ohne Latenz.',
+ mod_nr: 'Neuronale Rauschminderung mit einem Regler, live in Abhöre und Export, auf jeder Spur.',
+ mod_eq: 'Acht Bänder mit Analyzer, jedes auch dynamisch und mit Seitenkette aus einem AUX.',
+ mod_tame: 'Dynamische Resonanzen zähmen: glättet harte und dröhnende Stellen genau dann, wenn sie auftreten.',
+ mod_des: 'De-Esser mit Lookahead und frei einstellbarem Detektorband, in den Modi Single Vocal und Allround.',
+ mod_comp: 'Kompressor in drei Stilen (Smooth, Clean, Bus), Kennlinie und Pegelverlauf immer im Blick.',
+ mod_brth: 'Findet Atmer am Klang und senkt sie ab. Einzelne Atmer holst du per Klick zurück.',
+ mod_sat: 'Sättigung in drei Charakteren (Tube, Tape, Warm), mit 32-facher Überabtastung.',
+ mod_rev: 'Hall mit Distanz, Helligkeit und Charakter, eigenem EQ für die Nachhallzeit und Presets.',
+
+ lb_close: 'Schließen',
+ lb_prev: 'Vorheriges Bild',
+ lb_next: 'Nächstes Bild',
+ lb_label: 'Bildansicht',
 
  f_label: 'Highlights',
  f_title: 'Was voyzSESSION PRO ausmacht',
  f_intro: 'Weniger Technik, mehr Stimme. Was automatisch gehen kann, geht automatisch - den Rest bestimmst du.',
  f1_h: 'Ein Klick, sendefertig',
- f1_p: 'Stimme, O-Ton, Musik und Atmo in Balance - aus bis zu 32 Spuren, auch aus ungemischtem Rohmaterial. Normgerecht nach EBU R128, ATSC A/85, ARIB TR-B32 oder OP-59, dazu Profile für Podcast, YouTube und Hörbuch.',
+ f1_p: 'Stimme, O-Ton, Musik und Atmo in Balance, aus bis zu 32 Spuren, auch aus ungemischtem Rohmaterial. Die Mischart bestimmt, wie gemischt wird, das Lautheitsprofil, wie laut: EBU R128, ATSC A/85, ARIB TR-B32, OP-59, dazu Podcast, YouTube und Hörbuch.',
  f2_h: 'Studioklang auf jeder Spur',
- f2_p: 'Restauration, Entrauschen, EQ, Resonanz, De-Esser, Kompressor, De-Breath, Saturate und Hall - auf jeder Spur. AUTO MIX stellt alles ein, im Manual-Modus greifst du selbst ein.',
+ f2_p: 'Neun Klangmodule von Restauration bis Hall, auf jeder Spur. AUTO MIX stellt alles ein, im Manual-Modus greifst du selbst ein und bestimmst auch die Reihenfolge.',
  f3_h: 'Versprochen? Einfach neu ansetzen.',
  f3_p: 'Wiederhole die Passage vor dem Versprecher. V-PUNCH erkennt die Stelle und nimmt nahtlos ab dort auf - mit Shift wird nur der Fehler ersetzt. Kein Spulen, kein Suchen, kein Take von vorn.',
  f4_h: 'Schneiden im Text',
  f4_p: 'Die Aufnahme als Text, offline und wortgenau transkribiert. Wort anklicken, um hinzuspringen - Wort löschen, um es herauszuschneiden. Untertitel inklusive, als .srt oder .vtt.',
  f5_h: 'Deine Plugins, dein Sound',
- f5_p: 'AU, AUv3 und VST3 - fünf Inserts je Kanal, dazu eigene Ketten für Voice-, IT/FX- und Master-Gruppe. Was du beim Mischen hörst, klingt im Export identisch. macOS.',
+ f5_p: 'AU, AUv3 und VST3 - fünf Inserts auf jeder Spur, jeder Gruppe, jedem AUX und dem Master, mit Sidechain aus jedem AUX. Was du beim Mischen hörst, klingt im Export identisch. macOS.',
  f6_h: 'International abliefern',
- f6_p: 'MXF mit acht Sound-Tracks, das M&E der Quelle bleibt erhalten. Fertige Profile für ARD/ZDF HDF01a, ARIB RDD9 und CST AS-10 - dazu Video mit neuem Ton, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus und AES31.',
-
+ f6_p: 'MXF mit bis zu 16 Tonspuren nach eigener Belegung, das M&E der Quelle bleibt erhalten. Fertige Profile für ARD/ZDF HDF01a, ARIB RDD9 und CST AS-10 - dazu Video mit neuem Ton, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 und AAF.',
 
  w_label: 'Funktionsweise',
  w_title: 'In 4 Schritten zum fertigen Beitrag',
  w1_h: 'Video laden',
- w1_p: 'Per Drag & Drop: MP4, MOV, M4V oder MXF. Die Tonspuren liegen sofort bereit.',
+ w1_p: 'Per Drag & Drop: MP4, MOV, M4V oder MXF, oder die Sequenz als AAF aus dem Schnitt. Die Tonspuren liegen sofort bereit.',
  w2_h: 'Text laden',
  w2_p: 'Einfügen oder öffnen - der Prompter steht direkt neben dem Bild.',
  w3_h: 'Sprechen',
  w3_p: 'Aufnehmen, Versprecher per V-PUNCH korrigieren, weiter im Text - ohne aus dem Flow zu kommen.',
  w4_h: 'Fertig machen',
- w4_p: 'AUTO MIX klicken, im Export die gewünschten Formate anhaken, fertig.',
+ w4_p: 'AUTO MIX klicken, im Export Mischung, Stems und Formate anhaken, fertig.',
 
  s_label: 'Technische Details',
  s_title: 'Built for Production',
  s_intro: 'Nativ in C++. Alles läuft lokal auf deinem Rechner: kein Cloud-Sync, kein Upload, kein Streaming.',
  s_tp: '4-fach überabgetasteter FIR-Limiter',
  s_nr: 'DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) als klassische Stufe',
- s_duck: 'SmartDucker, Mehrband, mit Look-ahead',
- s_edit: 'Fades und Crossfades (Taste F, beim Überlappen automatisch, Kanten ziehbar) · Regionen mit eigenen Namen · Medienablage mit Regionen · Spuren verschieben · Undo',
- s_ins: '5 × AU/AUv3/VST3 je Kanal, dazu Voice-, IT/FX- und Master-Gruppe (macOS)',
+ s_route: 'Gruppen und AUX-Busse mit frei wählbarem Ausgang, Gruppen in Gruppen, Sends auf Spuren und Bussen, Sidechain aus jedem AUX, Laufzeitausgleich über alle Wege · VCA-Fader und Links · MONO und DIM am Master',
+ s_duck: 'Absenken unter Sprecher und O-Ton als bearbeitbare Automation, in Trailer und Beitrag dazu dynamische EQ-Bänder mit Seitenkette',
+ s_edit: 'Undo-Verlauf · Ausschneiden, Kopieren, Einfügen · Bereich über mehrere Spuren · Zeit einfügen und löschen mit Nachrücken · Raster in Sekunden oder Frames · Fades und Crossfades in fünf Blendenformen · Spotten, Position sperren, Sync-Punkt · Clip-Gain normalisieren · Render in Place · Tastaturbefehle frei belegbar',
+ s_ins: '5 × AU/AUv3/VST3 je Spur, Gruppe, AUX und Master, Sidechain-Eingang aus jedem AUX (macOS)',
  s_tr: 'Whisper auf dem Gerät, wortgenaue Zeitmarken, offline',
  s_pr: 'Apple-Spracherkennung, Sprache frei wählbar und unabhängig von der App-Sprache',
+ s_adr: 'Vorzähler mit drei Pieptönen und Streamer im Bild · Takes je Cue mit Bewertung · V-PUNCH',
  s_ctl: 'Mackie MCU · Elgato Stream Deck · OSC · Web-Konsole für MakePro X (macOS)',
  s_rem: 'Cue-Ausgang und Talkback auf eigenen Ausgängen - kein Aggregat-Gerät nötig',
  s_cam: 'Eigene Systemerweiterung im App-Bundle, meldet sich auf Wunsch selbst beim System an; Bild mit Timecode und Vorlaufzähler (macOS)',
- s_mxf: '8 Sound-Tracks, Kanalziel wählbar, M&E der Quelle bleibt erhalten · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10',
- s_exp: 'WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 Bit, 24 Bit, 32 Bit Float · Mix, Voice-Stem und Stems je Spur',
+ s_aaf: 'AAF-Import aus dem Schnitt mit Rollenvorschlag · AAF-Export mit Medien · Reconform aus alter und neuer Bild-EDL · BWF-Zeitstempel · Feldrekorder-Kanäle suchen',
+ s_mxf: 'Bis zu 16 Tonspuren mit freier Belegung (RDD 9 und AS-10: bis 8), Belegungsblatt, Gruppen und AUX als eigene Tonspur, M&E der Quelle bleibt erhalten · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10',
+ s_exp: 'WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 Bit, 24 Bit, 32 Bit Float · Mischung, Stems je Gruppe und AUX, jede Spur einzeln · Bereichsexport · Export-Warteschlange · Musikmeldung (CSV, PDF)',
+ s_proj: 'Projekte der Schicht mit Lieferstand · Backup bei jedem Sichern · Sitzungsvorlagen',
  s_mac: '14 Sonoma oder neuer · Empfohlen: Mac mit Apple-Prozessor (M1 oder neuer), deutlich schneller als Intel · mindestens 16 GB Arbeitsspeicher (32 GB für lange Projekte mit 4K-Video)',
  s_ipad: 'Eigenes Produkt: <a href="/voyzsession-ios">voyzSESSION für iPad</a>, iPadOS 16 oder neuer - ebenfalls mit Prompter',
 
@@ -665,74 +972,122 @@ const i18n = {
  nav_ios: 'iOS Apps',
 
  hero_sub: 'No overkill. Just workflow.',
- hero_tag: 'The DAW for voice production: voice-over, news packages, podcasts, radio drama. You speak, voyzSESSION mixes - voice, original sound, music and ambience broadcast-ready in one click, even when the material comes unmixed from the edit.',
+ hero_tag: 'The DAW for voice production in broadcast and post: voice-over, news packages, trailers, podcasts, radio drama. You speak, voyzSESSION mixes - voice, original sound, music and ambience broadcast-ready in one click, even when the material comes unmixed from the edit.',
+ hero_new: 'Groups, AUX buses, sidechain and delivery in stems',
+ hero_cap: 'The VIDEO page: script, picture and timeline on one screen. The prompter follows your voice.',
  cta_trial: 'Download – try it free for 7 days',
  cta_more: 'What is inside',
  cta_manual: 'User Guide',
 
  m_assist_sub: 'sound shaping, compliant out',
  m_a1: 'Intelligent AUTO MIX from up to 32 tracks, even from unmixed raw material',
- m_a2: 'Smart effects per track: nine processors, set by AUTO MIX',
+ m_a2: 'Six mix styles from news package to audiobook, plus your own, set by ear',
  m_a3: 'Broadcast-ready to R128 · A/85 · TR-B32 · OP-59',
  m_a4: 'Intelligent prompter that follows your voice',
  m_a5: 'V-PUNCH: re-record a fluff by voice',
  m_a6: 'Script editing: cut right in the text',
  m_manual_sub: 'editing and mixing to DAW standard',
  m_m1: 'Full control over every module - AUTO MIX gives you the starting point',
- m_m2: 'Fades, crossfades, regions and automation like in any DAW',
- m_m3: 'AU, AUv3 and VST3 on every channel',
- m_m4: 'MXF: embed on any track you want',
- m_m5: 'Connect a hardware console and Stream Deck',
+ m_m2: 'Groups, AUX buses, sends and sidechain with free routing',
+ m_m3: 'AU, AUv3 and VST3 on every track, group and AUX',
+ m_m4: 'Undo history, ranges across tracks, grid, fade shapes and automation',
+ m_m5: 'Connect a hardware console, Mackie Control and Stream Deck',
  m_m6: 'Easy remote recording, no aggregate device',
 
- b_delivery: 'MXF with 8 sound tracks, the source M&E is preserved · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · WAV · SRT/VTT',
- b_plugins: 'AU, AUv3 and VST3, five insert slots per channel, plus voice, IT/FX and master group (macOS)',
+ b_delivery: 'MXF with up to 16 sound tracks in your own layout, the source M&E is preserved · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stems per group and AUX · WAV · SRT/VTT',
+ b_exchange: 'Import AAF from the edit, hand AAF back with media, reconform from old and new picture EDL',
+ b_plugins: 'AU, AUv3 and VST3, five insert slots per track, group, AUX and master, sidechain from any AUX (macOS)',
  b_camera: 'Everything a remote session needs, built in: recording via any conferencing app, mix-minus return, talkback, and picture with timecode and pre-roll counter for the talent (macOS)',
  b_controller: 'MakePro X (MPX), Mackie MCU, Elgato Stream Deck, OSC',
+
+ t_label: 'Tour',
+ t_title: 'Four pages, one session',
+ t_intro: 'From the first word to the finished delivery, you stay in the same session. Click an image to see it large.',
+ t_video: 'VIDEO: script, picture and timeline on one page. The prompter follows your voice in every language your Mac recognises, timecode and tracks run along.',
+ t_audio: 'AUDIO: the Script Editor. Your recording as text, transcribed offline. Click a word to jump there, delete a word to cut it.',
+ t_edit: 'EDIT: the timeline. Every track carries its role (original sound, ambience, music, voice), with the loudness lane of the mix, its target and tolerance, below.',
+ t_mixer: 'MIXER: channel strips with sound modules, inserts, sends and a freely selectable output. Groups and AUX buses are channel strips of their own, the master measures loudness.',
+
+ n_label: 'New in version 2.1',
+ n_title: 'Routing, editing, delivery',
+ n_intro: '2.1 routes every track freely, mixes with a sidechain, edits across several tracks and delivers mix, stems and single tracks in one pass.',
+ n1_h: 'Groups and AUX buses',
+ n1_p: 'Every track and every bus picks its output: master, a group, an AUX or none. Groups feed groups, buses have their own sends, and the app compensates the latency of every path.',
+ n2_h: 'Room for the voice',
+ n2_p: 'The input of an AUX feeds the detector of a plugin or a dynamic EQ band. For trailers and news packages, AUTO MIX sets up a voice key on its own: music and ambience give way only in the frequencies of the voice.',
+ n3_h: 'An Edit menu',
+ n3_p: 'Undo history with names, cut, ranges across several tracks, insert time and ripple, grid in seconds or frames, five fade shapes, spot and sync point. Keyboard shortcuts freely assignable.',
+ n4_h: 'Everything in one pass',
+ n4_p: 'Mix, stems per group and AUX and every track on its own, raw or with its channel strip. Groups also as a sound track of their own in the MXF. The export queue works through the projects of a whole shift.',
+ n5_h: 'Like a large console',
+ n5_p: 'VCA faders and links, MONO and DIM on the master, polarity per track, solo safe and record safe. The loudness of the mix runs as a lane of its own below the tracks.',
+ n6_h: 'Hand in hand with the edit',
+ n6_p: 'AAF export with media, reconform from old and new EDL, BWF timestamps on import, find field recorder channels by timestamp. Plus a countdown with a streamer in the picture and takes per cue for ADR.',
+
+ mod_label: 'Sound modules',
+ mod_title: 'Nine processors on every track',
+ mod_intro: 'In Assist, AUTO MIX sets every processor by itself. In Manual you open it and see the values that monitoring and export actually use. Click a module to see it large.',
+ mod_repr: 'De-click and de-plosive: removes clicks and lowers plosives, with no latency.',
+ mod_nr: 'Neural noise reduction with one control, live in monitoring and export, on every track.',
+ mod_eq: 'Eight bands with an analyser, each one can also be dynamic and keyed from an AUX.',
+ mod_tame: 'Tames dynamic resonances: smooths harsh and boomy spots exactly when they occur.',
+ mod_des: 'De-esser with look-ahead and a freely adjustable detector band, in Single Vocal and Allround modes.',
+ mod_comp: 'Compressor in three styles (Smooth, Clean, Bus), with transfer curve and gain reduction always in view.',
+ mod_brth: 'Finds breaths by their sound and lowers them. Bring single breaths back with a click.',
+ mod_sat: 'Saturation in three characters (Tube, Tape, Warm), with 32x oversampling.',
+ mod_rev: 'Reverb with distance, brightness and character, its own decay EQ and presets.',
+
+ lb_close: 'Close',
+ lb_prev: 'Previous image',
+ lb_next: 'Next image',
+ lb_label: 'Image view',
 
  f_label: 'Highlights',
  f_title: 'What sets voyzSESSION PRO apart',
  f_intro: 'Less engineering, more voice. What can run automatically, does - the rest is up to you.',
  f1_h: 'One click, broadcast-ready',
- f1_p: 'Voice, original sound, music and ambience in balance - from up to 32 tracks, even from unmixed raw material. On spec for EBU R128, ATSC A/85, ARIB TR-B32 or OP-59, plus profiles for podcast, YouTube and audiobook.',
+ f1_p: 'Voice, original sound, music and ambience in balance, from up to 32 tracks, even from unmixed raw material. The mix style decides how it is mixed, the loudness profile how loud: EBU R128, ATSC A/85, ARIB TR-B32, OP-59, plus podcast, YouTube and audiobook.',
  f2_h: 'Studio sound on every track',
- f2_p: 'Restoration, noise reduction, EQ, resonance, de-esser, compressor, de-breath, saturate and reverb - on every track. AUTO MIX dials it all in, in Manual mode you take the controls.',
+ f2_p: 'Nine sound modules from restoration to reverb, on every track. AUTO MIX dials it all in, in Manual mode you take the controls and decide the order as well.',
  f3_h: 'Fluffed a line? Just pick it up again.',
  f3_p: 'Repeat the passage before the fluff. V-PUNCH recognises the spot and records seamlessly from there - with Shift, only the mistake gets replaced. No rewinding, no searching, no starting over.',
  f4_h: 'Edit in the text',
  f4_p: 'Your recording as text, transcribed offline and word-accurate. Click a word to jump there - delete a word to cut it. Subtitles included, as .srt or .vtt.',
  f5_h: 'Your plugins, your sound',
- f5_p: 'AU, AUv3 and VST3 - five inserts per channel, plus dedicated chains for the voice, IT/FX and master group. What you hear while mixing is exactly what you export. macOS.',
+ f5_p: 'AU, AUv3 and VST3 - five inserts on every track, group, AUX and the master, with sidechain from any AUX. What you hear while mixing is exactly what you export. macOS.',
  f6_h: 'Deliver internationally',
- f6_p: 'MXF with eight sound tracks, the source M&E stays intact. Ready-made profiles for ARD/ZDF HDF01a, ARIB RDD9 and CST AS-10 - plus video with new sound, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus and AES31.',
-
+ f6_p: 'MXF with up to 16 sound tracks in your own layout, the source M&E stays intact. Ready-made profiles for ARD/ZDF HDF01a, ARIB RDD9 and CST AS-10 - plus video with new sound, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 and AAF.',
 
  w_label: 'How it works',
  w_title: 'From video to finished segment in 4 steps',
  w1_h: 'Load video',
- w1_p: 'Drag & drop: MP4, MOV, M4V or MXF. The audio tracks are ready right away.',
+ w1_p: 'Drag & drop: MP4, MOV, M4V or MXF, or the sequence as AAF from the edit. The audio tracks are ready right away.',
  w2_h: 'Load text',
  w2_p: 'Paste or open it - the prompter sits right next to the picture.',
  w3_h: 'Speak',
  w3_p: 'Record, fix fluffs with V-PUNCH, carry on - without losing your flow.',
  w4_h: 'Wrap up',
- w4_p: 'Click AUTO MIX, tick the formats you need in Export, done.',
+ w4_p: 'Click AUTO MIX, tick mix, stems and formats in Export, done.',
 
  s_label: 'Technical Details',
  s_title: 'Built for Production',
  s_intro: 'Native C++. Everything runs locally on your machine: no cloud sync, no upload, no streaming.',
  s_tp: '4x oversampled FIR limiter',
  s_nr: 'DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) as the classic stage',
- s_duck: 'SmartDucker, multiband, with look-ahead',
- s_edit: 'Fades and crossfades (F key, automatic on overlap, draggable edges) · regions with their own names · media bin with regions · move tracks · undo',
- s_ins: '5 × AU/AUv3/VST3 per channel, plus voice, IT/FX and master group (macOS)',
+ s_route: 'Groups and AUX buses with freely selectable output, groups into groups, sends on tracks and buses, sidechain from any AUX, latency compensation across all paths · VCA faders and links · MONO and DIM on the master',
+ s_duck: 'Ducking under voice and original sound as editable automation, in trailers and news packages also dynamic EQ bands with a sidechain',
+ s_edit: 'Undo history · cut, copy, paste · ranges across several tracks · insert and delete time with ripple · grid in seconds or frames · fades and crossfades in five shapes · spot, lock position, sync point · normalise clip gain · render in place · freely assignable keyboard shortcuts',
+ s_ins: '5 × AU/AUv3/VST3 per track, group, AUX and master, sidechain input from any AUX (macOS)',
  s_tr: 'Whisper on-device, word-level timestamps, offline',
  s_pr: 'Apple speech recognition, language freely selectable and independent of the app language',
+ s_adr: 'Countdown with three beeps and a streamer in the picture · takes per cue with rating · V-PUNCH',
  s_ctl: 'Mackie MCU · Elgato Stream Deck · OSC · web console for MakePro X (macOS)',
  s_rem: 'Cue output and talkback on their own outputs - no aggregate device needed',
  s_cam: 'Its own system extension inside the app bundle, registers with the system on request; picture carries timecode and preroll countdown (macOS)',
- s_mxf: '8 sound tracks, channel target selectable, the source M&E is preserved · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10',
- s_exp: 'WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44.1 / 48 / 88.2 / 96 kHz · 16-bit, 24-bit, 32-bit float · mix, voice stem and per-track stems',
+ s_aaf: 'AAF import from the edit with suggested roles · AAF export with media · reconform from old and new picture EDL · BWF timestamps · find field recorder channels',
+ s_mxf: 'Up to 16 sound tracks in a free layout (RDD 9 and AS-10: up to 8), track sheet, groups and AUX as sound tracks of their own, the source M&E is preserved · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10',
+ s_exp: 'WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44.1 / 48 / 88.2 / 96 kHz · 16-bit, 24-bit, 32-bit float · mix, stems per group and AUX, every track on its own · range export · export queue · music cue sheet (CSV, PDF)',
+ s_proj: 'Projects of the shift with delivery status · backup on every save · session templates',
  s_mac: '14 Sonoma or newer · Recommended: Mac with Apple silicon (M1 or newer), much faster than Intel · at least 16 GB RAM (32 GB for long projects with 4K video)',
  s_ipad: 'A product of its own: <a href="/voyzsession-ios">voyzSESSION for iPad</a>, iPadOS 16 or newer - with the prompter as well',
 
@@ -760,22 +1115,108 @@ const i18n = {
  }
 };
 
-function setLang(lang) {
- document.documentElement.lang = lang;
- document.getElementById('btnDE').classList.toggle('active', lang==='de');
- document.getElementById('btnEN').classList.toggle('active', lang==='en');
- const t = i18n[lang];
- document.querySelectorAll('[data-i18n]').forEach(el => {
- const k = el.dataset.i18n;
- if (t[k]) el.textContent = t[k];
- });
- document.querySelectorAll('[data-i18n-html]').forEach(el => {
- const k = el.dataset.i18nHtml;
- if (t[k]) el.innerHTML = t[k];
- });
- try { localStorage.setItem('satk-lang', lang); } catch(e){}
-}
+/* Texte der Seite in ihrer Sprache (die erzeugten Fassungen legen i18n[<html lang>] an). */
+const T = i18n[document.documentElement.lang] || i18n.de;
 
+/* ── Rundgang: Reiter VIDEO / AUDIO / EDIT / MIXER ───────────────────── */
+(function () {
+ const tabs = Array.from(document.querySelectorAll('.tour-tab'));
+ function select(tab, focus) {
+  tabs.forEach(t => {
+   const on = t === tab;
+   t.setAttribute('aria-selected', on ? 'true' : 'false');
+   t.tabIndex = on ? 0 : -1;
+   document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  if (focus) tab.focus();
+ }
+ tabs.forEach((t, i) => {
+  t.addEventListener('click', () => select(t, false));
+  t.addEventListener('keydown', e => {
+   let n = -1;
+   if (e.key === 'ArrowRight') n = (i + 1) % tabs.length;
+   else if (e.key === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
+   else if (e.key === 'Home') n = 0;
+   else if (e.key === 'End') n = tabs.length - 1;
+   if (n >= 0) { e.preventDefault(); select(tabs[n], true); }
+  });
+ });
+})();
+
+/* ── Grosse Ansicht ──────────────────────────────────────────────────── */
+(function () {
+ const dlg = document.getElementById('lb');
+ if (!dlg || typeof dlg.showModal !== 'function') return;   // ohne <dialog>: Link oeffnet das Bild
+ const img = document.getElementById('lb-img'), cap = document.getElementById('lb-cap'),
+       cnt = document.getElementById('lb-count'), bPrev = document.getElementById('lb-prev'),
+       bNext = document.getElementById('lb-next'), bClose = document.getElementById('lb-close');
+ bClose.setAttribute('aria-label', T.lb_close);
+ bPrev.setAttribute('aria-label', T.lb_prev);
+ bNext.setAttribute('aria-label', T.lb_next);
+ dlg.setAttribute('aria-label', T.lb_label);
+
+ let list = [], idx = 0, opener = null;
+
+ function caption(a) {
+  if (a.dataset.cap) { const el = document.querySelector(a.dataset.cap); return { title: '', text: el ? el.textContent : '' }; }
+  const box = a.closest('.mod');
+  if (box) {
+   const h = box.querySelector('h3'), p = box.querySelector('p');
+   const small = h.querySelector('small');
+   return { title: h.textContent.replace(small ? small.textContent : '', '').trim(), text: p ? p.textContent : '' };
+  }
+  return { title: '', text: a.querySelector('img') ? a.querySelector('img').alt : '' };
+ }
+ function show(i) {
+  idx = (i + list.length) % list.length;
+  const a = list[idx], c = caption(a), th = a.querySelector('img');
+  img.src = a.href;
+  img.alt = th ? th.alt : '';
+  cap.textContent = '';
+  if (c.title) { const b = document.createElement('b'); b.textContent = c.title; cap.appendChild(b); }
+  cap.appendChild(document.createTextNode(c.text));
+  cnt.textContent = (idx + 1) + ' / ' + list.length;
+  dlg.classList.toggle('single', list.length < 2);
+  const n = list[(idx + 1) % list.length];        // naechstes Bild vorladen
+  if (n && n !== a) { const pre = new Image(); pre.src = n.href; }
+ }
+ function groupOf(a) {
+  const g = a.dataset.lb;
+  /* Rundgang: nur die vier Seiten, egal welcher Reiter offen ist */
+  return Array.from(document.querySelectorAll('[data-lb="' + g + '"]'));
+ }
+ document.querySelectorAll('[data-lb]').forEach(a => {
+  a.addEventListener('click', e => {
+   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;   // neuer Tab bleibt moeglich
+   e.preventDefault();
+   opener = a;
+   list = groupOf(a);
+   show(list.indexOf(a));
+   dlg.showModal();
+   document.documentElement.style.overflow = 'hidden';
+  });
+ });
+ bPrev.addEventListener('click', () => show(idx - 1));
+ bNext.addEventListener('click', () => show(idx + 1));
+ bClose.addEventListener('click', () => dlg.close());
+ dlg.addEventListener('click', e => { if (e.target === dlg || e.target.classList.contains('lb-stage')) dlg.close(); });
+ dlg.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') { e.preventDefault(); show(idx + 1); }
+  else if (e.key === 'ArrowLeft') { e.preventDefault(); show(idx - 1); }
+ });
+ let x0 = null;                                    // Wischen auf Touch-Geraeten
+ dlg.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+ dlg.addEventListener('touchend', e => {
+  if (x0 === null) return;
+  const dx = e.changedTouches[0].clientX - x0; x0 = null;
+  if (Math.abs(dx) > 50 && list.length > 1) show(idx + (dx < 0 ? 1 : -1));
+ });
+ dlg.addEventListener('close', () => {
+  document.documentElement.style.overflow = '';
+  img.src = 'data:,';
+  if (opener) opener.focus();
+ });
+})();
 </script>
 
 </body>

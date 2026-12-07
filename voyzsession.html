@@ -126,22 +126,18 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  line-height:1.02;letter-spacing:-.8px;color:var(--tx);text-align:center}
 .subline{font-size:clamp(15px,1.7vw,20px);color:var(--mu);text-align:center}
 
-/* ── Hero: Flaeche (Videoseite der App) ueber dem Text ──────────────── */
+/* ── Hero: Videoseite der App ueber dem Text ─────────────────────────── */
 .hero{padding-bottom:40px}
-/* Die Flaeche traegt Rahmen und Schatten bereits im Bild
-   (Marketing/IBC-Postkarte/make_hero.py im App-Repo, hier ohne Neigung).
-   Der obere Rand wird beschnitten wie auf der Karte. */
-.hero-art{position:relative;display:block;max-width:1120px;margin:0 auto;padding:0 32px;
- aspect-ratio:2.3/1;max-height:58vh;cursor:zoom-in}
-/* Statt eines Deck-Verlaufs wird die Flaeche selbst ausgeblendet - so laeuft
-   das Farbfeld ohne sichtbare Kante weiter. */
-.hero-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 82%;
- -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 34%,rgba(0,0,0,.55) 62%,rgba(0,0,0,0) 96%);
- mask-image:linear-gradient(180deg,#000 0%,#000 34%,rgba(0,0,0,.55) 62%,rgba(0,0,0,0) 96%)}
+/* Gerade und vollstaendig (Nutzer 07.12.: nicht oben anschneiden). Nur der
+   untere Rand laeuft ins Farbfeld aus, damit der Text darunter anschliesst. */
+.hero-art{position:relative;display:block;max-width:1120px;margin:28px auto 0;padding:0 32px;cursor:zoom-in}
+.hero-art img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,.08);
+ -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 74%,rgba(0,0,0,0) 100%);
+ mask-image:linear-gradient(180deg,#000 0%,#000 74%,rgba(0,0,0,0) 100%)}
 .hero-art:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
 .hero-copy{position:relative;z-index:2;max-width:900px;margin:-18px auto 0;padding:0 24px;text-align:center}
 @media(max-width:900px){.hero-copy{margin-top:-8px}}
-@media(max-width:760px){.hero-art{aspect-ratio:1.7/1}}
+@media(max-width:900px){.hero-art{margin-top:16px;padding:0 16px}}
 .lockup{display:flex;align-items:center;justify-content:center;margin:16px 0 0}
 /* Der Klammer-Rahmen steht auf der Seitenmitte (genau unter der Ueberzeile),
    PRO haengt rechts daneben und zaehlt fuer die Zentrierung nicht mit. */
@@ -389,8 +385,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <div class="field">
 <header class="hero">
  <a class="hero-art" href="img-voyz-video-2560.webp?v=1" data-lb="hero" data-cap="#cap-video">
- <img src="img-voyz-hero-video-flat-1056.webp" width="1056" height="576"
-      srcset="img-voyz-hero-video-flat-640.webp 640w, img-voyz-hero-video-flat-900.webp 900w, img-voyz-hero-video-flat-1056.webp 1056w, img-voyz-hero-video-flat-2112.webp 2112w"
+ <img src="img-voyz-video-1920.webp?v=1" width="1920" height="1048"
+      srcset="img-voyz-video-1280.webp?v=1 1280w, img-voyz-video-1920.webp?v=1 1920w, img-voyz-video-2560.webp?v=1 2560w"
       sizes="(max-width: 1120px) calc(100vw - 64px), 1056px" fetchpriority="high"
       alt="voyzSESSION PRO, Seite VIDEO: Prompter mit Skript, Videobild mit Timecode, Spuren in der Zeitleiste">
  </a>
@@ -578,63 +574,63 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <ul class="mods">
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-repr.webp?v=1" data-lb="mods">
- <img src="img-voyz-mod-repr-720.webp?v=1" width="720" height="432" loading="lazy" alt="Klangmodul REPAIR">
+ <img src="img-voyz-mod-repr-t960.webp" width="960" height="576" loading="lazy" alt="Klangmodul REPAIR">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>01</small>REPAIR</h3><p data-i18n="mod_repr">De-Click und De-Plosive: entfernt Klicks und senkt Popplaute ab, ohne Latenz.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-nr2.webp" data-lb="mods">
- <img src="img-voyz-mod-nr2-720.webp" width="720" height="424" loading="lazy" alt="Klangmodul NR">
+ <img src="img-voyz-mod-nr-t960.webp" width="960" height="565" loading="lazy" alt="Klangmodul NR">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>02</small>NR</h3><p data-i18n="mod_nr">Neuronale Rauschminderung mit einem Regler, live in Abhöre und Export, auf jeder Spur.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-eq.webp?v=1" data-lb="mods">
- <img src="img-voyz-mod-eq-720.webp?v=1" width="720" height="452" loading="lazy" alt="Klangmodul EQ">
+ <img src="img-voyz-mod-eq-t960.webp" width="960" height="602" loading="lazy" alt="Klangmodul EQ">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>03</small>EQ</h3><p data-i18n="mod_eq">Acht Bänder mit Analyzer, jedes auch dynamisch und mit Seitenkette aus einem AUX.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-tame.webp?v=1" data-lb="mods">
- <img src="img-voyz-mod-tame-720.webp?v=1" width="720" height="461" loading="lazy" alt="Klangmodul TAME">
+ <img src="img-voyz-mod-tame-t960.webp" width="960" height="614" loading="lazy" alt="Klangmodul TAME">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>04</small>TAME</h3><p data-i18n="mod_tame">Dynamische Resonanzen zähmen: glättet harte und dröhnende Stellen genau dann, wenn sie auftreten.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-deesser.webp?v=1" data-lb="mods">
- <img src="img-voyz-mod-deesser-720.webp?v=1" width="720" height="461" loading="lazy" alt="Klangmodul DE-ESS">
+ <img src="img-voyz-mod-deesser-t960.webp" width="960" height="614" loading="lazy" alt="Klangmodul DE-ESS">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>05</small>DE-ESS</h3><p data-i18n="mod_des">De-Esser mit Lookahead und frei einstellbarem Detektorband, in den Modi Single Vocal und Allround.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-comp.webp?v=1" data-lb="mods">
- <img src="img-voyz-mod-comp-720.webp?v=1" width="720" height="424" loading="lazy" alt="Klangmodul COMP">
+ <img src="img-voyz-mod-comp-t960.webp" width="960" height="565" loading="lazy" alt="Klangmodul COMP">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>06</small>COMP</h3><p data-i18n="mod_comp">Kompressor in drei Stilen (Smooth, Clean, Bus), Kennlinie und Pegelverlauf immer im Blick.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-debreath2.webp" data-lb="mods">
- <img src="img-voyz-mod-debreath2-720.webp" width="720" height="432" loading="lazy" alt="Klangmodul DE-BREATH">
+ <img src="img-voyz-mod-debreath-t960.webp" width="960" height="576" loading="lazy" alt="Klangmodul DE-BREATH">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>07</small>DE-BREATH</h3><p data-i18n="mod_brth">Findet Atmer am Klang und senkt sie ab. Einzelne Atmer holst du per Klick zurück.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-sat.webp?v=1" data-lb="mods">
- <img src="img-voyz-mod-sat-720.webp?v=1" width="720" height="432" loading="lazy" alt="Klangmodul SATURATE">
+ <img src="img-voyz-mod-sat-t960.webp" width="960" height="576" loading="lazy" alt="Klangmodul SATURATE">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>08</small>SATURATE</h3><p data-i18n="mod_sat">Sättigung in drei Charakteren (Tube, Tape, Warm), mit 32-facher Überabtastung.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="img-voyz-mod-rev.webp?v=1" data-lb="mods">
- <img src="img-voyz-mod-rev-720.webp?v=1" width="720" height="510" loading="lazy" alt="Klangmodul REVERB">
+ <img src="img-voyz-mod-rev-t960.webp" width="960" height="680" loading="lazy" alt="Klangmodul REVERB">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>09</small>REVERB</h3><p data-i18n="mod_rev">Hall mit Distanz, Helligkeit und Charakter, eigenem EQ für die Nachhallzeit und Presets.</p></div>

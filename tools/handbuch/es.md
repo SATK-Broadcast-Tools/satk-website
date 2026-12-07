@@ -995,7 +995,7 @@ El botón de presets de la cabecera indica el preset al que corresponde el ajust
 
 De-Breath baja las respiraciones entre las frases sin alterar el habla. Las respiraciones se detectan por su sonido, no solo por el volumen. La ventana se llama DE-BREATH.
 
-[[IMG:debreath.png|El módulo DE-BREATH con vista general y lupa]]
+[[IMG:debreath-2.png|El módulo DE-BREATH con vista general y lupa]]
 
 El gráfico muestra arriba toda la pista y, debajo, una lupa alrededor del cursor con la forma de onda antes y después del procesamiento. La leyenda distingue "Grabación", "Atenuado" y "Dudoso".
 

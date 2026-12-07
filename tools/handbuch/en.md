@@ -995,7 +995,7 @@ The preset button in the header names the preset that the setting corresponds to
 
 De-breath lowers breathing noises between sentences without changing the speech. Breaths are detected by their sound, not by volume alone. The window is called DE-BREATH.
 
-[[IMG:debreath.png|The DE-BREATH module with overview and magnifier]]
+[[IMG:debreath-2.png|The DE-BREATH module with overview and magnifier]]
 
 At the top the graphic shows the whole track and below it a magnifier around the playhead with the waveform before and after processing. The legend distinguishes "Recording", "Lowered" and "Unsure".
 

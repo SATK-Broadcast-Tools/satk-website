@@ -995,7 +995,7 @@ Der Preset-Knopf in der Kopfzeile nennt das Preset, dem die Einstellung entspric
 
 De-Breath senkt Atemgeräusche zwischen den Sätzen ab, ohne die Sprache zu verändern. Die Atmer werden am Klang erkannt, nicht allein an der Lautstärke. Das Fenster heißt DE-BREATH.
 
-[[IMG:debreath.png|Das Modul DE-BREATH mit Übersicht und Lupe]]
+[[IMG:debreath-2.png|Das Modul DE-BREATH mit Übersicht und Lupe]]
 
 Die Grafik zeigt oben die ganze Spur und darunter eine Lupe um den Abspielkopf mit der Wellenform vor und nach der Bearbeitung. Die Legende unterscheidet „Aufnahme“, „Abgesenkt“ und „Unsicher“.
 

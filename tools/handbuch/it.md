@@ -995,7 +995,7 @@ Il pulsante dei preset nella riga di intestazione indica il preset a cui corrisp
 
 De-Breath abbassa i rumori del respiro tra le frasi senza alterare il parlato. I respiri vengono riconosciuti dal suono, non solo dal volume. La finestra si chiama DE-BREATH.
 
-[[IMG:debreath.png|Il modulo DE-BREATH con panoramica e lente]]
+[[IMG:debreath-2.png|Il modulo DE-BREATH con panoramica e lente]]
 
 Il grafico mostra in alto l'intera traccia e sotto una lente attorno alla testina con la forma d'onda prima e dopo l'elaborazione. La legenda distingue “Registrazione”, “Attenuato” e “Incerto”.
 

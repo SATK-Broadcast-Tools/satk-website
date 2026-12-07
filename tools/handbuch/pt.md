@@ -995,7 +995,7 @@ O botão de presets no cabeçalho indica o preset a que a definição correspond
 
 O de-breath baixa os ruídos de respiração entre as frases sem alterar a fala. As respirações são detetadas pelo som, não apenas pelo volume. A janela chama-se DE-BREATH.
 
-[[IMG:debreath.png|O módulo DE-BREATH com vista geral e lupa]]
+[[IMG:debreath-2.png|O módulo DE-BREATH com vista geral e lupa]]
 
 O gráfico mostra em cima a faixa inteira e, por baixo, uma lupa em torno do cursor de reprodução com a forma de onda antes e depois do processamento. A legenda distingue «Gravação», «Atenuado» e «Incerto».
 

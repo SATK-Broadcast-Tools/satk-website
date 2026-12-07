@@ -995,7 +995,7 @@ Le bouton des presets dans l'en-tête indique le preset auquel le réglage corre
 
 Le De-Breath abaisse les bruits de respiration entre les phrases, sans modifier la parole. Les respirations sont reconnues à leur son, et pas seulement à leur volume. La fenêtre s'appelle DE-BREATH.
 
-[[IMG:debreath.png|Le module DE-BREATH avec vue d'ensemble et loupe]]
+[[IMG:debreath-2.png|Le module DE-BREATH avec vue d'ensemble et loupe]]
 
 Le graphique montre en haut toute la piste et en dessous une loupe autour de la tête de lecture avec la forme d'onde avant et après le traitement. La légende distingue « Enregistrement », « Atténué » et « Incertain ».
 

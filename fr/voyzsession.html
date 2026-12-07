@@ -216,7 +216,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .mode.manual h3{color:var(--tx)}
 .mode .mode-sub{color:var(--mu);font-size:15px;margin:10px 0 26px}
 .mode ul{list-style:none}
-.mode li{position:relative;padding:0 0 0 22px;margin-bottom:14px;color:var(--mu2);font-size:15px;line-height:1.45}
+.mode li{position:relative;padding:0 0 0 22px;margin-bottom:14px;color:var(--mu2);font-size:15px;line-height:1.5;text-wrap:pretty}
 .mode li::before{content:"";position:absolute;left:0;top:.42em;width:9px;height:9px}
 .mode.assist li::before{background:var(--ac)}
 .mode.manual li::before{background:rgba(232,232,236,.85)}
@@ -231,7 +231,9 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .band-row{display:grid;grid-template-columns:230px 1fr;gap:24px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.05)}
 .band-row dt{font-family:'Arimo',sans-serif;font-weight:700;font-size:11px;letter-spacing:.18em;
  text-transform:uppercase;color:var(--ac);padding-top:2px}
-.band-row dd{color:var(--mu2);font-size:14px;line-height:1.6}
+/* Listen und Band: zeilenfuellend umbrechen (pretty), nicht ausgleichen (balance) -- balance bricht
+   Aufzaehlungen frueh und ungleich um. Trennpunkte haengen per geschuetztem Leerzeichen am Wort davor. */
+.band-row dd{color:var(--mu2);font-size:14px;line-height:1.65;max-width:80ch;text-wrap:pretty}
 .band-row dd a{color:var(--ac);text-decoration:none;border-bottom:1px solid rgba(18,208,255,.35)}
 .band-row dd a:hover{border-bottom-color:var(--ac)}
 @media(max-width:720px){.band-row{grid-template-columns:1fr;gap:6px}}
@@ -397,7 +399,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </span></h1>
  <p class="claim">Record. Auto Mix. Deliver.</p>
  <p class="subline" data-i18n="hero_sub">Pas de superflu. Juste le flux de travail.</p>
- <p class="tagline" data-i18n="hero_tag">La DAW pour la production vocale en diffusion et en postproduction : voix off, reportage, bande-annonce, podcast, fiction radio. Enregistrer, monter et mixer selon le standard DAW - et l’AUTO MIX rend voix, son direct, musique et ambiance prêts pour la diffusion en un clic, même quand le matériel arrive non mixé du montage.</p>
+ <p class="tagline" data-i18n="hero_tag">La DAW pour la production vocale en diffusion et en postproduction : voix off, reportage, bande-annonce, podcast, fiction radio. Enregistrer, monter et mixer selon le standard DAW - et l’AUTO MIX rend voix, son direct, musique et ambiance prêts pour la diffusion en un clic, même quand le matériel arrive non mixé du montage.</p>
  </div>
 
  <div class="hero-tour" id="tour">
@@ -471,7 +473,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <h3>MANUAL</h3>
  <p class="mode-sub" data-i18n="m_manual_sub">montage et mixage selon le standard DAW</p>
  <ul>
- <li data-i18n="m_m1">Contrôle total de chaque module - l’AUTO MIX fournit le point de départ</li>
+ <li data-i18n="m_m1">Contrôle total de chaque module - l’AUTO MIX fournit le point de départ</li>
  <li data-i18n="m_m2">Groupes, bus AUX, départs et sidechain avec routage libre</li>
  <li data-i18n="m_m3">AU, AUv3 et VST3 sur chaque piste, chaque groupe et chaque AUX</li>
  <li data-i18n="m_m4">Historique d’annulation, plage sur plusieurs pistes, grille, formes de fondu et automation</li>
@@ -485,7 +487,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <ul>
  <li data-i18n="m_a1">AUTO MIX intelligent à partir de 32 pistes maximum, même à partir de matériel brut non mixé</li>
  <li data-i18n="m_a2">Six styles de mixage, du reportage au livre audio, plus vos propres styles réglés à l’oreille</li>
- <li data-i18n="m_a3">Prêt pour la diffusion selon R128 · A/85 · TR-B32 · OP-59</li>
+ <li data-i18n="m_a3">Prêt pour la diffusion selon R128 · A/85 · TR-B32 · OP-59</li>
  <li data-i18n="m_a4">Prompteur intelligent qui suit la voix</li>
  <li data-i18n="m_a5">V-PUNCH : réenregistrer un lapsus à la voix</li>
  <li data-i18n="m_a6">Script editing : monter directement dans le texte</li>
@@ -496,7 +498,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <dl class="band">
  <div class="band-row">
  <dt>International Delivery</dt>
- <dd data-i18n="b_delivery">MXF jusqu’à 16 pistes son selon votre propre affectation, le M&amp;E de la source est conservé · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stems par groupe et AUX · WAV · SRT/VTT</dd>
+ <dd data-i18n="b_delivery">MXF jusqu’à 16 pistes son selon votre propre affectation, le M&amp;E de la source est conservé · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stems par groupe et AUX · WAV · SRT/VTT</dd>
  </div>
  <div class="band-row">
  <dt>Interchange</dt>
@@ -638,7 +640,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section" id="features">
  <p class="eyebrow" data-i18n="f_label">Points forts</p>
  <h2 class="section-h2" data-i18n="f_title">Ce qui distingue voyzSESSION PRO</h2>
- <p class="section-intro" data-i18n="f_intro">Moins de technique, plus de voix. Ce qui peut être automatique l’est - le reste, c’est vous qui décidez.</p>
+ <p class="section-intro" data-i18n="f_intro">Moins de technique, plus de voix. Ce qui peut être automatique l’est - le reste, c’est vous qui décidez.</p>
 
  <div class="features">
  <div class="feature">
@@ -654,37 +656,37 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="feature">
  <div class="feature-icon">Prompter</div>
  <h3 data-i18n="f7_h">Le prompteur écoute</h3>
- <p data-i18n="f7_p">Texte, image et timeline sur une seule page. Le texte suit votre voix dans toutes les langues que votre Mac reconnaît - et attend quand vous répétez une ligne.</p>
+ <p data-i18n="f7_p">Texte, image et timeline sur une seule page. Le texte suit votre voix dans toutes les langues que votre Mac reconnaît - et attend quand vous répétez une ligne.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">V-Punch</div>
  <h3 data-i18n="f3_h">Un lapsus ? Reprenez simplement.</h3>
- <p data-i18n="f3_p">Répétez le passage qui précède le lapsus. V-PUNCH reconnaît l’endroit et enregistre sans couture à partir de là - avec Maj, seule l’erreur est remplacée. Pas de rembobinage, pas de recherche, pas de nouvelle prise.</p>
+ <p data-i18n="f3_p">Répétez le passage qui précède le lapsus. V-PUNCH reconnaît l’endroit et enregistre sans couture à partir de là - avec Maj, seule l’erreur est remplacée. Pas de rembobinage, pas de recherche, pas de nouvelle prise.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Script-Editor</div>
  <h3 data-i18n="f4_h">Monter dans le texte</h3>
- <p data-i18n="f4_p">L’enregistrement en texte, transcrit hors ligne et au mot près. Cliquez sur un mot pour y aller - supprimez-le pour le couper. Sous-titres inclus, en .srt ou .vtt.</p>
+ <p data-i18n="f4_p">L’enregistrement en texte, transcrit hors ligne et au mot près. Cliquez sur un mot pour y aller - supprimez-le pour le couper. Sous-titres inclus, en .srt ou .vtt.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Mic Mix</div>
  <h3 data-i18n="f8_h">Plusieurs micros, un seul niveau</h3>
- <p data-i18n="f8_p">Celui qui parle obtient le niveau, les autres micros s’effacent. Trois niveaux de priorité gardent la voix principale en avant - pour interview, dialogue et fiction radio.</p>
+ <p data-i18n="f8_p">Celui qui parle obtient le niveau, les autres micros s’effacent. Trois niveaux de priorité gardent la voix principale en avant - pour interview, dialogue et fiction radio.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Inserts</div>
  <h3 data-i18n="f5_h">Vos plug-ins, votre son</h3>
- <p data-i18n="f5_p">AU, AUv3 et VST3 - cinq inserts sur chaque piste, chaque groupe, chaque AUX et le master, avec sidechain depuis n’importe quel AUX. Ce que vous entendez au mixage sonne à l’identique à l’export. macOS.</p>
+ <p data-i18n="f5_p">AU, AUv3 et VST3 - cinq inserts sur chaque piste, chaque groupe, chaque AUX et le master, avec sidechain depuis n’importe quel AUX. Ce que vous entendez au mixage sonne à l’identique à l’export. macOS.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Remote</div>
  <h3 data-i18n="f9_h">Le comédien est ailleurs</h3>
- <p data-i18n="f9_p">Connectez le comédien via l’app de visioconférence ou de session à distance de votre choix et enregistrez sa voix directement dans la session. Il entend le mixage sans sa propre voix, voit l’image avec timecode et compte à rebours et reçoit le talkback - comme en cabine. Aucun périphérique agrégé nécessaire. macOS.</p>
+ <p data-i18n="f9_p">Connectez le comédien via l’app de visioconférence ou de session à distance de votre choix et enregistrez sa voix directement dans la session. Il entend le mixage sans sa propre voix, voit l’image avec timecode et compte à rebours et reçoit le talkback - comme en cabine. Aucun périphérique agrégé nécessaire. macOS.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Delivery</div>
  <h3 data-i18n="f6_h">Livrer à l’international</h3>
- <p data-i18n="f6_p">MXF jusqu’à 16 pistes son selon votre propre affectation, le M&amp;E de la source reste intact. Profils prêts à l’emploi pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 - plus vidéo avec nouveau son, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.</p>
+ <p data-i18n="f6_p">MXF jusqu’à 16 pistes son selon votre propre affectation, le M&amp;E de la source reste intact. Profils prêts à l’emploi pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 - plus vidéo avec nouveau son, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.</p>
  </div>
  </div>
 </section>
@@ -708,7 +710,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="workflow-step">
  <div class="workflow-num">03</div>
  <h3 data-i18n="w3_h">Parler</h3>
- <p data-i18n="w3_p">Enregistrer, corriger les lapsus avec V-PUNCH, continuer - sans perdre le fil.</p>
+ <p data-i18n="w3_p">Enregistrer, corriger les lapsus avec V-PUNCH, continuer - sans perdre le fil.</p>
  </div>
  <div class="workflow-step">
  <div class="workflow-num">04</div>
@@ -726,28 +728,28 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
  <dl class="band" style="margin-top:0">
  <div class="band-row"><dt>Version</dt><dd>2.1.0</dd></div>
- <div class="band-row"><dt>Loudness</dt><dd>ITU-R BS.1770-4 · EBU R128 · ATSC A/85 · ARIB TR-B32 · OP-59</dd></div>
- <div class="band-row"><dt>Targets</dt><dd>-23 LUFS / -1 dBTP (R128) · -24 LKFS (A/85, TR-B32, OP-59) · -16 LUFS Podcast · -14 LUFS YouTube</dd></div>
+ <div class="band-row"><dt>Loudness</dt><dd>ITU-R BS.1770-4 · EBU R128 · ATSC A/85 · ARIB TR-B32 · OP-59</dd></div>
+ <div class="band-row"><dt>Targets</dt><dd>-23 LUFS / -1 dBTP (R128) · -24 LKFS (A/85, TR-B32, OP-59) · -16 LUFS Podcast · -14 LUFS YouTube</dd></div>
  <div class="band-row"><dt>True Peak</dt><dd data-i18n="s_tp">Limiteur FIR à suréchantillonnage 4x</dd></div>
- <div class="band-row"><dt>Denoiser</dt><dd data-i18n="s_nr">DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) comme étage classique</dd></div>
- <div class="band-row"><dt>Channel Strip</dt><dd>Polarity · Repair (De-Click, De-Plosive) · Denoise · EQ (8 bands, dynamic, sidechain) · Resonance · De-Esser · Compressor · De-Breath · Saturate · Reverb · SmartLeveler · order adjustable</dd></div>
- <div class="band-row"><dt>Routing</dt><dd data-i18n="s_route">Groupes et bus AUX avec sortie librement choisie, groupes dans des groupes, départs sur pistes et bus, sidechain depuis n’importe quel AUX, compensation de latence sur tous les chemins · faders VCA et liens · MONO et DIM sur le master</dd></div>
+ <div class="band-row"><dt>Denoiser</dt><dd data-i18n="s_nr">DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) comme étage classique</dd></div>
+ <div class="band-row"><dt>Channel Strip</dt><dd>Polarity · Repair (De-Click, De-Plosive) · Denoise · EQ (8 bands, dynamic, sidechain) · Resonance · De-Esser · Compressor · De-Breath · Saturate · Reverb · SmartLeveler · order adjustable</dd></div>
+ <div class="band-row"><dt>Routing</dt><dd data-i18n="s_route">Groupes et bus AUX avec sortie librement choisie, groupes dans des groupes, départs sur pistes et bus, sidechain depuis n’importe quel AUX, compensation de latence sur tous les chemins · faders VCA et liens · MONO et DIM sur le master</dd></div>
  <div class="band-row"><dt>Ducker</dt><dd data-i18n="s_duck">Atténuation sous la voix et le son direct en automation modifiable, pour la bande-annonce et le reportage en plus des bandes d’EQ dynamiques avec sidechain</dd></div>
- <div class="band-row"><dt>Editing</dt><dd data-i18n="s_edit">Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables</dd></div>
+ <div class="band-row"><dt>Editing</dt><dd data-i18n="s_edit">Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables</dd></div>
  <div class="band-row"><dt>Inserts</dt><dd data-i18n="s_ins">5 × AU/AUv3/VST3 par piste, groupe, AUX et master, entrée sidechain depuis n’importe quel AUX (macOS)</dd></div>
  <div class="band-row"><dt>Transcription</dt><dd data-i18n="s_tr">Whisper sur l’appareil, horodatage au mot près, hors ligne</dd></div>
  <div class="band-row"><dt>Prompter</dt><dd data-i18n="s_pr">Reconnaissance vocale d’Apple, langue au choix et indépendante de la langue de l’app</dd></div>
- <div class="band-row"><dt>Post / ADR</dt><dd data-i18n="s_adr">Décompte avec trois bips et streamer à l’image · prises par cue avec notation · V-PUNCH</dd></div>
- <div class="band-row"><dt>Controller</dt><dd data-i18n="s_ctl">Mackie MCU · Elgato Stream Deck · OSC · console web pour MakePro X (macOS)</dd></div>
+ <div class="band-row"><dt>Post / ADR</dt><dd data-i18n="s_adr">Décompte avec trois bips et streamer à l’image · prises par cue avec notation · V-PUNCH</dd></div>
+ <div class="band-row"><dt>Controller</dt><dd data-i18n="s_ctl">Mackie MCU · Elgato Stream Deck · OSC · console web pour MakePro X (macOS)</dd></div>
  <div class="band-row"><dt>Remote</dt><dd data-i18n="s_rem">Sortie cue et talkback sur des sorties dédiées, aucun périphérique agrégé nécessaire</dd></div>
  <div class="band-row"><dt>Virtual Camera</dt><dd data-i18n="s_cam">Extension système dédiée, intégrée au bundle de l’app, qui s’enregistre elle-même auprès du système si vous le souhaitez ; image avec timecode et décompte (macOS)</dd></div>
- <div class="band-row"><dt>Video In</dt><dd>MP4 · MOV · M4V · MXF</dd></div>
- <div class="band-row"><dt>Interchange</dt><dd data-i18n="s_aaf">Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain</dd></div>
- <div class="band-row"><dt>MXF Delivery</dt><dd data-i18n="s_mxf">Jusqu’à 16 pistes son en affectation libre (RDD 9 et AS-10 : jusqu’à 8), feuille d’affectation, groupes et AUX comme pistes son à part, le M&amp;E de la source est conservé · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10</dd></div>
- <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF)</dd></div>
- <div class="band-row"><dt>Subtitles</dt><dd>SubRip (.srt) · WebVTT (.vtt)</dd></div>
- <div class="band-row"><dt>Projects</dt><dd data-i18n="s_proj">Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session</dd></div>
- <div class="band-row"><dt>macOS</dt><dd data-i18n="s_mac">14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)</dd></div>
+ <div class="band-row"><dt>Video In</dt><dd>MP4 · MOV · M4V · MXF</dd></div>
+ <div class="band-row"><dt>Interchange</dt><dd data-i18n="s_aaf">Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain</dd></div>
+ <div class="band-row"><dt>MXF Delivery</dt><dd data-i18n="s_mxf">Jusqu’à 16 pistes son en affectation libre (RDD 9 et AS-10 : jusqu’à 8), feuille d’affectation, groupes et AUX comme pistes son à part, le M&amp;E de la source est conservé · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10</dd></div>
+ <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF)</dd></div>
+ <div class="band-row"><dt>Subtitles</dt><dd>SubRip (.srt) · WebVTT (.vtt)</dd></div>
+ <div class="band-row"><dt>Projects</dt><dd data-i18n="s_proj">Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session</dd></div>
+ <div class="band-row"><dt>macOS</dt><dd data-i18n="s_mac">14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)</dd></div>
  <div class="band-row"><dt>iPad</dt><dd data-i18n-html="s_ipad">Produit distinct : <a href="/fr/voyzsession-ios">voyzSESSION pour iPad</a>, iPadOS 16 ou ultérieur, également avec prompteur</dd></div>
  </dl>
 </section>
@@ -756,7 +758,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
  <p class="eyebrow" data-i18n="c_label">Ce qu’il n’est pas</p>
  <h2 class="section-h2" data-i18n-html="c_title">Pas une boîte à outils.<br>Un outil.</h2>
- <p class="section-intro" data-i18n="c_p">Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle au quotidien de la rédaction - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.</p>
+ <p class="section-intro" data-i18n="c_p">Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle au quotidien de la rédaction - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.</p>
  <div class="cta-row">
  <a class="btn-primary" href="/fr/mac" data-i18n="cta_trial">Télécharger – essai gratuit de 7 jours</a>
  <a class="btn-ghost" href="/fr/voyzsession-handbuch/" data-i18n="cta_manual">Manuel</a>
@@ -818,7 +820,7 @@ const i18n = {'fr': {
 "nav_mac": "Apps Mac",
 "nav_ios": "Apps iOS",
 "hero_sub": "Pas de superflu. Juste le flux de travail.",
-"hero_tag": "La DAW pour la production vocale en diffusion et en postproduction : voix off, reportage, bande-annonce, podcast, fiction radio. Enregistrer, monter et mixer selon le standard DAW - et l’AUTO MIX rend voix, son direct, musique et ambiance prêts pour la diffusion en un clic, même quand le matériel arrive non mixé du montage.",
+"hero_tag": "La DAW pour la production vocale en diffusion et en postproduction : voix off, reportage, bande-annonce, podcast, fiction radio. Enregistrer, monter et mixer selon le standard DAW - et l’AUTO MIX rend voix, son direct, musique et ambiance prêts pour la diffusion en un clic, même quand le matériel arrive non mixé du montage.",
 "hero_new": "Groupes, bus AUX, sidechain et livraison en stems",
 "cta_trial": "Télécharger – essai gratuit de 7 jours",
 "cta_more": "Ce qu’il contient",
@@ -826,18 +828,18 @@ const i18n = {'fr': {
 "m_assist_sub": "Façonner le son, livrer aux normes",
 "m_a1": "AUTO MIX intelligent à partir de 32 pistes maximum, même à partir de matériel brut non mixé",
 "m_a2": "Six styles de mixage, du reportage au livre audio, plus vos propres styles réglés à l’oreille",
-"m_a3": "Prêt pour la diffusion selon R128 · A/85 · TR-B32 · OP-59",
+"m_a3": "Prêt pour la diffusion selon R128 · A/85 · TR-B32 · OP-59",
 "m_a4": "Prompteur intelligent qui suit la voix",
 "m_a5": "V-PUNCH : réenregistrer un lapsus à la voix",
 "m_a6": "Script editing : monter directement dans le texte",
 "m_manual_sub": "montage et mixage selon le standard DAW",
-"m_m1": "Contrôle total de chaque module - l’AUTO MIX fournit le point de départ",
+"m_m1": "Contrôle total de chaque module - l’AUTO MIX fournit le point de départ",
 "m_m2": "Groupes, bus AUX, départs et sidechain avec routage libre",
 "m_m3": "AU, AUv3 et VST3 sur chaque piste, chaque groupe et chaque AUX",
 "m_m4": "Historique d’annulation, plage sur plusieurs pistes, grille, formes de fondu et automation",
 "m_m5": "Connecter une console matérielle, Mackie Control et Stream Deck",
 "m_m6": "Enregistrement à distance sans périphérique agrégé",
-"b_delivery": "MXF jusqu’à 16 pistes son selon votre propre affectation, le M&E de la source est conservé · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stems par groupe et AUX · WAV · SRT/VTT",
+"b_delivery": "MXF jusqu’à 16 pistes son selon votre propre affectation, le M&E de la source est conservé · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stems par groupe et AUX · WAV · SRT/VTT",
 "b_exchange": "Importer l’AAF depuis le montage, le renvoyer en AAF avec médias, reconformer à partir de l’ancienne et de la nouvelle EDL image",
 "b_plugins": "AU, AUv3 et VST3, cinq emplacements d’insert par piste, groupe, AUX et master, sidechain depuis n’importe quel AUX (macOS)",
 "b_camera": "Tout ce qu’il faut pour une session à distance, intégré : enregistrement via n’importe quelle app de visioconférence, retour mix-minus, talkback et image avec timecode et compte à rebours pour le comédien (macOS)",
@@ -879,19 +881,19 @@ const i18n = {'fr': {
 "lb_label": "Vue de l’image",
 "f_label": "Points forts",
 "f_title": "Ce qui distingue voyzSESSION PRO",
-"f_intro": "Moins de technique, plus de voix. Ce qui peut être automatique l’est - le reste, c’est vous qui décidez.",
+"f_intro": "Moins de technique, plus de voix. Ce qui peut être automatique l’est - le reste, c’est vous qui décidez.",
 "f1_h": "Un clic, prêt à diffuser",
 "f1_p": "Voix, son direct, musique et ambiance en équilibre, jusqu’à 32 pistes, même à partir de matériel brut non mixé. Le style de mixage décide comment mixer, le profil de loudness à quel niveau : EBU R128, ATSC A/85, ARIB TR-B32, OP-59, plus podcast, YouTube et livre audio.",
 "f2_h": "Un son studio sur chaque piste",
 "f2_p": "Neuf modules sonores, de la restauration à la réverbération, sur chaque piste. L’AUTO MIX règle tout, en mode Manual vous reprenez la main et décidez aussi de l’ordre.",
 "f3_h": "Un lapsus ? Reprenez simplement.",
-"f3_p": "Répétez le passage qui précède le lapsus. V-PUNCH reconnaît l’endroit et enregistre sans couture à partir de là - avec Maj, seule l’erreur est remplacée. Pas de rembobinage, pas de recherche, pas de nouvelle prise.",
+"f3_p": "Répétez le passage qui précède le lapsus. V-PUNCH reconnaît l’endroit et enregistre sans couture à partir de là - avec Maj, seule l’erreur est remplacée. Pas de rembobinage, pas de recherche, pas de nouvelle prise.",
 "f4_h": "Monter dans le texte",
-"f4_p": "L’enregistrement en texte, transcrit hors ligne et au mot près. Cliquez sur un mot pour y aller - supprimez-le pour le couper. Sous-titres inclus, en .srt ou .vtt.",
+"f4_p": "L’enregistrement en texte, transcrit hors ligne et au mot près. Cliquez sur un mot pour y aller - supprimez-le pour le couper. Sous-titres inclus, en .srt ou .vtt.",
 "f5_h": "Vos plug-ins, votre son",
-"f5_p": "AU, AUv3 et VST3 - cinq inserts sur chaque piste, chaque groupe, chaque AUX et le master, avec sidechain depuis n’importe quel AUX. Ce que vous entendez au mixage sonne à l’identique à l’export. macOS.",
+"f5_p": "AU, AUv3 et VST3 - cinq inserts sur chaque piste, chaque groupe, chaque AUX et le master, avec sidechain depuis n’importe quel AUX. Ce que vous entendez au mixage sonne à l’identique à l’export. macOS.",
 "f6_h": "Livrer à l’international",
-"f6_p": "MXF jusqu’à 16 pistes son selon votre propre affectation, le M&E de la source reste intact. Profils prêts à l’emploi pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 - plus vidéo avec nouveau son, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.",
+"f6_p": "MXF jusqu’à 16 pistes son selon votre propre affectation, le M&E de la source reste intact. Profils prêts à l’emploi pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 - plus vidéo avec nouveau son, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.",
 "w_label": "Fonctionnement",
 "w_title": "Un sujet terminé en 4 étapes",
 "w1_h": "Charger la vidéo",
@@ -899,39 +901,39 @@ const i18n = {'fr': {
 "w2_h": "Charger le texte",
 "w2_p": "Collez-le ou ouvrez-le : le prompteur se place juste à côté de l’image.",
 "w3_h": "Parler",
-"w3_p": "Enregistrer, corriger les lapsus avec V-PUNCH, continuer - sans perdre le fil.",
+"w3_p": "Enregistrer, corriger les lapsus avec V-PUNCH, continuer - sans perdre le fil.",
 "w4_h": "Finaliser",
 "w4_p": "Cliquez sur AUTO MIX, cochez mix, stems et formats dans l’export, c’est fait.",
 "s_label": "Détails techniques",
 "s_title": "Conçu pour la production",
 "s_intro": "Natif en C++. Tout s’exécute en local sur votre ordinateur : pas de synchronisation cloud, pas d’envoi, pas de streaming.",
 "s_tp": "Limiteur FIR à suréchantillonnage 4x",
-"s_nr": "DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) comme étage classique",
-"s_route": "Groupes et bus AUX avec sortie librement choisie, groupes dans des groupes, départs sur pistes et bus, sidechain depuis n’importe quel AUX, compensation de latence sur tous les chemins · faders VCA et liens · MONO et DIM sur le master",
+"s_nr": "DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) comme étage classique",
+"s_route": "Groupes et bus AUX avec sortie librement choisie, groupes dans des groupes, départs sur pistes et bus, sidechain depuis n’importe quel AUX, compensation de latence sur tous les chemins · faders VCA et liens · MONO et DIM sur le master",
 "s_duck": "Atténuation sous la voix et le son direct en automation modifiable, pour la bande-annonce et le reportage en plus des bandes d’EQ dynamiques avec sidechain",
-"s_edit": "Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables",
+"s_edit": "Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables",
 "s_ins": "5 × AU/AUv3/VST3 par piste, groupe, AUX et master, entrée sidechain depuis n’importe quel AUX (macOS)",
 "s_tr": "Whisper sur l’appareil, horodatage au mot près, hors ligne",
 "s_pr": "Reconnaissance vocale d’Apple, langue au choix et indépendante de la langue de l’app",
-"s_adr": "Décompte avec trois bips et streamer à l’image · prises par cue avec notation · V-PUNCH",
-"s_ctl": "Mackie MCU · Elgato Stream Deck · OSC · console web pour MakePro X (macOS)",
+"s_adr": "Décompte avec trois bips et streamer à l’image · prises par cue avec notation · V-PUNCH",
+"s_ctl": "Mackie MCU · Elgato Stream Deck · OSC · console web pour MakePro X (macOS)",
 "s_rem": "Sortie cue et talkback sur des sorties dédiées, aucun périphérique agrégé nécessaire",
 "s_cam": "Extension système dédiée, intégrée au bundle de l’app, qui s’enregistre elle-même auprès du système si vous le souhaitez ; image avec timecode et décompte (macOS)",
-"s_aaf": "Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain",
-"s_mxf": "Jusqu’à 16 pistes son en affectation libre (RDD 9 et AS-10 : jusqu’à 8), feuille d’affectation, groupes et AUX comme pistes son à part, le M&E de la source est conservé · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10",
-"s_exp": "WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF)",
-"s_proj": "Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session",
-"s_mac": "14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)",
+"s_aaf": "Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain",
+"s_mxf": "Jusqu’à 16 pistes son en affectation libre (RDD 9 et AS-10 : jusqu’à 8), feuille d’affectation, groupes et AUX comme pistes son à part, le M&E de la source est conservé · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10",
+"s_exp": "WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF)",
+"s_proj": "Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session",
+"s_mac": "14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)",
 "s_ipad": "Produit distinct : <a href=\"/voyzsession-ios\">voyzSESSION pour iPad</a>, iPadOS 16 ou ultérieur, également avec prompteur",
 "c_label": "Ce qu’il n’est pas",
 "c_title": "Pas une boîte à outils.<br>Un outil.",
-"c_p": "Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle au quotidien de la rédaction - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.",
+"c_p": "Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle au quotidien de la rédaction - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.",
 "f7_h": "Le prompteur écoute",
-"f7_p": "Texte, image et timeline sur une seule page. Le texte suit votre voix dans toutes les langues que votre Mac reconnaît - et attend quand vous répétez une ligne.",
+"f7_p": "Texte, image et timeline sur une seule page. Le texte suit votre voix dans toutes les langues que votre Mac reconnaît - et attend quand vous répétez une ligne.",
 "f8_h": "Plusieurs micros, un seul niveau",
-"f8_p": "Celui qui parle obtient le niveau, les autres micros s’effacent. Trois niveaux de priorité gardent la voix principale en avant - pour interview, dialogue et fiction radio.",
+"f8_p": "Celui qui parle obtient le niveau, les autres micros s’effacent. Trois niveaux de priorité gardent la voix principale en avant - pour interview, dialogue et fiction radio.",
 "f9_h": "Le comédien est ailleurs",
-"f9_p": "Connectez le comédien via l’app de visioconférence ou de session à distance de votre choix et enregistrez sa voix directement dans la session. Il entend le mixage sans sa propre voix, voit l’image avec timecode et compte à rebours et reçoit le talkback - comme en cabine. Aucun périphérique agrégé nécessaire. macOS.",
+"f9_p": "Connectez le comédien via l’app de visioconférence ou de session à distance de votre choix et enregistrez sa voix directement dans la session. Il entend le mixage sans sa propre voix, voit l’image avec timecode et compte à rebours et reçoit le talkback - comme en cabine. Aucun périphérique agrégé nécessaire. macOS.",
 "f_manage": "Gérer la licence",
 "f_changelog": "Historique des versions",
 "f_press": "Presse",

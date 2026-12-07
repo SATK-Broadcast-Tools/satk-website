@@ -134,20 +134,14 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  line-height:1.02;letter-spacing:-.8px;color:var(--tx);text-align:center}
 .subline{font-size:clamp(15px,1.7vw,20px);color:var(--mu);text-align:center}
 
-/* ── Hero: Videoseite der App ueber dem Text ─────────────────────────── */
-.hero{padding-bottom:40px}
-/* Gerade und vollstaendig (Nutzer 07.12.: nicht oben anschneiden). Nur der
-   untere Rand laeuft ins Farbfeld aus, damit der Text darunter anschliesst. */
-.hero-art{position:relative;display:block;max-width:1120px;margin:28px auto 0;padding:0 32px;cursor:zoom-in}
-.hero-art img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,.08);
- -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 74%,rgba(0,0,0,0) 100%);
- mask-image:linear-gradient(180deg,#000 0%,#000 74%,rgba(0,0,0,0) 100%)}
-.hero-art:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
-/* Breit: der Text setzt ABSTAND unter dem Bild, statt auf seinen Auslauf zu rutschen (Nutzer 07.12.:
-   "klebt zu sehr am Hero"). Schmal bleibt die leichte Ueberlappung, dort ist der Auslauf kurz. */
-.hero-copy{position:relative;z-index:2;max-width:900px;margin:40px auto 0;padding:0 24px;text-align:center}
-@media(max-width:900px){.hero-copy{margin-top:-8px}}
-@media(max-width:900px){.hero-art{margin-top:16px;padding:0 16px}}
+/* ── Hero: Ueberschrift, darunter die vier Seiten der App, dann der Text ─ */
+/* Nutzer 07.12.: kein eigenes Hero-Bild mehr, die vier anklickbaren Fenster
+   stehen direkt unter der Ueberschrift. */
+.hero{padding:56px 0 40px}
+.hero-copy{position:relative;z-index:2;max-width:900px;margin:0 auto;padding:0 24px;text-align:center}
+.hero-tour{position:relative;z-index:2;max-width:1120px;margin:40px auto 0;padding:0 32px}
+.hero-copy.after{margin-top:8px}
+@media(max-width:900px){.hero{padding-top:36px}.hero-tour{padding:0 16px;margin-top:28px}}
 .lockup{display:flex;align-items:center;justify-content:center;margin:16px 0 0}
 /* Der Klammer-Rahmen steht auf der Seitenmitte (genau unter der Ueberzeile),
    PRO haengt rechts daneben und zaehlt fuer die Zentrierung nicht mit. */
@@ -394,12 +388,6 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <!-- ╔══ Hero: Text, darunter die Videoseite der App ═══════════════════╗ -->
 <div class="field">
 <header class="hero">
- <a class="hero-art" href="/img-voyz-video-2560.webp?v=1" data-lb="hero" data-cap="#cap-video">
- <img src="/img-voyz-video-1920.webp?v=1" width="1920" height="1048"
-      srcset="/img-voyz-video-1280.webp?v=1 1280w, /img-voyz-video-1920.webp?v=1 1920w, /img-voyz-video-2560.webp?v=1 2560w"
-      sizes="(max-width: 1120px) calc(100vw - 64px), 1056px" fetchpriority="high"
-      alt="voyzSESSION PRO, página VIDEO: prompter com guião, imagem de vídeo com timecode, faixas na timeline">
- </a>
  <div class="hero-copy">
  <p class="eyebrow">A DAW made for broadcast voice production</p>
  <h1 class="lockup"><span class="lk">
@@ -408,12 +396,66 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </span></h1>
  <p class="claim">Record. Auto Mix. Deliver.</p>
  <p class="subline" data-i18n="hero_sub">Sem exageros. Só fluxo de trabalho.</p>
+ </div>
+
+ <div class="hero-tour" id="tour">
+ <div class="tour-tabs" role="tablist">
+ <button class="tour-tab" role="tab" id="tab-video" aria-controls="pan-video" aria-selected="true">VIDEO</button>
+ <button class="tour-tab" role="tab" id="tab-audio" aria-controls="pan-audio" aria-selected="false" tabindex="-1">AUDIO</button>
+ <button class="tour-tab" role="tab" id="tab-edit" aria-controls="pan-edit" aria-selected="false" tabindex="-1">EDIT</button>
+ <button class="tour-tab" role="tab" id="tab-mixer" aria-controls="pan-mixer" aria-selected="false" tabindex="-1">MIXER</button>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-video" aria-labelledby="tab-video">
+ <a class="shot" href="/img-voyz-video-2560.webp?v=1" data-lb="tour" data-cap="#cap-video">
+ <img src="/img-voyz-video-1280.webp?v=1" width="1280" height="699" fetchpriority="high"
+      srcset="/img-voyz-video-1280.webp?v=1 1280w, /img-voyz-video-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, página VIDEO: prompter com guião, imagem de vídeo com timecode, faixas na timeline">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-video" data-i18n="t_video">VIDEO: guião, imagem e timeline numa só página. O prompter segue a sua voz em qualquer língua que o seu Mac reconheça, o timecode e as faixas acompanham.</p>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-audio" aria-labelledby="tab-audio" hidden>
+ <a class="shot" href="/img-voyz-audio-2560.webp?v=1" data-lb="tour" data-cap="#cap-audio">
+ <img src="/img-voyz-audio-1280.webp?v=1" width="1280" height="692" loading="lazy"
+      srcset="/img-voyz-audio-1280.webp?v=1 1280w, /img-voyz-audio-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, página AUDIO: Script Editor com a gravação transcrita por cima da timeline">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-audio" data-i18n="t_audio">AUDIO: o Script Editor. A gravação como texto, transcrita offline. Clique numa palavra para saltar para ela, apague-a para a cortar.</p>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-edit" aria-labelledby="tab-edit" hidden>
+ <a class="shot" href="/img-voyz-edit-2560.webp?v=1" data-lb="tour" data-cap="#cap-edit">
+ <img src="/img-voyz-edit-1280.webp?v=1" width="1280" height="697" loading="lazy"
+      srcset="/img-voyz-edit-1280.webp?v=1 1280w, /img-voyz-edit-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, página EDIT: faixas com papéis, formas de onda e curva de loudness da mistura">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-edit" data-i18n="t_edit">EDIT: a timeline. Cada faixa tem o seu papel (som original, ambiente, música, voz) e, por baixo, a curva de loudness da mistura com alvo e tolerância.</p>
+ </div>
+
+ <div class="tour-panel" role="tabpanel" id="pan-mixer" aria-labelledby="tab-mixer" hidden>
+ <a class="shot" href="/img-voyz-mixer-2560.webp?v=1" data-lb="tour" data-cap="#cap-mixer">
+ <img src="/img-voyz-mixer-1280.webp?v=1" width="1280" height="695" loading="lazy"
+      srcset="/img-voyz-mixer-1280.webp?v=1 1280w, /img-voyz-mixer-1920.webp?v=1 1920w"
+      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
+      alt="voyzSESSION PRO, página MIXER: canais com módulos de som, inserts, envios, grupos, master e medição de loudness">
+ <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
+ </a>
+ <p class="tour-cap" id="cap-mixer" data-i18n="t_mixer">MIXER: canais com módulos de som, inserts, envios e saída livre. Grupos e buses AUX são canais próprios, o master mede a loudness.</p>
+ </div>
+ </div>
+
+ <div class="hero-copy after">
  <p class="tagline" data-i18n="hero_tag">A DAW para produção de voz em emissão e pós-produção: locução, peça jornalística, trailer, podcast, radiodrama. Grave, edite e misture segundo o padrão DAW - e o AUTO MIX deixa voz, som original, música e ambiente prontos para emissão com um botão, mesmo quando o material chega da montagem sem mistura.</p>
  <div class="cta-row">
  <a class="btn-primary" href="/pt/mac" data-i18n="cta_trial">Transferir – experimente grátis durante 7 dias</a>
- <a class="btn-ghost" href="#tour" data-i18n="cta_more">O que tem dentro</a>
- </div>
- <a class="pill" href="/changelog"><b>NEW · 2.1.0</b><span data-i18n="hero_new">Grupos, buses AUX, sidechain e entrega em stems</span></a>
+ <a class="btn-ghost" href="#modes" data-i18n="cta_more">O que tem dentro</a>
  </div>
 </header>
 
@@ -476,63 +518,6 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </section>
 </div>
 
-<!-- ╔══ Rundgang: VIDEO / AUDIO / EDIT / MIXER ═════════════════════════╗ -->
-<section class="section" id="tour">
- <p class="eyebrow" data-i18n="t_label">Como trabalha</p>
- <h2 class="section-h2" data-i18n="t_title">Uma DAW completa - mais AUTO MIX</h2>
- <p class="section-intro" data-i18n="t_intro">Gravar sobre a imagem, editar no texto e na timeline, misturar na consola: tudo o que uma DAW tem de fazer. E o que a torna especial: o AUTO MIX mistura voz, som original, música e ambiente prontos para emissão com um botão, como uma mistura aberta que continua a trabalhar à mão.</p>
-
- <div class="tour-tabs" role="tablist">
- <button class="tour-tab" role="tab" id="tab-video" aria-controls="pan-video" aria-selected="false" tabindex="-1">VIDEO</button>
- <button class="tour-tab" role="tab" id="tab-audio" aria-controls="pan-audio" aria-selected="false" tabindex="-1">AUDIO</button>
- <button class="tour-tab" role="tab" id="tab-edit" aria-controls="pan-edit" aria-selected="true">EDIT</button>
- <button class="tour-tab" role="tab" id="tab-mixer" aria-controls="pan-mixer" aria-selected="false" tabindex="-1">MIXER</button>
- </div>
-
- <div class="tour-panel" role="tabpanel" id="pan-video" aria-labelledby="tab-video" hidden>
- <a class="shot" href="/img-voyz-video-2560.webp?v=1" data-lb="tour" data-cap="#cap-video">
- <img src="/img-voyz-video-1280.webp?v=1" width="1280" height="699" loading="lazy"
-      srcset="/img-voyz-video-1280.webp?v=1 1280w, /img-voyz-video-1920.webp?v=1 1920w"
-      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
-      alt="voyzSESSION PRO, página VIDEO: prompter com guião, imagem de vídeo com timecode, faixas na timeline">
- <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
- </a>
- <p class="tour-cap" id="cap-video" data-i18n="t_video">VIDEO: guião, imagem e timeline numa só página. O prompter segue a sua voz em qualquer língua que o seu Mac reconheça, o timecode e as faixas acompanham.</p>
- </div>
-
- <div class="tour-panel" role="tabpanel" id="pan-audio" aria-labelledby="tab-audio" hidden>
- <a class="shot" href="/img-voyz-audio-2560.webp?v=1" data-lb="tour" data-cap="#cap-audio">
- <img src="/img-voyz-audio-1280.webp?v=1" width="1280" height="692" loading="lazy"
-      srcset="/img-voyz-audio-1280.webp?v=1 1280w, /img-voyz-audio-1920.webp?v=1 1920w"
-      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
-      alt="voyzSESSION PRO, página AUDIO: Script Editor com a gravação transcrita por cima da timeline">
- <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
- </a>
- <p class="tour-cap" id="cap-audio" data-i18n="t_audio">AUDIO: o Script Editor. A gravação como texto, transcrita offline. Clique numa palavra para saltar para ela, apague-a para a cortar.</p>
- </div>
-
- <div class="tour-panel" role="tabpanel" id="pan-edit" aria-labelledby="tab-edit">
- <a class="shot" href="/img-voyz-edit-2560.webp?v=1" data-lb="tour" data-cap="#cap-edit">
- <img src="/img-voyz-edit-1280.webp?v=1" width="1280" height="697" loading="lazy"
-      srcset="/img-voyz-edit-1280.webp?v=1 1280w, /img-voyz-edit-1920.webp?v=1 1920w"
-      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
-      alt="voyzSESSION PRO, página EDIT: faixas com papéis, formas de onda e curva de loudness da mistura">
- <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
- </a>
- <p class="tour-cap" id="cap-edit" data-i18n="t_edit">EDIT: a timeline. Cada faixa tem o seu papel (som original, ambiente, música, voz) e, por baixo, a curva de loudness da mistura com alvo e tolerância.</p>
- </div>
-
- <div class="tour-panel" role="tabpanel" id="pan-mixer" aria-labelledby="tab-mixer" hidden>
- <a class="shot" href="/img-voyz-mixer-2560.webp?v=1" data-lb="tour" data-cap="#cap-mixer">
- <img src="/img-voyz-mixer-1280.webp?v=1" width="1280" height="695" loading="lazy"
-      srcset="/img-voyz-mixer-1280.webp?v=1 1280w, /img-voyz-mixer-1920.webp?v=1 1920w"
-      sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
-      alt="voyzSESSION PRO, página MIXER: canais com módulos de som, inserts, envios, grupos, master e medição de loudness">
- <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
- </a>
- <p class="tour-cap" id="cap-mixer" data-i18n="t_mixer">MIXER: canais com módulos de som, inserts, envios e saída livre. Grupos e buses AUX são canais próprios, o master mede a loudness.</p>
- </div>
-</section>
 
 <!-- ╔══ Neu in 2.1 ═════════════════════════════════════════════════════╗ -->
 <section class="section" id="new">
@@ -639,8 +624,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="mod-txt"><h3><small>08</small>SATURATE</h3><p data-i18n="mod_sat">Saturação em três caracteres (Tube, Tape, Warm), com sobreamostragem x32.</p></div>
  </li>
  <li class="mod">
- <a class="mod-shot" href="/img-voyz-mod-rev.webp?v=1" data-lb="mods">
- <img src="/img-voyz-mod-rev-t960.webp" width="960" height="680" loading="lazy" alt="Módulo de som REVERB">
+ <a class="mod-shot" href="/img-voyz-mod-rev2.webp" data-lb="mods">
+ <img src="/img-voyz-mod-rev2-t960.webp" width="960" height="576" loading="lazy" alt="Módulo de som REVERB">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>09</small>REVERB</h3><p data-i18n="mod_rev">Reverberação com distância, brilho e caráter, EQ próprio do decaimento e presets.</p></div>
@@ -856,9 +841,6 @@ const i18n = {'pt-PT': {
 "b_plugins": "AU, AUv3 e VST3, cinco slots de insert por faixa, grupo, AUX e master, sidechain a partir de qualquer AUX (macOS)",
 "b_camera": "Tudo o que uma sessão remota precisa, integrado: gravação através de qualquer app de videoconferência, retorno mix-minus, talkback e imagem com timecode e contagem decrescente para o locutor (macOS)",
 "b_controller": "MakePro X (MPX), Mackie MCU, Elgato Stream Deck, OSC",
-"t_label": "Como trabalha",
-"t_title": "Uma DAW completa - mais AUTO MIX",
-"t_intro": "Gravar sobre a imagem, editar no texto e na timeline, misturar na consola: tudo o que uma DAW tem de fazer. E o que a torna especial: o AUTO MIX mistura voz, som original, música e ambiente prontos para emissão com um botão, como uma mistura aberta que continua a trabalhar à mão.",
 "t_video": "VIDEO: guião, imagem e timeline numa só página. O prompter segue a sua voz em qualquer língua que o seu Mac reconheça, o timecode e as faixas acompanham.",
 "t_audio": "AUDIO: o Script Editor. A gravação como texto, transcrita offline. Clique numa palavra para saltar para ela, apague-a para a cortar.",
 "t_edit": "EDIT: a timeline. Cada faixa tem o seu papel (som original, ambiente, música, voz) e, por baixo, a curva de loudness da mistura com alvo e tolerância.",

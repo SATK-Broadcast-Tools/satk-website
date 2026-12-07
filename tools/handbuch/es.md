@@ -1031,7 +1031,7 @@ Los grupos se llaman AMOUNT (DRIVE, MIX) y OUTPUT. Bajo DRIVE se indica cuánto 
 
 La reverberación sitúa una voz en un espacio, desde la pequeña cabina de locución hasta una gran sala. Solo actúa en el modo Manual y es el último eslabón de la cadena. A partir de la reverberación, una pista de voz pasa a ser estéreo, y la cola de reverberación se incluye en la exportación. La ventana se llama REVERB.
 
-[[IMG:rev.png|El módulo de reverberación (REVERB)]]
+[[IMG:rev-2.png|El módulo de reverberación (REVERB)]]
 
 En la cabecera están el botón de encendido (igual que el botón REV del channel strip), el menú de presets y **Guardar**. Guardar almacena el ajuste actual como preset propio.
 

@@ -1031,7 +1031,7 @@ Die Gruppen heißen AMOUNT (DRIVE, MIX) und OUTPUT. Unter DRIVE steht, wie stark
 
 Der Hall setzt eine Stimme in einen Raum, von der kleinen Sprecherkabine bis zur großen Halle. Er wirkt nur im Manual-Modus und ist das letzte Glied der Kette. Eine Sprecherspur wird ab dem Hall stereo, und der Nachhall ist im Export enthalten. Das Fenster heißt REVERB.
 
-[[IMG:rev.png|Das Hall-Modul (REVERB)]]
+[[IMG:rev-2.png|Das Hall-Modul (REVERB)]]
 
 In der Kopfzeile stehen der Ein/Aus-Knopf (wie die Taste REV im Kanalzug), das Preset-Menü und **Sichern**. Sichern legt die aktuelle Einstellung als eigenes Preset ab.
 

@@ -1031,7 +1031,7 @@ Les groupes s'appellent AMOUNT (DRIVE, MIX) et OUTPUT. Sous DRIVE figure la vari
 
 La réverbération place une voix dans un espace, de la petite cabine à la grande salle. Elle n'agit qu'en mode Manual et constitue le dernier maillon de la chaîne. À partir de la réverbération, une piste voix devient stéréo, et la queue de réverbération est incluse dans l'export. La fenêtre s'appelle REVERB.
 
-[[IMG:rev.png|Le module de réverbération (REVERB)]]
+[[IMG:rev-2.png|Le module de réverbération (REVERB)]]
 
 Dans l'en-tête se trouvent le bouton marche/arrêt (comme la touche REV de la tranche), le menu des presets et **Enregistrer**. Enregistrer conserve le réglage actuel comme preset personnel.
 

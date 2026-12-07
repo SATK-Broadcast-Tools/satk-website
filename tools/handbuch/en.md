@@ -1031,7 +1031,7 @@ The groups are called AMOUNT (DRIVE, MIX) and OUTPUT. Below DRIVE it shows how m
 
 The reverb places a voice in a room, from a small voice booth to a large hall. It only acts in Manual mode and is the last link in the chain. A voice track becomes stereo from the reverb onward, and the reverb tail is included in the export. The window is called REVERB.
 
-[[IMG:rev.png|The reverb module (REVERB)]]
+[[IMG:rev-2.png|The reverb module (REVERB)]]
 
 The header holds the on/off button (like the REV button in the channel strip), the preset menu and **Save**. Save stores the current setting as a preset of your own.
 

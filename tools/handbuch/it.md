@@ -1031,7 +1031,7 @@ I gruppi si chiamano AMOUNT (DRIVE, MIX) e OUTPUT. Sotto DRIVE è indicato quant
 
 Il riverbero colloca una voce in un ambiente, dalla piccola cabina dello speaker alla grande sala. Agisce solo in modalità Manual ed è l'ultimo anello della catena. Una traccia voce diventa stereo a partire dal riverbero e la coda di riverbero è inclusa nell'esportazione. La finestra si chiama REVERB.
 
-[[IMG:rev.png|Il modulo riverbero (REVERB)]]
+[[IMG:rev-2.png|Il modulo riverbero (REVERB)]]
 
 Nella riga di intestazione ci sono il pulsante on/off (come il tasto REV nel channel strip), il menu dei preset e **Salva**. Salva memorizza l'impostazione attuale come preset proprio.
 

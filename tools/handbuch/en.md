@@ -1015,7 +1015,7 @@ De-breath acts where BRTH sits in the chain (standard: after the compressor). It
 
 Saturate adds saturation of the kind a tube or tape produces. The module only acts in Manual mode and is switched off by default. The window is called SATURATE.
 
-[[IMG:sat.png|The SATURATE module with characteristic curve and spectrum]]
+[[IMG:sat-2.png|The SATURATE module with characteristic curve and spectrum]]
 
 In the chip bar below the graphic you choose **TUBE** or **TAPE**, each combinable with **WARM**. On the left the graphic shows the characteristic curve (TRANSFER CURVE) and on the right the spectrum, the input (IN) as a line and the output (OUT) as an area. On the right, IN and OUT show the peak level. Above 0 dBFS the meter turns red.
 

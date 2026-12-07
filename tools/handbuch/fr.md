@@ -1015,7 +1015,7 @@ Le De-Breath agit là où BRTH se trouve dans la chaîne (par défaut : après l
 
 Saturate ajoute une saturation semblable à celle que produit un tube ou une bande magnétique. Le module n'agit qu'en mode Manual et il est désactivé par défaut. La fenêtre s'appelle SATURATE.
 
-[[IMG:sat.png|Le module SATURATE avec courbe caractéristique et spectre]]
+[[IMG:sat-2.png|Le module SATURATE avec courbe caractéristique et spectre]]
 
 Dans la barre de puces sous le graphique, vous choisissez **TUBE** ou **TAPE**, chacun combinable avec **WARM**. Le graphique montre à gauche la courbe caractéristique (TRANSFER CURVE) et à droite le spectre, l'entrée (IN) en ligne et la sortie (OUT) en surface. À droite, IN et OUT affichent le niveau de crête. Au-dessus de 0 dBFS, l'affichage devient rouge.
 

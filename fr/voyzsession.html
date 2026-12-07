@@ -140,7 +140,8 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .hero{padding:56px 0 40px}
 .hero-copy{position:relative;z-index:2;max-width:900px;margin:0 auto;padding:0 24px;text-align:center}
 .hero-tour{position:relative;z-index:2;max-width:1120px;margin:40px auto 0;padding:0 32px}
-.hero-copy.after{margin-top:8px}
+.hero-copy.after{margin-top:64px}
+@media(max-width:900px){.hero-copy.after{margin-top:44px}}
 @media(max-width:900px){.hero{padding-top:36px}.hero-tour{padding:0 16px;margin-top:28px}}
 .lockup{display:flex;align-items:center;justify-content:center;margin:16px 0 0}
 /* Der Klammer-Rahmen steht auf der Seitenmitte (genau unter der Ueberzeile),
@@ -246,7 +247,8 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .tour-tab:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 .tour-panel[hidden]{display:none}
 .tour-panel .shot{animation:fade .35s ease}
-.tour-cap{max-width:760px;margin:18px auto 0;color:var(--mu2);font-size:15px;line-height:1.7;text-align:center;text-wrap:balance}
+/* Bildunterschrift: klein, gedaempft, dicht am Bild -- sie gehoert zum Fenster, nicht zum Text darunter. */
+.tour-cap{max-width:760px;margin:12px auto 0;color:var(--mu);font-size:13px;line-height:1.6;text-align:center;text-wrap:balance}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media(max-width:520px){.tour-tab{padding:9px 12px;font-size:11px;letter-spacing:.08em}}
 
@@ -617,8 +619,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="mod-txt"><h3><small>07</small>DE-BREATH</h3><p data-i18n="mod_brth">Repère les respirations à leur son et les atténue. Un clic suffit pour en rétablir une.</p></div>
  </li>
  <li class="mod">
- <a class="mod-shot" href="/img-voyz-mod-sat.webp?v=1" data-lb="mods">
- <img src="/img-voyz-mod-sat-t960.webp" width="960" height="576" loading="lazy" alt="Module sonore SATURATE">
+ <a class="mod-shot" href="/img-voyz-mod-sat2.webp" data-lb="mods">
+ <img src="/img-voyz-mod-sat2-t960.webp" width="960" height="576" loading="lazy" alt="Module sonore SATURATE">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
  <div class="mod-txt"><h3><small>08</small>SATURATE</h3><p data-i18n="mod_sat">Saturation en trois caractères (Tube, Tape, Warm), avec suréchantillonnage x32.</p></div>

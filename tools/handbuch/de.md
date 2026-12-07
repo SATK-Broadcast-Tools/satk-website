@@ -1015,7 +1015,7 @@ De-Breath wirkt dort, wo BRTH in der Kette steht (Standard: hinter dem Kompresso
 
 Saturate fügt eine Sättigung hinzu, wie sie eine Röhre oder ein Tonband erzeugt. Das Modul wirkt nur im Manual-Modus und ist in der Grundeinstellung ausgeschaltet. Das Fenster heißt SATURATE.
 
-[[IMG:sat.png|Das Modul SATURATE mit Kennlinie und Spektrum]]
+[[IMG:sat-2.png|Das Modul SATURATE mit Kennlinie und Spektrum]]
 
 In der Chipleiste unter der Grafik wählen Sie **TUBE** oder **TAPE**, jeweils kombinierbar mit **WARM**. Die Grafik zeigt links die Kennlinie (TRANSFER CURVE) und rechts das Spektrum, den Eingang (IN) als Linie und den Ausgang (OUT) als Fläche. Rechts zeigen IN und OUT den Spitzenpegel. Über 0 dBFS wird die Anzeige rot.
 

@@ -1015,7 +1015,7 @@ De-Breath agisce nel punto della catena in cui si trova BRTH (standard: dopo il 
 
 Saturate aggiunge una saturazione come quella prodotta da una valvola o da un nastro. Il modulo agisce solo in modalità Manual ed è disattivato nell'impostazione predefinita. La finestra si chiama SATURATE.
 
-[[IMG:sat.png|Il modulo SATURATE con curva caratteristica e spettro]]
+[[IMG:sat-2.png|Il modulo SATURATE con curva caratteristica e spettro]]
 
 Nella barra dei chip sotto il grafico scegli **TUBE** o **TAPE**, ciascuno combinabile con **WARM**. Il grafico mostra a sinistra la curva caratteristica (TRANSFER CURVE) e a destra lo spettro, con l'ingresso (IN) come linea e l'uscita (OUT) come superficie. A destra IN e OUT mostrano il livello di picco. Sopra 0 dBFS l'indicazione diventa rossa.
 

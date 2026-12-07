@@ -1015,7 +1015,7 @@ De-Breath actúa donde está BRTH en la cadena (estándar: detrás del compresor
 
 Saturate añade una saturación como la que produce una válvula o una cinta magnética. El módulo solo actúa en el modo Manual y está desactivado por defecto. La ventana se llama SATURATE.
 
-[[IMG:sat.png|El módulo SATURATE con curva característica y espectro]]
+[[IMG:sat-2.png|El módulo SATURATE con curva característica y espectro]]
 
 En la barra de chips bajo el gráfico eliges **TUBE** o **TAPE**, combinables en cada caso con **WARM**. A la izquierda, el gráfico muestra la curva característica (TRANSFER CURVE) y, a la derecha, el espectro, la entrada (IN) como línea y la salida (OUT) como superficie. A la derecha, IN y OUT muestran el nivel de pico. Por encima de 0 dBFS, la indicación se vuelve roja.
 

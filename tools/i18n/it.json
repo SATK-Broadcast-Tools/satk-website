@@ -657,9 +657,6 @@
  "MXF mit bis zu 16 Tonspuren nach eigener Belegung, M&E der Quelle bleibt erhalten · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · Stems je Gruppe und AUX · WAV · SRT/VTT": "MXF con fino a 16 tracce audio secondo la tua assegnazione, l’M&E della sorgente resta intatto · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stem per gruppo e AUX · WAV · SRT/VTT",
  "AAF aus dem Schnitt importieren, AAF mit Medien zurückgeben, Reconform aus alter und neuer Bild-EDL": "Importa l’AAF dal montaggio, restituiscilo come AAF con media, reconform dalla vecchia e dalla nuova EDL video",
  "AU, AUv3 und VST3, fünf Insert-Plätze je Spur, Gruppe, AUX und Master, Sidechain aus jedem AUX (macOS)": "AU, AUv3 e VST3, cinque slot di insert per traccia, gruppo, AUX e master, sidechain da qualsiasi AUX (macOS)",
- "Rundgang": "Tour",
- "Vier Seiten, eine Session": "Quattro pagine, una sessione",
- "Vom ersten Wort bis zur fertigen Lieferung bleibst du in derselben Session. Klick auf ein Bild für die große Ansicht.": "Dalla prima parola alla consegna finale resti nella stessa sessione. Fai clic su un’immagine per ingrandirla.",
  "VIDEO: Skript, Bild und Zeitleiste auf einer Seite. Der Prompter folgt deiner Stimme in jeder Sprache, die dein Mac erkennt, Timecode und Spuren laufen mit.": "VIDEO: copione, immagine e timeline su una sola pagina. Il prompter segue la tua voce in ogni lingua che il tuo Mac riconosce, timecode e tracce scorrono insieme.",
  "AUDIO: der Script Editor. Die Aufnahme als Text, offline transkribiert. Wort anklicken, um hinzuspringen, Wort löschen, um es herauszuschneiden.": "AUDIO: lo Script Editor. La registrazione come testo, trascritta offline. Fai clic su una parola per saltarci, cancellala per tagliarla.",
  "EDIT: die Zeitleiste. Jede Spur trägt ihre Rolle (O-Ton, Atmo, Musik, Sprecher), darunter der Lautheitsverlauf der Mischung mit Ziel und Toleranz.": "EDIT: la timeline. Ogni traccia porta il suo ruolo (presa diretta, ambiente, musica, voce), sotto l’andamento della loudness del mix con obiettivo e tolleranza.",
@@ -722,5 +719,8 @@
  "Klangmodul COMP": "Modulo sonoro COMP",
  "Klangmodul DE-BREATH": "Modulo sonoro DE-BREATH",
  "Klangmodul SATURATE": "Modulo sonoro SATURATE",
- "Klangmodul REVERB": "Modulo sonoro REVERB"
+ "Klangmodul REVERB": "Modulo sonoro REVERB",
+ "So arbeitest du": "Come lavori",
+ "Eine vollwertige DAW - plus AUTO MIX": "Una DAW completa - più AUTO MIX",
+ "Aufnehmen am Bild, schneiden im Text und in der Zeitleiste, mischen am Pult: alles, was eine DAW können muss. Und das, was sie besonders macht: AUTO MIX mischt Stimme, O-Ton, Musik und Atmo auf Knopfdruck sendefertig - als offene Mischung, die du von Hand weiterbearbeitest.": "Registrare sull’immagine, montare nel testo e sulla timeline, mixare alla console: tutto ciò che una DAW deve saper fare. E ciò che la rende speciale: AUTO MIX mixa voce, presa diretta, musica e ambiente pronti per la messa in onda con un tasto, come mix aperto che continui a rifinire a mano."
 }

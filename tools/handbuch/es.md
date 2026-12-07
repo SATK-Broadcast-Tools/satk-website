@@ -871,7 +871,7 @@ REPAIR no tiene presets de fábrica; se pueden guardar presets propios. En el mo
 
 NR elimina ruidos de fondo constantes, como ventiladores, zumbidos o el ruido de la sala. Para ello, una red neuronal separa la voz del ruido.
 
-[[IMG:nr.png|El módulo NR con el control AMOUNT]]
+[[IMG:nr-2.png|El módulo NR con el control AMOUNT]]
 
 El botón de encendido está, como en todos los módulos, a la izquierda de la cabecera. El estado dice "Activo en directo en escucha y exportación", "NR está desactivado - actívalo arriba a la izquierda", "Sin NR al monitorizar la entrada (pista armada)" o "Empieza con la reproducción".
 

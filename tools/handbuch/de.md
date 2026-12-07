@@ -871,7 +871,7 @@ REPAIR hat keine Werks-Presets, eigene Presets lassen sich sichern. Im Assist-Mo
 
 NR entfernt gleichmäßige Hintergrundgeräusche wie Lüfter, Brummen oder Raumrauschen. Ein neuronales Netz trennt dabei Stimme und Geräusch.
 
-[[IMG:nr.png|Das Modul NR mit dem Regler AMOUNT]]
+[[IMG:nr-2.png|Das Modul NR mit dem Regler AMOUNT]]
 
 Der Ein/Aus-Knopf steht wie bei allen Modulen links in der Kopfzeile. Der Zustand lautet „Läuft live in Abhöre und Export“, „NR ist aus - oben links einschalten“, „Kein NR beim Mithören des Eingangs (Spur scharf)“ oder „Startet mit der Wiedergabe“.
 

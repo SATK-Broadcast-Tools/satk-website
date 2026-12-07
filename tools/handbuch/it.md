@@ -871,7 +871,7 @@ REPAIR non ha preset di fabbrica, i preset propri si possono salvare. In modalit
 
 NR rimuove rumori di fondo costanti come ventole, ronzio o rumore ambientale. Una rete neurale separa la voce dal rumore.
 
-[[IMG:nr.png|Il modulo NR con il controllo AMOUNT]]
+[[IMG:nr-2.png|Il modulo NR con il controllo AMOUNT]]
 
 Il pulsante on/off si trova, come in tutti i moduli, a sinistra nella riga di intestazione. Lo stato dice “Attivo dal vivo in ascolto ed esportazione”, “NR disattivato - attivalo in alto a sinistra”, “Nessun NR durante l'ascolto dell'ingresso (traccia armata)” o “Parte con la riproduzione”.
 

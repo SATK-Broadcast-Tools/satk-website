@@ -871,7 +871,7 @@ O REPAIR não tem presets de fábrica; é possível guardar presets próprios. N
 
 O NR remove ruídos de fundo constantes, como ventoinhas, zumbido ou ruído da sala. Uma rede neuronal separa a voz do ruído.
 
-[[IMG:nr.png|O módulo NR com o controlo AMOUNT]]
+[[IMG:nr-2.png|O módulo NR com o controlo AMOUNT]]
 
 O botão de ligar/desligar fica, como em todos os módulos, à esquerda no cabeçalho. O estado indica «Ativo ao vivo na escuta e na exportação», «NR desligado - ligue-o no canto superior esquerdo», «Sem NR ao monitorizar a entrada (faixa armada)» ou «Inicia com a reprodução».
 

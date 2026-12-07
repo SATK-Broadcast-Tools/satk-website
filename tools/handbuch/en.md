@@ -871,7 +871,7 @@ REPAIR has no factory presets, but you can save your own. In Assist mode De-Clic
 
 NR removes steady background noise such as fans, hum or room noise. A neural network separates voice and noise.
 
-[[IMG:nr.png|The NR module with the AMOUNT knob]]
+[[IMG:nr-2.png|The NR module with the AMOUNT knob]]
 
 As in all modules, the on/off button is on the left of the header. The state reads "Runs live in playback and export", "NR is off - switch it on at the top left", "No NR while monitoring the input (armed track)" or "Starts with playback".
 

@@ -871,7 +871,7 @@ REPAIR n'a pas de presets d'usine, vous pouvez enregistrer vos propres presets. 
 
 NR retire les bruits de fond réguliers comme les ventilateurs, le ronflement ou le bruit de la pièce. Un réseau neuronal sépare pour cela la voix et le bruit.
 
-[[IMG:nr.png|Le module NR avec le réglage AMOUNT]]
+[[IMG:nr-2.png|Le module NR avec le réglage AMOUNT]]
 
 Comme pour tous les modules, le bouton marche/arrêt se trouve à gauche dans l'en-tête. L'état est « Actif en direct à l'écoute et à l'export », « NR est désactivé - activez-le en haut à gauche », « Pas de NR pendant l'écoute de l'entrée (piste armée) » ou « Démarre avec la lecture ».
 

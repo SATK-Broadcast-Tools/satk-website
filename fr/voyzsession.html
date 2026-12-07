@@ -353,6 +353,8 @@ footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255
 @media(max-width:480px){.footer-grid{grid-template-columns:1fr;gap:32px}.footer-col+.footer-col{border-left:none}}
 
 h1,h2,h3,h4,h5,p,li{text-wrap:balance}
+/* Fliesstext in Karten zeilenfuellend: balance bricht mehrsaetzige Absaetze frueh und ungleich um. */
+.feature p,.mod-txt p,.workflow-step p{text-wrap:pretty}
 
 /* Kopfzeile: gleiche Masse auf jeder Seite, auch unterhalb 900 px. */
 @media(max-width:900px){nav{padding:14px 20px;gap:12px}.nav-platforms a{font-size:9px;padding:6px 12px;letter-spacing:1px}}
@@ -418,7 +420,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
       alt="voyzSESSION PRO, page VIDEO : prompteur avec script, image vidéo avec timecode, pistes dans la timeline">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-video" data-i18n="t_video">VIDEO : script, image et timeline sur une seule page. Le prompteur suit votre voix dans toutes les langues que votre Mac reconnaît, le timecode et les pistes défilent avec.</p>
+ <p class="tour-cap" id="cap-video" data-i18n="t_video">VIDEO : script, image et timeline sur une seule page. C’est ici que l’on enregistre ; le prompteur suit la voix.</p>
  </div>
 
  <div class="tour-panel" role="tabpanel" id="pan-audio" aria-labelledby="tab-audio" hidden>
@@ -429,7 +431,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
       alt="voyzSESSION PRO, page AUDIO : Script Editor avec l’enregistrement transcrit au-dessus de la timeline">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-audio" data-i18n="t_audio">AUDIO : le Script Editor. Votre enregistrement en texte, transcrit hors ligne. Cliquez sur un mot pour y sauter, supprimez un mot pour le couper.</p>
+ <p class="tour-cap" id="cap-audio" data-i18n="t_audio">AUDIO : le Script Editor. L’enregistrement apparaît sous forme de transcription ; un clic sur un mot y conduit, le supprimer le coupe.</p>
  </div>
 
  <div class="tour-panel" role="tabpanel" id="pan-edit" aria-labelledby="tab-edit" hidden>
@@ -440,7 +442,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
       alt="voyzSESSION PRO, page EDIT : pistes avec rôles, formes d’onde et courbe de loudness du mix">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-edit" data-i18n="t_edit">EDIT : la timeline. Chaque piste porte son rôle (son direct, ambiance, musique, voix), en dessous la courbe de loudness du mix avec sa cible et sa tolérance.</p>
+ <p class="tour-cap" id="cap-edit" data-i18n="t_edit">EDIT : la timeline. Chaque piste affiche son rôle ; en dessous se trouve la courbe de loudness du mix avec cible et tolérance.</p>
  </div>
 
  <div class="tour-panel" role="tabpanel" id="pan-mixer" aria-labelledby="tab-mixer" hidden>
@@ -451,7 +453,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
       alt="voyzSESSION PRO, page MIXER : tranches avec modules sonores, inserts, départs, groupes, master et mesure de loudness">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-mixer" data-i18n="t_mixer">MIXER : tranches avec modules sonores, inserts, départs et sortie librement choisie. Les groupes et bus AUX ont leur propre tranche, le master mesure la loudness.</p>
+ <p class="tour-cap" id="cap-mixer" data-i18n="t_mixer">MIXER : tranches avec modules sonores, inserts et départs, ainsi que groupes, bus AUX et master avec mesure de loudness.</p>
  </div>
  </div>
 
@@ -525,39 +527,39 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <!-- ╔══ Neu in 2.1 ═════════════════════════════════════════════════════╗ -->
 <section class="section" id="new">
  <p class="eyebrow" data-i18n="n_label">Nouveau dans la version 2.1</p>
- <h2 class="section-h2" data-i18n="n_title">Routage, édition, livraison</h2>
- <p class="section-intro" data-i18n="n_intro">La 2.1 route librement chaque piste, mixe avec sidechain, édite sur plusieurs pistes et livre mix, stems et pistes séparées en une seule passe.</p>
+ <h2 class="section-h2" data-i18n="n_title">Routage, édition et livraison</h2>
+ <p class="section-intro" data-i18n="n_intro">La version 2.1 ajoute les groupes et bus AUX avec sidechain, un menu Édition complet et l’export des stems et des pistes séparées en une seule passe.</p>
 
  <div class="features new">
  <div class="feature">
  <div class="feature-icon">Routing</div>
  <h3 data-i18n="n1_h">Groupes et bus AUX</h3>
- <p data-i18n="n1_p">Chaque piste et chaque bus choisit sa sortie : master, groupe, AUX ou aucune. Les groupes alimentent des groupes, les bus ont leurs propres départs, et l’app compense la latence de tous les chemins.</p>
+ <p data-i18n="n1_p">La sortie de chaque piste et de chaque bus se choisit librement : master, groupe, bus AUX ou aucune sortie. Les groupes peuvent alimenter d’autres groupes, les bus ont leurs propres départs. L’app compense automatiquement la latence de tous les chemins du signal.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Sidechain</div>
- <h3 data-i18n="n2_h">De la place pour la voix</h3>
- <p data-i18n="n2_p">L’entrée d’un AUX alimente le détecteur d’un plug-in ou une bande d’EQ dynamique. Pour la bande-annonce et le reportage, l’AUTO MIX crée lui-même une clé voix : musique et ambiance ne cèdent que dans les fréquences de la voix.</p>
+ <h3 data-i18n="n2_h">Sidechain pour plug-ins et EQ</h3>
+ <p data-i18n="n2_p">Le signal d’entrée d’un bus AUX pilote le détecteur d’un plug-in ou une bande d’EQ dynamique. Dans les styles de mixage Bande-annonce et Reportage, l’AUTO MIX crée pour cela une clé voix : musique et ambiance ne cèdent que dans les plages de fréquences de la voix et du son direct.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Edit</div>
- <h3 data-i18n="n3_h">Un menu Édition</h3>
- <p data-i18n="n3_p">Historique d’annulation nommé, couper, plage sur plusieurs pistes, insérer du temps et décaler, grille en secondes ou en images, cinq formes de fondu, positionner par timecode et point de synchro. Raccourcis clavier librement attribuables.</p>
+ <h3 data-i18n="n3_h">Menu Édition</h3>
+ <p data-i18n="n3_p">Annuler et Rétablir s’appuient sur un historique nommé ; couper, copier et coller fonctionnent pour plusieurs clips et pour des plages sur plusieurs pistes. Si du temps est inséré à un endroit, tout ce qui suit se décale vers la droite ; si une plage est supprimée, le reste se rapproche. Clips, automation et marqueurs restent synchrones. S’y ajoutent une grille en secondes ou en images, cinq formes de fondu et des raccourcis clavier librement attribuables.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Stems</div>
- <h3 data-i18n="n4_h">Tout en une seule passe</h3>
- <p data-i18n="n4_p">Mix, stems par groupe et AUX et chaque piste séparément, brute ou avec sa tranche. Les groupes aussi comme piste son à part dans le MXF. La file d’export traite les projets de toute une vacation.</p>
+ <h3 data-i18n="n4_h">Stems et pistes séparées</h3>
+ <p data-i18n="n4_p">Un export produit le mix, un stem par groupe et par bus AUX et, si besoin, chaque piste séparément : brute, avec sa tranche ou avec fader et panoramique. Dans le MXF, groupes et bus AUX peuvent occuper leur propre piste son. La file d’export traite les tâches de plusieurs projets l’une après l’autre.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Mixer</div>
- <h3 data-i18n="n5_h">Comme sur une grande console</h3>
- <p data-i18n="n5_p">Faders VCA et liens, MONO et DIM sur le master, polarité par piste, protection solo et enregistrement. La courbe de loudness du mix s’affiche sur sa propre ligne sous les pistes.</p>
+ <h3 data-i18n="n5_h">Console de mixage</h3>
+ <p data-i18n="n5_p">Les faders VCA pilotent plusieurs pistes ensemble, les liens associent volume, mute, solo et enregistrement. Le master dispose de MONO et DIM pour l’écoute, chaque piste d’un inverseur de polarité ainsi que d’une protection solo et enregistrement. La courbe de loudness du mix s’affiche sur sa propre ligne sous les pistes.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Interchange</div>
- <h3 data-i18n="n6_h">Main dans la main avec le montage</h3>
- <p data-i18n="n6_p">Export AAF avec médias, reconformation à partir de l’ancienne et de la nouvelle EDL, timecode BWF à l’import, canaux d’enregistreur de terrain retrouvés par timecode. Plus un décompte avec streamer à l’image et des prises par cue pour la postsynchro.</p>
+ <h3 data-i18n="n6_h">Échange avec le montage</h3>
+ <p data-i18n="n6_p">Les séquences s’importent en AAF et s’exportent en AAF avec copie des médias. La reconformation adapte le projet à un montage modifié à partir de l’ancienne et de la nouvelle EDL image. Pour un clip avec timecode BWF, l’app trouve les enregistrements multicanaux correspondants d’un enregistreur de terrain.</p>
  </div>
  </div>
 </section>
@@ -566,7 +568,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section" id="modules">
  <p class="eyebrow" data-i18n="mod_label">Modules sonores</p>
  <h2 class="section-h2" data-i18n="mod_title">Neuf modules sur chaque piste</h2>
- <p class="section-intro" data-i18n="mod_intro">En Assist, l’AUTO MIX règle lui-même chaque module. En Manual, vous l’ouvrez et voyez les valeurs que l’écoute et l’export utilisent réellement. Cliquez sur un module pour l’agrandir.</p>
+ <p class="section-intro" data-i18n="mod_intro">Chaque piste dispose de neuf modules sonores dans un ordre standard. En Assist, l’AUTO MIX règle les paramètres ; en Manual, chaque module affiche les valeurs réellement utilisées par l’écoute et l’export. Un clic agrandit la fenêtre du module.</p>
  <p class="chain" aria-hidden="true"><span>REPAIR</span><i>›</i><span>NR</span><i>›</i><span>EQ</span><i>›</i><span>TAME</span><i>›</i><span>DE-ESS</span><i>›</i><span>COMP</span><i>›</i><span>DE-BREATH</span><i>›</i><span>SATURATE</span><i>›</i><span>REVERB</span></p>
 
  <ul class="mods">
@@ -575,63 +577,63 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <img src="/img-voyz-mod-repr-t960.webp" width="960" height="576" loading="lazy" alt="Module sonore REPAIR">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>01</small>REPAIR</h3><p data-i18n="mod_repr">De-click et de-plosive : supprime les clics et atténue les plosives, sans latence.</p></div>
+ <div class="mod-txt"><h3><small>01</small>REPAIR</h3><p data-i18n="mod_repr">Supprime les clics et atténue les plosives. Les deux étages fonctionnent sans latence.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-nr2.webp" data-lb="mods">
  <img src="/img-voyz-mod-nr-t960.webp" width="960" height="565" loading="lazy" alt="Module sonore NR">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>02</small>NR</h3><p data-i18n="mod_nr">Réduction de bruit neuronale avec un seul réglage, en direct à l’écoute et à l’export, sur chaque piste.</p></div>
+ <div class="mod-txt"><h3><small>02</small>NR</h3><p data-i18n="mod_nr">Réduction de bruit neuronale avec un seul réglage. Elle agit en direct à l’écoute comme à l’export.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-eq.webp?v=1" data-lb="mods">
  <img src="/img-voyz-mod-eq-t960.webp" width="960" height="602" loading="lazy" alt="Module sonore EQ">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>03</small>EQ</h3><p data-i18n="mod_eq">Huit bandes avec analyseur, chacune aussi dynamique et pilotable par sidechain depuis un AUX.</p></div>
+ <div class="mod-txt"><h3><small>03</small>EQ</h3><p data-i18n="mod_eq">EQ paramétrique à huit bandes avec analyseur. Chaque bande peut agir de façon dynamique et être pilotée en sidechain par un bus AUX.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-tame.webp?v=1" data-lb="mods">
  <img src="/img-voyz-mod-tame-t960.webp" width="960" height="614" loading="lazy" alt="Module sonore TAME">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>04</small>TAME</h3><p data-i18n="mod_tame">Dompte les résonances dynamiques : lisse les passages durs ou bourdonnants exactement quand ils surviennent.</p></div>
+ <div class="mod-txt"><h3><small>04</small>TAME</h3><p data-i18n="mod_tame">Suppression dynamique des résonances. Les fréquences dures ou bourdonnantes ne sont atténuées qu’au moment où elles apparaissent.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-deesser.webp?v=1" data-lb="mods">
  <img src="/img-voyz-mod-deesser-t960.webp" width="960" height="614" loading="lazy" alt="Module sonore DE-ESS">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>05</small>DE-ESS</h3><p data-i18n="mod_des">De-esser avec look-ahead et bande de détection librement réglable, en modes Single Vocal et Allround.</p></div>
+ <div class="mod-txt"><h3><small>05</small>DE-ESS</h3><p data-i18n="mod_des">De-esser avec look-ahead et bande de détection librement réglable. Deux modes : Single Vocal et Allround.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-comp.webp?v=1" data-lb="mods">
  <img src="/img-voyz-mod-comp-t960.webp" width="960" height="565" loading="lazy" alt="Module sonore COMP">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>06</small>COMP</h3><p data-i18n="mod_comp">Compresseur en trois styles (Smooth, Clean, Bus), courbe de transfert et réduction de gain toujours en vue.</p></div>
+ <div class="mod-txt"><h3><small>06</small>COMP</h3><p data-i18n="mod_comp">Compresseur en trois styles : Smooth, Clean et Bus. La courbe de transfert et la réduction de gain s’affichent en direct.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-debreath2.webp" data-lb="mods">
  <img src="/img-voyz-mod-debreath-t960.webp" width="960" height="576" loading="lazy" alt="Module sonore DE-BREATH">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>07</small>DE-BREATH</h3><p data-i18n="mod_brth">Repère les respirations à leur son et les atténue. Un clic suffit pour en rétablir une.</p></div>
+ <div class="mod-txt"><h3><small>07</small>DE-BREATH</h3><p data-i18n="mod_brth">Détecte les respirations à leur son et les atténue. Une respiration peut être rétablie d’un clic.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-sat2.webp" data-lb="mods">
  <img src="/img-voyz-mod-sat2-t960.webp" width="960" height="576" loading="lazy" alt="Module sonore SATURATE">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>08</small>SATURATE</h3><p data-i18n="mod_sat">Saturation en trois caractères (Tube, Tape, Warm), avec suréchantillonnage x32.</p></div>
+ <div class="mod-txt"><h3><small>08</small>SATURATE</h3><p data-i18n="mod_sat">Saturation dans les caractères Tube, Tape et Warm. Le traitement s’effectue avec un suréchantillonnage x32.</p></div>
  </li>
  <li class="mod">
  <a class="mod-shot" href="/img-voyz-mod-rev2.webp" data-lb="mods">
  <img src="/img-voyz-mod-rev2-t960.webp" width="960" height="576" loading="lazy" alt="Module sonore REVERB">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <div class="mod-txt"><h3><small>09</small>REVERB</h3><p data-i18n="mod_rev">Réverbération avec distance, brillance et caractère, son propre EQ de déclin et des presets.</p></div>
+ <div class="mod-txt"><h3><small>09</small>REVERB</h3><p data-i18n="mod_rev">Réverbération avec les paramètres distance, brillance et caractère, un EQ dédié au temps de déclin et des presets.</p></div>
  </li>
  </ul>
 </section>
@@ -645,48 +647,48 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="features">
  <div class="feature">
  <div class="feature-icon">Auto Mix</div>
- <h3 data-i18n="f1_h">Un clic, prêt à diffuser</h3>
- <p data-i18n="f1_p">Voix, son direct, musique et ambiance en équilibre, jusqu’à 32 pistes, même à partir de matériel brut non mixé. Le style de mixage décide comment mixer, le profil de loudness à quel niveau : EBU R128, ATSC A/85, ARIB TR-B32, OP-59, plus podcast, YouTube et livre audio.</p>
+ <h3 data-i18n="f1_h">Mixage automatique</h3>
+ <p data-i18n="f1_p">L’AUTO MIX mixe voix, son direct, musique et ambiance à partir de 32 pistes au maximum, même à partir de matériel brut non mixé. Le style de mixage définit la manière de mixer, le profil de loudness la cible : EBU R128, ATSC A/85, ARIB TR-B32, OP-59 ainsi que des profils pour podcast, YouTube et livre audio.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Auto DSP</div>
- <h3 data-i18n="f2_h">Un son studio sur chaque piste</h3>
- <p data-i18n="f2_p">Neuf modules sonores, de la restauration à la réverbération, sur chaque piste. L’AUTO MIX règle tout, en mode Manual vous reprenez la main et décidez aussi de l’ordre.</p>
+ <h3 data-i18n="f2_h">Neuf modules sonores par piste</h3>
+ <p data-i18n="f2_p">Chaque piste dispose de neuf modules sonores, de la restauration à la réverbération. En Assist, l’AUTO MIX règle les paramètres ; en Manual, toutes les valeurs et l’ordre de la plupart des modules sont librement réglables.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Prompter</div>
- <h3 data-i18n="f7_h">Le prompteur écoute</h3>
- <p data-i18n="f7_p">Texte, image et timeline sur une seule page. Le texte suit votre voix dans toutes les langues que votre Mac reconnaît - et attend quand vous répétez une ligne.</p>
+ <h3 data-i18n="f7_h">Prompteur piloté par la voix</h3>
+ <p data-i18n="f7_p">Script, image et timeline se trouvent sur une seule page. Le prompteur suit la voix grâce à la reconnaissance vocale de macOS, dans chaque langue qu’elle prend en charge, et attend lorsqu’une ligne est répétée.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">V-Punch</div>
- <h3 data-i18n="f3_h">Un lapsus ? Reprenez simplement.</h3>
- <p data-i18n="f3_p">Répétez le passage qui précède le lapsus. V-PUNCH reconnaît l’endroit et enregistre sans couture à partir de là - avec Maj, seule l’erreur est remplacée. Pas de rembobinage, pas de recherche, pas de nouvelle prise.</p>
+ <h3 data-i18n="f3_h">Corriger les erreurs à la voix</h3>
+ <p data-i18n="f3_p">Après une erreur, on répète le passage qui la précède. V-PUNCH reconnaît l’endroit et y raccorde la nouvelle prise sans transition ; avec Maj, seule la partie fautive est remplacée.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Script-Editor</div>
- <h3 data-i18n="f4_h">Monter dans le texte</h3>
- <p data-i18n="f4_p">L’enregistrement en texte, transcrit hors ligne et au mot près. Cliquez sur un mot pour y aller - supprimez-le pour le couper. Sous-titres inclus, en .srt ou .vtt.</p>
+ <h3 data-i18n="f4_h">Montage dans la transcription</h3>
+ <p data-i18n="f4_p">L’enregistrement est transcrit hors ligne, au mot près, avec Whisper. Un clic sur un mot y conduit, supprimer un mot le coupe de l’enregistrement. Les sous-titres s’exportent en .srt ou .vtt.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Mic Mix</div>
- <h3 data-i18n="f8_h">Plusieurs micros, un seul niveau</h3>
- <p data-i18n="f8_p">Celui qui parle obtient le niveau, les autres micros s’effacent. Trois niveaux de priorité gardent la voix principale en avant - pour interview, dialogue et fiction radio.</p>
+ <h3 data-i18n="f8_h">Mixage automatique des micros</h3>
+ <p data-i18n="f8_p">Avec plusieurs micros, la personne qui parle reçoit le niveau complet, les autres micros sont atténués. Trois niveaux de priorité gardent la voix principale en avant, par exemple en interview, en dialogue et en fiction radio.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Inserts</div>
- <h3 data-i18n="f5_h">Vos plug-ins, votre son</h3>
- <p data-i18n="f5_p">AU, AUv3 et VST3 - cinq inserts sur chaque piste, chaque groupe, chaque AUX et le master, avec sidechain depuis n’importe quel AUX. Ce que vous entendez au mixage sonne à l’identique à l’export. macOS.</p>
+ <h3 data-i18n="f5_h">Plug-ins</h3>
+ <p data-i18n="f5_p">AU, AUv3 et VST3 se chargent dans cinq emplacements d’insert par piste, groupe, bus AUX et master, avec sidechain depuis n’importe quel AUX. L’écoute et l’export utilisent la même chaîne de traitement. macOS uniquement.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Remote</div>
- <h3 data-i18n="f9_h">Le comédien est ailleurs</h3>
- <p data-i18n="f9_p">Connectez le comédien via l’app de visioconférence ou de session à distance de votre choix et enregistrez sa voix directement dans la session. Il entend le mixage sans sa propre voix, voit l’image avec timecode et compte à rebours et reçoit le talkback - comme en cabine. Aucun périphérique agrégé nécessaire. macOS.</p>
+ <h3 data-i18n="f9_h">Enregistrement à distance</h3>
+ <p data-i18n="f9_p">Le comédien se connecte via n’importe quelle app de visioconférence et est enregistré directement dans la session. Il entend le mix sans sa propre voix, voit l’image avec timecode et décompte et reçoit le talkback. Aucun périphérique agrégé n’est nécessaire. macOS uniquement.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Delivery</div>
- <h3 data-i18n="f6_h">Livrer à l’international</h3>
- <p data-i18n="f6_p">MXF jusqu’à 16 pistes son selon votre propre affectation, le M&amp;E de la source reste intact. Profils prêts à l’emploi pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 - plus vidéo avec nouveau son, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.</p>
+ <h3 data-i18n="f6_h">Livraison internationale</h3>
+ <p data-i18n="f6_p">voyzSESSION écrit du MXF jusqu’à 16 pistes son selon une affectation libre, le M&amp;E de la source est conservé. Des profils pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 sont prêts à l’emploi. L’app exporte aussi la vidéo avec le nouveau son ainsi que WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.</p>
  </div>
  </div>
 </section>
@@ -700,22 +702,22 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="workflow-step">
  <div class="workflow-num">01</div>
  <h3 data-i18n="w1_h">Charger la vidéo</h3>
- <p data-i18n="w1_p">Glisser-déposer : MP4, MOV, M4V ou MXF, ou la séquence en AAF depuis le montage. Les pistes audio sont aussitôt prêtes.</p>
+ <p data-i18n="w1_p">Les vidéos MP4, MOV, M4V ou MXF se chargent par glisser-déposer, les séquences du montage en AAF. Les pistes audio sont ensuite aussitôt dans la timeline.</p>
  </div>
  <div class="workflow-step">
  <div class="workflow-num">02</div>
  <h3 data-i18n="w2_h">Charger le texte</h3>
- <p data-i18n="w2_p">Collez-le ou ouvrez-le : le prompteur se place juste à côté de l’image.</p>
+ <p data-i18n="w2_p">Le script est collé ou ouvert comme fichier et apparaît dans le prompteur à côté de l’image.</p>
  </div>
  <div class="workflow-step">
  <div class="workflow-num">03</div>
- <h3 data-i18n="w3_h">Parler</h3>
- <p data-i18n="w3_p">Enregistrer, corriger les lapsus avec V-PUNCH, continuer - sans perdre le fil.</p>
+ <h3 data-i18n="w3_h">Enregistrer</h3>
+ <p data-i18n="w3_p">L’enregistrement se fait directement à l’image. V-PUNCH corrige les erreurs sans avoir à revenir en arrière.</p>
  </div>
  <div class="workflow-step">
  <div class="workflow-num">04</div>
- <h3 data-i18n="w4_h">Finaliser</h3>
- <p data-i18n="w4_p">Cliquez sur AUTO MIX, cochez mix, stems et formats dans l’export, c’est fait.</p>
+ <h3 data-i18n="w4_h">Mixer et livrer</h3>
+ <p data-i18n="w4_p">L’AUTO MIX crée le mix. Dans l’export, mix, stems et formats sont sélectionnés puis écrits en une seule passe.</p>
  </div>
  </div>
 </section>
@@ -846,37 +848,37 @@ const i18n = {'fr': {
 "b_plugins": "AU, AUv3 et VST3, cinq emplacements d’insert par piste, groupe, AUX et master, sidechain depuis n’importe quel AUX (macOS)",
 "b_camera": "Tout ce qu’il faut pour une session à distance, intégré : enregistrement via n’importe quelle app de visioconférence, retour mix-minus, talkback et image avec timecode et compte à rebours pour le comédien (macOS)",
 "b_controller": "MakePro X (MPX), Mackie MCU, Elgato Stream Deck, OSC",
-"t_video": "VIDEO : script, image et timeline sur une seule page. Le prompteur suit votre voix dans toutes les langues que votre Mac reconnaît, le timecode et les pistes défilent avec.",
-"t_audio": "AUDIO : le Script Editor. Votre enregistrement en texte, transcrit hors ligne. Cliquez sur un mot pour y sauter, supprimez un mot pour le couper.",
-"t_edit": "EDIT : la timeline. Chaque piste porte son rôle (son direct, ambiance, musique, voix), en dessous la courbe de loudness du mix avec sa cible et sa tolérance.",
-"t_mixer": "MIXER : tranches avec modules sonores, inserts, départs et sortie librement choisie. Les groupes et bus AUX ont leur propre tranche, le master mesure la loudness.",
+"t_video": "VIDEO : script, image et timeline sur une seule page. C’est ici que l’on enregistre ; le prompteur suit la voix.",
+"t_audio": "AUDIO : le Script Editor. L’enregistrement apparaît sous forme de transcription ; un clic sur un mot y conduit, le supprimer le coupe.",
+"t_edit": "EDIT : la timeline. Chaque piste affiche son rôle ; en dessous se trouve la courbe de loudness du mix avec cible et tolérance.",
+"t_mixer": "MIXER : tranches avec modules sonores, inserts et départs, ainsi que groupes, bus AUX et master avec mesure de loudness.",
 "n_label": "Nouveau dans la version 2.1",
-"n_title": "Routage, édition, livraison",
-"n_intro": "La 2.1 route librement chaque piste, mixe avec sidechain, édite sur plusieurs pistes et livre mix, stems et pistes séparées en une seule passe.",
+"n_title": "Routage, édition et livraison",
+"n_intro": "La version 2.1 ajoute les groupes et bus AUX avec sidechain, un menu Édition complet et l’export des stems et des pistes séparées en une seule passe.",
 "n1_h": "Groupes et bus AUX",
-"n1_p": "Chaque piste et chaque bus choisit sa sortie : master, groupe, AUX ou aucune. Les groupes alimentent des groupes, les bus ont leurs propres départs, et l’app compense la latence de tous les chemins.",
-"n2_h": "De la place pour la voix",
-"n2_p": "L’entrée d’un AUX alimente le détecteur d’un plug-in ou une bande d’EQ dynamique. Pour la bande-annonce et le reportage, l’AUTO MIX crée lui-même une clé voix : musique et ambiance ne cèdent que dans les fréquences de la voix.",
-"n3_h": "Un menu Édition",
-"n3_p": "Historique d’annulation nommé, couper, plage sur plusieurs pistes, insérer du temps et décaler, grille en secondes ou en images, cinq formes de fondu, positionner par timecode et point de synchro. Raccourcis clavier librement attribuables.",
-"n4_h": "Tout en une seule passe",
-"n4_p": "Mix, stems par groupe et AUX et chaque piste séparément, brute ou avec sa tranche. Les groupes aussi comme piste son à part dans le MXF. La file d’export traite les projets de toute une vacation.",
-"n5_h": "Comme sur une grande console",
-"n5_p": "Faders VCA et liens, MONO et DIM sur le master, polarité par piste, protection solo et enregistrement. La courbe de loudness du mix s’affiche sur sa propre ligne sous les pistes.",
-"n6_h": "Main dans la main avec le montage",
-"n6_p": "Export AAF avec médias, reconformation à partir de l’ancienne et de la nouvelle EDL, timecode BWF à l’import, canaux d’enregistreur de terrain retrouvés par timecode. Plus un décompte avec streamer à l’image et des prises par cue pour la postsynchro.",
+"n1_p": "La sortie de chaque piste et de chaque bus se choisit librement : master, groupe, bus AUX ou aucune sortie. Les groupes peuvent alimenter d’autres groupes, les bus ont leurs propres départs. L’app compense automatiquement la latence de tous les chemins du signal.",
+"n2_h": "Sidechain pour plug-ins et EQ",
+"n2_p": "Le signal d’entrée d’un bus AUX pilote le détecteur d’un plug-in ou une bande d’EQ dynamique. Dans les styles de mixage Bande-annonce et Reportage, l’AUTO MIX crée pour cela une clé voix : musique et ambiance ne cèdent que dans les plages de fréquences de la voix et du son direct.",
+"n3_h": "Menu Édition",
+"n3_p": "Annuler et Rétablir s’appuient sur un historique nommé ; couper, copier et coller fonctionnent pour plusieurs clips et pour des plages sur plusieurs pistes. Si du temps est inséré à un endroit, tout ce qui suit se décale vers la droite ; si une plage est supprimée, le reste se rapproche. Clips, automation et marqueurs restent synchrones. S’y ajoutent une grille en secondes ou en images, cinq formes de fondu et des raccourcis clavier librement attribuables.",
+"n4_h": "Stems et pistes séparées",
+"n4_p": "Un export produit le mix, un stem par groupe et par bus AUX et, si besoin, chaque piste séparément : brute, avec sa tranche ou avec fader et panoramique. Dans le MXF, groupes et bus AUX peuvent occuper leur propre piste son. La file d’export traite les tâches de plusieurs projets l’une après l’autre.",
+"n5_h": "Console de mixage",
+"n5_p": "Les faders VCA pilotent plusieurs pistes ensemble, les liens associent volume, mute, solo et enregistrement. Le master dispose de MONO et DIM pour l’écoute, chaque piste d’un inverseur de polarité ainsi que d’une protection solo et enregistrement. La courbe de loudness du mix s’affiche sur sa propre ligne sous les pistes.",
+"n6_h": "Échange avec le montage",
+"n6_p": "Les séquences s’importent en AAF et s’exportent en AAF avec copie des médias. La reconformation adapte le projet à un montage modifié à partir de l’ancienne et de la nouvelle EDL image. Pour un clip avec timecode BWF, l’app trouve les enregistrements multicanaux correspondants d’un enregistreur de terrain.",
 "mod_label": "Modules sonores",
 "mod_title": "Neuf modules sur chaque piste",
-"mod_intro": "En Assist, l’AUTO MIX règle lui-même chaque module. En Manual, vous l’ouvrez et voyez les valeurs que l’écoute et l’export utilisent réellement. Cliquez sur un module pour l’agrandir.",
-"mod_repr": "De-click et de-plosive : supprime les clics et atténue les plosives, sans latence.",
-"mod_nr": "Réduction de bruit neuronale avec un seul réglage, en direct à l’écoute et à l’export, sur chaque piste.",
-"mod_eq": "Huit bandes avec analyseur, chacune aussi dynamique et pilotable par sidechain depuis un AUX.",
-"mod_tame": "Dompte les résonances dynamiques : lisse les passages durs ou bourdonnants exactement quand ils surviennent.",
-"mod_des": "De-esser avec look-ahead et bande de détection librement réglable, en modes Single Vocal et Allround.",
-"mod_comp": "Compresseur en trois styles (Smooth, Clean, Bus), courbe de transfert et réduction de gain toujours en vue.",
-"mod_brth": "Repère les respirations à leur son et les atténue. Un clic suffit pour en rétablir une.",
-"mod_sat": "Saturation en trois caractères (Tube, Tape, Warm), avec suréchantillonnage x32.",
-"mod_rev": "Réverbération avec distance, brillance et caractère, son propre EQ de déclin et des presets.",
+"mod_intro": "Chaque piste dispose de neuf modules sonores dans un ordre standard. En Assist, l’AUTO MIX règle les paramètres ; en Manual, chaque module affiche les valeurs réellement utilisées par l’écoute et l’export. Un clic agrandit la fenêtre du module.",
+"mod_repr": "Supprime les clics et atténue les plosives. Les deux étages fonctionnent sans latence.",
+"mod_nr": "Réduction de bruit neuronale avec un seul réglage. Elle agit en direct à l’écoute comme à l’export.",
+"mod_eq": "EQ paramétrique à huit bandes avec analyseur. Chaque bande peut agir de façon dynamique et être pilotée en sidechain par un bus AUX.",
+"mod_tame": "Suppression dynamique des résonances. Les fréquences dures ou bourdonnantes ne sont atténuées qu’au moment où elles apparaissent.",
+"mod_des": "De-esser avec look-ahead et bande de détection librement réglable. Deux modes : Single Vocal et Allround.",
+"mod_comp": "Compresseur en trois styles : Smooth, Clean et Bus. La courbe de transfert et la réduction de gain s’affichent en direct.",
+"mod_brth": "Détecte les respirations à leur son et les atténue. Une respiration peut être rétablie d’un clic.",
+"mod_sat": "Saturation dans les caractères Tube, Tape et Warm. Le traitement s’effectue avec un suréchantillonnage x32.",
+"mod_rev": "Réverbération avec les paramètres distance, brillance et caractère, un EQ dédié au temps de déclin et des presets.",
 "lb_close": "Fermer",
 "lb_prev": "Image précédente",
 "lb_next": "Image suivante",
@@ -884,28 +886,28 @@ const i18n = {'fr': {
 "f_label": "Points forts",
 "f_title": "Ce qui distingue voyzSESSION PRO",
 "f_intro": "Moins de technique, plus de voix. Ce qui peut être automatique l’est - le reste, c’est vous qui décidez.",
-"f1_h": "Un clic, prêt à diffuser",
-"f1_p": "Voix, son direct, musique et ambiance en équilibre, jusqu’à 32 pistes, même à partir de matériel brut non mixé. Le style de mixage décide comment mixer, le profil de loudness à quel niveau : EBU R128, ATSC A/85, ARIB TR-B32, OP-59, plus podcast, YouTube et livre audio.",
-"f2_h": "Un son studio sur chaque piste",
-"f2_p": "Neuf modules sonores, de la restauration à la réverbération, sur chaque piste. L’AUTO MIX règle tout, en mode Manual vous reprenez la main et décidez aussi de l’ordre.",
-"f3_h": "Un lapsus ? Reprenez simplement.",
-"f3_p": "Répétez le passage qui précède le lapsus. V-PUNCH reconnaît l’endroit et enregistre sans couture à partir de là - avec Maj, seule l’erreur est remplacée. Pas de rembobinage, pas de recherche, pas de nouvelle prise.",
-"f4_h": "Monter dans le texte",
-"f4_p": "L’enregistrement en texte, transcrit hors ligne et au mot près. Cliquez sur un mot pour y aller - supprimez-le pour le couper. Sous-titres inclus, en .srt ou .vtt.",
-"f5_h": "Vos plug-ins, votre son",
-"f5_p": "AU, AUv3 et VST3 - cinq inserts sur chaque piste, chaque groupe, chaque AUX et le master, avec sidechain depuis n’importe quel AUX. Ce que vous entendez au mixage sonne à l’identique à l’export. macOS.",
-"f6_h": "Livrer à l’international",
-"f6_p": "MXF jusqu’à 16 pistes son selon votre propre affectation, le M&E de la source reste intact. Profils prêts à l’emploi pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 - plus vidéo avec nouveau son, WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.",
+"f1_h": "Mixage automatique",
+"f1_p": "L’AUTO MIX mixe voix, son direct, musique et ambiance à partir de 32 pistes au maximum, même à partir de matériel brut non mixé. Le style de mixage définit la manière de mixer, le profil de loudness la cible : EBU R128, ATSC A/85, ARIB TR-B32, OP-59 ainsi que des profils pour podcast, YouTube et livre audio.",
+"f2_h": "Neuf modules sonores par piste",
+"f2_p": "Chaque piste dispose de neuf modules sonores, de la restauration à la réverbération. En Assist, l’AUTO MIX règle les paramètres ; en Manual, toutes les valeurs et l’ordre de la plupart des modules sont librement réglables.",
+"f3_h": "Corriger les erreurs à la voix",
+"f3_p": "Après une erreur, on répète le passage qui la précède. V-PUNCH reconnaît l’endroit et y raccorde la nouvelle prise sans transition ; avec Maj, seule la partie fautive est remplacée.",
+"f4_h": "Montage dans la transcription",
+"f4_p": "L’enregistrement est transcrit hors ligne, au mot près, avec Whisper. Un clic sur un mot y conduit, supprimer un mot le coupe de l’enregistrement. Les sous-titres s’exportent en .srt ou .vtt.",
+"f5_h": "Plug-ins",
+"f5_p": "AU, AUv3 et VST3 se chargent dans cinq emplacements d’insert par piste, groupe, bus AUX et master, avec sidechain depuis n’importe quel AUX. L’écoute et l’export utilisent la même chaîne de traitement. macOS uniquement.",
+"f6_h": "Livraison internationale",
+"f6_p": "voyzSESSION écrit du MXF jusqu’à 16 pistes son selon une affectation libre, le M&E de la source est conservé. Des profils pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 sont prêts à l’emploi. L’app exporte aussi la vidéo avec le nouveau son ainsi que WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.",
 "w_label": "Fonctionnement",
 "w_title": "Un sujet terminé en 4 étapes",
 "w1_h": "Charger la vidéo",
-"w1_p": "Glisser-déposer : MP4, MOV, M4V ou MXF, ou la séquence en AAF depuis le montage. Les pistes audio sont aussitôt prêtes.",
+"w1_p": "Les vidéos MP4, MOV, M4V ou MXF se chargent par glisser-déposer, les séquences du montage en AAF. Les pistes audio sont ensuite aussitôt dans la timeline.",
 "w2_h": "Charger le texte",
-"w2_p": "Collez-le ou ouvrez-le : le prompteur se place juste à côté de l’image.",
-"w3_h": "Parler",
-"w3_p": "Enregistrer, corriger les lapsus avec V-PUNCH, continuer - sans perdre le fil.",
-"w4_h": "Finaliser",
-"w4_p": "Cliquez sur AUTO MIX, cochez mix, stems et formats dans l’export, c’est fait.",
+"w2_p": "Le script est collé ou ouvert comme fichier et apparaît dans le prompteur à côté de l’image.",
+"w3_h": "Enregistrer",
+"w3_p": "L’enregistrement se fait directement à l’image. V-PUNCH corrige les erreurs sans avoir à revenir en arrière.",
+"w4_h": "Mixer et livrer",
+"w4_p": "L’AUTO MIX crée le mix. Dans l’export, mix, stems et formats sont sélectionnés puis écrits en une seule passe.",
 "s_label": "Détails techniques",
 "s_title": "Conçu pour la production",
 "s_intro": "Natif en C++. Tout s’exécute en local sur votre ordinateur : pas de synchronisation cloud, pas d’envoi, pas de streaming.",
@@ -930,12 +932,12 @@ const i18n = {'fr': {
 "c_label": "Ce qu’il n’est pas",
 "c_title": "Pas une boîte à outils.<br>Un outil.",
 "c_p": "Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle au quotidien de la rédaction - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.",
-"f7_h": "Le prompteur écoute",
-"f7_p": "Texte, image et timeline sur une seule page. Le texte suit votre voix dans toutes les langues que votre Mac reconnaît - et attend quand vous répétez une ligne.",
-"f8_h": "Plusieurs micros, un seul niveau",
-"f8_p": "Celui qui parle obtient le niveau, les autres micros s’effacent. Trois niveaux de priorité gardent la voix principale en avant - pour interview, dialogue et fiction radio.",
-"f9_h": "Le comédien est ailleurs",
-"f9_p": "Connectez le comédien via l’app de visioconférence ou de session à distance de votre choix et enregistrez sa voix directement dans la session. Il entend le mixage sans sa propre voix, voit l’image avec timecode et compte à rebours et reçoit le talkback - comme en cabine. Aucun périphérique agrégé nécessaire. macOS.",
+"f7_h": "Prompteur piloté par la voix",
+"f7_p": "Script, image et timeline se trouvent sur une seule page. Le prompteur suit la voix grâce à la reconnaissance vocale de macOS, dans chaque langue qu’elle prend en charge, et attend lorsqu’une ligne est répétée.",
+"f8_h": "Mixage automatique des micros",
+"f8_p": "Avec plusieurs micros, la personne qui parle reçoit le niveau complet, les autres micros sont atténués. Trois niveaux de priorité gardent la voix principale en avant, par exemple en interview, en dialogue et en fiction radio.",
+"f9_h": "Enregistrement à distance",
+"f9_p": "Le comédien se connecte via n’importe quelle app de visioconférence et est enregistré directement dans la session. Il entend le mix sans sa propre voix, voit l’image avec timecode et décompte et reçoit le talkback. Aucun périphérique agrégé n’est nécessaire. macOS uniquement.",
 "f_manage": "Gérer la licence",
 "f_changelog": "Historique des versions",
 "f_press": "Presse",

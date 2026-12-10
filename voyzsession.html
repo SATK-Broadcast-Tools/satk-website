@@ -389,6 +389,13 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
   mask-image:linear-gradient(180deg,transparent 0%,#000 16%,#000 78%,transparent 100%)}
  .hero-mx{opacity:.5;filter:brightness(1.6) blur(1.2px);transform:rotateY(-12deg) rotateX(4deg);box-shadow:none}
  .hero .subline,.hero .tagline{text-shadow:0 1px 14px rgba(10,10,11,.95),0 0 2px rgba(10,10,11,.8)}
+ /* Mobil: Download ueber die volle Breite, "Was drinsteckt" als leiser
+    Textlink darunter statt als zweiter, halb breiter Knopf. */
+ .hero .cta-row{flex-direction:column;align-items:stretch;gap:6px}
+ .hero .btn-primary{text-align:center}
+ .hero .btn-ghost{background:none;border:0;padding:12px 0;text-align:center;color:var(--tx);
+  text-shadow:0 1px 14px rgba(10,10,11,.95)}
+ .hero .btn-ghost::after{content:" \2193";color:var(--ac)}
 }
 
 /* Ueberschriften der Abschnitte wie auf den Folien */

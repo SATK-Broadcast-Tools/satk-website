@@ -48,7 +48,7 @@ doppelter Aufloesung.
 
 ## Offen (Stand 19.11.2026)
 
-- Sechs Bildschirmfotos fehlen (Hauptfenster VIDEO, Script Editor, Seite EDIT, Zeitleiste nach AUTO MIX, Mixer, Export-Fenster).
+- Sechs Bildschirmfotos fehlen (Hauptfenster mit Video und Prompter, Script Editor eingeblendet, Zeitleiste nach AUTO MIX, Mixer, Export-Fenster; seit 10.12.2026 gibt es keine Seiten VIDEO/AUDIO/EDIT mehr).
   Liste und Plaetze: `satk-overdub-studio/UEBERGABE-2026-11-19-HANDBUCH.md`.
 - macOS-Systemeinstellungspfade in fr/it/pt nicht gegen ein echtes macOS geprueft.
 - Modulbilder zeigen die deutsche Oberflaeche.

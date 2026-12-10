@@ -1182,7 +1182,7 @@ La spunta “Normalizza a -23 LUFS (...)” porta il file alla loudness di desti
 
 ### 12.4 Video e MXF
 
-Nel gruppo **VIDEO** scegli **Video (MOV/MP4)** o **MXF (broadcast)**. È attiva l'opzione adatta al video caricato. L'immagine viene ripresa invariata e viene inserito il nuovo audio. Se è scelto un intervallo ([sezione 12.7](#k12-7)), entrambe le opzioni sono bloccate.
+Nel gruppo **VIDEO** scegli **Video (MOV/MP4)** o **MXF (broadcast)**. È attiva l'opzione adatta al video caricato. L'immagine viene ripresa invariata e viene inserito il nuovo audio. Se è scelto un intervallo ([sezione 12.7](#k12-7)), entrambe le opzioni sono bloccate. L'inserimento del video si può interrompere con **Annulla** nella finestra di avanzamento: il file video iniziato viene eliminato, i file audio già scritti restano.
 
 Per l'MXF ci sono impostazioni aggiuntive:
 
@@ -1325,8 +1325,8 @@ Nella registrazione remota lo speaker si trova in un altro luogo ed è collegato
 
 ### 13.1 Configurazione una tantum
 
-1.  **Installare il driver audio:** Impostazioni \> Audio/video..., lì nel dispositivo audio virtuale fai clic su **Installa**. Poi riavvia l'app. Si creano due dispositivi: voyzSESSION Send (uscita dall'app) e voyzSESSION Return (ingresso nell'app).
-2.  **Installare la videocamera:** nel menu dell'app scegli **Installa videocamera virtuale...**. L'app deve trovarsi nella cartella Applicazioni. macOS richiede un'autorizzazione in Impostazioni di Sistema \> Generali \> Elementi di login ed estensioni \> Estensioni videocamera. In alcuni casi è necessario un riavvio. **Stato videocamera virtuale...** indica se la videocamera è attiva.
+1.  **Installare il driver audio:** Impostazioni \> Audio/video..., lì nel dispositivo audio virtuale fai clic su **Installa**. Poi riavvia l'app. Si creano due dispositivi: voyzSESSION Send (uscita dall'app) e voyzSESSION Return (ingresso nell'app). Per rimuoverlo, fai clic su **Rimuovi** nello stesso punto.
+2.  **Installare la videocamera:** nel menu dell'app scegli **Installa videocamera virtuale...**. L'app deve trovarsi nella cartella Applicazioni. macOS richiede un'autorizzazione in Impostazioni di Sistema \> Generali \> Elementi di login ed estensioni \> Estensioni videocamera. In alcuni casi è necessario un riavvio. **Stato videocamera virtuale...** indica se la videocamera è attiva. Per rimuoverla: **Rimuovi videocamera virtuale...** nel menu dell'app.
 3.  Nelle impostazioni A/V attiva **Videocamera virtuale (video ai browser)**.
 
 
@@ -1395,6 +1395,7 @@ Il banco di fader contiene prima le tracce, poi i tuoi gruppi e bus AUX, i fader
 | Lingua del prompter  | Lingua in cui il riconoscimento vocale segue il testo                                                                               |
 | Controllo livello    | “Mostra il controllo livello all'avvio” on o off. Disattivato nell'impostazione predefinita.                                        |
 | Trascrizione         | “Trascrivi automaticamente le registrazioni” on o off. Disattivato nell'impostazione predefinita: l'app trascrive allora appena lo Script Editor è visibile o una funzione ha bisogno del testo ([sezione 5.2](#k5-2)). |
+| Lingua della trascrizione | **Automatico (rileva)** o una lingua fissa. Vale per le registrazioni trascritte in seguito. |
 | Suggerimenti         | “Mostra di nuovo i suggerimenti” mostra di nuovo gli avvisi che compaiono una sola volta                                            |
 | Backup del progetto  | Quante versioni precedenti del file di progetto vengono conservate: Disattivato, 3, 5, 10, 20 o 50. Nell'impostazione predefinita 10 ([sezione 15.4](#k15-4)) |
 

@@ -1182,7 +1182,7 @@ Der Haken „Auf -23 LUFS (...) normalisieren“ bringt die Datei auf die Ziel-L
 
 ### 12.4 Video und MXF
 
-In der Gruppe **VIDEO** wählen Sie **Video (MOV/MP4)** oder **MXF (Broadcast)**. Aktiv ist jeweils die Option, die zum geladenen Video passt. Das Bild wird unverändert übernommen und der neue Ton eingesetzt. Ist ein Bereich gewählt ([Abschnitt 12.7](#k12-7)), sind beide Optionen gesperrt.
+In der Gruppe **VIDEO** wählen Sie **Video (MOV/MP4)** oder **MXF (Broadcast)**. Aktiv ist jeweils die Option, die zum geladenen Video passt. Das Bild wird unverändert übernommen und der neue Ton eingesetzt. Ist ein Bereich gewählt ([Abschnitt 12.7](#k12-7)), sind beide Optionen gesperrt. Das Einbetten des Videos lässt sich im Fortschrittsfenster mit **Abbrechen** stoppen: Die angefangene Videodatei wird entfernt, die schon geschriebenen Tondateien bleiben.
 
 Beim MXF gibt es zusätzliche Einstellungen:
 
@@ -1325,8 +1325,8 @@ Bei der Fernvertonung sitzt der Sprecher an einem anderen Ort und ist über eine
 
 ### 13.1 Einmalige Einrichtung
 
-1.  **Audiotreiber installieren:** Einstellungen \> Audio/Video..., dort beim virtuellen Audiogerät auf **Installieren** klicken. Danach die App neu starten. Es entstehen zwei Geräte: voyzSESSION Send (Ausgang aus der App) und voyzSESSION Return (Eingang in die App).
-2.  **Kamera installieren:** Im App-Menü **Virtuelle Kamera installieren...** wählen. Die App muss dazu im Ordner Programme liegen. macOS verlangt eine Freigabe unter Systemeinstellungen \> Allgemein \> Anmeldeobjekte & Erweiterungen \> Kamera-Erweiterungen. Unter Umständen ist ein Neustart nötig. **Virtuelle Kamera: Zustand...** zeigt an, ob die Kamera aktiv ist.
+1.  **Audiotreiber installieren:** Einstellungen \> Audio/Video..., dort beim virtuellen Audiogerät auf **Installieren** klicken. Danach die App neu starten. Es entstehen zwei Geräte: voyzSESSION Send (Ausgang aus der App) und voyzSESSION Return (Eingang in die App). Wieder entfernen lässt er sich an derselben Stelle mit **Entfernen**.
+2.  **Kamera installieren:** Im App-Menü **Virtuelle Kamera installieren...** wählen. Die App muss dazu im Ordner Programme liegen. macOS verlangt eine Freigabe unter Systemeinstellungen \> Allgemein \> Anmeldeobjekte & Erweiterungen \> Kamera-Erweiterungen. Unter Umständen ist ein Neustart nötig. **Virtuelle Kamera: Zustand...** zeigt an, ob die Kamera aktiv ist. Wieder entfernen: **Virtuelle Kamera entfernen...** im App-Menü.
 3.  In den A/V-Einstellungen **Virtuelle Kamera (Video an Browser)** einschalten.
 
 
@@ -1395,6 +1395,7 @@ Die Fader-Bank enthält zuerst die Spuren, dann Ihre Gruppen und AUX-Busse, die 
 | Lesesprache Prompter | Sprache, in der die Spracherkennung dem Text folgt                                                                                               |
 | Pegel-Check          | „Pegel-Check beim Start zeigen“ ein oder aus. In der Grundeinstellung aus.                                                                      |
 | Transkription        | „Aufnahmen automatisch transkribieren“ ein oder aus. In der Grundeinstellung aus: Dann transkribiert die App, sobald der Script Editor eingeblendet ist oder eine Funktion den Text braucht ([Abschnitt 5.2](#k5-2)). |
+| Sprache der Transkription | **Automatisch (erkennen)** oder eine feste Sprache. Gilt für Aufnahmen, die danach transkribiert werden. |
 | Hinweise             | „Hinweise wieder anzeigen“ blendet einmalige Hinweise erneut ein                                                                                 |
 | Projekt-Backups      | Wie viele frühere Fassungen der Projektdatei aufbewahrt werden: Aus, 3, 5, 10, 20 oder 50. In der Grundeinstellung 10 ([Abschnitt 15.4](#k15-4)) |
 

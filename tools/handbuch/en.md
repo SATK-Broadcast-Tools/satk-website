@@ -1182,7 +1182,7 @@ The "Normalise to -23 LUFS (...)" checkbox brings the file to the target loudnes
 
 ### 12.4 Video and MXF
 
-In the **VIDEO** group you choose **Video (MOV/MP4)** or **MXF (broadcast)**. The option that matches the loaded video is active. The picture is taken over unchanged and the new sound is inserted. If a range is selected ([Section 12.7](#k12-7)), both options are locked.
+In the **VIDEO** group you choose **Video (MOV/MP4)** or **MXF (broadcast)**. The option that matches the loaded video is active. The picture is taken over unchanged and the new sound is inserted. If a range is selected ([Section 12.7](#k12-7)), both options are locked. You can stop embedding the video with **Cancel** in the progress window: the partly written video file is removed, the audio files already written stay.
 
 For MXF there are additional settings:
 
@@ -1325,8 +1325,8 @@ In remote recording, the voice artist is at another location and connected via a
 
 ### 13.1 One-time setup
 
-1.  **Installing the audio driver:** Settings \> Audio/Video..., there click **Install** at the virtual audio device. Then restart the app. Two devices are created: voyzSESSION Send (output from the app) and voyzSESSION Return (input into the app).
-2.  **Installing the camera:** In the app menu, choose **Install virtual camera...**. The app must be in the Applications folder for this. macOS requires approval under System Settings \> General \> Login Items & Extensions \> Camera Extensions. A restart may be necessary. **Virtual camera status...** shows whether the camera is active.
+1.  **Installing the audio driver:** Settings \> Audio/Video..., there click **Install** at the virtual audio device. Then restart the app. Two devices are created: voyzSESSION Send (output from the app) and voyzSESSION Return (input into the app). To remove it again, click **Remove** in the same place.
+2.  **Installing the camera:** In the app menu, choose **Install virtual camera...**. The app must be in the Applications folder for this. macOS requires approval under System Settings \> General \> Login Items & Extensions \> Camera Extensions. A restart may be necessary. **Virtual camera status...** shows whether the camera is active. To remove it: **Remove virtual camera...** in the app menu.
 3.  In the A/V settings, switch on **Virtual camera (video to browsers)**.
 
 
@@ -1395,6 +1395,7 @@ The fader bank contains first the tracks, then your groups and AUX buses, the VC
 | Prompter reading language | Language in which speech recognition follows the text                                                                                         |
 | Level Check               | "Show level check at startup" on or off. Off by default.                                                                                       |
 | Transcription             | "Transcribe recordings automatically" on or off. Off by default: the app then transcribes as soon as the Script Editor is shown or a function needs the text ([Section 5.2](#k5-2)). |
+| Transcription language    | **Automatic (detect)** or a fixed language. Applies to recordings transcribed afterwards. |
 | Hints                     | "Show hints again" shows one-time hints again                                                                                                  |
 | Project backups           | How many earlier versions of the project file are kept: Off, 3, 5, 10, 20 or 50. Default 10 ([Section 15.4](#k15-4))                         |
 

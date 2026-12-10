@@ -1182,7 +1182,7 @@ A opção «Normalizar para -23 LUFS (...)» leva o ficheiro até à loudness al
 
 ### 12.4 Vídeo e MXF
 
-No grupo **VÍDEO** escolhe **Vídeo (MOV/MP4)** ou **MXF (broadcast)**. Está ativa a opção que corresponde ao vídeo carregado. A imagem é mantida sem alterações e o som novo é inserido. Se estiver escolhido um intervalo ([secção 12.7](#k12-7)), as duas opções ficam bloqueadas.
+No grupo **VÍDEO** escolhe **Vídeo (MOV/MP4)** ou **MXF (broadcast)**. Está ativa a opção que corresponde ao vídeo carregado. A imagem é mantida sem alterações e o som novo é inserido. Se estiver escolhido um intervalo ([secção 12.7](#k12-7)), as duas opções ficam bloqueadas. A incorporação do vídeo pode ser interrompida com **Cancelar** na janela de progresso: o ficheiro de vídeo iniciado é removido e os ficheiros de áudio já escritos mantêm-se.
 
 No MXF há definições adicionais:
 
@@ -1325,8 +1325,8 @@ Na gravação remota, o locutor está noutro local e está ligado através de um
 
 ### 13.1 Configuração única
 
-1.  **Instalar o controlador de áudio:** Definições \> Áudio/vídeo..., aí, no dispositivo de áudio virtual, clicar em **Instalar**. Depois, reiniciar a app. São criados dois dispositivos: voyzSESSION Send (saída da app) e voyzSESSION Return (entrada na app).
-2.  **Instalar a câmara:** no menu da app, escolher **Instalar câmara virtual...**. Para isso, a app tem de estar na pasta Aplicações. O macOS exige uma autorização em Definições do Sistema \> Geral \> Elementos de início de sessão e extensões \> Extensões de câmara. Em certos casos é necessário reiniciar. **Estado da câmara virtual...** mostra se a câmara está ativa.
+1.  **Instalar o controlador de áudio:** Definições \> Áudio/vídeo..., aí, no dispositivo de áudio virtual, clicar em **Instalar**. Depois, reiniciar a app. São criados dois dispositivos: voyzSESSION Send (saída da app) e voyzSESSION Return (entrada na app). Para o remover, clicar em **Remover** no mesmo sítio.
+2.  **Instalar a câmara:** no menu da app, escolher **Instalar câmara virtual...**. Para isso, a app tem de estar na pasta Aplicações. O macOS exige uma autorização em Definições do Sistema \> Geral \> Elementos de início de sessão e extensões \> Extensões de câmara. Em certos casos é necessário reiniciar. **Estado da câmara virtual...** mostra se a câmara está ativa. Para a remover: **Remover câmara virtual...** no menu da app.
 3.  Nas definições A/V, ligar **Câmara virtual (vídeo para browsers)**.
 
 
@@ -1395,6 +1395,7 @@ O banco de faders contém primeiro as faixas, depois os seus grupos e buses AUX,
 | Idioma do prompter             | Idioma em que o reconhecimento de fala segue o texto                                                                                                |
 | Verificação de nível           | «Verificação de nível no arranque» ligada ou desligada. Desligada na predefinição.                                                                  |
 | Transcrição                    | «Transcrever gravações automaticamente» ligado ou desligado. Desligado na predefinição: a app transcreve então assim que o Script Editor está visível ou uma função precisa do texto ([secção 5.2](#k5-2)). |
+| Idioma da transcrição | **Automático (detetar)** ou um idioma fixo. Aplica-se às gravações transcritas depois. |
 | Dicas                          | «Voltar a mostrar as dicas» volta a mostrar as indicações que só aparecem uma vez                                                                    |
 | Cópias de segurança do projeto | Quantas versões anteriores do ficheiro de projeto são guardadas: Desligado, 3, 5, 10, 20 ou 50. Na predefinição 10 ([secção 15.4](#k15-4))          |
 

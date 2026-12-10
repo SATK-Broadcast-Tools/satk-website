@@ -1182,7 +1182,7 @@ La case « Normaliser à -23 LUFS (...) » amène le fichier à la loudness cibl
 
 ### 12.4 Vidéo et MXF
 
-Dans le groupe **VIDÉO**, choisissez **Vidéo (MOV/MP4)** ou **MXF (diffusion)**. L'option active est celle qui correspond à la vidéo chargée. L'image est reprise telle quelle et le nouveau son y est inséré. Si une plage est choisie ([section 12.7](#k12-7)), les deux options sont verrouillées.
+Dans le groupe **VIDÉO**, choisissez **Vidéo (MOV/MP4)** ou **MXF (diffusion)**. L'option active est celle qui correspond à la vidéo chargée. L'image est reprise telle quelle et le nouveau son y est inséré. Si une plage est choisie ([section 12.7](#k12-7)), les deux options sont verrouillées. L'intégration de la vidéo peut être interrompue avec **Annuler** dans la fenêtre de progression : le fichier vidéo commencé est supprimé, les fichiers audio déjà écrits restent.
 
 Pour le MXF, il existe des réglages supplémentaires :
 
@@ -1325,8 +1325,8 @@ Lors d'un enregistrement à distance, le comédien se trouve à un autre endroit
 
 ### 13.1 Configuration unique
 
-1.  **Installer le pilote audio :** Réglages \> Audio/vidéo..., puis, pour le périphérique audio virtuel, cliquer sur **Installer**. Redémarrer ensuite l'app. Deux périphériques sont créés : voyzSESSION Send (sortie de l'app) et voyzSESSION Return (entrée dans l'app).
-2.  **Installer la caméra :** dans le menu de l'app, choisir **Installer la caméra virtuelle...**. L'app doit pour cela se trouver dans le dossier Applications. macOS demande une autorisation sous Réglages Système \> Général \> Ouverture et extensions \> Extensions de caméra. Un redémarrage peut être nécessaire. **État de la caméra virtuelle...** indique si la caméra est active.
+1.  **Installer le pilote audio :** Réglages \> Audio/vidéo..., puis, pour le périphérique audio virtuel, cliquer sur **Installer**. Redémarrer ensuite l'app. Deux périphériques sont créés : voyzSESSION Send (sortie de l'app) et voyzSESSION Return (entrée dans l'app). Pour le retirer, cliquer au même endroit sur **Retirer**.
+2.  **Installer la caméra :** dans le menu de l'app, choisir **Installer la caméra virtuelle...**. L'app doit pour cela se trouver dans le dossier Applications. macOS demande une autorisation sous Réglages Système \> Général \> Ouverture et extensions \> Extensions de caméra. Un redémarrage peut être nécessaire. **État de la caméra virtuelle...** indique si la caméra est active. Pour la supprimer : **Supprimer la caméra virtuelle...** dans le menu de l'app.
 3.  Dans les réglages A/V, activer **Caméra virtuelle (vidéo vers navigateurs)**.
 
 
@@ -1395,6 +1395,7 @@ La banque de faders contient d'abord les pistes, puis vos groupes et bus AUX, le
 | Langue du prompteur   | Langue dans laquelle la reconnaissance vocale suit le texte |
 | Contrôle de niveau    | « Contrôle de niveau au lancement » activé ou désactivé. Désactivé par défaut. |
 | Transcription         | « Transcrire automatiquement les enregistrements » activé ou désactivé. Désactivé par défaut : l'application transcrit alors dès que le Script Editor est affiché ou qu'une fonction a besoin du texte ([section 5.2](#k5-2)). |
+| Langue de la transcription | **Automatique (détecter)** ou une langue fixe. S'applique aux enregistrements transcrits ensuite. |
 | Astuces               | « Réafficher les astuces » affiche de nouveau les remarques qui n'apparaissent qu'une fois |
 | Sauvegardes du projet | Nombre de versions antérieures du fichier de projet conservées : Désactivé, 3, 5, 10, 20 ou 50. 10 par défaut ([section 15.4](#k15-4)) |
 

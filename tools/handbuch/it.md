@@ -2,7 +2,7 @@
 
 voyzSESSION PRO è un software di registrazione e mixaggio (DAW) per produzioni vocali: voice-over e commento fuori campo sulle immagini, doppiaggio, servizi radiofonici, podcast e audiolibri.
 
-Nelle produzioni sulle immagini carichi un video, registri il testo in sincrono ed esporti il mix finito come file audio oppure direttamente nel video o nell'MXF. Le produzioni solo audio come podcast, audiolibro o servizio radiofonico non hanno bisogno di un video. Per queste ci sono la pagina **AUDIO** con lo Script Editor, i profili di loudness per radio, podcast e audiolibro e formati di esportazione come MP2, MP3, FLAC e Opus.
+Nelle produzioni sulle immagini carichi un video, registri il testo in sincrono ed esporti il mix finito come file audio oppure direttamente nel video o nell'MXF. Le produzioni solo audio come podcast, audiolibro o servizio radiofonico non hanno bisogno di un video. Per queste ci sono lo Script Editor, i profili di loudness per radio, podcast e audiolibro e formati di esportazione come MP2, MP3, FLAC e Opus.
 
 ### 1.1 Modalità Assist e modalità Manual
 
@@ -51,7 +51,7 @@ Al termine del periodo di prova l'app continua a funzionare con limitazioni ed e
 
 ## 2 L'interfaccia
 
-La finestra principale è composta da tre aree fisse: in alto la barra superiore, al centro la pagina di lavoro (**VIDEO**, **AUDIO** o **EDIT**) e in basso la barra di trasporto con i pulsanti per la riproduzione e la registrazione. Tra la pagina di lavoro e la barra di trasporto puoi mostrare la barra di navigazione.
+La finestra principale è composta da tre aree fisse: in alto la barra superiore, al centro l'area di lavoro e in basso la barra di trasporto con i pulsanti per la riproduzione e la registrazione. L'area di lavoro mostra sempre la timeline; sopra mostri video, prompter e Script Editor secondo necessità. Tra l'area di lavoro e la barra di trasporto puoi mostrare la barra di navigazione.
 
 ### 2.1 Barra superiore
 
@@ -61,10 +61,10 @@ Gli elementi da sinistra a destra:
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | FILE                      | Nuovo progetto, Apri, Recenti, Salva, Salva con nome, Modelli ([capitolo 15](#k15))                                                      |
 | PROGETTO...               | Impostazioni del progetto: frequenza di campionamento, frame rate, timecode iniziale, profilo, stile di mix                               |
-| VIDEO, AUDIO, EDIT, MIXER | Cambio della pagina di lavoro ([sezione 2.2](#k2-2))                                                                                     |
+| VIDEO, PROMPTER, SCRIPT   | Mostra o nascondi video, prompter e Script Editor sopra la timeline ([sezione 2.2](#k2-2))                                                |
+| MIXER                     | Sovrappone il mixer alla finestra principale ([sezione 2.2](#k2-2))                                                                       |
 | MEDIA                     | Mostra e nasconde l'archivio media                                                                                                       |
 | APRI VIDEO                | Apre un video. Quando un video è caricato, accanto compare una x per rimuoverlo. La rimozione si può annullare.                          |
-| IMMAGINE                  | Attiva o disattiva la finestra video (Cmd+9). Con un clic destro sposti l'immagine su uno schermo esterno o mostri il timecode.          |
 | LEVEL                     | Controllo livello per il microfono                                                                                                       |
 | A/V...                    | Impostazioni audio e video (interfaccia, ingresso e uscita)                                                                              |
 
@@ -72,14 +72,23 @@ Apri il manuale dal menu dell'app: voyzSESSION PRO \> Manuale (Cmd+Shift+/). Il 
 
 Durante il periodo di prova un'etichetta con la scritta TRIAL mostra i giorni rimanenti. Se è disponibile una nuova versione, compare un'etichetta UPDATE che porta alla pagina di download.
 
-### 2.2 Pagine di lavoro
+### 2.2 Video, prompter e Script Editor
 
-| Pagina | Scopo                                       | Contenuto                                                                                        |
-|--------|---------------------------------------------|--------------------------------------------------------------------------------------------------|
-| VIDEO  | Registrazione sulle immagini                | Video e prompter con il testo da leggere                                                         |
-| AUDIO  | Progetti solo audio, per esempio podcast    | Script Editor con la trascrizione delle registrazioni                                            |
-| EDIT   | Montaggio e arrangiamento                   | Timeline multitraccia                                                                            |
-| MIXER  | Mix                                         | Il mixer si sovrappone alla pagina corrente. Un clic su un'altra pagina lo chiude.               |
+Sopra la timeline ci sono fino a tre aree. Mostri o nascondi ciascuna separatamente: con **VIDEO**, **PROMPTER** e **SCRIPT** nella barra superiore o nel menu Vista (Cmd+1, Cmd+2, Cmd+3). Un pulsante blu indica che l'area è visibile. La timeline è sempre visibile.
+
+| Visibile                              | Disposizione                                                            |
+|---------------------------------------|-------------------------------------------------------------------------|
+| Niente                                | Solo la timeline, a tutta altezza                                       |
+| Un'area                               | A tutta larghezza                                                       |
+| Prompter o Script Editor e video      | Testo a sinistra, video a destra                                        |
+| Prompter e Script Editor              | Uno sopra l'altro, il prompter in alto. Con il video, entrambi a sinistra |
+
+- Trascina il separatore sopra la timeline verso l'alto per avere più timeline e verso il basso per avere più spazio sopra.
+- Trascina il separatore tra testo e video verso destra per avere più testo e verso sinistra per un video più grande. Il video non diventa mai più largo dell'immagine a quell'altezza; per un'immagine più grande, dagli più altezza.
+- Un doppio clic su un separatore ripristina la ripartizione automatica.
+- Il progetto salva quali aree sono visibili e dove si trovano i separatori. Un nuovo progetto mostra video e prompter.
+
+**MIXER** sovrappone il mixer alla finestra principale. Un altro clic su **MIXER** o un clic su **VIDEO**, **PROMPTER** o **SCRIPT** lo chiude.
 
 ### 2.3 Barra di trasporto
 
@@ -93,7 +102,7 @@ Sotto i pulsanti c'è una riga di avviso in cui l'app segnala l'operazione in co
 
 ### 2.4 Barra di navigazione
 
-Mostri e nascondi la barra di navigazione da Vista \> Barra di navigazione. Mostra l'intero progetto come forma d'onda. Un clic salta al punto scelto. Nella pagina **EDIT** una cornice indica la porzione visibile, che puoi spostare con il mouse.
+Mostri e nascondi la barra di navigazione da Vista \> Barra di navigazione. Mostra l'intero progetto come forma d'onda. Un clic salta al punto scelto. Una cornice indica la porzione visibile della timeline, che puoi spostare con il mouse.
 
 A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A destra ci sono i pulsanti per i marker: **MK +** imposta un marker, i pulsanti **MK** con la freccia saltano al marker precedente o successivo, **MARKER** mostra un elenco di tutti i marker. Un progetto può contenere fino a 999 marker.
 
@@ -115,6 +124,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 | Modifica        | Seleziona tutto                                                                                             | Cmd+A               |
 | Modifica        | Posiziona..., Blocca posizione, Imposta il punto di sincro al cursore                                       |                     |
 | Modifica        | Aggancia alla griglia (on/off)                                                                              |                     |
+| Vista           | Video, Prompter, Editor dello script (on/off) ([sezione 2.2](#k2-2))                                        | Cmd+1, Cmd+2, Cmd+3 |
 | Vista           | Barra di navigazione (on/off) ([sezione 2.4](#k2-4))                                                        |                     |
 | Vista           | Andamento della loudness (on/off) ([sezione 12.12](#k12-12))                                                |                     |
 | Vista           | Zoom: Zoom avanti, Zoom indietro                                                                            | Cmd+=, Cmd+Meno     |
@@ -126,6 +136,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 | Finestra        | Finestra cabina                                                                                             | Cmd+Shift+B         |
 | Finestra        | Capitoli                                                                                                    | Cmd+Shift+K         |
 | Finestra        | Finestra video                                                                                              | Cmd+9               |
+| Finestra        | Video su: Automatico, uno schermo esterno, Come finestra, Mostra timecode ([sezione 13.4](#k13-4))          |                     |
 
 Il menu Modifica è descritto nella [sezione 6.4](#k6-4).
 
@@ -265,7 +276,7 @@ Puoi spostare le tracce anche trascinandone l'intestazione. Con Cmd+clic o Shift
 | Nessun conteggio       | Nessun suono nel pre-roll                                                                                                        |
 | Streamer sull'immagine | Una barra bianca scorre da sinistra a destra durante il pre-roll e raggiunge il bordo destro esattamente all'attacco            |
 
-Il conteggio si sente anche nel cue, quindi in cabina e presso lo speaker della registrazione remota. Lo streamer è mostrato dalla finestra cabina e dalla finestra video sopra l'immagine. Nella pagina **VIDEO** scorre nella striscia del timecode sotto l'immagine. La scelta vale per tutti i progetti, come la durata del pre-roll.
+Il conteggio si sente anche nel cue, quindi in cabina e presso lo speaker della registrazione remota. Lo streamer è mostrato dalla finestra cabina e dalla finestra video sopra l'immagine. Nella finestra principale scorre nella striscia del timecode sotto il video. La scelta vale per tutti i progetti, come la durata del pre-roll.
 
 ### 4.3 Intervallo, loop e punch
 
@@ -285,7 +296,7 @@ Con **V-PUNCH**, dopo un errore di lettura, imposti il punto di ingresso con la 
 
 Con Shift+clic su **V-PUNCH** pronunci anche le prime parole dopo l'errore. In questo caso viene sostituita solo la parte errata e l'originale prosegue dopo.
 
-Requisiti: il progetto è salvato, la pagina **VIDEO** è aperta, il trasporto è fermo, una traccia voce è armata, il riconoscimento vocale di macOS è consentito e il take è già trascritto.
+Requisiti: il progetto è salvato, il prompter è visibile, il trasporto è fermo, una traccia voce è armata, il riconoscimento vocale di macOS è consentito e il take è già trascritto.
 
 ### 4.5 Marker
 
@@ -318,7 +329,7 @@ Se un take più corto è stato scambiato con uno più lungo, dopo di esso può r
 
 Durante la registrazione il prompter mostra il testo da leggere e segue la voce. Lo Script Editor mostra il parlato come testo. Lì puoi tagliare l'audio selezionando ed eliminando parole.
 
-### 5.1 Prompter (pagina VIDEO)
+### 5.1 Prompter
 
 Con **CARICA SCRIPT** apri un file di testo in formato .txt, .rtf o .pdf (PDF solo con livello di testo). Puoi anche trascinare il file nella finestra o incollare il testo con Cmd+V.
 
@@ -335,9 +346,9 @@ Mentre parli, il riconoscimento vocale di macOS ascolta e fa avanzare la riga co
 | Clic su una parola                    | La parola diventa la riga corrente. Se il testo è collegato a una registrazione, salta anche la timeline.    |
 | FROM TAKE                             | Crea un testo per il prompter dalla trascrizione di una registrazione                                        |
 
-### 5.2 Script Editor (pagina AUDIO)
+### 5.2 Script Editor
 
-Lo Script Editor mostra la trascrizione di tutte le tracce voce, ogni traccia nel suo colore. La trascrizione avviene sul Mac stesso e parte automaticamente dopo una registrazione, un'importazione o il caricamento di un progetto. Le tracce di playout non vengono trascritte.
+Lo Script Editor mostra la trascrizione di tutte le tracce voce, ogni traccia nel suo colore. La trascrizione avviene sul Mac stesso. Parte appena lo Script Editor è visibile e da lì comprende anche ogni nuova registrazione. Quando è nascosto, l'app trascrive solo se una funzione ha bisogno del testo (Voice Punch, **FROM TAKE** nel prompter) o se in Impostazioni \> Generale è attivo “Trascrivi automaticamente le registrazioni”. Le tracce di playout non vengono trascritte.
 
 - **Trascrivi** compare finché non c'è ancora testo. Se il testo manca solo in alcuni take, il pulsante si chiama **Trascrivi mancanti**.
 - Un clic su una parola porta la testina nella pausa precedente.
@@ -354,7 +365,7 @@ La finestra cabina (Finestra \> Finestra cabina, Cmd+Shift+B) è pensata per un 
 
 ## 6 Montaggio nella timeline
 
-La pagina **EDIT** mostra tutte le tracce in una timeline. Qui tagli i take, li sposti e applichi i fade.
+La timeline mostra tutte le tracce ed è sempre visibile nella finestra principale. Guadagna spazio se nascondi le aree sopra o trascini il separatore verso l'alto ([sezione 2.2](#k2-2)). Qui tagli i take, li sposti e applichi i fade.
 
 ### 6.1 Modificare i take
 
@@ -1196,7 +1207,7 @@ All'esportazione il mix riceve i tag ID3 e i capitoli. Inoltre viene creato un f
 
 ### 12.6 Sottotitoli e trascrizione
 
-Esporti i sottotitoli nello Script Editor della pagina **AUDIO** con **TEXT EXPORT**. Sono disponibili SubRip (.srt), WebVTT (.vtt), testo semplice (.txt) e JSON (Podcast 2.0).
+Esporti i sottotitoli nello Script Editor (pulsante **SCRIPT**) con **TEXT EXPORT**. Sono disponibili SubRip (.srt), WebVTT (.vtt), testo semplice (.txt) e JSON (Podcast 2.0).
 
 ### 12.7 Esportare solo un intervallo
 
@@ -1337,7 +1348,7 @@ Il percorso cue verso lo speaker contiene l'audio del video e delle tracce di pl
 
 ### 13.4 Finestra cabina e finestra video
 
-Per uno speaker nella tua cabina c'è la finestra cabina (Finestra \> Finestra cabina, Cmd+Shift+B). Viene mostrata su un monitor collegato via HDMI ed è quindi senza ritardo. A sinistra c'è il prompter, a destra l'immagine con il timecode, durante la registrazione compare una cornice rossa. La finestra video (Cmd+9 o **IMMAGINE**) mostra solo l'immagine senza cornice, se vuoi su uno schermo esterno.
+Per uno speaker nella tua cabina c'è la finestra cabina (Finestra \> Finestra cabina, Cmd+Shift+B). Viene mostrata su un monitor collegato via HDMI ed è quindi senza ritardo. A sinistra c'è il prompter, a destra l'immagine con il timecode, durante la registrazione compare una cornice rossa. La finestra video (Finestra \> Finestra video, Cmd+9) mostra solo il video senza cornice. In Finestra \> Video su scegli dove compare (automaticamente, su uno schermo esterno o come finestra) e mostri il timecode.
 
 ## 14 Controllo esterno: Stream Deck, superfici di controllo, OSC
 
@@ -1383,6 +1394,7 @@ Il banco di fader contiene prima le tracce, poi i tuoi gruppi e bus AUX, i fader
 | Lingua               | Automatico (lingua di sistema), Deutsch, English, Français, Español, Italiano, Português. La modifica ha effetto al prossimo avvio. |
 | Lingua del prompter  | Lingua in cui il riconoscimento vocale segue il testo                                                                               |
 | Controllo livello    | “Mostra il controllo livello all'avvio” on o off. Disattivato nell'impostazione predefinita.                                        |
+| Trascrizione         | “Trascrivi automaticamente le registrazioni” on o off. Disattivato nell'impostazione predefinita: l'app trascrive allora appena lo Script Editor è visibile o una funzione ha bisogno del testo ([sezione 5.2](#k5-2)). |
 | Suggerimenti         | “Mostra di nuovo i suggerimenti” mostra di nuovo gli avvisi che compaiono una sola volta                                            |
 | Backup del progetto  | Quante versioni precedenti del file di progetto vengono conservate: Disattivato, 3, 5, 10, 20 o 50. Nell'impostazione predefinita 10 ([sezione 15.4](#k15-4)) |
 
@@ -1461,6 +1473,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Vista      | Cmd+=, Cmd+Meno                     | Zoom                                                                      |
 | Vista      | 0, Z                                | Intero progetto, selezione                                                |
 | Vista      | Control+Alt+freccia su/giù          | Altezza traccia                                                           |
+| Vista      | Cmd+1, Cmd+2, Cmd+3                 | Video, prompter, Script Editor on/off                                     |
 | Vista      | Cmd+Alt+freccia su/giù              | Altezza della forma d'onda                                                |
 | Mix        | Cmd+M                               | AUTO MIX                                                                  |
 | Progetto   | Cmd+S, Cmd+Shift+S                  | Salva, Salva con nome                                                     |

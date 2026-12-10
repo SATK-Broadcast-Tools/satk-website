@@ -2,7 +2,7 @@
 
 voyzSESSION PRO is recording and mixing software (DAW) for speech productions: voice-over and off-screen commentary to picture, dubbing, radio features, podcasts and audiobooks.
 
-For productions to picture, you load a video, record the text in sync with it and export the finished mix as an audio file or directly in the video or in the MXF. Pure audio productions such as a podcast, audiobook or radio feature work without video. For these there is the **AUDIO** page with the Script Editor, loudness profiles for radio, podcast and audiobook, and export formats such as MP2, MP3, FLAC and Opus.
+For productions to picture, you load a video, record the text in sync with it and export the finished mix as an audio file or directly in the video or in the MXF. Pure audio productions such as a podcast, audiobook or radio feature work without video. For these there is the Script Editor, loudness profiles for radio, podcast and audiobook, and export formats such as MP2, MP3, FLAC and Opus.
 
 ### 1.1 Assist mode and Manual mode
 
@@ -51,7 +51,7 @@ When the trial period has ended, the app keeps running with restrictions and pla
 
 ## 2 The interface
 
-The main window consists of three fixed areas: the header bar at the top, the working page (**VIDEO**, **AUDIO** or **EDIT**) in the middle and the transport bar with the playback and recording buttons at the bottom. The navigation bar can be shown between the working page and the transport bar.
+The main window consists of three fixed areas: the header bar at the top, the work area in the middle and the transport bar with the playback and recording buttons at the bottom. The work area always shows the timeline; above it you show video, prompter and Script Editor as needed. The navigation bar can be shown between the work area and the transport bar.
 
 ### 2.1 Header bar
 
@@ -61,10 +61,10 @@ The elements from left to right:
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | FILE                      | New project, Open, Recent, Save, Save as, Templates ([Chapter 15](#k15))                                                                  |
 | PROJECT...                | Project settings: sample rate, frame rate, start timecode, profile, mix style                                                            |
-| VIDEO, AUDIO, EDIT, MIXER | Switch the working page ([Section 2.2](#k2-2))                                                                                            |
+| VIDEO, PROMPTER, SCRIPT   | Show or hide video, prompter and Script Editor above the timeline ([Section 2.2](#k2-2))                                                   |
+| MIXER                     | Lay the mixing console over the main window ([Section 2.2](#k2-2))                                                                         |
 | MEDIA                     | Show and hide the media bin                                                                                                               |
 | OPEN VIDEO                | Open a video. When a video is loaded, an x for removing it appears next to it. Removing can be undone.                                   |
-| PICTURE                   | Picture window on or off (Cmd+9). With a right-click you put the picture on an external display or show the timecode.                     |
 | LEVEL                     | Level Check for the microphone                                                                                                            |
 | A/V...                    | Audio and video settings (interface, input and output)                                                                                    |
 
@@ -72,14 +72,23 @@ You open the user guide from the app menu: voyzSESSION PRO \> User Guide (Cmd+Sh
 
 During the trial period, a badge labeled TRIAL shows the remaining days. When a new version is available, an UPDATE badge appears that leads to the download page.
 
-### 2.2 Working pages
+### 2.2 Video, prompter and Script Editor
 
-| Page  | Purpose                                     | Content                                                                                       |
-|-------|---------------------------------------------|-----------------------------------------------------------------------------------------------|
-| VIDEO | Recording to picture                        | Video and prompter with the script                                                            |
-| AUDIO | Pure audio projects, for example podcasts   | Script Editor with the transcript of the recordings                                           |
-| EDIT  | Editing and arrangement                     | Multitrack timeline                                                                           |
-| MIXER | Mixing                                      | The mixing console is laid over the current page. Clicking another page closes it.            |
+Above the timeline there are up to three areas. You show or hide each one separately: with **VIDEO**, **PROMPTER** and **SCRIPT** in the header bar or in the View menu (Cmd+1, Cmd+2, Cmd+3). A blue button shows that the area is visible. The timeline is always visible.
+
+| Shown                                 | Layout                                                                  |
+|---------------------------------------|-------------------------------------------------------------------------|
+| Nothing                               | Only the timeline, at full height                                       |
+| One area                              | Across the full width                                                   |
+| Prompter or Script Editor and video   | Text on the left, video on the right                                    |
+| Prompter and Script Editor            | One above the other, the prompter on top. With video, both are on the left |
+
+- Drag the divider above the timeline up for more timeline and down for more room above it.
+- Drag the divider between text and video to the right for more text and to the left for a larger video. The video never gets wider than the picture at this height; for a larger picture, give it more height.
+- Double-click a divider to restore the automatic layout.
+- The project saves which areas are shown and where the dividers are. A new project shows video and prompter.
+
+**MIXER** lays the mixing console over the main window. Clicking **MIXER** again or clicking **VIDEO**, **PROMPTER** or **SCRIPT** closes it.
 
 ### 2.3 Transport bar
 
@@ -93,7 +102,7 @@ Below the buttons is a hint line in which the app reports the current operation,
 
 ### 2.4 Navigation bar
 
-You show and hide the navigation bar with View \> Navigation bar. It shows the entire project as a waveform. A click jumps to the chosen position. On the **EDIT** page, a frame marks the visible section, which you can move with the mouse.
+You show and hide the navigation bar with View \> Navigation bar. It shows the entire project as a waveform. A click jumps to the chosen position. A frame marks the visible section of the timeline, which you can move with the mouse.
 
 On the left you enter **START**, **END** and **LENGTH** of the range. On the right are the marker buttons: **MK +** sets a marker, the **MK** buttons with an arrow jump to the previous or next marker, **MARKER** shows a list of all markers. A project can contain up to 999 markers.
 
@@ -115,6 +124,7 @@ On the left you enter **START**, **END** and **LENGTH** of the range. On the rig
 | Edit            | Select All                                                                                   | Cmd+A               |
 | Edit            | Spot..., Lock position, Set sync point at playhead                                           |                     |
 | Edit            | Snap to grid (on/off)                                                                        |                     |
+| View            | Video, Prompter, Script Editor (each on/off) ([Section 2.2](#k2-2))                          | Cmd+1, Cmd+2, Cmd+3 |
 | View            | Navigation bar (on/off) ([Section 2.4](#k2-4))                                               |                     |
 | View            | Loudness lane (on/off) ([Section 12.12](#k12-12))                                            |                     |
 | View            | Zoom in, Zoom out                                                                      | Cmd+=, Cmd+Minus        |
@@ -125,7 +135,8 @@ On the left you enter **START**, **END** and **LENGTH** of the range. On the rig
 | Settings        | Crossfade on overlap (on/off)                                                                |                     |
 | Window          | Booth window                                                                                 | Cmd+Shift+B         |
 | Window          | Chapters                                                                                     | Cmd+Shift+K         |
-| Window          | Picture window                                                                               | Cmd+9               |
+| Window          | Video window                                                                               | Cmd+9               |
+| Window          | Video on: Automatic, an external display, As window, Show timecode ([Section 13.4](#k13-4))  |                     |
 
 [Section 6.4](#k6-4) describes the Edit menu.
 
@@ -265,7 +276,7 @@ You can also move tracks by dragging the track header. With Cmd-click or Shift-c
 | No count-in         | No sound in the pre-roll                                                                                                                |
 | Streamer on picture | A white bar runs from left to right during the pre-roll and reaches the right edge exactly at the entry                                |
 
-The count-in can also be heard in the cue, that is in the booth and at the remote end of a remote session. The streamer is shown by the booth window and by the picture window above the picture. On the **VIDEO** page it runs in the timecode strip below the picture. The choice applies to all projects, like the length of the pre-roll.
+The count-in can also be heard in the cue, that is in the booth and at the remote end of a remote session. The streamer is shown by the booth window and by the video window above the picture. In the main window it runs in the timecode strip below the video. The choice applies to all projects, like the length of the pre-roll.
 
 ### 4.3 Range, loop and punch
 
@@ -285,7 +296,7 @@ With **V-PUNCH** you set the entry point after a slip of the tongue by speech:
 
 With Shift+click on **V-PUNCH** you additionally speak the first words after the mistake. Then only the faulty part is replaced, and the original continues after it.
 
-Requirements: the project is saved, the **VIDEO** page is open, the transport is stopped, a voice track is armed, macOS speech recognition is allowed and the take has already been transcribed.
+Requirements: the project is saved, the prompter is shown, the transport is stopped, a voice track is armed, macOS speech recognition is allowed and the take has already been transcribed.
 
 ### 4.5 Markers
 
@@ -318,7 +329,7 @@ If a shorter take was swapped for a longer one, a gap can remain behind it, beca
 
 The prompter shows the script during recording and follows the voice. The Script Editor shows what was spoken as text. There you can edit audio by selecting and deleting words.
 
-### 5.1 Prompter (VIDEO page)
+### 5.1 Prompter
 
 With **LOAD SCRIPT** you open a text file in .txt, .rtf or .pdf format (PDF only with a text layer). You can also drag the file into the window or paste the text with Cmd+V.
 
@@ -335,9 +346,9 @@ While you speak, macOS speech recognition listens and keeps the current line in 
 | Click a word                          | The word becomes the current line. If the text is linked to a recording, the timeline jumps as well.   |
 | FROM TAKE                             | Creates a prompter text from the transcript of a recording                                              |
 
-### 5.2 Script Editor (AUDIO page)
+### 5.2 Script Editor
 
-The Script Editor shows the transcript of all voice tracks, each track in its color. Transcription runs on the Mac itself and starts automatically after a recording, an import or loading a project. Playout tracks are not transcribed.
+The Script Editor shows the transcript of all voice tracks, each track in its color. Transcription runs on the Mac itself. It starts as soon as the Script Editor is shown and then also covers every new recording. While it is hidden, the app only transcribes when a function needs the text (Voice Punch, **FROM TAKE** in the prompter) or when "Transcribe recordings automatically" is switched on under Settings \> General. Playout tracks are not transcribed.
 
 - **Transcribe** appears as long as there is no text yet. If text is missing only for individual takes, the button is called **Transcribe missing**.
 - A click on a word puts the playhead in the pause before it.
@@ -354,7 +365,7 @@ The booth window (Window \> Booth window, Cmd+Shift+B) is intended for a monitor
 
 ## 6 Editing in the timeline
 
-The **EDIT** page shows all tracks in a timeline. Here you cut, move and fade the takes.
+The timeline shows all tracks and is always visible in the main window. It gets more room when you hide the areas above it or drag the divider up ([Section 2.2](#k2-2)). Here you cut, move and fade the takes.
 
 ### 6.1 Editing takes
 
@@ -1196,7 +1207,7 @@ On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Nam
 
 ### 12.6 Subtitles and transcript
 
-You export subtitles in the Script Editor on the **AUDIO** page with **TEXT EXPORT**. You can choose SubRip (.srt), WebVTT (.vtt), plain text (.txt) and JSON (Podcast 2.0).
+You export subtitles in the Script Editor (**SCRIPT** button) with **TEXT EXPORT**. You can choose SubRip (.srt), WebVTT (.vtt), plain text (.txt) and JSON (Podcast 2.0).
 
 ### 12.7 Exporting only a range
 
@@ -1335,9 +1346,9 @@ The cue path to the voice artist contains the sound of the video and playout tra
 - The cue fader controls the volume to the voice artist (-48 to +6 dB). Sending takes place at -23 LUFS.
 - During normal playback, the return path is only audible if the I button (input monitoring) is active on the track. During recording it is always audible.
 
-### 13.4 Booth window and picture window
+### 13.4 Booth window and video window
 
-For a voice artist in your own booth there is the booth window (Window \> Booth window, Cmd+Shift+B). It is shown on a monitor connected via HDMI and is therefore free of delay. The prompter is on the left, the picture with timecode on the right; during recording a red frame appears. The picture window (Cmd+9 or **PICTURE**) shows only the picture without a frame, optionally on an external display.
+For a voice artist in your own booth there is the booth window (Window \> Booth window, Cmd+Shift+B). It is shown on a monitor connected via HDMI and is therefore free of delay. The prompter is on the left, the picture with timecode on the right; during recording a red frame appears. The video window (Window \> Video window, Cmd+9) shows only the video without a frame. Under Window \> Video on you choose where it appears (automatically, on an external display or as a window) and show the timecode.
 
 ## 14 External control: Stream Deck, control surfaces, OSC
 
@@ -1383,6 +1394,7 @@ The fader bank contains first the tracks, then your groups and AUX buses, the VC
 | Language                  | Automatic (system language), Deutsch, English, Français, Español, Italiano, Português. The change takes effect at the next start.             |
 | Prompter reading language | Language in which speech recognition follows the text                                                                                         |
 | Level Check               | "Show level check at startup" on or off. Off by default.                                                                                       |
+| Transcription             | "Transcribe recordings automatically" on or off. Off by default: the app then transcribes as soon as the Script Editor is shown or a function needs the text ([Section 5.2](#k5-2)). |
 | Hints                     | "Show hints again" shows one-time hints again                                                                                                  |
 | Project backups           | How many earlier versions of the project file are kept: Off, 3, 5, 10, 20 or 50. Default 10 ([Section 15.4](#k15-4))                         |
 
@@ -1461,12 +1473,13 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | View       | Cmd+=, Cmd+Minus                  | Zoom                                                         |
 | View       | 0, Z                              | Whole project, selection                                     |
 | View       | Control+Alt+Up/Down Arrow         | Track height                                                 |
+| View       | Cmd+1, Cmd+2, Cmd+3               | Video, prompter, Script Editor on/off                        |
 | View       | Cmd+Alt+Up/Down Arrow             | Height of the waveform                                       |
 | Mix        | Cmd+M                             | AUTO MIX                                                     |
 | Project    | Cmd+S, Cmd+Shift+S                | Save, Save as                                                |
 | Window     | Cmd+,                             | Settings \> General                                          |
 | Window     | Alt+K                             | Settings \> Key commands                                     |
-| Window     | Cmd+9                             | Picture window                                               |
+| Window     | Cmd+9                             | Video window                                               |
 | Window     | Cmd+Shift+B                       | Booth window                                                 |
 | Window     | Cmd+Shift+K                       | Chapters                                                     |
 | Prompter   | Cmd+Plus, Cmd+Minus, Cmd+0        | Font size                                                    |

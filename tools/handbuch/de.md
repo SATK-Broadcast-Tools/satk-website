@@ -2,7 +2,7 @@
 
 voyzSESSION PRO ist eine Aufnahme- und Mischsoftware (DAW) für Sprachproduktionen: Voice-over und Off-Kommentar zum Bild, Synchron, Radiobeiträge, Podcasts und Hörbücher.
 
-Bei Produktionen zum Bild laden Sie ein Video, nehmen den Text synchron dazu auf und exportieren die fertige Mischung als Audiodatei oder direkt im Video bzw. im MXF. Reine Audioproduktionen wie Podcast, Hörbuch oder Radiobeitrag kommen ohne Video aus. Dafür gibt es die Seite **AUDIO** mit dem Script Editor, Lautheitsprofile für Radio, Podcast und Hörbuch sowie Exportformate wie MP2, MP3, FLAC und Opus.
+Bei Produktionen zum Bild laden Sie ein Video, nehmen den Text synchron dazu auf und exportieren die fertige Mischung als Audiodatei oder direkt im Video bzw. im MXF. Reine Audioproduktionen wie Podcast, Hörbuch oder Radiobeitrag kommen ohne Video aus. Dafür gibt es den Script Editor, Lautheitsprofile für Radio, Podcast und Hörbuch sowie Exportformate wie MP2, MP3, FLAC und Opus.
 
 ### 1.1 Assist-Modus und Manual-Modus
 
@@ -51,7 +51,7 @@ Nach Ablauf der Testphase läuft die App eingeschränkt weiter und gibt jede Min
 
 ## 2 Die Oberfläche
 
-Das Hauptfenster besteht aus drei festen Bereichen: oben die Kopfleiste, in der Mitte die Arbeitsseite (**VIDEO**, **AUDIO** oder **EDIT**) und unten die Transportleiste mit den Knöpfen für Wiedergabe und Aufnahme. Zwischen Arbeitsseite und Transportleiste kann die Navigationszeile eingeblendet werden.
+Das Hauptfenster besteht aus drei festen Bereichen: oben die Kopfleiste, in der Mitte die Arbeitsfläche und unten die Transportleiste mit den Knöpfen für Wiedergabe und Aufnahme. Die Arbeitsfläche zeigt immer die Zeitleiste, darüber blenden Sie Video, Prompter und Script Editor nach Bedarf ein. Zwischen Arbeitsfläche und Transportleiste kann die Navigationszeile eingeblendet werden.
 
 ### 2.1 Kopfleiste
 
@@ -61,10 +61,10 @@ Die Elemente von links nach rechts:
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | DATEI                     | Neues Projekt, Öffnen, Zuletzt verwendet, Speichern, Speichern unter, Vorlagen ([Kapitel 15](#k15))                                |
 | PROJEKT...                | Projekteinstellungen: Abtastrate, Bildrate, Startzeitcode, Profil, Mischart                                                                 |
-| VIDEO, AUDIO, EDIT, MIXER | Wechsel der Arbeitsseite ([Abschnitt 2.2](#k2-2))                                                                                  |
+| VIDEO, PROMPTER, SKRIPT   | Video, Prompter und Script Editor über der Zeitleiste ein- und ausblenden ([Abschnitt 2.2](#k2-2))                                |
+| MIXER                     | Mischpult über das Hauptfenster legen ([Abschnitt 2.2](#k2-2))                                                                     |
 | MEDIA                     | Medienablage ein- und ausblenden                                                                                                   |
 | VIDEO LADEN               | Video öffnen. Ist ein Video geladen, erscheint daneben ein x zum Entfernen. Das Entfernen lässt sich rückgängig machen.            |
-| BILD                      | Videofenster ein oder aus (Cmd+9). Per Rechtsklick legen Sie das Bild auf einen externen Bildschirm oder blenden den Timecode ein. |
 | LEVEL                     | Pegel-Check für das Mikrofon                                                                                                       |
 | A/V...                    | Audio- und Videoeinstellungen (Interface, Ein- und Ausgang)                                                                        |
 
@@ -72,14 +72,23 @@ Das Benutzerhandbuch öffnen Sie über das App-Menü: voyzSESSION PRO \> Benutze
 
 Während der Testphase zeigt ein Schild mit der Aufschrift TRIAL die verbleibenden Tage. Gibt es eine neue Version, erscheint ein Schild UPDATE, das zur Downloadseite führt.
 
-### 2.2 Arbeitsseiten
+### 2.2 Video, Prompter und Script Editor
 
-| Seite | Zweck                                      | Inhalt                                                                                          |
-|-------|--------------------------------------------|-------------------------------------------------------------------------------------------------|
-| VIDEO | Aufnahme zum Bild                          | Video und Prompter mit dem Sprechtext                                                           |
-| AUDIO | Reine Audioprojekte, zum Beispiel Podcasts | Script Editor mit dem Transkript der Aufnahmen                                                  |
-| EDIT  | Schnitt und Arrangement                    | Mehrspur-Zeitleiste                                                                             |
-| MIXER | Mischen                                    | Das Mischpult wird über die aktuelle Seite gelegt. Ein Klick auf eine andere Seite schließt es. |
+Über der Zeitleiste stehen bis zu drei Bereiche. Jeden blenden Sie einzeln ein und aus: mit **VIDEO**, **PROMPTER** und **SKRIPT** in der Kopfleiste oder im Menü Ansicht (Cmd+1, Cmd+2, Cmd+3). Eine blaue Taste zeigt, dass der Bereich eingeblendet ist. Die Zeitleiste ist immer zu sehen.
+
+| Eingeblendet                          | Anordnung                                                       |
+|---------------------------------------|-----------------------------------------------------------------|
+| Nichts                                | Nur die Zeitleiste, über die volle Höhe                         |
+| Ein Bereich                           | Über die ganze Breite                                           |
+| Prompter oder Script Editor und Video | Text links, Video rechts                                        |
+| Prompter und Script Editor            | Übereinander, der Prompter oben. Mit Video stehen beide links   |
+
+- Den Trenner über der Zeitleiste ziehen Sie nach oben für mehr Zeitleiste und nach unten für mehr Platz darüber.
+- Den Trenner zwischen Text und Video ziehen Sie nach rechts für mehr Text und nach links für ein größeres Video. Breiter als das Bild bei dieser Höhe wird das Video nicht; ein größeres Bild bekommen Sie über mehr Höhe.
+- Ein Doppelklick auf einen Trenner stellt die automatische Aufteilung wieder her.
+- Welche Bereiche eingeblendet sind und wo die Trenner stehen, speichert das Projekt. Ein neues Projekt zeigt Video und Prompter.
+
+**MIXER** legt das Mischpult über das Hauptfenster. Ein weiterer Klick auf **MIXER** oder ein Klick auf **VIDEO**, **PROMPTER** oder **SKRIPT** schließt es.
 
 ### 2.3 Transportleiste
 
@@ -93,7 +102,7 @@ Unter den Knöpfen liegt eine Hinweiszeile, in der die App den aktuellen Vorgang
 
 ### 2.4 Navigationszeile
 
-Die Navigationszeile blenden Sie über Ansicht \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Auf der Seite **EDIT** markiert ein Rahmen den sichtbaren Ausschnitt, den Sie mit der Maus verschieben können.
+Die Navigationszeile blenden Sie über Ansicht \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Ein Rahmen markiert den sichtbaren Ausschnitt der Zeitleiste, den Sie mit der Maus verschieben können.
 
 Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts liegen die Knöpfe für Marken: **MK +** setzt eine Marke, die Knöpfe **MK** mit Pfeil springen zur vorigen oder nächsten Marke, **MARKER** zeigt eine Liste aller Marken. Ein Projekt kann bis zu 999 Marken enthalten.
 
@@ -115,6 +124,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Bearbeiten      | Alles auswählen                                                                              | Cmd+A               |
 | Bearbeiten      | Spotten..., Position sperren, Sync-Punkt am Abspielkopf setzen                               |                     |
 | Bearbeiten      | Am Raster einrasten (ein/aus)                                                                |                     |
+| Ansicht         | Video, Prompter, Skript-Editor (je ein/aus) ([Abschnitt 2.2](#k2-2))                         | Cmd+1, Cmd+2, Cmd+3 |
 | Ansicht         | Navigationszeile (ein/aus) ([Abschnitt 2.4](#k2-4))                                          |                     |
 | Ansicht         | Lautheitsverlauf (ein/aus) ([Abschnitt 12.12](#k12-12))                                      |                     |
 | Ansicht         | Zoom: Einzoomen, Auszoomen                                                                   | Cmd+=, Cmd+Minus    |
@@ -126,6 +136,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Fenster         | Kabinenfenster                                                                               | Cmd+Shift+B         |
 | Fenster         | Kapitel                                                                                      | Cmd+Shift+K         |
 | Fenster         | Videofenster                                                                                 | Cmd+9               |
+| Fenster         | Video auf: Automatisch, ein externer Bildschirm, Als Fenster, Timecode einblenden ([Abschnitt 13.4](#k13-4)) |                     |
 
 Das Menü Bearbeiten beschreibt [Abschnitt 6.4](#k6-4).
 
@@ -265,7 +276,7 @@ Spuren lassen sich auch durch Ziehen am Spurkopf verschieben. Mit Cmd- oder Shif
 | Kein Vorzähler      | Kein Ton im Vorlauf                                                                                                                                          |
 | Streamer im Bild    | Ein weißer Balken läuft während des Vorlaufs von links nach rechts und erreicht den rechten Rand genau am Einsatz                                            |
 
-Der Vorzähler ist auch im Cue zu hören, also in der Kabine und bei der Gegenstelle der Fernvertonung. Den Streamer zeigen das Kabinenfenster und das Videofenster über dem Bild. Auf der Seite **VIDEO** läuft er im Zeitcode-Streifen unter dem Bild. Die Wahl gilt für alle Projekte, wie die Länge des Vorlaufs.
+Der Vorzähler ist auch im Cue zu hören, also in der Kabine und bei der Gegenstelle der Fernvertonung. Den Streamer zeigen das Kabinenfenster und das Videofenster über dem Bild. Im Hauptfenster läuft er im Zeitcode-Streifen unter dem Video. Die Wahl gilt für alle Projekte, wie die Länge des Vorlaufs.
 
 ### 4.3 Bereich, Loop und Punch
 
@@ -285,7 +296,7 @@ Mit **V-PUNCH** setzen Sie nach einem Versprecher den Einstiegspunkt per Sprache
 
 Mit Shift+Klick auf **V-PUNCH** sprechen Sie zusätzlich die ersten Worte nach dem Fehler. Dann wird nur der fehlerhafte Teil ersetzt, und das Original läuft danach weiter.
 
-Voraussetzungen: Das Projekt ist gespeichert, die Seite **VIDEO** ist geöffnet, der Transport steht, eine Sprecherspur ist scharf geschaltet, die Spracherkennung von macOS ist erlaubt und der Take ist bereits transkribiert.
+Voraussetzungen: Das Projekt ist gespeichert, der Prompter ist eingeblendet, der Transport steht, eine Sprecherspur ist scharf geschaltet, die Spracherkennung von macOS ist erlaubt und der Take ist bereits transkribiert.
 
 ### 4.5 Marken
 
@@ -318,7 +329,7 @@ Wurde ein kürzerer Take gegen einen längeren getauscht, kann hinter ihm eine L
 
 Der Prompter zeigt während der Aufnahme den Sprechtext an und folgt der Stimme. Der Script Editor zeigt das Gesprochene als Text an. Dort können Sie Audio schneiden, indem Sie Wörter markieren und löschen.
 
-### 5.1 Prompter (Seite VIDEO)
+### 5.1 Prompter
 
 Mit **SKRIPT LADEN** öffnen Sie eine Textdatei im Format .txt, .rtf oder .pdf (PDF nur mit Textebene). Sie können die Datei auch in das Fenster ziehen oder den Text mit Cmd+V einfügen.
 
@@ -335,9 +346,9 @@ Während Sie sprechen, hört die Spracherkennung von macOS mit und führt die ak
 | Klick auf ein Wort                    | Das Wort wird zur aktuellen Zeile. Ist der Text an eine Aufnahme gebunden, springt auch die Zeitleiste. |
 | FROM TAKE                             | Erzeugt aus dem Transkript einer Aufnahme einen Prompter-Text                                           |
 
-### 5.2 Script Editor (Seite AUDIO)
+### 5.2 Script Editor
 
-Der Script Editor zeigt das Transkript aller Sprecherspuren, jede Spur in ihrer Farbe. Die Transkription läuft auf dem Mac selbst und startet automatisch nach einer Aufnahme, einem Import oder dem Laden eines Projekts. Zuspielspuren werden nicht transkribiert.
+Der Script Editor zeigt das Transkript aller Sprecherspuren, jede Spur in ihrer Farbe. Die Transkription läuft auf dem Mac selbst. Sie startet, sobald der Script Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **FROM TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist. Zuspielspuren werden nicht transkribiert.
 
 - **Transkribieren** erscheint, solange noch kein Text vorhanden ist. Fehlt der Text nur bei einzelnen Takes, heißt der Knopf **Fehlende transkribieren**.
 - Ein Klick auf ein Wort setzt den Abspielkopf in die Pause davor.
@@ -354,7 +365,7 @@ Das Kabinenfenster (Fenster \> Kabinenfenster, Cmd+Shift+B) ist für einen Monit
 
 ## 6 Bearbeiten in der Zeitleiste
 
-Die Seite **EDIT** zeigt alle Spuren in einer Zeitleiste. Hier schneiden, verschieben und blenden Sie die Takes.
+Die Zeitleiste zeigt alle Spuren und ist im Hauptfenster immer zu sehen. Mehr Platz bekommt sie, wenn Sie die Bereiche darüber ausblenden oder den Trenner nach oben ziehen ([Abschnitt 2.2](#k2-2)). Hier schneiden, verschieben und blenden Sie die Takes.
 
 ### 6.1 Takes bearbeiten
 
@@ -1196,7 +1207,7 @@ Beim Export erhält der Mix ID3-Angaben und Kapitel. Zusätzlich entsteht eine K
 
 ### 12.6 Untertitel und Transkript
 
-Untertitel exportieren Sie im Script Editor auf der Seite **AUDIO** mit **TEXT EXPORT**. Zur Auswahl stehen SubRip (.srt), WebVTT (.vtt), Klartext (.txt) und JSON (Podcast 2.0).
+Untertitel exportieren Sie im Script Editor (Taste **SKRIPT**) mit **TEXT EXPORT**. Zur Auswahl stehen SubRip (.srt), WebVTT (.vtt), Klartext (.txt) und JSON (Podcast 2.0).
 
 ### 12.7 Nur einen Bereich exportieren
 
@@ -1337,7 +1348,7 @@ Der Cue-Weg zum Sprecher enthält den Ton von Video und Zuspielspuren, die bishe
 
 ### 13.4 Kabinenfenster und Videofenster
 
-Für einen Sprecher in der eigenen Kabine gibt es das Kabinenfenster (Fenster \> Kabinenfenster, Cmd+Shift+B). Es wird über einen per HDMI angeschlossenen Monitor angezeigt und ist damit verzögerungsfrei. Links steht der Prompter, rechts das Bild mit Timecode, während der Aufnahme erscheint ein roter Rahmen. Das Videofenster (Cmd+9 oder **BILD**) zeigt nur das Bild ohne Rahmen, auf Wunsch auf einem externen Bildschirm.
+Für einen Sprecher in der eigenen Kabine gibt es das Kabinenfenster (Fenster \> Kabinenfenster, Cmd+Shift+B). Es wird über einen per HDMI angeschlossenen Monitor angezeigt und ist damit verzögerungsfrei. Links steht der Prompter, rechts das Bild mit Timecode, während der Aufnahme erscheint ein roter Rahmen. Das Videofenster (Fenster \> Videofenster, Cmd+9) zeigt nur das Video ohne Rahmen. Unter Fenster \> Video auf wählen Sie, wo es erscheint (automatisch, auf einem externen Bildschirm oder als Fenster), und blenden den Timecode ein.
 
 ## 14 Externe Steuerung: Stream Deck, Bedienpulte, OSC
 
@@ -1383,6 +1394,7 @@ Die Fader-Bank enthält zuerst die Spuren, dann Ihre Gruppen und AUX-Busse, die 
 | Sprache              | Automatisch (Systemsprache), Deutsch, English, Français, Español, Italiano, Português. Die Änderung wirkt beim nächsten Start.                   |
 | Lesesprache Prompter | Sprache, in der die Spracherkennung dem Text folgt                                                                                               |
 | Pegel-Check          | „Pegel-Check beim Start zeigen“ ein oder aus. In der Grundeinstellung aus.                                                                      |
+| Transkription        | „Aufnahmen automatisch transkribieren“ ein oder aus. In der Grundeinstellung aus: Dann transkribiert die App, sobald der Script Editor eingeblendet ist oder eine Funktion den Text braucht ([Abschnitt 5.2](#k5-2)). |
 | Hinweise             | „Hinweise wieder anzeigen“ blendet einmalige Hinweise erneut ein                                                                                 |
 | Projekt-Backups      | Wie viele frühere Fassungen der Projektdatei aufbewahrt werden: Aus, 3, 5, 10, 20 oder 50. In der Grundeinstellung 10 ([Abschnitt 15.4](#k15-4)) |
 
@@ -1461,6 +1473,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Ansicht    | Cmd+=, Cmd+Minus                  | Zoom                                                         |
 | Ansicht    | 0, Z                              | Ganzes Projekt, Auswahl                                      |
 | Ansicht    | Control+Alt+Pfeil nach oben/unten | Spurhöhe                                                     |
+| Ansicht    | Cmd+1, Cmd+2, Cmd+3               | Video, Prompter, Script Editor ein/aus                       |
 | Ansicht    | Cmd+Alt+Pfeil nach oben/unten     | Höhe der Wellenform                                          |
 | Mischen    | Cmd+M                             | AUTO MIX                                                     |
 | Projekt    | Cmd+S, Cmd+Shift+S                | Speichern, Speichern unter                                   |

@@ -106,7 +106,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <tr><th>Data</th><th>Purpose</th><th>Legal basis</th><th>Retention</th></tr>
  <tr><td>E-mail address</td><td>Account, sending the sign-in code, assignment to the licence</td><td>Art. 6(1)(b) GDPR</td><td>while the licence exists, then three years</td></tr>
  <tr><td>E-mail address, device identifier and sign-in code (stored only as a hash) of a sign-in, also without a licence</td><td>Confirming the sign-in</td><td>Art. 6(1)(b) GDPR</td><td>code valid for 10 minutes; deleted after one day</td></tr>
- <tr><td>Device identifier (non-reversible hash of the Mac's hardware identifier) and device name</td><td>Binding the licence to the device, display in the licence portal</td><td>Art. 6(1)(b) GDPR</td><td>until the device is signed out</td></tr>
+ <tr><td>Device identifier (non-reversible hash of the Mac's hardware identifier) and device name</td><td>Binding the licence to the device, display in the licence portal</td><td>Art. 6(1)(b) GDPR</td><td>until the device is signed out, at the latest three years after the licence ends</td></tr>
  <tr><td>Licence ID, device identifier and time of each activation (change log)</td><td>Limiting device changes</td><td>Art. 6(1)(f) GDPR (preventing licence sharing)</td><td>30 days</td></tr>
  <tr><td>App language</td><td>E-mails in your language</td><td>Art. 6(1)(b) GDPR</td><td>while the licence exists</td></tr>
  <tr><td>Licence ID, times of activation and check</td><td>Licence check, online check every 90 days</td><td>Art. 6(1)(b) GDPR</td><td>while the licence exists</td></tr>
@@ -114,6 +114,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <tr><td>E-mail address for tips and news (voluntary)</td><td>Sending tips and news about our programs</td><td>Art. 6(1)(a) GDPR (consent), which you can withdraw at any time via the link in every e-mail or at <a href="mailto:info@pegelwerk.com">info@pegelwerk.com</a></td><td>until withdrawal</td></tr>
  <tr><td>Acceptance of the licence agreement (version, time, device identifier and, for a purchased licence, the e-mail address)</td><td>Proof of conclusion of the agreement</td><td>Art. 6(1)(f) GDPR (legitimate interest in proving who accepted which version)</td><td>until three years after the licence or trial ends</td></tr>
  <tr><td>IP address</td><td>Rate limiting per sender (preventing abuse)</td><td>Art. 6(1)(f) GDPR</td><td>not stored in clear text, only as a truncated hash for a short time</td></tr>
+ <tr><td>Log of licence operations (type and time of the operation, licence ID, truncated device identifier, in some cases the e-mail address)</td><td>Traceability of licence operations, handling support requests, preventing abuse</td><td>Art. 6(1)(f) GDPR</td><td>three years</td></tr>
  </table>
  <p>The data are processed on our licence server at Cloudflare (section 9); sign-in codes are sent via Resend (section 5). Without these data, sign-in, and therefore saving and exporting, is not possible. The app also checks locally whether its program files have been modified; no data are sent to us for this. No automated decision-making within the meaning of Art. 22 GDPR takes place. Use of the software is governed by the <a href="/lizenzvertrag-en">licence agreement</a>.</p>
 

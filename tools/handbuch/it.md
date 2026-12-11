@@ -47,7 +47,7 @@ Per attivare la licenza:
 
 **Acquista licenza** porta al negozio online. Con un abbonamento il pulsante si chiama **Gestisci abbonamento**. Dall'etichetta della licenza nella barra superiore puoi riaprire la finestra in qualsiasi momento.
 
-Al termine del periodo di prova l'app continua a funzionare con limitazioni ed emette ogni minuto un breve segnale acustico di promemoria. Se un abbonamento è scaduto, l'esportazione è bloccata.
+Al termine del periodo di prova l'app continua ad aprire progetti, riprodurre e registrare; salvataggio ed esportazione sono bloccati finché non attivi una licenza. Lo stesso vale se un abbonamento è scaduto. La copia di ripristino continua in ogni caso, il tuo lavoro non va perso.
 
 ## 2 L'interfaccia
 

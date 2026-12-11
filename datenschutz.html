@@ -40,6 +40,9 @@ a{color:var(--ac);text-decoration:none;}
 a:hover{text-decoration:underline;}
 .highlight{padding:12px 14px;border:1px solid rgba(79,185,154,.2);margin:12px 0;font-size:11px;color:rgba(79,185,154,.8);line-height:1.8;}
 .note{font-size:10px;color:var(--mu);line-height:1.8;padding:12px 14px;border:1px solid var(--bd);margin-top:24px;}
+table{width:100%;border-collapse:collapse;font-size:11px;color:var(--mu2);margin:8px 0 14px;}
+th,td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top;line-height:1.6;}
+th{color:var(--tx);font-weight:500;}
 /* ── Footer (3-spaltig) ──────────── */
 footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255,255,.06);background:#15161a}
 .footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;max-width:1120px;margin:0 auto 48px;text-align:center}
@@ -85,25 +88,41 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <h2>2. Überblick</h2>
  <p>Wir verarbeiten personenbezogene Daten nur, soweit dies für den Betrieb unserer Website, die Bereitstellung unserer Angebote, die Abwicklung von Bestellungen, die Bearbeitung von Support-Anfragen und die technische Sicherheit erforderlich ist. Eine darüber hinausgehende Auswertung zu Werbe-, Tracking- oder Profiling-Zwecken findet nicht statt.</p>
 
- <h2>3. Native Apps (pegelWERK-BM, voyzSESSION, voyzSESSION PRO, loudness CORRECT)</h2>
- <p>Die nativen Apps pegelWERK-BM, voyzSESSION, voyzSESSION PRO und loudness CORRECT verarbeiten Audio ausschließlich lokal auf dem jeweiligen Endgerät. Es erfolgt keine Übermittlung von Audio-Daten, Messergebnissen oder personenbezogenen Daten an unsere Server, sofern dies für eine konkret angezeigte Funktion nicht ausdrücklich erforderlich ist.</p>
+ <h2>3. Native Apps (loudness METER PRO, voyzSESSION, voyzSESSION PRO, loudness CORRECT)</h2>
+ <p>Die nativen Apps loudness METER PRO, voyzSESSION, voyzSESSION PRO und loudness CORRECT verarbeiten Audio lokal auf dem jeweiligen Endgerät. Audio-Daten, Projekte und Messergebnisse werden nicht an uns übermittelt. Für die Lizenzprüfung verbinden sich die direkt vertriebenen Mac-Apps mit unserem Lizenzserver (siehe Abschnitt 3a). Die Spracherkennung des Prompters in voyzSESSION PRO nutzt die Spracherkennung von macOS; ist sie auf dem Gerät nicht verfügbar, verarbeitet Apple den gesprochenen Ton nach seinen eigenen Bedingungen.</p>
  <p>Je nach Funktion können folgende Berechtigungen erforderlich sein:</p>
  <ul>
  <li>Mikrofon bzw. Audio-Eingang: zur Echtzeit-Messung von Loudness, True Peak und Spektrum. Die Signale werden ausschließlich lokal analysiert und anschließend verworfen.</li>
- <li>Bluetooth, nur bei pegelWERK-BM: zur Verbindung mit Bluetooth-MIDI-Controllern. Es werden dabei keine Inhalte an Dritte übermittelt.</li>
+ <li>Bluetooth, nur bei loudness METER PRO: zur Verbindung mit Bluetooth-MIDI-Controllern. Es werden dabei keine Inhalte an Dritte übermittelt.</li>
  <li>Datei-Zugriff: Nutzer können lokale Audio-Dateien zur Analyse auswählen. Diese werden nur lokal gelesen, nicht verändert und nicht an uns übermittelt.</li>
  </ul>
- <p>Die Apps enthalten kein Analytics-SDK, kein Crash-Tracking-SDK, keine Werbe-Bibliotheken und keine sonstige Third-Party-Tracking-Software. Für den Betrieb ist grundsätzlich keine Internetverbindung erforderlich.</p>
- <p><strong>Vertrieb über den Apple App Store:</strong> pegelWERK-BM wird über den Apple App Store (für iPad, iPhone, Mac) angeboten. Bei Kauf, Installation, Update oder optionalen TestFlight-Einladungen verarbeitet Apple eigenständig Daten (z.&nbsp;B. Apple-ID, Kaufhistorie, Geräte-Token); hierauf haben wir keinen Einfluss. Es gelten die Datenschutzbestimmungen von Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>. Apple stellt uns lediglich aggregierte, anonymisierte Verkaufs- und Absturzstatistiken bereit, die keine Rückschlüsse auf einzelne Nutzer zulassen.</p>
+ <p>Die Apps enthalten kein Analytics-SDK, kein Crash-Tracking-SDK, keine Werbe-Bibliotheken und keine sonstige Third-Party-Tracking-Software. Bei den direkt vertriebenen Mac-Apps mit Konto-Anmeldung ist für die Anmeldung und mindestens einmal alle 90 Tage eine Internetverbindung erforderlich (siehe Abschnitt 3a). Beim Start fragt voyzSESSION PRO außerdem bei unserem Download-Server ab, ob eine neue Version verfügbar ist; dabei werden nur die technisch nötigen Zugriffsdaten verarbeitet (Abschnitt 9).</p>
+ <p><strong>Vertrieb über den Apple App Store:</strong> loudness METER PRO wird über den Apple App Store (für iPad, iPhone, Mac) angeboten. Bei Kauf, Installation, Update oder optionalen TestFlight-Einladungen verarbeitet Apple eigenständig Daten (z.&nbsp;B. Apple-ID, Kaufhistorie, Geräte-Token); hierauf haben wir keinen Einfluss. Es gelten die Datenschutzbestimmungen von Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>. Apple stellt uns lediglich aggregierte, anonymisierte Verkaufs- und Absturzstatistiken bereit, die keine Rückschlüsse auf einzelne Nutzer zulassen.</p>
+
+ <h2>3a. Anmeldung und Lizenzprüfung in den Mac-Apps</h2>
+ <p>Zur Anmeldung, zur Aktivierung einer Lizenz oder Testphase und zum regelmäßigen Online-Abgleich der direkt vertriebenen Mac-Apps verarbeiten wir:</p>
+ <table>
+ <tr><th>Daten</th><th>Zweck</th><th>Rechtsgrundlage</th><th>Speicherdauer</th></tr>
+ <tr><td>E-Mail-Adresse</td><td>Konto, Versand des Anmeldecodes, Zuordnung zur Lizenz</td><td>Art. 6 Abs. 1 lit. b DSGVO</td><td>solange die Lizenz besteht, danach drei Jahre</td></tr>
+ <tr><td>E-Mail-Adresse, Gerätekennung und Anmeldecode (nur als Prüfwert) einer Anmeldung, auch ohne Lizenz</td><td>Bestätigung der Anmeldung</td><td>Art. 6 Abs. 1 lit. b DSGVO</td><td>Code 10 Minuten gültig; gelöscht nach einem Tag</td></tr>
+ <tr><td>Gerätekennung (nicht umkehrbarer Prüfwert der Hardware-Kennung des Macs) und Gerätename</td><td>Bindung der Lizenz an das Gerät, Anzeige im Lizenzportal</td><td>Art. 6 Abs. 1 lit. b DSGVO</td><td>bis zur Abmeldung des Geräts</td></tr>
+ <tr><td>Lizenz-ID, Gerätekennung und Zeitpunkt jeder Aktivierung (Wechselprotokoll)</td><td>Begrenzung der Gerätewechsel</td><td>Art. 6 Abs. 1 lit. f DSGVO (Schutz vor Weitergabe)</td><td>30 Tage</td></tr>
+ <tr><td>Sprache der App</td><td>E-Mails in Ihrer Sprache</td><td>Art. 6 Abs. 1 lit. b DSGVO</td><td>solange die Lizenz besteht</td></tr>
+ <tr><td>Lizenz-ID, Zeitpunkte von Aktivierung und Abgleich</td><td>Lizenzprüfung, Online-Abgleich alle 90 Tage</td><td>Art. 6 Abs. 1 lit. b DSGVO</td><td>solange die Lizenz besteht</td></tr>
+ <tr><td>E-Mail-Adresse und Gerätekennung der Testphase</td><td>eine Testphase je Person und je Gerät</td><td>Art. 6 Abs. 1 lit. f DSGVO (Schutz vor Missbrauch der kostenlosen Testphase)</td><td>drei Jahre ab Beginn der Testphase</td></tr>
+ <tr><td>Zustimmung zum Lizenzvertrag (Fassung, Zeitpunkt, Gerätekennung, E-Mail-Adresse)</td><td>Nachweis des Vertragsschlusses</td><td>Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse: Nachweis, wer welcher Fassung zugestimmt hat)</td><td>bis drei Jahre nach Ende der Lizenz bzw. der Testphase</td></tr>
+ <tr><td>IP-Adresse</td><td>Begrenzung der Anfragen je Absender (Schutz vor Missbrauch)</td><td>Art. 6 Abs. 1 lit. f DSGVO</td><td>nicht im Klartext gespeichert, nur als gekürzter Prüfwert für kurze Zeit</td></tr>
+ </table>
+ <p>Die Daten werden auf unserem Lizenzserver bei Cloudflare (Abschnitt 9) verarbeitet; Anmeldecodes verschickt Resend (Abschnitt 5). Ohne diese Daten ist eine Anmeldung, und damit Speichern und Export, nicht möglich. Die App erkennt außerdem lokal, ob ihre Programmdateien verändert wurden; dabei werden keine Daten an uns übermittelt. Eine automatisierte Entscheidung im Sinne von Art. 22 DSGVO findet nicht statt. Einzelheiten zur Nutzung regelt der <a href="/lizenzvertrag">Lizenzvertrag</a>.</p>
 
  <h2>4. Bestellung und Zahlungsabwicklung</h2>
  <p>Der Verkauf der Desktop-Apps außerhalb der App Stores erfolgt über Paddle, Paddle.com Market Ltd., Judd House, 18-29 Mora Street, London EC1V 8BT, United Kingdom. Paddle verarbeitet die für den Kauf und die Rechnungsstellung erforderlichen Daten, insbesondere Name, E-Mail-Adresse, Rechnungsadresse und Zahlungsinformationen.</p>
  <p>Wenn Sie den Kauf-Button betätigen, kann eine Verbindung zu den Servern von Paddle hergestellt werden. Vor diesem Zeitpunkt erfolgt keine technische Einbindung von Paddle. Für die Datenverarbeitung im Rahmen des Kaufvorgangs ist Paddle teilweise eigenständig Verantwortlicher bzw. tritt als Merchant of Record auf. Es gelten die Datenschutzbestimmungen von Paddle: <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener">paddle.com/legal/privacy</a>.</p>
  <p>Rechtsgrundlage für die Verarbeitung im Zusammenhang mit Bestellungen ist Art. 6 Abs. 1 lit. b DSGVO.</p>
- <p>Wir erhalten von Paddle die zur Auslieferung des Lizenzschlüssels und zur Bearbeitung von Support-Anfragen erforderlichen Daten, insbesondere Ihre E-Mail-Adresse. Rechnungen und steuerlich relevante Unterlagen bewahren wir im Rahmen der gesetzlichen Aufbewahrungspflichten auf.</p>
+ <p>Wir erhalten von Paddle die zur Bereitstellung der Lizenz und zur Bearbeitung von Support-Anfragen erforderlichen Daten, insbesondere Ihre E-Mail-Adresse. Rechnungen und steuerlich relevante Unterlagen bewahren wir im Rahmen der gesetzlichen Aufbewahrungspflichten auf.</p>
 
- <h2>5. Versand von Lizenz-E-Mails</h2>
- <p>Der Versand von Lizenz-E-Mails erfolgt über Resend Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA. Resend verarbeitet die zur Zustellung erforderlichen Daten, insbesondere die E-Mail-Adresse des Käufers und den Inhalt der Nachricht.</p>
+ <h2>5. Versand von Lizenz-E-Mails und Anmeldecodes</h2>
+ <p>Der Versand von Lizenz-E-Mails, Anmeldecodes und Informationen zu Ihrer Lizenz erfolgt über Resend Inc., 2261 Market Street #5039, San Francisco, CA 94114, USA. Resend verarbeitet die zur Zustellung erforderlichen Daten, insbesondere Ihre E-Mail-Adresse und den Inhalt der Nachricht.</p>
  <p>Mit Resend besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Soweit Daten in Drittländer übermittelt werden, erfolgt dies auf Grundlage geeigneter Garantien, insbesondere der EU-Standardvertragsklauseln. Es kann nicht ausgeschlossen werden, dass US-Behörden auf dort verarbeitete Daten zugreifen. Datenschutzhinweise von Resend: <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener">resend.com/legal/privacy-policy</a>.</p>
 
  <h2>6. Server-Logfiles und Website-Betrieb</h2>
@@ -128,7 +147,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <li>angeforderte Ressource,</li>
  <li>technische Metadaten der Anfrage.</li>
  </ul>
- <p>Cloudflare R2 wird für den Abruf von Trial-Downloads verwendet. Beim Download können technisch erforderliche Zugriffsdaten verarbeitet werden. Cloudflare Workers werden zur Bearbeitung von Lizenz- und Support-Funktionen eingesetzt. Cloudflare D1 dient als Datenbank für technische und organisatorische Daten, etwa für Lizenzen, Trial-Verwaltung und Rate-Limits.</p>
+ <p>Cloudflare R2 wird für den Abruf von Trial-Downloads verwendet. Beim Download können technisch erforderliche Zugriffsdaten verarbeitet werden. Cloudflare Workers werden zur Bearbeitung von Lizenz- und Support-Funktionen eingesetzt. Cloudflare D1 dient als Datenbank für technische und organisatorische Daten, etwa für Lizenzen, Trial-Verwaltung und Rate-Limits (Einzelheiten in Abschnitt 3a).</p>
  <p>Die Verarbeitung erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO, soweit sie dem sicheren und effizienten Betrieb unserer Website und Systeme dient, sowie auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, soweit sie zur Vertragserfüllung oder Lizenzbereitstellung erforderlich ist. Mit Cloudflare besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO. Soweit Daten in die USA übermittelt werden, erfolgt dies auf Grundlage geeigneter Garantien; ein Zugriff durch US-Behörden kann nicht ausgeschlossen werden. Datenschutzhinweise von Cloudflare: <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a>.</p>
 
  <h2>10. Lokale Speicherung im Browser</h2>
@@ -147,7 +166,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <p>Die Verarbeitung erfolgt je nach Anlass auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO, sofern Ihre Anfrage mit einem Vertrag oder vorvertraglichen Maßnahmen zusammenhängt, im Übrigen auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO aufgrund unseres berechtigten Interesses an einer effizienten Bearbeitung von Anfragen.</p>
 
  <h2>13. Speicherdauer</h2>
- <p>Wir speichern personenbezogene Daten nur so lange, wie dies für die jeweiligen Zwecke erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen. Für Rechnungs- und steuerrelevante Unterlagen gelten die gesetzlichen Aufbewahrungsfristen. Support-Anfragen löschen wir, sobald sie nicht mehr erforderlich sind und keine gesetzlichen Pflichten entgegenstehen. Server-Logs werden nach Angaben von Cloudflare typischerweise nur wenige Tage vorgehalten; die zur Missbrauchsabwehr verarbeiteten IP-Hashes sind nach kurzer Zeit ohne Funktion.</p>
+ <p>Wir speichern personenbezogene Daten nur so lange, wie dies für die jeweiligen Zwecke erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen. Für Rechnungs- und steuerrelevante Unterlagen gelten die gesetzlichen Aufbewahrungsfristen. Support-Anfragen löschen wir, sobald sie nicht mehr erforderlich sind und keine gesetzlichen Pflichten entgegenstehen. Server-Logs werden nach Angaben von Cloudflare typischerweise nur wenige Tage vorgehalten; die zur Missbrauchsabwehr verarbeiteten IP-Hashes sind nach kurzer Zeit ohne Funktion. Die Speicherdauer der Daten aus Anmeldung und Lizenzprüfung steht je Zweck in Abschnitt 3a.</p>
 
  <h2>14. Ihre Rechte</h2>
  <p>Sie haben im Rahmen der gesetzlichen Voraussetzungen das Recht auf:</p>
@@ -169,7 +188,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  Postfach 20 04 44, 40102 Düsseldorf<br>
  <a href="https://www.ldi.nrw.de" target="_blank" rel="noopener">www.ldi.nrw.de</a></p>
 
- <p style="margin-top:32px;font-size:10px;color:var(--mu)">Stand: November 2026 · Bei Fragen zum Datenschutz: <a href="mailto:info@pegelwerk.com">info@pegelwerk.com</a></p>
+ <p style="margin-top:32px;font-size:10px;color:var(--mu)">Stand: Dezember 2026 · Bei Fragen zum Datenschutz: <a href="mailto:info@pegelwerk.com">info@pegelwerk.com</a></p>
 
  </div>
 <footer>

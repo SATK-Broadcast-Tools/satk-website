@@ -805,5 +805,7 @@
  "Füge das Skript ein oder öffne es als Datei. Es erscheint im Prompter direkt neben dem Bild.": "Collez le script ou ouvrez-le comme fichier. Il s’affiche dans le prompteur, juste à côté de l’image.",
  "Sprich direkt zum Bild, der Prompter folgt deiner Stimme. Bei einem Versprecher wiederholst du einfach den Satz davor – V-PUNCH setzt an der richtigen Stelle neu an.": "Parlez directement à l’image, le prompteur suit votre voix. Après une erreur, répétez simplement la phrase précédente – V-PUNCH reprend au bon endroit.",
  "Ein Klick auf AUTO MIX erstellt die Mischung. Im Export wählst du Mischung, Stems und Formate aus; alles wird in einem Durchgang geschrieben.": "Un clic sur AUTO MIX crée le mix. Dans l’export, vous choisissez mix, stems et formats ; tout est écrit en une seule passe.",
- "Zieh ein Video als MP4, MOV, M4V oder MXF ins Fenster oder importiere die Sequenz als AAF aus dem Schnitt. Die Tonspuren liegen sofort in der Zeitleiste.": "Faites glisser une vidéo MP4, MOV, M4V ou MXF dans la fenêtre, ou importez la séquence du montage en AAF. Les pistes audio apparaissent aussitôt dans la timeline."
+ "Zieh ein Video als MP4, MOV, M4V oder MXF ins Fenster oder importiere die Sequenz als AAF aus dem Schnitt. Die Tonspuren liegen sofort in der Zeitleiste.": "Faites glisser une vidéo MP4, MOV, M4V ou MXF dans la fenêtre, ou importez la séquence du montage en AAF. Les pistes audio apparaissent aussitôt dans la timeline.",
+ "Lizenzvertrag": "Contrat de licence",
+ "Verträge hier kündigen": "Résilier les contrats ici"
 }

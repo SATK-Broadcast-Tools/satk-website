@@ -13,6 +13,12 @@
 # Alle anderen .html → ohne Extension
 /agb.html /agb 301
 /agb-en.html /agb-en 301
+/lizenzvertrag.html /lizenzvertrag 301
+/lizenzvertrag-en.html /lizenzvertrag-en 301
+# Lizenzvertrag: dauerhafte Adresse je Fassung. 200 = Rewrite, die Adresse bleibt stehen.
+# Auf /lizenzvertrag/r1 zeigt der Zustimmungsnachweis der App (Fassung eula-2026-12-r1).
+/lizenzvertrag/r1 /lizenzvertrag-r1 200
+/lizenzvertrag-en/r1 /lizenzvertrag-r1-en 200
 /easy-editor.html /easy-editor 301
 # Alte Broadcast-Meter-Standalone-Page → Pro-Marketing-Page (Schutz vor alten Backlinks)
 /broadcast-meter.html /broadcast-meter-pro 301

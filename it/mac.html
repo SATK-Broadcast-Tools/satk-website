@@ -184,6 +184,8 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .card-btn-link{font-family:'Inter',sans-serif;font-size:10px;color:var(--mu2);text-decoration:underline;text-decoration-color:rgba(255,255,255,.18);
  text-underline-offset:3px;cursor:pointer;background:none;border:none;padding:2px 4px;letter-spacing:.3px;transition:color .2s}
 .card-btn-link:hover{color:var(--ac)}
+.card-legal{font-size:10px;color:var(--mu);line-height:1.6;margin-top:12px}
+.card-legal a{color:var(--ac)}
 .card-claim{font-size:9px;color:var(--mu);letter-spacing:1px;text-transform:uppercase;margin-top:2px}
 .card-req{font-size:11px;line-height:1.45;color:var(--mu2);margin-top:12px;padding:8px 10px;border-left:2px solid var(--ac);background:var(--sf);text-align:left}
 .card-req b{color:var(--tx);font-weight:600}
@@ -315,8 +317,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="card-cta">
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.od)">Scarica – prova gratis per 7 giorni</button>
  <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="odBuy()">oppure acquista subito</button>
- <div class="card-claim" data-i18n="trial_claim">Nessun account · nessuna email</div>
+ <div class="card-claim" data-i18n="od_trial_claim">Accesso con codice via e-mail · nessuna password</div>
  </div>
+ <p class="card-legal" data-i18n-html="od_lic_note">Accesso all’account con un codice via e-mail; una licenza vale per un Mac. L’app verifica la licenza online almeno ogni 90 giorni. Dopo il periodo di prova e senza verifica in tempo, salvataggio ed esportazione sono bloccati; alla fine dell’abbonamento è bloccata l’esportazione. Apertura, riproduzione e registrazione continuano a funzionare. Dettagli: <a href="/lizenzvertrag-en">contratto di licenza</a>.</p>
  </div>
 
  </div>
@@ -606,6 +609,8 @@ const i18n = {'it': {
 "btn_trial": "Scarica – prova gratis per 7 giorni",
 "btn_trial_buy": "oppure acquista subito",
 "trial_claim": "Nessun account · nessuna email",
+"od_trial_claim": "Accesso con codice via e-mail · nessuna password",
+"od_lic_note": "Accesso all’account con un codice via e-mail; una licenza vale per un Mac. L’app verifica la licenza online almeno ogni 90 giorni. Dopo il periodo di prova e senza verifica in tempo, salvataggio ed esportazione sono bloccati; alla fine dell’abbonamento è bloccata l’esportazione. Apertura, riproduzione e registrazione continuano a funzionare. Dettagli: <a href=\"/lizenzvertrag\">contratto di licenza</a>.",
 "od_req": "<b>Consigliato: Mac con chip Apple (M1 o successivo).</b> Lì AUTO MIX, la riduzione del rumore e la trascrizione sono molto più veloci che su Intel. Almeno 16 GB di memoria, macOS 14 Sonoma o successivo.",
 "trial_pending": "Il download sarà disponibile a breve. Potrai provare l’app gratis per 7 giorni, senza account e senza inserire un’email.",
 "also_appstore": "Anche sul Mac App Store",

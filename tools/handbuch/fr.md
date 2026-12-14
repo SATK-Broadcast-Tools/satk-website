@@ -38,9 +38,9 @@ L'app signale les nouvelles versions par le badge UPDATE dans la barre d'en-têt
 
 ### 1.4 Licence et période d'essai
 
-Au premier lancement s'ouvre la fenêtre « voyzSESSION PRO - Licence ». De haut en bas, elle affiche l'état de la licence, le contrat de licence, l'essai, la connexion et un champ pour une clé de licence. Vous la rouvrez à tout moment avec **Licence...** dans le menu de l'app ou avec le badge de licence de la barre d'en-tête.
+Au premier lancement s'ouvre la fenêtre « voyzSESSION PRO - Licence ». Elle propose deux chemins côte à côte : à gauche **Essai gratuit de 7 jours**, à droite **Déjà acheté ?** pour la connexion. En dessous se trouve la case du contrat de licence. Vous la rouvrez à tout moment avec **Licence...** dans le menu de l'app ou avec le badge de licence de la barre d'en-tête.
 
-Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai ni la connexion ne peuvent démarrer. **Lire le contrat de licence** affiche le contrat dans l'app ; vous le retrouvez ensuite sous **Contrat de licence...** dans le menu de l'app.
+Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai ni la connexion ne démarrent ; l'app met alors en évidence la ligne de la case. **Lire le contrat de licence** affiche le contrat dans l'app ; vous le retrouvez ensuite sous **Contrat de licence...** dans le menu de l'app.
 
 **Essai :** **Démarrer l'essai** débloque toutes les fonctions pendant 7 jours, sans adresse e-mail et une fois par Mac. Une adresse pour les actualités est facultative et nécessite sa propre case. Un badge dans la barre d'en-tête indique les jours restants.
 
@@ -49,7 +49,7 @@ Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai 
 1.  Saisissez l'adresse e-mail de votre achat et cliquez sur **Envoyer le code**.
 2.  Saisissez le code à 6 chiffres reçu par e-mail et cliquez sur **Se connecter**. Vous pouvez aussi cliquer sur le lien de l'e-mail.
 
-Si vous avez une clé de licence, collez-la sous **Clé de licence** ou faites glisser le fichier `license.lic` sur la fenêtre, puis cliquez sur **Activer**.
+Si vous avez une clé de licence, au premier lancement cliquez sous **Déjà acheté ?** sur **Ou collez la clé de licence de l'e-mail d'achat...** (le lien de l'e-mail d'achat ouvre le champ de lui-même), collez-la sous **Clé de licence** ou faites glisser le fichier `license.lic` sur la fenêtre, puis cliquez sur **Activer**.
 
 Le Mac vérifie la licence automatiquement en ligne et a besoin pour cela d'une connexion Internet au moins une fois tous les 90 jours. **Vérifier en ligne** lance la vérification immédiatement. **Déconnecter ce Mac** libère la licence pour un autre Mac. **Acheter une licence** mène à la boutique ; pour un abonnement, le bouton s'appelle **Gérer l'abonnement**.
 

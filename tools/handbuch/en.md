@@ -38,9 +38,9 @@ The app announces new versions with the UPDATE badge in the header bar.
 
 ### 1.4 License and trial period
 
-At first launch, the "voyzSESSION PRO - License" window opens. From top to bottom it shows the state of the license, the license agreement, the trial, the sign-in and a field for a license key. You can reopen it at any time with **License...** in the app menu or with the license badge in the header bar.
+At first launch, the "voyzSESSION PRO - License" window opens. It shows two paths side by side: **Try free for 7 days** on the left, **Already bought?** for signing in on the right. Below them is the tick box for the license agreement. You can reopen it at any time with **License...** in the app menu or with the license badge in the header bar.
 
-First tick **I accept the license agreement**. Without it, neither the trial nor the sign-in can start. **Read the license agreement** shows the agreement in the app; later you find it under **License agreement...** in the app menu.
+First tick **I accept the license agreement**. Without it, neither the trial nor the sign-in starts; the app then highlights the line with the tick box. **Read the license agreement** shows the agreement in the app; later you find it under **License agreement...** in the app menu.
 
 **Trial:** **Start trial** unlocks all features for 7 days, without an email address and once per Mac. An address for news is optional and needs its own tick. A badge in the header bar shows the remaining days.
 
@@ -49,7 +49,7 @@ First tick **I accept the license agreement**. Without it, neither the trial nor
 1.  Enter the email address of your purchase and click **Send code**.
 2.  Enter the 6-digit code from the email and click **Sign in**. You can also click the link in the email instead.
 
-If you have a license key, paste it under **License key** or drag the `license.lic` file onto the window, then click **Activate**.
+If you have a license key, on first launch click **Or paste the license key from your purchase e-mail ...** under **Already bought?** (the link in the purchase email opens the field by itself), paste it under **License key** or drag the `license.lic` file onto the window, then click **Activate**.
 
 The Mac checks the license online automatically and needs an internet connection at least once every 90 days. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
 

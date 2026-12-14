@@ -38,9 +38,9 @@ A app anuncia novas versões com a etiqueta ATUALIZAR na barra superior.
 
 ### 1.4 Licença e período de teste
 
-No primeiro arranque abre-se a janela «voyzSESSION PRO - Licença». De cima para baixo, mostra o estado da licença, o contrato de licença, a avaliação, o início de sessão e um campo para uma chave de licença. Volta a abri-la em qualquer momento com **Licença...** no menu da app ou com a etiqueta de licença na barra superior.
+No primeiro arranque abre-se a janela «voyzSESSION PRO - Licença». Mostra dois caminhos lado a lado: à esquerda **Experimente grátis durante 7 dias**, à direita **Já comprou?** para iniciar sessão. Por baixo está a caixa do contrato de licença. Volta a abri-la em qualquer momento com **Licença...** no menu da app ou com a etiqueta de licença na barra superior.
 
-Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não é possível iniciar a avaliação nem iniciar sessão. **Ler o contrato de licença** mostra o contrato na app; mais tarde encontra-o em **Contrato de licença...** no menu da app.
+Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não começa a avaliação nem o início de sessão; a app destaca então a linha da caixa. **Ler o contrato de licença** mostra o contrato na app; mais tarde encontra-o em **Contrato de licença...** no menu da app.
 
 **Avaliação:** **Iniciar avaliação** desbloqueia todas as funções durante 7 dias, sem endereço de e-mail e uma vez por Mac. Um endereço para novidades é opcional e precisa da sua própria caixa. Uma etiqueta na barra superior mostra os dias restantes.
 
@@ -49,7 +49,7 @@ Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não é possí
 1.  Introduza o endereço de e-mail da sua compra e clique em **Enviar código**.
 2.  Introduza o código de 6 dígitos do e-mail e clique em **Iniciar sessão**. Em alternativa, pode clicar na ligação do e-mail.
 
-Se tiver uma chave de licença, cole-a em **Chave de licença** ou arraste o ficheiro `license.lic` para a janela e clique em **Ativar**.
+Se tiver uma chave de licença, no primeiro arranque clique em **Ou cole a chave de licença do e-mail de compra...** em **Já comprou?** (a ligação do e-mail de compra abre o campo sozinha), cole-a em **Chave de licença** ou arraste o ficheiro `license.lic` para a janela e clique em **Ativar**.
 
 O Mac verifica a licença automaticamente online e precisa para isso de uma ligação à Internet pelo menos uma vez a cada 90 dias. **Verificar online** inicia a verificação de imediato. **Terminar sessão neste Mac** liberta a licença para outro Mac. **Comprar licença** leva à loja; numa subscrição, o botão chama-se **Gerir subscrição**.
 

@@ -38,9 +38,9 @@ Neue Versionen meldet die App mit dem Schild UPDATE in der Kopfleiste.
 
 ### 1.4 Lizenz und Testphase
 
-Beim ersten Start öffnet sich das Fenster „voyzSESSION PRO - Lizenz“. Es zeigt von oben nach unten den Zustand der Lizenz, den Lizenzvertrag, die Testphase, die Anmeldung und ein Feld für einen Lizenzschlüssel. Über **Lizenz...** im App-Menü oder über das Lizenzschild in der Kopfleiste öffnen Sie es jederzeit wieder.
+Beim ersten Start öffnet sich das Fenster „voyzSESSION PRO - Lizenz“. Es zeigt zwei Wege nebeneinander: links **7 Tage kostenlos testen**, rechts **Schon gekauft?** für die Anmeldung. Darunter steht der Haken zum Lizenzvertrag. Über **Lizenz...** im App-Menü oder über das Lizenzschild in der Kopfleiste öffnen Sie es jederzeit wieder.
 
-Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn lassen sich weder die Testphase noch die Anmeldung starten. **Lizenzvertrag lesen** zeigt den Vertrag in der App; später finden Sie ihn unter **Lizenzvertrag...** im App-Menü.
+Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn starten weder die Testphase noch die Anmeldung; die App markiert dann die Zeile mit dem Haken. **Lizenzvertrag lesen** zeigt den Vertrag in der App; später finden Sie ihn unter **Lizenzvertrag...** im App-Menü.
 
 **Testphase:** **Testphase starten** schaltet alle Funktionen 7 Tage lang frei, ohne E-Mail-Adresse und einmal je Mac. Eine Adresse für Neuigkeiten ist freiwillig und braucht einen eigenen Haken. Ein Schild in der Kopfleiste zeigt die verbleibenden Tage.
 
@@ -49,7 +49,7 @@ Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn lassen
 1.  Geben Sie die E-Mail-Adresse Ihres Kaufs ein und klicken Sie auf **Code senden**.
 2.  Geben Sie den 6-stelligen Code aus der E-Mail ein und klicken Sie auf **Anmelden**. Sie können stattdessen auch auf den Link in der E-Mail klicken.
 
-Haben Sie einen Lizenzschlüssel, fügen Sie ihn unter **Lizenzschlüssel** ein oder ziehen Sie die Datei `license.lic` auf das Fenster, und klicken Sie auf **Aktivieren**.
+Haben Sie einen Lizenzschlüssel, klicken Sie beim ersten Start unter **Schon gekauft?** auf **Oder Lizenzschlüssel aus der Kaufmail einfügen...** (der Link in der Kaufmail öffnet das Feld von selbst), fügen Sie ihn unter **Lizenzschlüssel** ein oder ziehen Sie die Datei `license.lic` auf das Fenster, und klicken Sie auf **Aktivieren**.
 
 Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
 

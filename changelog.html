@@ -234,7 +234,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="product-name">pegelWERK voyzSESSION PRO <span class="product-status" data-i18n="cl_st_live">Live</span></div>
 
  <div class="release">
- <!-- PLATZHALTER 2.2: Zeile fuer das Paket Moduswechsel/AUTO-MIX-Abbruch erst nach Merge und Messung ergaenzen. Release-Datum am Tag pruefen. -->
+ <!-- Release-Datum am Tag pruefen. -->
  <span class="release-version">2.2.0</span><span class="release-date">2026-12-14</span>
  <div class="release-title" data-i18n="cl_od_220_t">Hauptfenster mit Bereichen, Anmeldung per E-Mail-Code, sichere Aufnahme über Stunden, Raster mit Magnet</div>
  <ul class="release-list">
@@ -246,6 +246,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <li data-i18n="cl_od_220_6">Wiedergabe: automatische Kantenblende auf jeder Spur, auch in der Abhöre; Loop und Sprung ohne Neustart der Kanalzüge; gleichmäßige Abspiellinie; Spracherkennung ohne Aussetzer; auf Intel-Macs schnellere Transkription.</li>
  <li data-i18n="cl_od_220_7">Sicherheit: die MXF-Werkzeuge sind gegen zwei Lücken der MXF-Bibliothek abgesichert, die Transkription gegen zu kurzen Ton, und die App prüft beim Start ihre eigene Signatur. Voraussetzung: macOS 14, Intel-Macs brauchen AVX2 und FMA.</li>
  <li data-i18n="cl_od_220_9">AUTO MIX und O-Ton: O-Ton-Spuren bleiben hinter ihrem Kanalzug unter Vollaussteuerung, auch ohne Sprecherspur, und richten sich nach dem Sprecher-Ziel statt nach den gemessenen Sprecherspuren. Nach dem Import weist die App auf identische oder fast leere Spuren hin und bietet Doppelte Spur entfernen an. Automation zurücksetzen stellt die O-Ton-Linie samt Spitzenschutz wieder her.</li>
+ <li data-i18n="cl_od_220_10">Moduswechsel und AUTO MIX: beim Wechsel zwischen Assist und Manual während des Abspielens schwingen die Kanalzüge nacheinander ein, statt alle auf einmal vorzurechnen, gegen Aussetzer auch bei kleinem Audiopuffer. AUTO MIX lässt sich sofort abbrechen, auch beim Projektwechsel, und ein neuer startet ohne Neustart der App.</li>
  <li data-i18n="cl_od_220_8">Hinweis: Projekte aus 2.1.0 klingen gleich bis auf die Kantenblende, die jetzt auch auf Zuspielspuren wirkt, und den Kompressor einer Zuspielspur, der ab dem ersten Sample greift.</li>
  </ul>
  </div>
@@ -657,6 +658,7 @@ cl_od_220_5: 'Transkription nur noch bei Bedarf oder per Einstellung, mit wählb
 cl_od_220_6: 'Wiedergabe: automatische Kantenblende auf jeder Spur, auch in der Abhöre; Loop und Sprung ohne Neustart der Kanalzüge; gleichmäßige Abspiellinie; Spracherkennung ohne Aussetzer; auf Intel-Macs schnellere Transkription.',
 cl_od_220_7: 'Sicherheit: die MXF-Werkzeuge sind gegen zwei Lücken der MXF-Bibliothek abgesichert, die Transkription gegen zu kurzen Ton, und die App prüft beim Start ihre eigene Signatur. Voraussetzung: macOS 14, Intel-Macs brauchen AVX2 und FMA.',
 cl_od_220_9: 'AUTO MIX und O-Ton: O-Ton-Spuren bleiben hinter ihrem Kanalzug unter Vollaussteuerung, auch ohne Sprecherspur, und richten sich nach dem Sprecher-Ziel statt nach den gemessenen Sprecherspuren. Nach dem Import weist die App auf identische oder fast leere Spuren hin und bietet Doppelte Spur entfernen an. Automation zurücksetzen stellt die O-Ton-Linie samt Spitzenschutz wieder her.',
+cl_od_220_10: 'Moduswechsel und AUTO MIX: beim Wechsel zwischen Assist und Manual während des Abspielens schwingen die Kanalzüge nacheinander ein, statt alle auf einmal vorzurechnen, gegen Aussetzer auch bei kleinem Audiopuffer. AUTO MIX lässt sich sofort abbrechen, auch beim Projektwechsel, und ein neuer startet ohne Neustart der App.',
 cl_od_220_8: 'Hinweis: Projekte aus 2.1.0 klingen gleich bis auf die Kantenblende, die jetzt auch auf Zuspielspuren wirkt, und den Kompressor einer Zuspielspur, der ab dem ersten Sample greift.',
 cl_od_210_t: 'Gruppen, AUX-Busse und Sidechain, Menü Bearbeiten, Stems und Einzelspuren im Export',
 cl_od_210_1: 'Routing: AUX-Busse mit Sends, der Ausgang jeder Spur und jedes Busses ist frei wählbar (Master, Gruppe, AUX), Gruppen dürfen in Gruppen laufen, die Laufzeiten aller Wege werden ausgeglichen. VOICE und IT sind gewöhnliche Gruppen.',
@@ -868,6 +870,7 @@ cl_od_220_5: 'Transcription only on demand or by setting, with a selectable lang
 cl_od_220_6: 'Playback: automatic edge fades on every track, in the monitor too; loop and jump without restarting the channel strips; a steady playhead; speech recognition without dropouts; faster transcription on Intel Macs.',
 cl_od_220_7: 'Security: the MXF tools are protected against two flaws in the MXF library, transcription against very short audio, and the app checks its own signature at start. Requires macOS 14; Intel Macs need AVX2 and FMA.',
 cl_od_220_9: 'AUTO MIX and original sound: original-sound tracks stay below full scale behind their channel strip, also without a narrator track, and follow the narrator target instead of the measured narrator tracks. After an import the app points out identical or nearly empty tracks and offers Remove duplicate track. Reset automation restores the original-sound line including peak protection.',
+cl_od_220_10: 'Mode switch and AUTO MIX: when switching between Assist and Manual during playback, the channel strips settle one after another instead of all pre-rolling at once, preventing dropouts even with a small audio buffer. AUTO MIX can be cancelled at once, also on a project change, and a new one starts without restarting the app.',
 cl_od_220_8: 'Note: projects from 2.1.0 sound the same except for the edge fades, which now also act on playout tracks, and the compressor of a playout track, which now acts from the first sample.',
 cl_od_210_t: 'Groups, AUX buses and sidechain, an Edit menu, stems and single tracks in the export',
 cl_od_210_1: 'Routing: AUX buses with sends, the output of every track and bus is freely selectable (master, group, AUX), groups may feed groups, and the delay of every path is compensated. VOICE and IT are ordinary groups.',

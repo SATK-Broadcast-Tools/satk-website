@@ -585,7 +585,8 @@ window.addEventListener('load', () => {
    const pid = (typeof PRICES[buyParam] === 'string')
              ? PRICES[buyParam]
              : PRICES[buyParam][odInterval];   // overdub-Abo: aktuelles Intervall (Default Monat)
-   openCheckout(pid);
+   // voyzSESSION PRO auch aus der App erst ueber die Lizenzbedingungen (wie der Knopf auf der Seite).
+   if (buyParam === 'od') openLicDlg(() => openCheckout(pid)); else openCheckout(pid);
  }
 
  // overdub-Abo-Umschalter initialisieren (aktiver Zustand + Labels nach Sprache).

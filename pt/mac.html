@@ -216,11 +216,10 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .info-section{max-width:1120px;margin:0 auto;padding:72px 32px 0}
 .info-section h2{font-family:'Arimo',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--mu);margin-bottom:36px}
 .info-row{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
-.info-row.cols-3{grid-template-columns:repeat(3,1fr)}
-.info-row.cols-2{grid-template-columns:repeat(2,1fr);margin-top:36px}
 .info-item h3{font-size:11px;color:var(--tx);margin-bottom:8px;letter-spacing:.3px}
 .info-item p{font-size:10px;color:var(--mu);line-height:1.8}
 .info-item a{color:var(--ac);text-decoration:none}
+.info-item p.info-sub{margin-top:8px}
 
 /* ── Footer (3-spaltig) ──────────── */
 footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255,255,.06);background:#15161a}
@@ -246,7 +245,7 @@ footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255
  .footer-bar{flex-direction:column;gap:12px;text-align:center}
 }
 @media(max-width:600px){
- .info-row,.info-row.cols-3,.info-row.cols-2{grid-template-columns:1fr}
+ .info-row{grid-template-columns:1fr}
  .nav-links a{display:none} nav{padding:12px 16px;gap:8px}
  .nav-platforms a{font-size:8px;padding:5px 10px;letter-spacing:.8px}
  footer{padding:48px 24px 24px}
@@ -408,10 +407,11 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
 <section class="info-section" id="info">
  <h2 data-i18n="info_title">Licença &amp; suporte</h2>
- <div class="info-row cols-3">
+ <div class="info-row">
  <div class="info-item">
  <h3 data-i18n="info_lic_h">Licença</h3>
  <p data-i18n="info_lic_p">Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual. Pagamento seguro via Paddle.</p>
+ <p class="info-sub" data-i18n-html="od_lic_short">voyzSESSION PRO: teste sem e-mail, verificação online pelo menos a cada 90 dias. O que se aplica após o teste ou a assinatura: <a href="/lizenzvertrag-en">contrato de licença</a>.</p>
  </div>
  <div class="info-item">
  <h3>Updates</h3>
@@ -420,12 +420,6 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="info-item">
  <h3>Support</h3>
  <p data-i18n="info_sup_p">Suporte por e-mail diretamente do programador. Sem filas de espera, sem chatbots.</p>
- </div>
- </div>
- <div class="info-row cols-2">
- <div class="info-item">
- <h3><span data-i18n="info_lic_h">Licença</span> voyzSESSION PRO</h3>
- <p data-i18n-html="od_lic_note">Para avaliar não é necessário endereço de e-mail. Uma licença comprada ativa-se com o endereço de e-mail da compra (link ou código por e-mail) e abrange um Mac. A app verifica a licença online pelo menos a cada 90 dias. Após o período de avaliação ou sem verificação atempada, guardar e exportar ficam bloqueados; após o fim da subscrição, fica bloqueada a exportação. Abrir, reproduzir e gravar continuam a funcionar. Detalhes: <a href="/lizenzvertrag-en">contrato de licença</a>.</p>
  </div>
  <div class="info-item">
  <h3 data-i18n="info_sys_h">Requisitos do sistema voyzSESSION PRO</h3>
@@ -626,6 +620,7 @@ function openTrial(url) {
 }
 
 const i18n = {'pt-PT': {
+"od_lic_short": "voyzSESSION PRO: teste sem e-mail, verificação online pelo menos a cada 90 dias. O que se aplica após o teste ou a assinatura: <a href=\"/lizenzvertrag\">contrato de licença</a>.",
 "lic_terms_link": "Condições de licença ›",
 "lic_dlg_title": "Antes da compra",
 "lic_dlg_continue": "Continuar para a compra",

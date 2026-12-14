@@ -826,5 +826,9 @@
  "Anmeldung per E-Mail-Code": "Connexion par code e-mail",
  "Die Lizenz hängt an einem Konto ohne Passwort: E-Mail-Adresse eingeben, Code aus der Mail eintragen. Die Testphase dauert sieben Tage und startet ohne E-Mail-Adresse. Der Lizenzvertrag liegt in der App.": "La licence est liée à un compte sans mot de passe : saisissez votre adresse e-mail, puis le code reçu. L’essai dure sept jours et démarre sans adresse e-mail. Le contrat de licence est inclus dans l’app.",
  "Wiedergabe und Transkription": "Lecture et transcription",
- "Clip-Kanten werden auf jeder Spur kurz geblendet, Loop und Sprung laufen ohne Neustart der Kanalzüge, und beim Wechsel zwischen Assist und Manual schwingen die Kanalzüge nacheinander ein. Die Transkription rechnet nur bei Bedarf, mit wählbarer Sprache.": "Les bords des clips sont brièvement fondus sur chaque piste, boucle et saut fonctionnent sans redémarrer les tranches, et lors du passage entre Assist et Manual, les tranches se stabilisent l’une après l’autre. La transcription ne calcule qu’à la demande, dans une langue au choix."
+ "Clip-Kanten werden auf jeder Spur kurz geblendet, Loop und Sprung laufen ohne Neustart der Kanalzüge, und beim Wechsel zwischen Assist und Manual schwingen die Kanalzüge nacheinander ein. Die Transkription rechnet nur bei Bedarf, mit wählbarer Sprache.": "Les bords des clips sont brièvement fondus sur chaque piste, boucle et saut fonctionnent sans redémarrer les tranches, et lors du passage entre Assist et Manual, les tranches se stabilisent l’une après l’autre. La transcription ne calcule qu’à la demande, dans une langue au choix.",
+ "Lizenzbedingungen ›": "Conditions de licence ›",
+ "Vor dem Kauf": "Avant l’achat",
+ "Weiter zum Kauf": "Continuer vers l’achat",
+ "Abbrechen": "Annuler"
 }

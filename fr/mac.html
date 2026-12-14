@@ -187,6 +187,17 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .card-legal{font-size:10px;color:var(--mu);line-height:1.6;margin-top:12px}
 .card-legal a{color:var(--ac)}
 .card-claim{font-size:9px;color:var(--mu);letter-spacing:1px;text-transform:uppercase;margin-top:2px}
+.card-terms{font-size:10px;color:var(--mu);text-decoration:none;letter-spacing:.3px;margin-top:2px;transition:color .2s}
+.card-terms:hover{color:var(--ac)}
+.lic-dlg{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.66);padding:20px}
+.lic-dlg[hidden]{display:none}
+.lic-dlg-box{background:var(--sf);border:1px solid var(--bd);border-radius:10px;max-width:520px;width:100%;padding:28px 28px 22px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lic-dlg-box h3{font-size:16px;color:var(--tx);margin:0 0 12px;font-weight:600}
+.lic-dlg-box p{font-size:13px;color:var(--mu2);line-height:1.6;margin:0 0 20px}
+.lic-dlg-box p a{color:var(--ac)}
+.lic-dlg-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.lic-dlg-btns .card-btn.buy{padding:11px 22px}
+.lic-dlg-btns .card-btn-link{font-size:11px}
 .card-req{font-size:11px;line-height:1.45;color:var(--mu2);margin-top:12px;padding:8px 10px;border-left:2px solid var(--ac);background:var(--sf);text-align:left}
 .card-req b{color:var(--tx);font-weight:600}
 .card-appstore{display:inline-block;font-size:10px;color:var(--mu2);margin-top:10px;text-decoration:none;letter-spacing:.5px;transition:color .2s}
@@ -318,6 +329,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.od)">Télécharger – essai gratuit de 7 jours</button>
  <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="odBuy()">ou achetez directement</button>
  <div class="card-claim" data-i18n="od_trial_claim">Essai sans e-mail · sans mot de passe</div>
+ <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
  </div>
 
@@ -344,6 +356,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.bm)">Télécharger – essai gratuit de 7 jours</button>
  <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="openCheckout(PRICES.bm)">ou achetez directement</button>
  <div class="card-claim" data-i18n="trial_claim">Sans compte · sans e-mail</div>
+ <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
  </div>
 
@@ -370,6 +383,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.lc)">Télécharger – essai gratuit de 7 jours</button>
  <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="openCheckout(PRICES.lc)">ou achetez directement</button>
  <div class="card-claim" data-i18n="trial_claim">Sans compte · sans e-mail</div>
+ <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
  </div>
 
@@ -378,6 +392,17 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
  </div>
 </section>
+
+<div class="lic-dlg" id="licDlg" hidden role="dialog" aria-modal="true" aria-labelledby="licDlgTitle">
+ <div class="lic-dlg-box">
+ <h3 id="licDlgTitle" data-i18n="lic_dlg_title">Avant l’achat</h3>
+ <p data-i18n-html="od_lic_note">Aucune adresse e-mail n’est nécessaire pour l’essai. Une licence achetée s’active avec l’adresse e-mail de l’achat (lien ou code par e-mail) ; elle couvre un Mac. L’app vérifie la licence en ligne au moins tous les 90 jours. Après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués ; après la fin de l’abonnement, l’export est bloqué. Ouvrir, lire et enregistrer de l’audio restent possibles. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
+ <div class="lic-dlg-btns">
+ <button class="card-btn-link" type="button" data-i18n="lic_dlg_cancel" onclick="closeLicDlg()">Annuler</button>
+ <button class="card-btn buy" type="button" data-i18n="lic_dlg_continue" onclick="licDlgContinue()">Continuer vers l’achat</button>
+ </div>
+ </div>
+</div>
 
 <section class="info-section" id="info">
  <h2 data-i18n="info_title">Licence &amp; assistance</h2>
@@ -489,7 +514,20 @@ function setOdPlan(plan) {
 function odPriceId() {
  return (typeof PRICES.od === 'string') ? PRICES.od : PRICES.od[odInterval];
 }
-function odBuy() { openCheckout(odPriceId()); }
+// Vor dem Kauf von voyzSESSION PRO: Lizenzbedingungen zeigen (Online-Abgleich, ein Mac, Sperren).
+// Beim kostenlosen Download nicht -- dort bestaetigt die App den Lizenzvertrag beim ersten Start.
+let licDlgNext = null;
+function openLicDlg(next) {
+ licDlgNext = next;
+ const d = document.getElementById('licDlg');
+ d.hidden = false;
+ d.querySelector('.card-btn.buy').focus();
+}
+function closeLicDlg() { document.getElementById('licDlg').hidden = true; licDlgNext = null; }
+function licDlgContinue() { const n = licDlgNext; closeLicDlg(); if (n) n(); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !document.getElementById('licDlg').hidden) closeLicDlg(); });
+document.getElementById('licDlg').addEventListener('click', e => { if (e.target.id === 'licDlg') closeLicDlg(); });
+function odBuy() { openLicDlg(() => openCheckout(odPriceId())); }
 
 // Trial-Download-URLs (R2). null = noch nicht verfuegbar (Pre-Launch),
 // Klick zeigt dann eine "Bald verfuegbar"-Meldung. Sobald der DMG-Build
@@ -583,6 +621,10 @@ function openTrial(url) {
 }
 
 const i18n = {'fr': {
+"lic_terms_link": "Conditions de licence ›",
+"lic_dlg_title": "Avant l’achat",
+"lic_dlg_continue": "Continuer vers l’achat",
+"lic_dlg_cancel": "Annuler",
 "od_seg_month": "Mensuel",
 "od_seg_year": "Annuel",
 "od_per_month": " / mois",

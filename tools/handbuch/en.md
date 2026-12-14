@@ -19,13 +19,13 @@ Manual mode takes what the AUTO MIX calculated in Assist mode as its starting po
 
 |                 | Recommended                                      | Minimum                                       |
 |-----------------|--------------------------------------------------|-----------------------------------------------|
-| Mac             | Apple silicon (M1 or later)                      | Intel Mac (runs, but not recommended)         |
+| Mac             | Apple silicon (M1 or later)                      | Intel Mac with AVX2 and FMA (runs, not recommended)         |
 | Operating system| macOS 14 Sonoma or later                         | macOS 14 Sonoma                               |
 | Memory          | 32 GB for projects over 30 minutes with 4K video | 16 GB                                         |
 | Storage         | SSD                                              | 5 GB free, plus space for the project material|
 | Audio           | Audio interface with microphone and headphones   | Built-in microphone or USB microphone         |
 
-On Intel Macs and with less than 16 GB of memory, the app shows a one-time hardware notice at first launch. The audio driver for remote recording requires macOS 13, the virtual camera macOS 12.3. macOS 14 meets both.
+On Intel Macs and with less than 16 GB of memory, the app shows a one-time hardware notice at first launch. The audio driver for remote recording requires macOS 13, the virtual camera macOS 12.3. macOS 14 meets both. On Intel Macs the app needs a processor with AVX2 and FMA. All Intel Macs for which Apple offers macOS 14 have them; on other processors the app shows a notice and does not start.
 
 ### 1.3 Installation
 
@@ -38,16 +38,22 @@ The app announces new versions with the UPDATE badge in the header bar.
 
 ### 1.4 License and trial period
 
-At first launch, the "voyzSESSION PRO - License" window opens. You can test the app for 7 days. A badge in the header bar shows the remaining days.
+At first launch, the "voyzSESSION PRO - License" window opens. From top to bottom it shows the state of the license, the license agreement, the trial, the sign-in and a field for a license key. You can reopen it at any time with **License...** in the app menu or with the license badge in the header bar.
 
-To activate the license:
+First tick **I accept the license agreement**. Without it, neither the trial nor the sign-in can start. **Read the license agreement** shows the agreement in the app; later you find it under **License agreement...** in the app menu.
 
-1.  Paste the license key from your email into the field or drag the `license.lic` file onto the window. You can also click the activation link in the email.
-2.  Click **Activate**.
+**Trial:** **Start trial** unlocks all features for 7 days, without an email address and once per Mac. An address for news is optional and needs its own tick. A badge in the header bar shows the remaining days.
 
-**Buy License** leads to the shop. With a subscription, the button is called **Manage subscription**. You can reopen the window at any time with the license badge in the header bar.
+**Sign in** after your purchase, without a password:
 
-When the trial period has ended, the app still opens projects, plays back and records; saving and export are locked until you activate a license. The same applies when a subscription has expired. The recovery copy keeps running in every case, so your work is not lost.
+1.  Enter the email address of your purchase and click **Send code**.
+2.  Enter the 6-digit code from the email and click **Sign in**. You can also click the link in the email instead.
+
+If you have a license key, paste it under **License key** or drag the `license.lic` file onto the window, then click **Activate**.
+
+The Mac checks the license online automatically and needs an internet connection at least once every 90 days. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
+
+When the trial period has ended, the app still opens projects, plays back and records; saving and export are locked until you sign in or activate a license. The same applies when a subscription has expired or the Mac could not check the license online in time. The recovery copy keeps running in every case, so your work is not lost.
 
 ## 2 The interface
 
@@ -439,15 +445,16 @@ The **Edit** menu in the menu bar contains the same commands as the keys. Menu a
 
 ### 6.5 Grid and snapping
 
-At the top above the track headers, next to **BUS**, is the grid button. It shows the type of grid: **SEC** for seconds, **FRM** for frames. When the grid is switched on, the lettering is blue, otherwise gray. A click opens the menu:
+In the transport bar, after the zoom rocker switches, is the grid button. It shows the grid value: **FRM** for one frame, **SEC** for one second, **10 S** for ten seconds, **MIN** for one minute. When the grid is switched on, the lettering is blue, otherwise gray. A click opens the menu:
 
-| Item                     | Effect                                                                                                                                                                                  |
-|--------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Snap                     | Grid on or off                                                                                                                                                                          |
-| Seconds and region edges | When you move a take, it snaps to a full second, to the playback position or to the edge of another take on the same track if it is close by. This is the default.                    |
-| Frames (25)              | Moving, trimming and time ranges snap to whole frames. The number is the frame rate of the project.                                                                                    |
+| Item                                              | Effect |
+|---------------------------------------------------|--------|
+| Snap                                              | Grid on or off |
+| 1 frame (25), 1 second, 10 seconds, 1 minute      | Grid value. Moving, trimming, time ranges, the playhead, markers, fades and curve points snap to this value. The number after "frame" is the frame rate of the project. Choosing a value also switches the grid on. |
+| Snap to regions and markers                       | The magnet: clip edges, markers, range borders and the playhead pull when they are close by, even with the grid switched off. |
+| Relative grid (keep the offset to the grid)       | When you move a clip, it jumps in grid steps and keeps its offset to the grid. |
 
-Choosing a grid type also switches the grid on. Hold the Alt key to drag freely, without the grid. If a take has a sync point, the sync point snaps when you move the take, not the start of the take. The setting is saved with the project.
+By default the grid is off and the magnet is on. Hold the Alt key to drag freely. If a take has a sync point, the sync point snaps when you move the take, not the start of the take. The setting is saved with the project; projects from earlier versions behave as before.
 
 ### 6.6 Spot, lock position, sync point and original time
 

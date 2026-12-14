@@ -19,13 +19,13 @@ Ciò che AUTO MIX calcola in modalità Assist viene ripreso dalla modalità Manu
 
 |                   | Consigliato                                        | Minimo                                                  |
 |-------------------|----------------------------------------------------|---------------------------------------------------------|
-| Mac               | Processore Apple (M1 o successivo)                 | Mac Intel (funziona, ma non è consigliato)              |
+| Mac               | Processore Apple (M1 o successivo)                 | Mac Intel con AVX2 e FMA (funziona, non consigliato)              |
 | Sistema operativo | macOS 14 Sonoma o successivo                       | macOS 14 Sonoma                                         |
 | Memoria           | 32 GB per progetti oltre 30 minuti con video 4K    | 16 GB                                                   |
 | Spazio su disco   | SSD                                                | 5 GB liberi, più lo spazio per il materiale del progetto |
 | Audio             | Interfaccia audio con microfono e cuffie           | Microfono integrato o microfono USB                     |
 
-Sui Mac Intel e con meno di 16 GB di memoria l'app mostra una sola volta, al primo avvio, un avviso sull'hardware. Il driver audio per la registrazione remota richiede macOS 13, la videocamera virtuale macOS 12.3. Con macOS 14 entrambi i requisiti sono soddisfatti.
+Sui Mac Intel e con meno di 16 GB di memoria l'app mostra una sola volta, al primo avvio, un avviso sull'hardware. Il driver audio per la registrazione remota richiede macOS 13, la videocamera virtuale macOS 12.3. Con macOS 14 entrambi i requisiti sono soddisfatti. Sui Mac Intel l'app richiede un processore con AVX2 e FMA. Li hanno tutti i Mac Intel per cui Apple offre macOS 14; con altri processori l'app mostra un avviso e non si avvia.
 
 ### 1.3 Installazione
 
@@ -38,16 +38,22 @@ L'app segnala le nuove versioni con l'etichetta UPDATE nella barra superiore.
 
 ### 1.4 Licenza e periodo di prova
 
-Al primo avvio si apre la finestra “voyzSESSION PRO - Licenza”. Puoi provare l'app per 7 giorni. Un'etichetta nella barra superiore mostra i giorni rimanenti.
+Al primo avvio si apre la finestra “voyzSESSION PRO - Licenza”. Dall'alto in basso mostra lo stato della licenza, il contratto di licenza, la prova, l'accesso e un campo per una chiave di licenza. Puoi riaprirla in qualsiasi momento con **Licenza...** nel menu dell'app o con l'etichetta della licenza nella barra superiore.
 
-Per attivare la licenza:
+Spunta prima **Accetto il contratto di licenza**. Senza questa casella non si possono avviare né la prova né l'accesso. **Leggi il contratto di licenza** mostra il contratto nell'app; in seguito lo trovi in **Contratto di licenza...** nel menu dell'app.
 
-1.  Incolla nel campo la chiave di licenza ricevuta per e-mail oppure trascina il file `license.lic` sulla finestra. Puoi anche fare clic sul link di attivazione nell'e-mail.
-2.  Fai clic su **Attiva**.
+**Prova:** **Avvia prova** sblocca tutte le funzioni per 7 giorni, senza indirizzo e-mail e una volta per Mac. Un indirizzo per le novità è facoltativo e richiede una propria casella. Un'etichetta nella barra superiore mostra i giorni rimanenti.
 
-**Acquista licenza** porta al negozio online. Con un abbonamento il pulsante si chiama **Gestisci abbonamento**. Dall'etichetta della licenza nella barra superiore puoi riaprire la finestra in qualsiasi momento.
+**Accesso** dopo l'acquisto, senza password:
 
-Al termine del periodo di prova l'app continua ad aprire progetti, riprodurre e registrare; salvataggio ed esportazione sono bloccati finché non attivi una licenza. Lo stesso vale se un abbonamento è scaduto. La copia di ripristino continua in ogni caso, il tuo lavoro non va perso.
+1.  Inserisci l'indirizzo e-mail del tuo acquisto e fai clic su **Invia codice**.
+2.  Inserisci il codice di 6 cifre dell'e-mail e fai clic su **Accedi**. In alternativa puoi fare clic sul link nell'e-mail.
+
+Se hai una chiave di licenza, incollala in **Chiave di licenza** oppure trascina il file `license.lic` sulla finestra, poi fai clic su **Attiva**.
+
+Il Mac verifica la licenza automaticamente online e per farlo ha bisogno di una connessione a Internet almeno una volta ogni 90 giorni. **Verifica online** avvia subito la verifica. **Disconnetti questo Mac** libera la licenza per un altro Mac. **Acquista licenza** porta al negozio online; con un abbonamento il pulsante si chiama **Gestisci abbonamento**.
+
+Al termine del periodo di prova l'app continua ad aprire progetti, riprodurre e registrare; salvataggio ed esportazione sono bloccati finché non accedi o attivi una licenza. Lo stesso vale se un abbonamento è scaduto o se il Mac non è riuscito a verificare la licenza online in tempo. La copia di ripristino continua in ogni caso, il tuo lavoro non va perso.
 
 ## 2 L'interfaccia
 
@@ -439,15 +445,16 @@ Il menu **Modifica** nella barra dei menu contiene gli stessi comandi dei tasti.
 
 ### 6.5 Griglia e aggancio
 
-In alto sopra le intestazioni delle tracce, accanto a **BUS**, c'è il pulsante della griglia. Mostra il tipo di griglia: **SEC** per i secondi, **FRM** per i fotogrammi. Se la griglia è attiva, la scritta è blu, altrimenti grigia. Un clic apre il menu:
+Nella barra di trasporto, dopo gli interruttori a bilanciere dello zoom, c'è il pulsante della griglia. Mostra il valore della griglia: **FRM** per un fotogramma, **SEC** per un secondo, **10 S** per dieci secondi, **MIN** per un minuto. Se la griglia è attiva, la scritta è blu, altrimenti grigia. Un clic apre il menu:
 
-| Voce                          | Effetto                                                                                                                                                                                                 |
-|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Aggancia                      | Griglia on o off                                                                                                                                                                                        |
-| Secondi e bordi delle regioni | Spostando, il take si aggancia a un secondo intero, alla posizione di riproduzione o al bordo di un altro take della stessa traccia, se si trova nelle vicinanze. È l'impostazione predefinita. |
-| Fotogrammi (25)               | Spostamento, trim e intervalli di tempo si agganciano a fotogrammi interi. Il numero è il frame rate del progetto.                                                                                      |
+| Voce                                              | Effetto |
+|---------------------------------------------------|---------|
+| Aggancia                                          | Griglia attiva o disattiva |
+| 1 fotogramma (25), 1 secondo, 10 secondi, 1 minuto | Valore della griglia. Spostamento, trim, intervalli di tempo, testina di riproduzione, marker, dissolvenze e punti della curva si agganciano a questo valore. Il numero dopo "fotogramma" è la frequenza dei fotogrammi del progetto. La scelta di un valore attiva contemporaneamente la griglia. |
+| Aggancia a regioni e marker                       | La calamita: bordi dei clip, marker, limiti dell'intervallo e testina di riproduzione attirano quando sono vicini, anche con la griglia disattiva. |
+| Griglia relativa (mantieni lo scarto dalla griglia) | Spostando un clip, questo avanza a passi di griglia e mantiene il suo scarto dalla griglia. |
 
-La scelta di un tipo di griglia attiva contemporaneamente la griglia. Con il tasto Alt premuto trascini liberamente, senza griglia. Se un take ha un punto di sincro, spostandolo si aggancia il punto di sincro e non l'inizio del take. L'impostazione viene salvata con il progetto.
+Di fabbrica la griglia è disattiva e la calamita attiva. Con il tasto Alt premuto trascini liberamente. Se un take ha un punto di sincro, spostandolo si aggancia il punto di sincro e non l'inizio del take. L'impostazione viene salvata con il progetto; i progetti delle versioni precedenti si comportano come prima.
 
 ### 6.6 Posizionare, bloccare la posizione, punto di sincro e ora originale
 

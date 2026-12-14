@@ -19,13 +19,13 @@ Was der AUTO MIX im Assist-Modus berechnet, übernimmt der Manual-Modus als Ausg
 
 |                 | Empfohlen                                        | Mindestens                                    |
 |-----------------|--------------------------------------------------|-----------------------------------------------|
-| Mac             | Apple-Prozessor (M1 oder neuer)                  | Intel-Mac (lauffähig, aber nicht empfohlen)   |
+| Mac             | Apple-Prozessor (M1 oder neuer)                  | Intel-Mac mit AVX2 und FMA (lauffähig, nicht empfohlen)   |
 | Betriebssystem  | macOS 14 Sonoma oder neuer                       | macOS 14 Sonoma                               |
 | Arbeitsspeicher | 32 GB bei Projekten über 30 Minuten mit 4K-Video | 16 GB                                         |
 | Speicherplatz   | SSD                                              | 5 GB frei, dazu Platz für das Projektmaterial |
 | Audio           | Audio-Interface mit Mikrofon und Kopfhörer       | Eingebautes Mikrofon oder USB-Mikrofon        |
 
-Auf Intel-Macs und bei weniger als 16 GB Arbeitsspeicher zeigt die App beim ersten Start einmalig einen Hinweis zur Hardware. Der Audiotreiber für die Fernvertonung braucht macOS 13, die virtuelle Kamera macOS 12.3. Beides ist mit macOS 14 erfüllt.
+Auf Intel-Macs und bei weniger als 16 GB Arbeitsspeicher zeigt die App beim ersten Start einmalig einen Hinweis zur Hardware. Der Audiotreiber für die Fernvertonung braucht macOS 13, die virtuelle Kamera macOS 12.3. Beides ist mit macOS 14 erfüllt. Auf Intel-Macs braucht die App einen Prozessor mit AVX2 und FMA. Das haben alle Intel-Macs, für die Apple macOS 14 anbietet; auf anderen Prozessoren startet sie mit einem Hinweis nicht.
 
 ### 1.3 Installation
 
@@ -38,16 +38,22 @@ Neue Versionen meldet die App mit dem Schild UPDATE in der Kopfleiste.
 
 ### 1.4 Lizenz und Testphase
 
-Beim ersten Start öffnet sich das Fenster „voyzSESSION PRO - Lizenz“. Sie können die App 7 Tage lang testen. Ein Schild in der Kopfleiste zeigt die verbleibenden Tage.
+Beim ersten Start öffnet sich das Fenster „voyzSESSION PRO - Lizenz“. Es zeigt von oben nach unten den Zustand der Lizenz, den Lizenzvertrag, die Testphase, die Anmeldung und ein Feld für einen Lizenzschlüssel. Über **Lizenz...** im App-Menü oder über das Lizenzschild in der Kopfleiste öffnen Sie es jederzeit wieder.
 
-So aktivieren Sie die Lizenz:
+Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn lassen sich weder die Testphase noch die Anmeldung starten. **Lizenzvertrag lesen** zeigt den Vertrag in der App; später finden Sie ihn unter **Lizenzvertrag...** im App-Menü.
 
-1.  Fügen Sie den Lizenzschlüssel aus Ihrer E-Mail in das Feld ein oder ziehen Sie die Datei `license.lic` auf das Fenster. Sie können auch auf den Aktivierungslink in der E-Mail klicken.
-2.  Klicken Sie auf **Aktivieren**.
+**Testphase:** **Testphase starten** schaltet alle Funktionen 7 Tage lang frei, ohne E-Mail-Adresse und einmal je Mac. Eine Adresse für Neuigkeiten ist freiwillig und braucht einen eigenen Haken. Ein Schild in der Kopfleiste zeigt die verbleibenden Tage.
 
-**Lizenz kaufen** führt zum Shop. Bei einem Abo heißt der Knopf **Abo verwalten**. Über das Lizenzschild in der Kopfleiste öffnen Sie das Fenster jederzeit wieder.
+**Anmelden** nach dem Kauf, ohne Passwort:
 
-Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie eine Lizenz aktivieren. Dasselbe gilt, wenn ein Abo abgelaufen ist. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
+1.  Geben Sie die E-Mail-Adresse Ihres Kaufs ein und klicken Sie auf **Code senden**.
+2.  Geben Sie den 6-stelligen Code aus der E-Mail ein und klicken Sie auf **Anmelden**. Sie können stattdessen auch auf den Link in der E-Mail klicken.
+
+Haben Sie einen Lizenzschlüssel, fügen Sie ihn unter **Lizenzschlüssel** ein oder ziehen Sie die Datei `license.lic` auf das Fenster, und klicken Sie auf **Aktivieren**.
+
+Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
+
+Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie sich anmelden oder eine Lizenz aktivieren. Dasselbe gilt, wenn ein Abo abgelaufen ist oder der Mac die Lizenz nicht rechtzeitig online prüfen konnte. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
 
 ## 2 Die Oberfläche
 
@@ -439,15 +445,16 @@ Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die T
 
 ### 6.5 Raster und Einrasten
 
-Oben über den Spurköpfen sitzt neben **BUS** der Rasterknopf. Er zeigt die Art des Rasters: **SEC** für Sekunden, **FRM** für Bilder. Ist das Raster eingeschaltet, ist die Schrift blau, sonst grau. Ein Klick öffnet das Menü:
+In der Transportleiste hinter den Zoom-Wippschaltern sitzt der Rasterknopf. Er zeigt den Rasterwert: **FRM** für ein Bild, **SEC** für eine Sekunde, **10 S** für zehn Sekunden, **MIN** für eine Minute. Ist das Raster eingeschaltet, ist die Schrift blau, sonst grau. Ein Klick öffnet das Menü:
 
-| Eintrag                    | Wirkung                                                                                                                                                                                              |
-|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Einrasten                  | Raster ein oder aus                                                                                                                                                                                  |
-| Sekunden und Regionskanten | Beim Verschieben rastet der Take an einer vollen Sekunde, an der Abspielposition oder an der Kante eines anderen Takes derselben Spur ein, wenn er in der Nähe liegt. Das ist die Grundeinstellung. |
-| Bilder (25)                | Verschieben, Trimmen und Zeitbereiche rasten auf ganze Bilder ein. Die Zahl ist die Bildrate des Projekts.                                                                                           |
+| Eintrag                                           | Wirkung |
+|---------------------------------------------------|---------|
+| Einrasten                                         | Raster ein oder aus |
+| 1 Bild (25), 1 Sekunde, 10 Sekunden, 1 Minute     | Rasterwert. Verschieben, Trimmen, Zeitbereiche, Abspielkopf, Marken, Blenden und Kurvenpunkte rasten auf diesen Wert ein. Die Zahl hinter „Bild“ ist die Bildrate des Projekts. Die Wahl schaltet das Raster zugleich ein. |
+| An Clips und Marken einrasten                     | Der Magnet: Clipkanten, Marken, Bereichsgrenzen und der Abspielkopf ziehen an, wenn sie in der Nähe sind, auch bei ausgeschaltetem Raster. |
+| Relatives Raster (Abstand zum Raster halten)      | Beim Verschieben springt ein Clip in Rasterschritten und behält seinen Abstand zum Raster. |
 
-Die Wahl einer Rasterart schaltet das Raster zugleich ein. Mit gedrückter Alt-Taste ziehen Sie frei, ohne Raster. Hat ein Take einen Sync-Punkt, rastet beim Verschieben der Sync-Punkt ein und nicht der Anfang des Takes. Die Einstellung wird mit dem Projekt gespeichert.
+Ab Werk ist das Raster aus und der Magnet an. Mit gedrückter Alt-Taste ziehen Sie frei. Hat ein Take einen Sync-Punkt, rastet beim Verschieben der Sync-Punkt ein und nicht der Anfang des Takes. Die Einstellung wird mit dem Projekt gespeichert; Projekte aus früheren Versionen verhalten sich wie bisher.
 
 ### 6.6 Spotten, Position sperren, Sync-Punkt und Originalzeit
 

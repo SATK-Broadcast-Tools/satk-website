@@ -19,13 +19,13 @@ O que o AUTO MIX calcula no modo Assist é assumido pelo modo Manual como ponto 
 
 |                     | Recomendado                                            | Mínimo                                              |
 |---------------------|--------------------------------------------------------|-----------------------------------------------------|
-| Mac                 | Processador Apple (M1 ou mais recente)                 | Mac com Intel (funciona, mas não é recomendado)     |
+| Mac                 | Processador Apple (M1 ou mais recente)                 | Mac com Intel com AVX2 e FMA (funciona, não recomendado)     |
 | Sistema operativo   | macOS 14 Sonoma ou mais recente                        | macOS 14 Sonoma                                     |
 | Memória             | 32 GB em projetos com mais de 30 minutos e vídeo 4K    | 16 GB                                               |
 | Espaço em disco     | SSD                                                    | 5 GB livres, mais espaço para o material do projeto |
 | Áudio               | Interface de áudio com microfone e auscultadores       | Microfone integrado ou microfone USB                |
 
-Em Macs com Intel e com menos de 16 GB de memória, a app mostra uma única vez, no primeiro arranque, uma indicação sobre o hardware. O controlador de áudio para a gravação remota precisa do macOS 13, a câmara virtual do macOS 12.3. Ambos os requisitos são cumpridos com o macOS 14.
+Em Macs com Intel e com menos de 16 GB de memória, a app mostra uma única vez, no primeiro arranque, uma indicação sobre o hardware. O controlador de áudio para a gravação remota precisa do macOS 13, a câmara virtual do macOS 12.3. Ambos os requisitos são cumpridos com o macOS 14. Nos Mac com Intel, a app precisa de um processador com AVX2 e FMA. Todos os Mac com Intel para os quais a Apple oferece o macOS 14 os têm; noutros processadores a app mostra um aviso e não arranca.
 
 ### 1.3 Instalação
 
@@ -38,16 +38,22 @@ A app anuncia novas versões com a etiqueta ATUALIZAR na barra superior.
 
 ### 1.4 Licença e período de teste
 
-No primeiro arranque abre-se a janela «voyzSESSION PRO - Licença». Pode testar a app durante 7 dias. Uma etiqueta na barra superior mostra os dias restantes.
+No primeiro arranque abre-se a janela «voyzSESSION PRO - Licença». De cima para baixo, mostra o estado da licença, o contrato de licença, a avaliação, o início de sessão e um campo para uma chave de licença. Volta a abri-la em qualquer momento com **Licença...** no menu da app ou com a etiqueta de licença na barra superior.
 
-Para ativar a licença:
+Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não é possível iniciar a avaliação nem iniciar sessão. **Ler o contrato de licença** mostra o contrato na app; mais tarde encontra-o em **Contrato de licença...** no menu da app.
 
-1.  Cole a chave de licença do seu e-mail no campo ou arraste o ficheiro `license.lic` para a janela. Também pode clicar na ligação de ativação do e-mail.
-2.  Clique em **Ativar**.
+**Avaliação:** **Iniciar avaliação** desbloqueia todas as funções durante 7 dias, sem endereço de e-mail e uma vez por Mac. Um endereço para novidades é opcional e precisa da sua própria caixa. Uma etiqueta na barra superior mostra os dias restantes.
 
-**Comprar licença** leva à loja. Numa subscrição, o botão chama-se **Gerir subscrição**. Através da etiqueta de licença na barra superior, volta a abrir a janela em qualquer momento.
+**Iniciar sessão** depois da compra, sem palavra-passe:
 
-Depois de terminado o período de teste, a app continua a abrir projetos, reproduzir e gravar; guardar e exportar ficam bloqueados até ativar uma licença. O mesmo acontece se uma subscrição tiver expirado. A cópia de recuperação continua em todos os casos, pelo que o seu trabalho não se perde.
+1.  Introduza o endereço de e-mail da sua compra e clique em **Enviar código**.
+2.  Introduza o código de 6 dígitos do e-mail e clique em **Iniciar sessão**. Em alternativa, pode clicar na ligação do e-mail.
+
+Se tiver uma chave de licença, cole-a em **Chave de licença** ou arraste o ficheiro `license.lic` para a janela e clique em **Ativar**.
+
+O Mac verifica a licença automaticamente online e precisa para isso de uma ligação à Internet pelo menos uma vez a cada 90 dias. **Verificar online** inicia a verificação de imediato. **Terminar sessão neste Mac** liberta a licença para outro Mac. **Comprar licença** leva à loja; numa subscrição, o botão chama-se **Gerir subscrição**.
+
+Depois de terminado o período de teste, a app continua a abrir projetos, reproduzir e gravar; guardar e exportar ficam bloqueados até iniciar sessão ou ativar uma licença. O mesmo acontece se uma subscrição tiver expirado ou se o Mac não tiver conseguido verificar a licença online a tempo. A cópia de recuperação continua em todos os casos, pelo que o seu trabalho não se perde.
 
 ## 2 A interface
 
@@ -439,15 +445,16 @@ O menu **Editar** na barra de menus contém os mesmos comandos que as teclas. Me
 
 ### 6.5 Grelha e ajuste
 
-Por cima dos cabeçalhos das faixas, ao lado de **BUS**, está o botão da grelha. Mostra o tipo de grelha: **SEC** para segundos, **FRM** para fotogramas. Com a grelha ligada, o texto fica azul; caso contrário, cinzento. Um clique abre o menu:
+Na barra de transporte, a seguir aos seletores basculantes do zoom, está o botão da grelha. Mostra o valor da grelha: **FRM** para um fotograma, **SEC** para um segundo, **10 S** para dez segundos, **MIN** para um minuto. Com a grelha ligada, o texto fica azul; caso contrário, cinzento. Um clique abre o menu:
 
-| Item                            | Efeito                                                                                                                                                                                       |
-|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Ajustar                         | Grelha ligada ou desligada                                                                                                                                                                   |
-| Segundos e limites das regiões  | Ao deslocar, o take ajusta-se a um segundo inteiro, à posição de reprodução ou à extremidade de outro take da mesma faixa, quando está perto. É a predefinição.                              |
-| Fotogramas (25)                 | Deslocar, fazer trim e os intervalos de tempo ajustam-se a fotogramas inteiros. O número é a taxa de fotogramas do projeto.                                                                          |
+| Entrada                                           | Efeito |
+|---------------------------------------------------|--------|
+| Ajustar                                           | Grelha ligada ou desligada |
+| 1 fotograma (25), 1 segundo, 10 segundos, 1 minuto | Valor da grelha. Deslocar, aparar, intervalos de tempo, cursor de reprodução, marcadores, fades e pontos de curva ajustam-se a este valor. O número depois de «fotograma» é a frequência de fotogramas do projeto. Escolher um valor liga também a grelha. |
+| Ajustar a regiões e marcadores                    | O íman: as extremidades dos clips, os marcadores, os limites do intervalo e o cursor de reprodução atraem quando estão próximos, mesmo com a grelha desligada. |
+| Grelha relativa (manter o desvio em relação à grelha) | Ao deslocar um clip, este avança em passos de grelha e mantém o seu desvio em relação à grelha. |
 
-Escolher um tipo de grelha liga também a grelha. Com a tecla Alt premida arrasta livremente, sem grelha. Se um take tiver um ponto de sincronização, ao deslocar é o ponto de sincronização que se ajusta e não o início do take. A definição é guardada com o projeto.
+De fábrica, a grelha está desligada e o íman ligado. Com a tecla Alt premida arrasta livremente. Se um take tiver um ponto de sincronização, ao deslocar é o ponto de sincronização que se ajusta e não o início do take. A definição é guardada com o projeto; os projetos de versões anteriores comportam-se como antes.
 
 ### 6.6 Posicionar, bloquear posição, ponto de sincronização e hora original
 

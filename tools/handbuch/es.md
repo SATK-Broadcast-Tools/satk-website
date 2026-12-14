@@ -19,13 +19,13 @@ Lo que AUTO MIX calcula en el modo Assist, el modo Manual lo adopta como punto d
 
 | | Recomendado | Mínimo |
 |---|---|---|
-| Mac | Procesador de Apple (M1 o posterior) | Mac con Intel (funciona, pero no se recomienda) |
+| Mac | Procesador de Apple (M1 o posterior) | Mac con Intel con AVX2 y FMA (funciona, no se recomienda) |
 | Sistema operativo | macOS 14 Sonoma o posterior | macOS 14 Sonoma |
 | Memoria | 32 GB en proyectos de más de 30 minutos con vídeo 4K | 16 GB |
 | Almacenamiento | SSD | 5 GB libres, más espacio para el material del proyecto |
 | Audio | Interfaz de audio con micrófono y auriculares | Micrófono integrado o micrófono USB |
 
-En los Mac con Intel y con menos de 16 GB de memoria, la app muestra una sola vez, en el primer inicio, un aviso sobre el hardware. El controlador de audio para la locución remota necesita macOS 13, y la cámara virtual, macOS 12.3. Con macOS 14 se cumplen ambos requisitos.
+En los Mac con Intel y con menos de 16 GB de memoria, la app muestra una sola vez, en el primer inicio, un aviso sobre el hardware. El controlador de audio para la locución remota necesita macOS 13, y la cámara virtual, macOS 12.3. Con macOS 14 se cumplen ambos requisitos. En los Mac con Intel, la app necesita un procesador con AVX2 y FMA. Todos los Mac con Intel para los que Apple ofrece macOS 14 los tienen; con otros procesadores la app muestra un aviso y no se inicia.
 
 ### 1.3 Instalación
 
@@ -38,16 +38,22 @@ La app avisa de las nuevas versiones con la etiqueta UPDATE en la barra superior
 
 ### 1.4 Licencia y periodo de prueba
 
-En el primer inicio se abre la ventana "voyzSESSION PRO - Licencia". Puedes probar la app durante 7 días. Una etiqueta en la barra superior muestra los días restantes.
+En el primer inicio se abre la ventana "voyzSESSION PRO - Licencia". De arriba abajo muestra el estado de la licencia, el contrato de licencia, la prueba, el inicio de sesión y un campo para una clave de licencia. La vuelves a abrir en cualquier momento con **Licencia...** en el menú de la app o con la etiqueta de licencia de la barra superior.
 
-Así activas la licencia:
+Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se pueden iniciar ni la prueba ni el inicio de sesión. **Leer el contrato de licencia** muestra el contrato en la app; más tarde lo encuentras en **Contrato de licencia...** en el menú de la app.
 
-1.  Pega en el campo la clave de licencia de tu correo electrónico o arrastra el archivo `license.lic` a la ventana. También puedes hacer clic en el enlace de activación del correo.
-2.  Haz clic en **Activar**.
+**Prueba:** **Iniciar prueba** desbloquea todas las funciones durante 7 días, sin dirección de correo y una vez por Mac. Una dirección para novedades es opcional y necesita su propia casilla. Una etiqueta en la barra superior muestra los días restantes.
 
-**Comprar licencia** lleva a la tienda. Con una suscripción, el botón se llama **Gestionar suscripción**. Con la etiqueta de licencia de la barra superior vuelves a abrir la ventana en cualquier momento.
+**Iniciar sesión** después de la compra, sin contraseña:
 
-Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que actives una licencia. Lo mismo ocurre si una suscripción ha caducado. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
+1.  Escribe la dirección de correo de tu compra y haz clic en **Enviar código**.
+2.  Escribe el código de 6 dígitos del correo y haz clic en **Iniciar sesión**. También puedes hacer clic en el enlace del correo.
+
+Si tienes una clave de licencia, pégala en **Clave de licencia** o arrastra el archivo `license.lic` a la ventana y haz clic en **Activar**.
+
+El Mac comprueba la licencia automáticamente en línea y para ello necesita una conexión a Internet al menos una vez cada 90 días. **Comprobar en línea** lanza la comprobación al momento. **Cerrar sesión en este Mac** libera la licencia para otro Mac. **Comprar licencia** lleva a la tienda; con una suscripción, el botón se llama **Gestionar suscripción**.
+
+Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que inicies sesión o actives una licencia. Lo mismo ocurre si una suscripción ha caducado o si el Mac no pudo comprobar la licencia en línea a tiempo. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
 
 ## 2 La interfaz
 
@@ -439,15 +445,16 @@ El menú **Edición** de la barra de menús contiene los mismos comandos que las
 
 ### 6.5 Cuadrícula y ajuste
 
-Arriba, sobre las cabeceras de pista, junto a **BUS**, está el botón de cuadrícula. Muestra el tipo de cuadrícula: **SEC** para segundos, **FRM** para fotogramas. Si la cuadrícula está activada, el texto es azul; si no, gris. Un clic abre el menú:
+En la barra de transporte, detrás de los conmutadores basculantes del zoom, está el botón de cuadrícula. Muestra el valor de cuadrícula: **FRM** para un fotograma, **SEC** para un segundo, **10 S** para diez segundos, **MIN** para un minuto. Si la cuadrícula está activada, el texto es azul; si no, gris. Un clic abre el menú:
 
-| Opción | Efecto |
-|---|---|
-| Ajustar | Activa o desactiva la cuadrícula |
-| Segundos y bordes de región | Al mover, la toma se ajusta a un segundo entero, a la posición de reproducción o al borde de otra toma de la misma pista cuando está cerca. Es el ajuste por defecto. |
-| Fotogramas (25) | Mover, recortar y los rangos de tiempo se ajustan a fotogramas enteros. El número es la frecuencia de imagen del proyecto. |
+| Entrada                                           | Efecto |
+|---------------------------------------------------|--------|
+| Ajustar                                           | Cuadrícula activada o desactivada |
+| 1 fotograma (25), 1 segundo, 10 segundos, 1 minuto | Valor de cuadrícula. Mover, recortar, rangos de tiempo, cursor de reproducción, marcadores, fundidos y puntos de curva se ajustan a este valor. El número tras "fotograma" es la frecuencia de fotogramas del proyecto. Elegir un valor activa a la vez la cuadrícula. |
+| Ajustar a regiones y marcadores                   | El imán: los bordes de clips, los marcadores, los límites de rango y el cursor de reproducción atraen cuando están cerca, también con la cuadrícula desactivada. |
+| Rejilla relativa (mantener el desfase respecto a la rejilla) | Al mover un clip, salta en pasos de cuadrícula y mantiene su desfase respecto a la cuadrícula. |
 
-Elegir un tipo de cuadrícula la activa a la vez. Con la tecla Alt pulsada arrastras libremente, sin cuadrícula. Si una toma tiene un punto de sincronía, al moverla se ajusta el punto de sincronía y no el inicio de la toma. El ajuste se guarda con el proyecto.
+De fábrica, la cuadrícula está desactivada y el imán activado. Con la tecla Alt pulsada arrastras libremente. Si una toma tiene un punto de sincronía, al moverla se ajusta el punto de sincronía y no el inicio de la toma. El ajuste se guarda con el proyecto; los proyectos de versiones anteriores se comportan como antes.
 
 ### 6.6 Posicionar, bloquear posición, punto de sincronía y hora original
 

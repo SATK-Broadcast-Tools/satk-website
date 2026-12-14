@@ -19,13 +19,13 @@ Ce que l'AUTO MIX calcule en mode Assist, le mode Manual le reprend comme point 
 
 |                        | Recommandé                                              | Minimum                                             |
 |------------------------|---------------------------------------------------------|-----------------------------------------------------|
-| Mac                    | Puce Apple (M1 ou plus récente)                         | Mac Intel (fonctionne, mais déconseillé)            |
+| Mac                    | Puce Apple (M1 ou plus récente)                         | Mac Intel avec AVX2 et FMA (fonctionne, déconseillé)            |
 | Système d'exploitation | macOS 14 Sonoma ou ultérieur                            | macOS 14 Sonoma                                     |
 | Mémoire vive           | 32 Go pour des projets de plus de 30 minutes avec vidéo 4K | 16 Go                                            |
 | Stockage               | SSD                                                     | 5 Go libres, plus l'espace pour le matériel du projet |
 | Audio                  | Interface audio avec micro et casque                    | Micro intégré ou micro USB                          |
 
-Sur les Mac Intel et avec moins de 16 Go de mémoire vive, l'app affiche une seule fois, au premier lancement, une remarque sur le matériel. Le pilote audio pour l'enregistrement à distance nécessite macOS 13, la caméra virtuelle macOS 12.3. Ces deux conditions sont remplies avec macOS 14.
+Sur les Mac Intel et avec moins de 16 Go de mémoire vive, l'app affiche une seule fois, au premier lancement, une remarque sur le matériel. Le pilote audio pour l'enregistrement à distance nécessite macOS 13, la caméra virtuelle macOS 12.3. Ces deux conditions sont remplies avec macOS 14. Sur les Mac Intel, l'app nécessite un processeur avec AVX2 et FMA. Tous les Mac Intel pour lesquels Apple propose macOS 14 en disposent ; sur les autres processeurs, l'app affiche un avertissement et ne démarre pas.
 
 ### 1.3 Installation
 
@@ -38,16 +38,22 @@ L'app signale les nouvelles versions par le badge UPDATE dans la barre d'en-têt
 
 ### 1.4 Licence et période d'essai
 
-Au premier lancement s'ouvre la fenêtre « voyzSESSION PRO - Licence ». Vous pouvez tester l'app pendant 7 jours. Un badge dans la barre d'en-tête indique les jours restants.
+Au premier lancement s'ouvre la fenêtre « voyzSESSION PRO - Licence ». De haut en bas, elle affiche l'état de la licence, le contrat de licence, l'essai, la connexion et un champ pour une clé de licence. Vous la rouvrez à tout moment avec **Licence...** dans le menu de l'app ou avec le badge de licence de la barre d'en-tête.
 
-Pour activer la licence :
+Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai ni la connexion ne peuvent démarrer. **Lire le contrat de licence** affiche le contrat dans l'app ; vous le retrouvez ensuite sous **Contrat de licence...** dans le menu de l'app.
 
-1.  Collez la clé de licence reçue par e-mail dans le champ ou faites glisser le fichier `license.lic` sur la fenêtre. Vous pouvez aussi cliquer sur le lien d'activation dans l'e-mail.
-2.  Cliquez sur **Activer**.
+**Essai :** **Démarrer l'essai** débloque toutes les fonctions pendant 7 jours, sans adresse e-mail et une fois par Mac. Une adresse pour les actualités est facultative et nécessite sa propre case. Un badge dans la barre d'en-tête indique les jours restants.
 
-**Acheter une licence** mène à la boutique. Pour un abonnement, le bouton s'appelle **Gérer l'abonnement**. Le badge de licence de la barre d'en-tête rouvre la fenêtre à tout moment.
+**Connexion** après l'achat, sans mot de passe :
 
-À la fin de la période d'essai, l'app continue d'ouvrir des projets, de lire et d'enregistrer ; l'enregistrement du projet et l'export sont bloqués jusqu'à l'activation d'une licence. Il en va de même lorsqu'un abonnement a expiré. La copie de récupération continue dans tous les cas, votre travail n'est pas perdu.
+1.  Saisissez l'adresse e-mail de votre achat et cliquez sur **Envoyer le code**.
+2.  Saisissez le code à 6 chiffres reçu par e-mail et cliquez sur **Se connecter**. Vous pouvez aussi cliquer sur le lien de l'e-mail.
+
+Si vous avez une clé de licence, collez-la sous **Clé de licence** ou faites glisser le fichier `license.lic` sur la fenêtre, puis cliquez sur **Activer**.
+
+Le Mac vérifie la licence automatiquement en ligne et a besoin pour cela d'une connexion Internet au moins une fois tous les 90 jours. **Vérifier en ligne** lance la vérification immédiatement. **Déconnecter ce Mac** libère la licence pour un autre Mac. **Acheter une licence** mène à la boutique ; pour un abonnement, le bouton s'appelle **Gérer l'abonnement**.
+
+À la fin de la période d'essai, l'app continue d'ouvrir des projets, de lire et d'enregistrer ; l'enregistrement du projet et l'export sont bloqués jusqu'à ce que vous vous connectiez ou activiez une licence. Il en va de même lorsqu'un abonnement a expiré ou que le Mac n'a pas pu vérifier la licence en ligne à temps. La copie de récupération continue dans tous les cas, votre travail n'est pas perdu.
 
 ## 2 L'interface
 
@@ -439,15 +445,16 @@ Le menu **Édition** de la barre des menus contient les mêmes commandes que les
 
 ### 6.5 Grille et aimantation
 
-En haut, au-dessus des en-têtes de piste, à côté de **BUS**, se trouve le bouton de grille. Il indique le type de grille : **SEC** pour les secondes, **FRM** pour les images. Si la grille est activée, le texte est bleu, sinon gris. Un clic ouvre le menu :
+Dans la barre de transport, après les interrupteurs à bascule du zoom, se trouve le bouton de grille. Il indique la valeur de grille : **FRM** pour une image, **SEC** pour une seconde, **10 S** pour dix secondes, **MIN** pour une minute. Si la grille est activée, le texte est bleu, sinon gris. Un clic ouvre le menu :
 
-| Commande                       | Effet |
-|--------------------------------|-------|
-| Aimanter                       | Grille activée ou désactivée |
-| Secondes et bords des régions  | Lors du déplacement, le take s'aimante à une seconde entière, à la position de lecture ou au bord d'un autre take de la même piste s'il en est proche. C'est le réglage par défaut. |
-| Images (25)                    | Déplacement, trim et plages s'aimantent sur des images entières. Le nombre est la fréquence d'images du projet. |
+| Commande                                          | Effet |
+|---------------------------------------------------|-------|
+| Aimanter                                          | Grille activée ou désactivée |
+| 1 image (25), 1 seconde, 10 secondes, 1 minute    | Valeur de grille. Déplacement, trim, plages, tête de lecture, marqueurs, fondus et points de courbe s'aimantent sur cette valeur. Le nombre après « image » est la fréquence d'images du projet. Choisir une valeur active en même temps la grille. |
+| Aimanter aux régions et marqueurs                 | L'aimant : bords de clips, marqueurs, limites de plage et tête de lecture attirent lorsqu'ils sont proches, même grille désactivée. |
+| Grille relative (conserver le décalage par rapport à la grille) | Lors du déplacement, un clip avance par pas de grille et conserve son décalage par rapport à la grille. |
 
-Choisir un type de grille active en même temps la grille. Avec la touche Alt enfoncée, vous faites glisser librement, sans grille. Si un take a un point de synchro, c'est le point de synchro qui s'aimante lors du déplacement, et non le début du take. Le réglage est enregistré avec le projet.
+Par défaut, la grille est désactivée et l'aimant activé. Avec la touche Alt enfoncée, vous faites glisser librement. Si un take a un point de synchro, c'est le point de synchro qui s'aimante lors du déplacement, et non le début du take. Le réglage est enregistré avec le projet ; les projets des versions précédentes se comportent comme avant.
 
 ### 6.6 Positionner, verrouiller la position, point de synchro et heure d'origine
 

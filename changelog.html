@@ -234,6 +234,22 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="product-name">pegelWERK voyzSESSION PRO <span class="product-status" data-i18n="cl_st_live">Live</span></div>
 
  <div class="release">
+ <!-- PLATZHALTER 2.2: Zeilen fuer die zwei Pakete, die noch vor dem Release kommen (O-Ton-Spitzengrenze/Sprecher-Ziel/Import-Hinweis; Moduswechsel/AUTO-MIX-Abbruch), erst nach Merge und Messung ergaenzen. Release-Datum am Tag pruefen. -->
+ <span class="release-version">2.2.0</span><span class="release-date">2026-12-14</span>
+ <div class="release-title" data-i18n="cl_od_220_t">Hauptfenster mit Bereichen, Anmeldung per E-Mail-Code, sichere Aufnahme über Stunden, Raster mit Magnet</div>
+ <ul class="release-list">
+ <li data-i18n="cl_od_220_1">Hauptfenster: Video, Prompter und Script Editor sind Bereiche statt Seiten, einzeln ein- und ausblendbar (Kopfleiste, Cmd+1/2/3), mit ziehbaren Trennern; das Projekt merkt sich die Aufteilung. Das Videofenster liegt im Menü Fenster.</li>
+ <li data-i18n="cl_od_220_2">Lizenz: Anmeldung mit E-Mail-Adresse und Code ohne Passwort, ein Gerätezertifikat je Mac mit Online-Abgleich, Testphase 7 Tage ohne E-Mail. Nach der Testphase oder ohne rechtzeitigen Abgleich sind Speichern und Export gesperrt, Projekte und Wiederherstellungskopie bleiben. Der Lizenzvertrag liegt in der App.</li>
+ <li data-i18n="cl_od_220_3">Aufnahme: lange Aufnahmen auf vielen Spuren ohne Wartezeit beim STOP. Eine volle oder zu langsame Platte wird gemeldet, statt still Ton zu verlieren, an der Take-Grenze geht es nahtlos im nächsten Take weiter, unterbrochene Aufnahmen kommen vollständig zurück, und Punch im Lauf beginnt genau am Klick.</li>
+ <li data-i18n="cl_od_220_4">Bearbeiten: Raster mit Rasterwert (1 Bild, 1 s, 10 s, 1 min) und eigenem Magnet-Schalter. Füllwörter entfernen und Wörter im Script Editor löschen rücken in Projekten mit Bild nicht mehr nach, ein Schnitt in einer Blende ändert nichts Hörbares.</li>
+ <li data-i18n="cl_od_220_5">Transkription nur noch bei Bedarf oder per Einstellung, mit wählbarer Sprache. Video-Export abbrechbar, Vorlagen tragen die Werte der Module mit, virtuelle Kamera und Audiotreiber lassen sich entfernen.</li>
+ <li data-i18n="cl_od_220_6">Wiedergabe: automatische Kantenblende auf jeder Spur, auch in der Abhöre; Loop und Sprung ohne Neustart der Kanalzüge; gleichmäßige Abspiellinie; Spracherkennung ohne Aussetzer; auf Intel-Macs schnellere Transkription.</li>
+ <li data-i18n="cl_od_220_7">Sicherheit: die MXF-Werkzeuge sind gegen zwei Lücken der MXF-Bibliothek abgesichert, die Transkription gegen zu kurzen Ton, und die App prüft beim Start ihre eigene Signatur. Voraussetzung: macOS 14, Intel-Macs brauchen AVX2 und FMA.</li>
+ <li data-i18n="cl_od_220_8">Hinweis: Projekte aus 2.1.0 klingen gleich bis auf die Kantenblende, die jetzt auch auf Zuspielspuren wirkt, und den Kompressor einer Zuspielspur, der ab dem ersten Sample greift.</li>
+ </ul>
+ </div>
+
+ <div class="release">
  <span class="release-version">2.1.0</span><span class="release-date">2026-12-06</span>
  <div class="release-title" data-i18n="cl_od_210_t">Gruppen, AUX-Busse und Sidechain, Menü Bearbeiten, Stems und Einzelspuren im Export</div>
  <ul class="release-list">
@@ -631,6 +647,15 @@ const i18n = {
  cl_lc_100_2: 'Two-Pass mit automatischem Refine: Pass 1 misst, Pass 2 korrigiert, Pass 3 verifiziert. Bei Residualwerten über 0,1 LU läuft die Korrektur automatisch nochmal mit getrimmter Verstärkung.',
  cl_lc_100_3: '3-Band LRA-Processor (Linkwitz-Riley 4. Ordnung mit perfekter Rekonstruktion) bringt jede LRA in den Sendekorridor, ohne Pumpen, ohne Phasen-Artefakte.',
  cl_lc_100_4: 'Mono bis 9.1.6 mit BS.1770-konformem LFE-Gewicht. DSP-Engine byte-identisch zum pegelWERK loudness METER PRO, Messen und Korrigieren mit derselben Wahrheit.',
+cl_od_220_t: 'Hauptfenster mit Bereichen, Anmeldung per E-Mail-Code, sichere Aufnahme über Stunden, Raster mit Magnet',
+cl_od_220_1: 'Hauptfenster: Video, Prompter und Script Editor sind Bereiche statt Seiten, einzeln ein- und ausblendbar (Kopfleiste, Cmd+1/2/3), mit ziehbaren Trennern; das Projekt merkt sich die Aufteilung. Das Videofenster liegt im Menü Fenster.',
+cl_od_220_2: 'Lizenz: Anmeldung mit E-Mail-Adresse und Code ohne Passwort, ein Gerätezertifikat je Mac mit Online-Abgleich, Testphase 7 Tage ohne E-Mail. Nach der Testphase oder ohne rechtzeitigen Abgleich sind Speichern und Export gesperrt, Projekte und Wiederherstellungskopie bleiben. Der Lizenzvertrag liegt in der App.',
+cl_od_220_3: 'Aufnahme: lange Aufnahmen auf vielen Spuren ohne Wartezeit beim STOP. Eine volle oder zu langsame Platte wird gemeldet, statt still Ton zu verlieren, an der Take-Grenze geht es nahtlos im nächsten Take weiter, unterbrochene Aufnahmen kommen vollständig zurück, und Punch im Lauf beginnt genau am Klick.',
+cl_od_220_4: 'Bearbeiten: Raster mit Rasterwert (1 Bild, 1 s, 10 s, 1 min) und eigenem Magnet-Schalter. Füllwörter entfernen und Wörter im Script Editor löschen rücken in Projekten mit Bild nicht mehr nach, ein Schnitt in einer Blende ändert nichts Hörbares.',
+cl_od_220_5: 'Transkription nur noch bei Bedarf oder per Einstellung, mit wählbarer Sprache. Video-Export abbrechbar, Vorlagen tragen die Werte der Module mit, virtuelle Kamera und Audiotreiber lassen sich entfernen.',
+cl_od_220_6: 'Wiedergabe: automatische Kantenblende auf jeder Spur, auch in der Abhöre; Loop und Sprung ohne Neustart der Kanalzüge; gleichmäßige Abspiellinie; Spracherkennung ohne Aussetzer; auf Intel-Macs schnellere Transkription.',
+cl_od_220_7: 'Sicherheit: die MXF-Werkzeuge sind gegen zwei Lücken der MXF-Bibliothek abgesichert, die Transkription gegen zu kurzen Ton, und die App prüft beim Start ihre eigene Signatur. Voraussetzung: macOS 14, Intel-Macs brauchen AVX2 und FMA.',
+cl_od_220_8: 'Hinweis: Projekte aus 2.1.0 klingen gleich bis auf die Kantenblende, die jetzt auch auf Zuspielspuren wirkt, und den Kompressor einer Zuspielspur, der ab dem ersten Sample greift.',
 cl_od_210_t: 'Gruppen, AUX-Busse und Sidechain, Menü Bearbeiten, Stems und Einzelspuren im Export',
 cl_od_210_1: 'Routing: AUX-Busse mit Sends, der Ausgang jeder Spur und jedes Busses ist frei wählbar (Master, Gruppe, AUX), Gruppen dürfen in Gruppen laufen, die Laufzeiten aller Wege werden ausgeglichen. VOICE und IT sind gewöhnliche Gruppen.',
 cl_od_210_2: 'Sidechain: der Eingang eines AUX-Busses speist den Detektor von Plugins und von dynamischen EQ-Bändern (Taste SC je Band).',
@@ -832,6 +857,15 @@ cl_od_161_2: 'Behoben: ein gescheiterter Transkriptionslauf wurde als leeres Erg
  cl_lc_100_2: 'Two-pass with automatic refine: pass 1 measures, pass 2 corrects, pass 3 verifies. If the residual is above 0.1 LU, correction runs again with trimmed gain.',
  cl_lc_100_3: '3-band LRA processor (Linkwitz-Riley 4th order with perfect reconstruction) pulls every LRA into the broadcast corridor, no pumping, no phase artefacts.',
  cl_lc_100_4: 'Mono to 9.1.6 with BS.1770-compliant LFE weighting. DSP engine byte-identical to pegelWERK loudness METER PRO, measure and correct with the same truth.',
+cl_od_220_t: 'Main window with panes, sign-in with an e-mail code, safe recording for hours, grid with magnet',
+cl_od_220_1: 'Main window: video, prompter and Script Editor are panes instead of pages, each shown or hidden on its own (header, Cmd+1/2/3), with draggable dividers; the project remembers the layout. The video window is in the Window menu.',
+cl_od_220_2: 'Licence: sign-in with e-mail address and code, no password, one device certificate per Mac with an online check, a 7-day trial without e-mail. After the trial or without a timely check, saving and export are locked; projects and the recovery copy stay. The licence agreement is in the app.',
+cl_od_220_3: 'Recording: long recordings on many tracks without a wait on STOP. A full or too slow disk is reported instead of silently losing audio, at the take limit recording continues seamlessly in the next take, interrupted recordings come back completely, and punching in on the fly starts exactly at the click.',
+cl_od_220_4: 'Editing: grid with a grid value (1 frame, 1 s, 10 s, 1 min) and its own magnet switch. Removing fillers and deleting words in the Script Editor no longer ripple in projects with picture, and a cut inside a fade changes nothing audible.',
+cl_od_220_5: 'Transcription only on demand or by setting, with a selectable language. The video export can be cancelled, templates carry the module values, and the virtual camera and the audio driver can be removed.',
+cl_od_220_6: 'Playback: automatic edge fades on every track, in the monitor too; loop and jump without restarting the channel strips; a steady playhead; speech recognition without dropouts; faster transcription on Intel Macs.',
+cl_od_220_7: 'Security: the MXF tools are protected against two flaws in the MXF library, transcription against very short audio, and the app checks its own signature at start. Requires macOS 14; Intel Macs need AVX2 and FMA.',
+cl_od_220_8: 'Note: projects from 2.1.0 sound the same except for the edge fades, which now also act on playout tracks, and the compressor of a playout track, which now acts from the first sample.',
 cl_od_210_t: 'Groups, AUX buses and sidechain, an Edit menu, stems and single tracks in the export',
 cl_od_210_1: 'Routing: AUX buses with sends, the output of every track and bus is freely selectable (master, group, AUX), groups may feed groups, and the delay of every path is compensated. VOICE and IT are ordinary groups.',
 cl_od_210_2: 'Sidechain: the input of an AUX bus feeds the detector of plugins and of dynamic EQ bands (SC key per band).',

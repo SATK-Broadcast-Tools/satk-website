@@ -216,6 +216,8 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .info-section{max-width:1120px;margin:0 auto;padding:72px 32px 0}
 .info-section h2{font-family:'Arimo',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--mu);margin-bottom:36px}
 .info-row{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.info-row.cols-3{grid-template-columns:repeat(3,1fr)}
+.info-row.cols-2{grid-template-columns:repeat(2,1fr);margin-top:36px}
 .info-item h3{font-size:11px;color:var(--tx);margin-bottom:8px;letter-spacing:.3px}
 .info-item p{font-size:10px;color:var(--mu);line-height:1.8}
 .info-item a{color:var(--ac);text-decoration:none}
@@ -236,7 +238,7 @@ footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255
 @media(max-width:900px){
  nav{padding:14px 20px;gap:12px}
  .grid{grid-template-columns:1fr}
- .info-row{grid-template-columns:1fr 1fr}
+ .info-row,.info-row.cols-3,.info-row.cols-2{grid-template-columns:1fr 1fr}
  .hero{padding:48px 20px 32px} .nav-platforms a{font-size:9px;padding:6px 12px;letter-spacing:1px}
 }
 @media(max-width:720px){
@@ -244,7 +246,7 @@ footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255
  .footer-bar{flex-direction:column;gap:12px;text-align:center}
 }
 @media(max-width:600px){
- .info-row{grid-template-columns:1fr}
+ .info-row,.info-row.cols-3,.info-row.cols-2{grid-template-columns:1fr}
  .nav-links a{display:none} nav{padding:12px 16px;gap:8px}
  .nav-platforms a{font-size:8px;padding:5px 10px;letter-spacing:.8px}
  footer{padding:48px 24px 24px}
@@ -406,14 +408,10 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
 <section class="info-section" id="info">
  <h2 data-i18n="info_title">Licenza &amp; supporto</h2>
- <div class="info-row">
+ <div class="info-row cols-3">
  <div class="info-item">
  <h3 data-i18n="info_lic_h">Licenza</h3>
  <p data-i18n="info_lic_p">Ogni licenza vale per un computer. loudness METER PRO e loudness CORRECT: pagamento unico. voyzSESSION PRO: abbonamento mensile o annuale. Pagamento sicuro tramite Paddle.</p>
- </div>
- <div class="info-item">
- <h3><span data-i18n="info_lic_h">Licenza</span> voyzSESSION PRO</h3>
- <p data-i18n-html="od_lic_note">Per la prova non serve un indirizzo e-mail. Una licenza acquistata la attivi con l’indirizzo e-mail dell’acquisto (link o codice via e-mail); vale per un Mac. L’app verifica la licenza online almeno ogni 90 giorni. Dopo il periodo di prova o senza una verifica tempestiva, salvataggio ed esportazione sono bloccati; dopo la fine dell’abbonamento è bloccata l’esportazione. Apertura, riproduzione e registrazione continuano a funzionare. Dettagli: <a href="/lizenzvertrag-en">contratto di licenza</a>.</p>
  </div>
  <div class="info-item">
  <h3>Updates</h3>
@@ -422,6 +420,12 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="info-item">
  <h3>Support</h3>
  <p data-i18n="info_sup_p">Supporto via email direttamente dallo sviluppatore. Niente code, niente chatbot.</p>
+ </div>
+ </div>
+ <div class="info-row cols-2">
+ <div class="info-item">
+ <h3><span data-i18n="info_lic_h">Licenza</span> voyzSESSION PRO</h3>
+ <p data-i18n-html="od_lic_note">Per la prova non serve un indirizzo e-mail. Una licenza acquistata la attivi con l’indirizzo e-mail dell’acquisto (link o codice via e-mail); vale per un Mac. L’app verifica la licenza online almeno ogni 90 giorni. Dopo il periodo di prova o senza una verifica tempestiva, salvataggio ed esportazione sono bloccati; dopo la fine dell’abbonamento è bloccata l’esportazione. Apertura, riproduzione e registrazione continuano a funzionare. Dettagli: <a href="/lizenzvertrag-en">contratto di licenza</a>.</p>
  </div>
  <div class="info-item">
  <h3 data-i18n="info_sys_h">Requisiti di sistema voyzSESSION PRO</h3>

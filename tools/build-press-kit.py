@@ -25,76 +25,77 @@ ROOT  = pathlib.Path(__file__).resolve().parent.parent
 PRESS = ROOT / "press"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
-VERSION  = "2.1"
-VTAG     = "210"                      # Cache-Buster in den Links: ?v=210
-DATE_DE  = "6. Dezember 2026"
-DATE_EN  = "6 December 2026"
+VERSION  = "2.2"
+VTAG     = "220"                      # Cache-Buster in den Links: ?v=210
+DATE_DE  = "14. Dezember 2026"
+DATE_EN  = "14 December 2026"
 MONTH_DE = "Dezember 2026"
 MONTH_EN = "December 2026"
 
 # ---------------------------------------------------------------- Inhalte ----
 # Eine Quelle für PDF, Textfassung, Kit-Beilagen UND press.html. Wer hier
 # etwas ändert, ändert es ueberall -- vorher liefen die Fassungen auseinander.
+# 2.2 (14.12.2026) neu geschrieben, Fakten am Code und an RELEASE-NOTES-2.2.0.md (App-Repo) belegt.
 # 2.1 (06.12.2026) neu geschrieben, Fakten am Code und an RELEASE-NOTES-2.1.0.md belegt.
 # 2.0 (16./17.11.2026): keine fremden Produktnamen im Text (Nutzerregel 13.10.);
 # Schnittstellen-Namen (Stream Deck, MCU) bleiben, sie beschreiben Kompatibilitaet.
 
 DE = {
  "kicker": "PRESSEMITTEILUNG",
- "headline": f"voyzSESSION PRO {VERSION}: Gruppen, AUX-Busse und Sidechain für die Sprachproduktion, Auslieferung in Stems und Einzelspuren",
- "lead": "Version 2.1 erweitert die DAW für Sprachproduktion um freies Routing mit Gruppen, AUX-Bussen und "
-         "Seitenkette, ein vollständiges Menü Bearbeiten und eine Auslieferung, die Mischung, Stems und "
-         "Einzelspuren in einem Durchgang schreibt. Der AUTO MIX nutzt das neue Routing selbst: Er macht dem "
-         "Sprecher mit dynamischen EQ-Bändern Platz, die im Manual-Modus sichtbar und änderbar sind.",
+ "headline": f"voyzSESSION PRO {VERSION}: Ein Hauptfenster für Bild, Prompter und Skript, Anmeldung per E-Mail-Code und sichere Aufnahme über Stunden",
+ "lead": "Version 2.2 der DAW für Sprachproduktion zeigt Video, Prompter und Script Editor als Bereiche eines "
+         "Hauptfensters, nimmt viele Spuren über Stunden auf, ohne dass Ton still verloren gehen kann, und meldet "
+         "sich per E-Mail-Code statt mit einem Lizenzschlüssel an. Dazu kommen ein Raster mit Rasterwert und "
+         "Magnet und eine Transkription, die nur noch auf Wunsch rechnet.",
  "body": [
   f"<b>Siegburg, {DATE_DE}</b> &ndash; pegelWERK veröffentlicht Version {VERSION} von voyzSESSION PRO, der "
   "DAW für Sprachproduktion. Die Anwendung reicht von der Aufnahme gegen Bild und Skript über die "
   "Klangbearbeitung und eine automatische Mischung, die jede Stimme vorher vermisst, bis zur sendefertigen "
-  "Datei. Alle dafür nötigen Klangbausteine sind enthalten. Version 2.1 erweitert vor allem die Arbeit im "
-  "Manual-Modus, den Tonprofis zum Editieren und Mischen nutzen, und die Auslieferung.",
+  "Datei. Alle dafür nötigen Klangbausteine sind enthalten. Version 2.2 ordnet die Arbeitsfläche neu, macht "
+  "die Aufnahme belastbar für lange Produktionen und stellt die Lizenz auf ein Konto um.",
 
-  "Jede Spur und jeder Bus lässt sich jetzt frei auf den Master, eine Gruppe oder einen AUX-Bus schalten. "
-  "Gruppen dürfen in Gruppen laufen, Sends führen auf AUX-Busse mit eigenem Kanalzug und eigenen "
-  "Insert-Plätzen, und die Laufzeiten aller Wege gleicht die Anwendung aus. Dazu kommen VCA-Fader, "
-  "verknüpfte Spuren, MONO und DIM am Master, Polaritätsumkehr sowie Solo- und Aufnahmeschutz. Ein "
-  "Lautheitsverlauf unter den Spuren zeigt Momentan- und Kurzzeitlautheit der Mischung gegen das Ziel "
-  "des Lautheitsprofils.",
+  "Statt einzelner Seiten gibt es jetzt ein Hauptfenster: Video, Prompter und Script Editor sind Bereiche, "
+  "die sich einzeln ein- und ausblenden lassen, über Tasten in der Kopfleiste oder per Tastatur. Die "
+  "Zeitleiste bleibt immer sichtbar, die Trenner zwischen den Bereichen lassen sich ziehen, und das Projekt "
+  "merkt sich die Aufteilung. Das Videofenster für einen zweiten Bildschirm liegt im Menü Fenster.",
 
-  "Der Eingang eines AUX-Busses kann als Seitenkette dienen, für Plugins ebenso wie für die dynamischen "
-  "Bänder des eingebauten EQ. Der AUTO MIX nutzt das: In den Mischarten Trailer und Beitrag gibt er Musik "
-  "und Atmo dynamische EQ-Bänder, die nur in den Frequenzen der Stimme nachgeben, solange Sprecher oder "
-  "O-Ton zu hören sind. Die Musik bleibt dadurch voller. Im Manual-Modus stehen diese Bänder als "
-  "gewöhnliche Einstellung im EQ und lassen sich ändern. Wer nach dem AUTO MIX die Fader nach Gehör "
-  "zieht, kann das Ergebnis als eigene Mischart sichern.",
+  "Bei der Aufnahme geht kein Ton mehr still verloren. Reicht der Platz auf der Platte nicht, sagt "
+  "voyzSESSION PRO das vor dem Start; wird er knapp, warnt die Anwendung; ist die Platte voll, endet die "
+  "Aufnahme sauber mit allem bis dahin im Take. Kommt die Platte nicht nach, füllt sie die Lücke mit Stille, "
+  "damit alle Spuren synchron bleiben, und meldet es. Erreicht ein Take seine Höchstlänge, läuft die Aufnahme "
+  "nahtlos im nächsten weiter. Beim STOP steht der Take auch nach Stunden auf vielen Spuren sofort bereit, "
+  "und eine unterbrochene Aufnahme kommt nach einem Absturz vollständig zurück. Während der Aufnahme sind "
+  "Scharfschalten, Eingänge und das Bearbeiten mit der Maus gesperrt.",
 
-  "Neu ist außerdem ein vollständiges Menü Bearbeiten mit Undo-Verlauf, Ausschneiden, Bereichen über "
-  "mehrere Spuren, Zeit einfügen und nachrücken, Einrasten in Sekunden oder Frames, Blendenformen, "
-  "Spotten und Render in Place. Tastaturbefehle lassen sich frei belegen. Für die Nachvertonung gibt es "
-  "einen Vorzähler mit Pieptönen und einen Streamer im Bild sowie eine Take-Liste je Einsatz mit "
-  "Bewertung. Rauschminderung steht jetzt auf jeder Spur zur Verfügung.",
+  "Für den Schnitt gibt es ein Raster mit festem Rasterwert von einem Bild bis zu einer Minute und einen "
+  "eigenen Magnet-Schalter, der Clips, Marken und den Abspielkopf anzieht. In Projekten mit Bild rücken das "
+  "Entfernen von Füllwörtern und das Löschen von Wörtern im Script Editor nicht mehr nach, der Ton bleibt "
+  "also am Bild. Die Transkription läuft nur noch, wenn man sie braucht oder einschaltet, und ihre Sprache "
+  "lässt sich festlegen. Beim Abspielen blendet die Anwendung Clip-Kanten auf jeder Spur kurz ein und aus, "
+  "Loop und Sprung laufen ohne Neustart der Kanalzüge, und auf Intel-Macs rechnet die Transkription rund ein "
+  "Drittel schneller.",
 
-  "Beim Export schreibt voyzSESSION PRO neben der Mischung auf Wunsch jede Spur einzeln, mit wählbarem "
-  "Abgriff vom unbearbeiteten Schnitt bis zum Spurausgang, und jede Gruppe und jeden AUX-Bus als Stem. "
-  "Gruppen und Busse lassen sich in der MXF-Belegung als eigene Tonspur ausgeben, bei bis zu 16 Tonspuren "
-  "und Lieferprofilen unter anderem für ARD und ZDF. Eine Export-Warteschlange arbeitet mehrere Projekte "
-  "nacheinander ab. Für den Austausch mit Schnitt und Mischung kommen ein AAF-Export mit Medien, eine "
-  "Musikmeldung als CSV und PDF, das Lesen von BWF-Zeitstempeln, die Suche nach passenden "
-  "Feldrekorder-Kanälen und ein Reconform nach geändertem Bildschnitt hinzu.",
+  "Die Lizenz hängt jetzt an einem Konto ohne Passwort: Man meldet sich mit der E-Mail-Adresse und einem "
+  "Code an, jeder Mac erhält ein Gerätezertifikat und gleicht es in Abständen online ab. Die Testphase dauert "
+  "sieben Tage und startet ohne E-Mail-Adresse. Nach der Testphase oder ohne rechtzeitigen Abgleich sind "
+  "Speichern und Export gesperrt, die Projekte und die Wiederherstellungskopie bleiben erhalten. Der "
+  "Lizenzvertrag liegt in der Anwendung und ist ohne Netz lesbar.",
 
-  "Alle Berechnungen laufen auf dem eigenen Rechner, es werden keine Daten in eine Cloud geladen. "
-  "voyzSESSION PRO 2.1 läuft ab macOS 14 Sonoma. Empfohlen wird ein Mac mit Apple-Prozessor (M1 oder "
-  "neuer) und mindestens 16 GB Arbeitsspeicher, weil AUTO MIX, Entrauschen und Transkription dort "
-  "deutlich schneller laufen.",
+  "Klangbearbeitung, Mischung und Transkription laufen auf dem eigenen Rechner, es werden keine Projekte in "
+  "eine Cloud geladen; ins Netz gehen die Lizenzprüfung und die Abfrage nach Updates. voyzSESSION PRO 2.2 "
+  "läuft ab macOS 14 Sonoma, auf Intel-Macs mit einem Prozessor mit AVX2 und FMA. Empfohlen wird ein Mac mit "
+  "Apple-Prozessor (M1 oder neuer) und mindestens 16 GB Arbeitsspeicher, weil AUTO MIX, Entrauschen und "
+  "Transkription dort deutlich schneller laufen.",
  ],
  "bullets_h": f"NEU IN {VERSION}",
  "bullets": [
-  "Freies Routing: Ausgang jeder Spur und jedes Busses wählbar, Gruppen in Gruppen, AUX-Busse mit Sends, Laufzeitausgleich über alle Wege",
-  "Sidechain aus einem AUX-Bus für Plugins und für die dynamischen Bänder des eingebauten EQ",
-  "AUTO MIX macht dem Sprecher mit dynamischen EQ-Bändern Platz, im Manual-Modus sichtbar und änderbar; eigene Mischarten aus den Fadern",
-  "Mixer mit VCA-Fadern, verknüpften Spuren, MONO und DIM, Polarität, Solo- und Aufnahmeschutz und Lautheitsverlauf als Bahn",
-  "Menü Bearbeiten mit Undo-Verlauf, Bereichen über mehrere Spuren, Zeit einfügen, Einrasten, Blendenformen, Render in Place und freien Tastaturbefehlen",
-  "Auslieferung in Stems und Einzelspuren mit wählbarem Abgriff, Gruppen in der MXF-Belegung, Export-Warteschlange über mehrere Projekte",
-  "Austausch: AAF-Export mit Medien, Musikmeldung, BWF-Zeitstempel, Feldrekorder-Kanäle, Reconform",
+  "Hauptfenster mit Video, Prompter und Script Editor als Bereiche, einzeln ein- und ausblendbar, mit ziehbaren Trennern",
+  "Aufnahme ohne stillen Tonverlust: Platzprüfung, Meldung bei voller oder zu langsamer Platte, nahtloser Folge-Take, vollständige Wiederherstellung",
+  "Lange Mehrspur-Aufnahmen ohne Wartezeit beim STOP, Punch im Lauf genau am Klick",
+  "Raster mit Rasterwert und Magnet; Füllwörter und Wörter löschen ohne Nachrücken in Projekten mit Bild",
+  "Transkription bei Bedarf mit wählbarer Sprache, auf Intel-Macs rund ein Drittel schneller",
+  "Anmeldung per E-Mail-Code, Gerätezertifikat je Mac, Testphase ohne E-Mail, Lizenzvertrag in der Anwendung",
+  "Kantenblende auf jeder Spur, Loop und Sprung ohne Neustart der Kanalzüge, abgesicherte MXF-Werkzeuge",
  ],
   "avail_h": "VERFÜGBARKEIT",
  "avail": f"voyzSESSION PRO {VERSION} steht ab sofort auf pegelwerk.com zum Download bereit. Für Bestandskunden "
@@ -116,7 +117,8 @@ DE = {
   ("Produkt", "voyzSESSION PRO &ndash; DAW für Sprachproduktion mit AUTO MIX und Manual-Modus nach DAW-Standard"),
   ("Kategorie", "Voice-over- und Podcast-Produktion, Audio-Postproduktion, Broadcast-Auslieferung"),
   ("Systeme", "macOS 14 Sonoma oder neuer &middot; empfohlen: Mac mit Apple-Prozessor (M1 oder neuer) und "
-              "16 GB Arbeitsspeicher, 32 GB für lange Projekte mit 4K-Video &middot; Intel-Macs laufen weiterhin "
+              "16 GB Arbeitsspeicher, 32 GB für lange Projekte mit 4K-Video &middot; Intel-Macs mit AVX2 und FMA (alle, für "
+              "die Apple macOS 14 anbietet) "
               "&middot; iPadOS als eigene App"),
   ("Arbeitsweisen", "Assist-Modus mit Auto Edit, Auto DSP und AUTO MIX &middot; Manual-Modus mit Kanalzügen, "
                     "Gruppen, AUX-Bussen, VCA-Fadern, Master-Fader und Automation in Read, Touch, Latch, Write und Trim"),
@@ -134,15 +136,16 @@ DE = {
   ("Aufnahme", "Direkt in den Projektordner, 32 Bit Fließkomma &middot; Overdub gegen Video oder Skript &middot; "
                "V-PUNCH, der sprachgesteuerte Ein- und Ausstieg &middot; sprachsynchroner Prompter, auch für "
                "PDF-Skripte &middot; Mehrspur &middot; Kabinenfenster für den Monitor beim Sprecher &middot; "
-               "Auto Input, Software- und Hardware-Monitoring"),
+               "Auto Input, Software- und Hardware-Monitoring &middot; Platzprüfung, Meldung bei voller Platte, nahtloser "
+               "Folge-Take, Wiederherstellung unterbrochener Aufnahmen"),
   ("Bearbeitung", "Menü Bearbeiten mit Undo-Verlauf &middot; Bereiche über mehrere Spuren, Zeit einfügen und "
-                  "nachrücken &middot; Einrasten in Sekunden oder Frames &middot; Blendenformen &middot; Spotten, "
+                  "nachrücken &middot; Raster mit Rasterwert (ein Bild bis eine Minute) und Magnet &middot; Blendenformen &middot; Spotten, "
                   "Sync-Punkt, Render in Place &middot; freie Tastaturbefehle &middot; Medienablage mit Suche und "
                   "Vorhören auf Zielpegel &middot; Take auf eine Bildlücke dehnen &middot; Takes je Einsatz &middot; "
                   "Sitzungsvorlagen &middot; Kapitel für Podcasts"),
   ("Plugins", "AU und VST3, Insert-Plätze auf jeder Spur, jeder Gruppe, jedem AUX-Bus und dem Master &middot; "
               "Sidechain-Eingang aus einem AUX-Bus"),
-  ("Transkription", "Offline und wortgenau, Sprachmodell im Programm &middot; Script-Editor mit korrigierbarem "
+  ("Transkription", "Offline und wortgenau, Sprachmodell im Programm, bei Bedarf, Sprache wählbar &middot; Script-Editor mit korrigierbarem "
                     "Transkript &middot; Untertitel als SubRip (.srt) und WebVTT (.vtt)"),
   ("Lautheitsprofile", "EBU R128, ATSC A/85, ARIB TR-B32, OP-59, CST-RT-040 &middot; Podcast (-16 LUFS), YouTube "
                      "(-14 LUFS), Hörbuch, Doku, Sport &middot; Studio 0 dB ohne Normalisierung"),
@@ -156,72 +159,77 @@ DE = {
   ("Schnittstellen", "Virtuelle Kamera und virtuelles Audiogerät &middot; Mackie MCU &middot; Elgato Stream Deck "
                      "&middot; OSC"),
   ("Sprachen", "Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch"),
-  ("Datenschutz", "Alles läuft lokal auf dem eigenen Rechner: kein Cloud-Sync, kein Upload, kein Streaming"),
+  ("Datenschutz", "Klangbearbeitung, Mischung und Transkription laufen lokal: kein Cloud-Sync, kein Upload, "
+                  "kein Streaming &middot; ins Netz gehen nur Lizenzprüfung und Update-Abfrage"),
   ("Technik", "Nativ in C++"),
+  ("Lizenz", "Konto ohne Passwort, Anmeldung per E-Mail-Code &middot; Gerätezertifikat je Mac mit "
+             "Online-Abgleich &middot; Lizenzvertrag in der Anwendung"),
   ("Preis", "Abo 29,99 EUR im Monat oder 299 EUR im Jahr, inkl. MwSt., monatlich kündbar &middot; sieben Tage "
             "kostenlos testen, ohne Konto und ohne E-Mail"),
   ("Version", f"{VERSION} ({MONTH_DE})"),
   ("Hersteller", "pegelWERK &ndash; Sascha Hömske, Siegburg, Deutschland"),
   ("Web", "pegelwerk.com &middot; info@pegelwerk.com"),
  ],
- "card_summary": f"Stand {MONTH_DE}, Version {VERSION}. Die DAW für Sprachproduktion mit freiem Routing über "
-                 "Gruppen und AUX-Busse, Sidechain, einem vollständigen Menü Bearbeiten und Auslieferung in Stems und "
-                 "Einzelspuren. Der AUTO MIX macht dem Sprecher mit dynamischen EQ-Bändern Platz, die im "
-                 "Manual-Modus sichtbar bleiben. Ab macOS 14, kostenloses Update für Bestandskunden.",
+ "card_summary": f"Stand {MONTH_DE}, Version {VERSION}. Die DAW für Sprachproduktion mit einem Hauptfenster "
+                 "für Video, Prompter und Script Editor, Aufnahmen über Stunden ohne stillen Tonverlust, Raster mit "
+                 "Magnet und Anmeldung per E-Mail-Code. Ab macOS 14, kostenloses Update für Bestandskunden.",
 }
 
 EN = {
  "kicker": "PRESS RELEASE",
- "headline": f"voyzSESSION PRO {VERSION}: Groups, AUX buses and sidechain for voice production, delivery in stems and single tracks",
- "lead": "Version 2.1 adds free routing with groups, AUX buses and sidechain to the DAW for voice production, "
-         "together with a complete Edit menu and a delivery that writes the mix, stems and single tracks in one "
-         "pass. AUTO MIX uses the new routing itself: it makes room for the narrator with dynamic EQ bands that "
-         "are visible and editable in manual mode.",
+ "headline": f"voyzSESSION PRO {VERSION}: One main window for picture, prompter and script, sign-in with an e-mail code and safe recording for hours",
+ "lead": "Version 2.2 of the DAW for voice production shows video, prompter and Script Editor as panes of one "
+         "main window, records many tracks for hours without any audio getting lost silently, and signs in with "
+         "an e-mail code instead of a licence key. Also new are a grid with a grid value and a magnet, and a "
+         "transcription that only runs when asked to.",
  "body": [
   f"<b>Siegburg, {DATE_EN}</b> &ndash; pegelWERK releases version {VERSION} of voyzSESSION PRO, the DAW for "
   "voice production. The application covers recording against picture and script, sound processing and an "
   "automatic mix that measures every voice first, all the way to the finished broadcast file. Every sound "
-  "processor the work needs is included. Version 2.1 mainly extends manual mode, which sound professionals "
-  "use for editing and mixing, and the delivery.",
+  "processor the work needs is included. Version 2.2 reorganises the workspace, makes recording robust for "
+  "long productions and moves the licence to an account.",
 
-  "Every track and every bus can now be routed freely to the master, a group or an AUX bus. Groups may feed "
-  "groups, sends go to AUX buses with their own channel strip and insert slots, and the application "
-  "compensates the delay of every path. Also new are VCA faders, linked tracks, MONO and DIM on the master, "
-  "polarity invert, and solo and record safe. A loudness history below the tracks shows the momentary and "
-  "short-term loudness of the mix against the target of the loudness profile.",
+  "Instead of separate pages there is now one main window: video, prompter and Script Editor are panes that "
+  "can be shown or hidden one by one, with keys in the header or from the keyboard. The timeline always stays "
+  "visible, the dividers between the panes can be dragged, and the project remembers the layout. The video "
+  "window for a second screen is in the Window menu.",
 
-  "The input of an AUX bus can serve as a sidechain, for plugins as well as for the dynamic bands of the "
-  "built-in EQ. AUTO MIX makes use of this: in the trailer and report mix styles it gives music and ambience "
-  "dynamic EQ bands that only give way in the frequencies of the voice while the narrator or original sound "
-  "is speaking. The music stays fuller as a result. In manual mode these bands are an ordinary EQ setting "
-  "and can be changed. Anyone who adjusts the faders by ear after AUTO MIX can save the result as their own "
-  "mix style.",
+  "No audio gets lost silently while recording any more. If the disk does not have enough room, voyzSESSION "
+  "PRO says so before the start; when space runs low, the application warns; when the disk is full, the "
+  "recording ends cleanly with everything up to that point in the take. If the disk cannot keep up, the gap is "
+  "filled with silence so all tracks stay in sync, and the application reports it. When a take reaches its "
+  "maximum length, recording continues seamlessly in the next one. On STOP the take is ready at once, even "
+  "after hours on many tracks, and an interrupted recording comes back completely after a crash. While "
+  "recording, arming, inputs and editing with the mouse are locked.",
 
-  "Also new is a complete Edit menu with undo history, cut, ranges across several tracks, insert and ripple "
-  "delete time, snap to seconds or frames, fade shapes, spotting and render in place. Keyboard shortcuts "
-  "can be assigned freely. For ADR there is a count-in with beeps and a streamer on the picture, plus a take "
-  "list per cue with rating. Noise reduction is now available on every track.",
+  "For editing there is a grid with a fixed grid value from one frame to one minute and a separate magnet "
+  "switch that pulls to clips, markers and the playhead. In projects with picture, removing fillers and "
+  "deleting words in the Script Editor no longer ripple, so the audio stays with the picture. Transcription "
+  "only runs when needed or switched on, and its language can be set. During playback the application fades "
+  "clip edges briefly on every track, loop and jump run without restarting the channel strips, and on Intel "
+  "Macs transcription runs about a third faster.",
 
-  "On export, voyzSESSION PRO can write every track on its own next to the mix, with a selectable tap from "
-  "the unprocessed edit to the track output, and every group and AUX bus as a stem. Groups and buses can be "
-  "placed in the MXF allocation as their own sound track, with up to 16 sound tracks and delivery profiles "
-  "for ARD and ZDF among others. An export queue works through several projects in a row. For exchange with "
-  "editing and mixing there is AAF export with media, a music cue sheet as CSV and PDF, reading of BWF time "
-  "stamps, a search for matching field recorder channels and reconform after a changed picture edit.",
+  "The licence now lives in an account without a password: you sign in with your e-mail address and a code, "
+  "every Mac gets a device certificate and checks it online at intervals. The trial lasts seven days and "
+  "starts without an e-mail address. After the trial or without a timely check, saving and export are locked; "
+  "the projects and the recovery copy are kept. The licence agreement is part of the application and can be "
+  "read offline.",
 
-  "All processing runs on your own machine, no data is uploaded to a cloud. voyzSESSION PRO 2.1 runs on "
-  "macOS 14 Sonoma or later. A Mac with Apple silicon (M1 or newer) and at least 16 GB of memory is "
-  "recommended, because AUTO MIX, noise reduction and transcription run much faster there.",
+  "Sound processing, mixing and transcription run on your own machine, no projects are uploaded to a cloud; "
+  "only the licence check and the update check go online. voyzSESSION PRO 2.2 runs on macOS 14 Sonoma or "
+  "later, on Intel Macs with a processor with AVX2 and FMA. A Mac with Apple silicon (M1 or newer) and at "
+  "least 16 GB of memory is recommended, because AUTO MIX, noise reduction and transcription run much faster "
+  "there.",
  ],
  "bullets_h": f"NEW IN {VERSION}",
  "bullets": [
-  "Free routing: output of every track and bus selectable, groups into groups, AUX buses with sends, delay compensation across all paths",
-  "Sidechain from an AUX bus for plugins and for the dynamic bands of the built-in EQ",
-  "AUTO MIX makes room for the narrator with dynamic EQ bands, visible and editable in manual mode; your own mix styles from the faders",
-  "Mixer with VCA faders, linked tracks, MONO and DIM, polarity, solo and record safe, and the loudness history as a lane",
-  "Edit menu with undo history, ranges across several tracks, insert time, snap, fade shapes, render in place and free keyboard shortcuts",
-  "Delivery in stems and single tracks with a selectable tap, groups in the MXF allocation, export queue across several projects",
-  "Exchange: AAF export with media, music cue sheet, BWF time stamps, field recorder channels, reconform",
+  "Main window with video, prompter and Script Editor as panes, each shown or hidden on its own, with draggable dividers",
+  "Recording without silent audio loss: space check, notice on a full or too slow disk, seamless next take, complete recovery",
+  "Long multitrack recordings without a wait on STOP, punch in on the fly exactly at the click",
+  "Grid with grid value and magnet; removing fillers and words without ripple in projects with picture",
+  "Transcription on demand with a selectable language, about a third faster on Intel Macs",
+  "Sign-in with an e-mail code, device certificate per Mac, trial without e-mail, licence agreement in the application",
+  "Edge fades on every track, loop and jump without restarting the channel strips, hardened MXF tools",
  ],
   "avail_h": "AVAILABILITY",
  "avail": f"voyzSESSION PRO {VERSION} is available for download at pegelwerk.com. The update is free for existing "
@@ -242,7 +250,8 @@ EN = {
   ("Product", "voyzSESSION PRO &ndash; DAW for voice production with AUTO MIX and a manual mode built to DAW standard"),
   ("Category", "Voice-over and podcast production, audio post production, broadcast delivery"),
   ("Systems", "macOS 14 Sonoma or later &middot; recommended: Mac with Apple silicon (M1 or newer) and 16 GB of "
-              "memory, 32 GB for long projects with 4K video &middot; Intel Macs still run &middot; iPadOS as a "
+              "memory, 32 GB for long projects with 4K video &middot; Intel Macs with AVX2 and FMA (all for which Apple "
+              "offers macOS 14) &middot; iPadOS as a "
               "separate app"),
   ("Modes", "Assist mode with auto edit, auto DSP and AUTO MIX &middot; manual mode with channel strips, groups, "
             "AUX buses, VCA faders, master fader and automation in read, touch, latch, write and trim"),
@@ -261,15 +270,16 @@ EN = {
   ("Recording", "Straight into the project folder, 32-bit float &middot; overdub against video or script &middot; "
                 "V-PUNCH, the voice-driven punch in and out &middot; speech-synced prompter, PDF scripts included "
                 "&middot; multitrack &middot; booth window for the narrator's monitor &middot; auto input, "
-                "software and hardware monitoring"),
+                "software and hardware monitoring &middot; space check, notice on a full disk, seamless next take, "
+                "recovery of interrupted recordings"),
   ("Editing", "Edit menu with undo history &middot; ranges across several tracks, insert and ripple delete time "
-              "&middot; snap to seconds or frames &middot; fade shapes &middot; spot, sync point, render in place "
+              "&middot; grid with a grid value (one frame to one minute) and magnet &middot; fade shapes &middot; spot, sync point, render in place "
               "&middot; free keyboard shortcuts &middot; media pool with search and auditioning at target level "
               "&middot; fit a take to a picture gap &middot; takes per cue &middot; session templates &middot; "
               "podcast chapters"),
   ("Plugins", "AU and VST3, insert slots on every track, group, AUX bus and the master &middot; sidechain input "
               "from an AUX bus"),
-  ("Transcription", "Offline and word-accurate, speech model built in &middot; script editor with correctable "
+  ("Transcription", "Offline and word-accurate, speech model built in, on demand, language selectable &middot; script editor with correctable "
                     "transcript &middot; subtitles as SubRip (.srt) and WebVTT (.vtt)"),
   ("Loudness profiles", "EBU R128, ATSC A/85, ARIB TR-B32, OP-59, CST-RT-040 &middot; podcast (-16 LUFS), YouTube "
                         "(-14 LUFS), audiobook, documentary, sport &middot; studio 0 dB without normalisation"),
@@ -283,18 +293,20 @@ EN = {
   ("Interfaces", "Virtual camera and virtual audio device &middot; Mackie MCU &middot; Elgato Stream Deck "
                  "&middot; OSC"),
   ("Languages", "German, English, French, Spanish, Italian, Portuguese"),
-  ("Privacy", "Everything runs locally on your own machine: no cloud sync, no upload, no streaming"),
+  ("Privacy", "Sound processing, mixing and transcription run locally: no cloud sync, no upload, no streaming "
+              "&middot; only the licence check and the update check go online"),
   ("Technology", "Native C++"),
+  ("Licence", "Account without a password, sign-in with an e-mail code &middot; device certificate per Mac "
+              "with an online check &middot; licence agreement in the application"),
   ("Price", "Subscription EUR 29.99 per month or EUR 299 per year, VAT included, cancellable monthly &middot; "
             "seven-day free trial, no account and no email"),
   ("Version", f"{VERSION} ({MONTH_EN})"),
   ("Vendor", "pegelWERK &ndash; Sascha Hömske, Siegburg, Germany"),
   ("Web", "pegelwerk.com &middot; info@pegelwerk.com"),
  ],
- "card_summary": f"As of {MONTH_EN}, version {VERSION}. The DAW for voice production with free routing through "
-                 "groups and AUX buses, sidechain, a complete Edit menu and delivery in stems and single tracks. "
-                 "AUTO MIX makes room for the narrator with dynamic EQ bands that stay visible in manual mode. "
-                 "macOS 14 or later, free update for existing customers.",
+ "card_summary": f"As of {MONTH_EN}, version {VERSION}. The DAW for voice production with one main window for "
+                 "video, prompter and Script Editor, recording for hours without silent audio loss, a grid with "
+                 "magnet and sign-in with an e-mail code. macOS 14 or later, free update for existing customers.",
 }
 
 # ------------------------------------------------------------- Gestaltung ----

@@ -47,7 +47,7 @@ Para ativar a licença:
 
 **Comprar licença** leva à loja. Numa subscrição, o botão chama-se **Gerir subscrição**. Através da etiqueta de licença na barra superior, volta a abrir a janela em qualquer momento.
 
-Depois de terminado o período de teste, a app continua a funcionar com limitações e emite a cada minuto um breve som de lembrete. Se uma subscrição tiver expirado, a exportação fica bloqueada.
+Depois de terminado o período de teste, a app continua a abrir projetos, reproduzir e gravar; guardar e exportar ficam bloqueados até ativar uma licença. O mesmo acontece se uma subscrição tiver expirado. A cópia de recuperação continua em todos os casos, pelo que o seu trabalho não se perde.
 
 ## 2 A interface
 

@@ -47,7 +47,7 @@ So aktivieren Sie die Lizenz:
 
 **Lizenz kaufen** führt zum Shop. Bei einem Abo heißt der Knopf **Abo verwalten**. Über das Lizenzschild in der Kopfleiste öffnen Sie das Fenster jederzeit wieder.
 
-Nach Ablauf der Testphase läuft die App eingeschränkt weiter und gibt jede Minute einen kurzen Erinnerungston aus. Ist ein Abo abgelaufen, ist der Export gesperrt.
+Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie eine Lizenz aktivieren. Dasselbe gilt, wenn ein Abo abgelaufen ist. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
 
 ## 2 Die Oberfläche
 

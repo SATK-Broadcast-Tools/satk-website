@@ -47,7 +47,7 @@ Pour activer la licence :
 
 **Acheter une licence** mène à la boutique. Pour un abonnement, le bouton s'appelle **Gérer l'abonnement**. Le badge de licence de la barre d'en-tête rouvre la fenêtre à tout moment.
 
-À la fin de la période d'essai, l'app continue de fonctionner de manière limitée et émet chaque minute un bref signal de rappel. Lorsqu'un abonnement a expiré, l'export est bloqué.
+À la fin de la période d'essai, l'app continue d'ouvrir des projets, de lire et d'enregistrer ; l'enregistrement du projet et l'export sont bloqués jusqu'à l'activation d'une licence. Il en va de même lorsqu'un abonnement a expiré. La copie de récupération continue dans tous les cas, votre travail n'est pas perdu.
 
 ## 2 L'interface
 

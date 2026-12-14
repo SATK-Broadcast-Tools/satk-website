@@ -47,7 +47,7 @@ To activate the license:
 
 **Buy License** leads to the shop. With a subscription, the button is called **Manage subscription**. You can reopen the window at any time with the license badge in the header bar.
 
-When the trial period has ended, the app keeps running with restrictions and plays a short reminder tone every minute. If a subscription has expired, export is locked.
+When the trial period has ended, the app still opens projects, plays back and records; saving and export are locked until you activate a license. The same applies when a subscription has expired. The recovery copy keeps running in every case, so your work is not lost.
 
 ## 2 The interface
 

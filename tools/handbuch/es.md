@@ -47,7 +47,7 @@ Así activas la licencia:
 
 **Comprar licencia** lleva a la tienda. Con una suscripción, el botón se llama **Gestionar suscripción**. Con la etiqueta de licencia de la barra superior vuelves a abrir la ventana en cualquier momento.
 
-Al terminar el periodo de prueba, la app sigue funcionando con limitaciones y emite cada minuto un breve tono de recordatorio. Si una suscripción ha caducado, la exportación queda bloqueada.
+Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que actives una licencia. Lo mismo ocurre si una suscripción ha caducado. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
 
 ## 2 La interfaz
 

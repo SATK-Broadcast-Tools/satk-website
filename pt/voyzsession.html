@@ -253,7 +253,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media(max-width:520px){.tour-tab{padding:9px 12px;font-size:11px;letter-spacing:.08em}}
 
-/* ── Karten (Neu in 2.1 / Highlights) ────────────────────────────────── */
+/* ── Karten (Neu in 2.2 / Highlights) ────────────────────────────────── */
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .feature{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:32px 28px;transition:transform .3s ease,border-color .3s ease}
 .feature:hover{transform:translateY(-3px);border-color:rgba(18,208,255,.22)}
@@ -600,42 +600,42 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </div>
 
 
-<!-- ╔══ Neu in 2.1 ═════════════════════════════════════════════════════╗ -->
+<!-- ╔══ Neu in 2.2 ═════════════════════════════════════════════════════╗ -->
 <section class="section" id="new">
- <p class="eyebrow" data-i18n="n_label">Novidades da versão 2.1</p>
- <h2 class="section-h2" data-i18n="n_title">Encaminhamento, edição e entrega</h2>
- <p class="section-intro" data-i18n="n_intro">A versão 2.1 acrescenta grupos e buses AUX com sidechain, um menu Editar completo e a exportação de stems e faixas individuais numa só passagem.</p>
+ <p class="eyebrow" data-i18n="n_label">Novidades da versão 2.2</p>
+ <h2 class="section-h2" data-i18n="n_title">Área de trabalho, gravação e licença</h2>
+ <p class="section-intro" data-i18n="n_intro">A versão 2.2 mostra o vídeo, o prompter e o Script Editor como áreas de uma janela principal, grava muitas faixas durante horas sem perder som em silêncio e inicia sessão com um código por e-mail.</p>
 
  <div class="features new">
  <div class="feature">
- <div class="feature-icon">Routing</div>
- <h3 data-i18n="n1_h">Grupos e buses AUX</h3>
- <p data-i18n="n1_p">A saída de cada faixa e de cada bus é escolhida livremente: master, grupo, bus AUX ou nenhuma saída. Os grupos podem ser encaminhados para outros grupos e os buses têm envios próprios. A app compensa automaticamente a latência de todos os caminhos do sinal.</p>
+ <div class="feature-icon">Workspace</div>
+ <h3 data-i18n="n1_h">Uma janela principal</h3>
+ <p data-i18n="n1_p">Vídeo, prompter e Script Editor são áreas em vez de páginas e mostram-se ou ocultam-se em separado, na barra superior ou com Cmd+1, 2 e 3. A linha de tempo fica sempre visível, os separadores podem ser arrastados e o projeto guarda a disposição.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Sidechain</div>
- <h3 data-i18n="n2_h">Sidechain para plug-ins e EQ</h3>
- <p data-i18n="n2_p">O sinal de entrada de um bus AUX controla o detetor de um plug-in ou uma banda de EQ dinâmica. Nos estilos de mistura Trailer e Reportagem, o AUTO MIX cria para isso uma chave de voz, de modo que música e ambiente só cedem nas gamas de frequência da voz e do som original.</p>
+ <div class="feature-icon">Recording</div>
+ <h3 data-i18n="n2_h">Gravação segura durante horas</h3>
+ <p data-i18n="n2_p">Antes de começar, a app verifica o espaço em disco, avisa a tempo e termina a gravação de forma limpa quando o disco está cheio. No limite de um take, a gravação continua sem interrupção no take seguinte, e uma gravação interrompida é recuperada por completo após uma falha.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Edit</div>
- <h3 data-i18n="n3_h">Menu Editar</h3>
- <p data-i18n="n3_p">Cada edição aparece com o nome no histórico de anulação; um clique aí anula tudo até esse passo. Cortar, copiar e colar funcionam para vários clips e para intervalos em várias faixas. Se for inserido tempo num ponto, tudo o que vem depois desloca-se para trás; se for apagado um intervalo, o resto avança. Clips, automação e marcadores mantêm-se sincronizados. A isto juntam-se uma grelha em segundos ou fotogramas, cinco formas de fade e atalhos de teclado livremente atribuíveis.</p>
+ <div class="feature-icon">Grid</div>
+ <h3 data-i18n="n3_h">Grelha e íman</h3>
+ <p data-i18n="n3_p">A grelha ajusta-se a 1 fotograma, 1 s, 10 s ou 1 min, e o íman atrai para clips, marcadores e o cursor de reprodução. Em projetos com imagem, remover palavras de preenchimento ou apagar palavras já não desloca o resto: o som fica alinhado com a imagem.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Stems</div>
- <h3 data-i18n="n4_h">Stems e faixas individuais</h3>
- <p data-i18n="n4_p">Uma exportação gera a mistura, um stem por grupo e bus AUX e, se desejado, cada faixa individualmente: em bruto, com o canal ou com fader e pan. No MXF, grupos e buses AUX podem ocupar uma faixa de áudio própria. A fila de exportação processa trabalhos de vários projetos uns após os outros.</p>
+ <div class="feature-icon">AUTO MIX</div>
+ <h3 data-i18n="n4_h">AUTO MIX e som direto</h3>
+ <p data-i18n="n4_p">As faixas de som direto ficam abaixo da escala total depois do seu canal e seguem o alvo do locutor. Após uma importação, a app assinala faixas duplicadas ou quase vazias. O AUTO MIX pode ser cancelado de imediato.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Mixer</div>
- <h3 data-i18n="n5_h">Mesa de mistura</h3>
- <p data-i18n="n5_p">Os faders VCA controlam várias faixas em conjunto e as ligações associam volume, mute, solo e gravação. O master tem MONO e DIM para a escuta; cada faixa, um inversor de polaridade e proteção de solo e de gravação. A curva de loudness da mistura aparece numa linha própria por baixo das faixas.</p>
+ <div class="feature-icon">License</div>
+ <h3 data-i18n="n5_h">Sessão com código por e-mail</h3>
+ <p data-i18n="n5_p">A licença está ligada a uma conta sem palavra-passe: introduza o endereço de e-mail e depois o código recebido. A avaliação dura sete dias e começa sem endereço de e-mail. O contrato de licença está incluído na app.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Interchange</div>
- <h3 data-i18n="n6_h">Intercâmbio com a montagem</h3>
- <p data-i18n="n6_p">As sequências podem ser importadas como AAF e exportadas como AAF com os média copiados. O reconform adapta o projeto a uma montagem alterada com base na EDL de imagem antiga e na nova. Para um clip com carimbo de tempo BWF, a app encontra as gravações multicanal correspondentes de um gravador de campo.</p>
+ <div class="feature-icon">Playback</div>
+ <h3 data-i18n="n6_h">Reprodução e transcrição</h3>
+ <p data-i18n="n6_p">As extremidades dos clips recebem um fade curto em cada faixa, loop e saltos funcionam sem reiniciar os canais, e ao mudar entre Assist e Manual os canais estabilizam um após o outro. A transcrição só calcula quando é preciso, no idioma escolhido.</p>
  </div>
  </div>
 </section>
@@ -1004,21 +1004,21 @@ const i18n = {'pt-PT': {
 "t_audio": "AUDIO: o Script Editor. A gravação aparece como transcrição; um clique numa palavra salta para ela, apagá-la corta-a.",
 "t_edit": "EDIT: a timeline. Cada faixa mostra o seu papel e, por baixo, está a curva de loudness da mistura com alvo e tolerância.",
 "t_mixer": "MIXER: canais com módulos de som, inserts e envios, além de grupos, buses AUX e o master com medição de loudness.",
-"n_label": "Novidades da versão 2.1",
-"n_title": "Encaminhamento, edição e entrega",
-"n_intro": "A versão 2.1 acrescenta grupos e buses AUX com sidechain, um menu Editar completo e a exportação de stems e faixas individuais numa só passagem.",
-"n1_h": "Grupos e buses AUX",
-"n1_p": "A saída de cada faixa e de cada bus é escolhida livremente: master, grupo, bus AUX ou nenhuma saída. Os grupos podem ser encaminhados para outros grupos e os buses têm envios próprios. A app compensa automaticamente a latência de todos os caminhos do sinal.",
-"n2_h": "Sidechain para plug-ins e EQ",
-"n2_p": "O sinal de entrada de um bus AUX controla o detetor de um plug-in ou uma banda de EQ dinâmica. Nos estilos de mistura Trailer e Reportagem, o AUTO MIX cria para isso uma chave de voz, de modo que música e ambiente só cedem nas gamas de frequência da voz e do som original.",
-"n3_h": "Menu Editar",
-"n3_p": "Cada edição aparece com o nome no histórico de anulação; um clique aí anula tudo até esse passo. Cortar, copiar e colar funcionam para vários clips e para intervalos em várias faixas. Se for inserido tempo num ponto, tudo o que vem depois desloca-se para trás; se for apagado um intervalo, o resto avança. Clips, automação e marcadores mantêm-se sincronizados. A isto juntam-se uma grelha em segundos ou fotogramas, cinco formas de fade e atalhos de teclado livremente atribuíveis.",
-"n4_h": "Stems e faixas individuais",
-"n4_p": "Uma exportação gera a mistura, um stem por grupo e bus AUX e, se desejado, cada faixa individualmente: em bruto, com o canal ou com fader e pan. No MXF, grupos e buses AUX podem ocupar uma faixa de áudio própria. A fila de exportação processa trabalhos de vários projetos uns após os outros.",
-"n5_h": "Mesa de mistura",
-"n5_p": "Os faders VCA controlam várias faixas em conjunto e as ligações associam volume, mute, solo e gravação. O master tem MONO e DIM para a escuta; cada faixa, um inversor de polaridade e proteção de solo e de gravação. A curva de loudness da mistura aparece numa linha própria por baixo das faixas.",
-"n6_h": "Intercâmbio com a montagem",
-"n6_p": "As sequências podem ser importadas como AAF e exportadas como AAF com os média copiados. O reconform adapta o projeto a uma montagem alterada com base na EDL de imagem antiga e na nova. Para um clip com carimbo de tempo BWF, a app encontra as gravações multicanal correspondentes de um gravador de campo.",
+"n_label": "Novidades da versão 2.2",
+"n_title": "Área de trabalho, gravação e licença",
+"n_intro": "A versão 2.2 mostra o vídeo, o prompter e o Script Editor como áreas de uma janela principal, grava muitas faixas durante horas sem perder som em silêncio e inicia sessão com um código por e-mail.",
+"n1_h": "Uma janela principal",
+"n1_p": "Vídeo, prompter e Script Editor são áreas em vez de páginas e mostram-se ou ocultam-se em separado, na barra superior ou com Cmd+1, 2 e 3. A linha de tempo fica sempre visível, os separadores podem ser arrastados e o projeto guarda a disposição.",
+"n2_h": "Gravação segura durante horas",
+"n2_p": "Antes de começar, a app verifica o espaço em disco, avisa a tempo e termina a gravação de forma limpa quando o disco está cheio. No limite de um take, a gravação continua sem interrupção no take seguinte, e uma gravação interrompida é recuperada por completo após uma falha.",
+"n3_h": "Grelha e íman",
+"n3_p": "A grelha ajusta-se a 1 fotograma, 1 s, 10 s ou 1 min, e o íman atrai para clips, marcadores e o cursor de reprodução. Em projetos com imagem, remover palavras de preenchimento ou apagar palavras já não desloca o resto: o som fica alinhado com a imagem.",
+"n4_h": "AUTO MIX e som direto",
+"n4_p": "As faixas de som direto ficam abaixo da escala total depois do seu canal e seguem o alvo do locutor. Após uma importação, a app assinala faixas duplicadas ou quase vazias. O AUTO MIX pode ser cancelado de imediato.",
+"n5_h": "Sessão com código por e-mail",
+"n5_p": "A licença está ligada a uma conta sem palavra-passe: introduza o endereço de e-mail e depois o código recebido. A avaliação dura sete dias e começa sem endereço de e-mail. O contrato de licença está incluído na app.",
+"n6_h": "Reprodução e transcrição",
+"n6_p": "As extremidades dos clips recebem um fade curto em cada faixa, loop e saltos funcionam sem reiniciar os canais, e ao mudar entre Assist e Manual os canais estabilizam um após o outro. A transcrição só calcula quando é preciso, no idioma escolhido.",
 "mod_label": "Módulos de som",
 "mod_title": "Nove módulos em cada faixa",
 "mod_intro": "Cada faixa tem nove módulos de som numa ordem padrão. No Assist, o AUTO MIX ajusta os parâmetros; no Manual, cada módulo mostra os valores realmente usados na escuta e na exportação. Um clique amplia a janela do módulo.",

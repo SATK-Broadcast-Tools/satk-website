@@ -479,7 +479,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <p class="subline" data-i18n="hero_sub">No overkill. Just workflow.</p>
  <p class="tagline" data-i18n="hero_tag">Built for voice. Made for broadcast and post production. You work just like in any professional DAW – and when the deadline is tight, AUTO MIX mixes voice, original sound, music and ambience broadcast-ready in one click. Even from unmixed raw material.</p>
  <div class="cta-row">
- <a class="btn-primary" href="/mac-en" data-i18n="cta_trial">Download – try it free for 7 days</a>
+ <a class="btn-primary" href="/mac-en" data-dmg="https://download.pegelwerk.com/voyzsession-2.2.0.dmg" data-i18n="cta_trial">Download – try it free for 7 days</a>
  <a class="btn-ghost" href="#modes" data-i18n="cta_more">What is inside</a>
  </div>
  </div>
@@ -839,7 +839,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <h2 class="section-h2" data-i18n-html="c_title">Not a kit.<br>A tool.</h2>
  <p class="section-intro" data-i18n="c_p">Not a construction kit, but a tool: for fast, professional voice production in the daily newsroom - and for the days when you want to mix it yourself. Install, get going. No cloud, everything stays on your machine.</p>
  <div class="cta-row">
- <a class="btn-primary" href="/mac-en" data-i18n="cta_trial">Download – try it free for 7 days</a>
+ <a class="btn-primary" href="/mac-en" data-dmg="https://download.pegelwerk.com/voyzsession-2.2.0.dmg" data-i18n="cta_trial">Download – try it free for 7 days</a>
  <a class="btn-ghost" href="/voyzsession-handbuch-en/" data-i18n="cta_manual">User Guide</a>
  </div>
 </section>
@@ -951,6 +951,17 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
   for(var n=0;n<90;n++) frame(n*33+1000); } else requestAnimationFrame(frame);
 })();
 </script>
+<!-- Download-Knopf: auf einem Mac laedt er das DMG direkt (data-dmg). Handy, iPad
+     (meldet sich als Mac, hat aber Touch) und Windows behalten den Link zur
+     Mac-Seite, ebenso ohne JavaScript. BEIM RELEASE: data-dmg mit umstellen. -->
+<script>
+(function(){
+ var n=navigator, mac=/Mac/.test(n.platform||n.userAgent)&&!(n.maxTouchPoints>1);
+ if(!mac) return;
+ document.querySelectorAll('a[data-dmg]').forEach(function(a){ a.href=a.dataset.dmg; });
+})();
+</script>
+
 <!-- Grosse Ansicht fuer Bilder mit data-lb (Gruppe = Wert von data-lb) -->
 <dialog class="lb" id="lb" aria-label="Bildansicht">
  <div class="lb-top">

@@ -24,7 +24,7 @@ AUFRUF (im Wurzelverzeichnis des Repos):
                                            Spalte "Korrektur" nach tools/i18n/fr.json uebernehmen
 
 BEIM RELEASE: Download-Links nur in der DEUTSCHEN Seite umstellen (index.html,
-mac.html, ...), danach dieses Skript laufen lassen - es traegt sie in alle
+mac.html, voyzsession.html: data-dmg am Download-Knopf, ...), danach dieses Skript laufen lassen - es traegt sie in alle
 Sprachen. Wer weiter per sed auch en.html/mac-en.html anfasst, muss das Skript
 trotzdem laufen lassen, sonst bleiben /fr/ usw. auf der alten Version stehen
 (tools/check-links.py meldet das).

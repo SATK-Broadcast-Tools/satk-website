@@ -149,6 +149,18 @@ for key, fs in groups.items():
             if v != ref:
                 err(f, "Download-Links weichen ab: %s" % ", ".join(sorted(set(v) ^ set(ref))))
 
+# 4b. Ueberall dieselbe voyzSESSION-Fassung (Startseite, Mac-Seite, Download-Knopf
+#     der Produktseite) -- sonst laedt ein Knopf nach dem Release die alte DMG
+vers = {}
+for f, s in pages.items():
+    if "changelog" in f:
+        continue
+    for v in re.findall(r'download\.pegelwerk\.com/voyzsession-([0-9.]+)\.dmg', s):
+        vers.setdefault(v, f)
+if len(vers) > 1:
+    for v, f in vers.items():
+        err(f, "voyzSESSION-Download zeigt auf %s, andere Seiten auf eine andere Fassung" % v)
+
 # 5. Verbotene Namen in den neuen Sprachfassungen
 for f, s in pages.items():
     if f.split("/")[0] in NEW_DIRS:

@@ -69,7 +69,7 @@ CSS = """
    Seite 2 begann buendig oben). */
 @page :first { margin: 0 0 16mm; }
 * { box-sizing: border-box; }
-body { margin:0; padding:0 16mm 18mm; font-family:'Inter', -apple-system, sans-serif;
+body { margin:0; padding:0 16mm; font-family:'Inter', -apple-system, sans-serif;
        font-size:9.6pt; line-height:1.5; color:#23232a;
        -webkit-print-color-adjust:exact; print-color-adjust:exact; }
 .band { background:#0a0a0b; color:#fff; margin:0 -16mm; padding:10mm 16mm 7mm;
@@ -92,7 +92,7 @@ li::before { content:''; position:absolute; left:0; top:1.55mm;
 .box p { margin:0; }
 .foot { margin-top:9mm; padding-top:3mm; border-top:1px solid #dcdce2;
         font-size:8pt; color:#7c7c88; }
-.foot p { margin:0 0 1mm; }
+.foot { break-inside:avoid; } .foot p { margin:0 0 1mm; }
 table { width:100%; border-collapse:collapse; margin-top:7mm; }
 td { vertical-align:top; padding:2.8mm 0; border-top:1px solid #e4e4ea; }
 tr:first-child td { border-top:none; }

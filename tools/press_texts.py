@@ -424,7 +424,7 @@ EN = {
     "locked until there is a licence."),
    ("Seven days not enough?", "Editorial teams get a longer test licence. A short e-mail to info@pegelwerk.com is enough, also "
     "for questions during the test."),
-   ("Is there a manual?", "Yes, in the application (Cmd+Shift+/) and online at pegelwerk.com/voyzsession-handbuch/."),
+   ("Is there a manual?", "Yes, in the application (Cmd+Shift+/) and online at pegelwerk.com/voyzsession-handbuch-en/."),
   ],
  },
 

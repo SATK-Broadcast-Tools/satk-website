@@ -417,6 +417,10 @@ def build(g, lang, src, tr):
             s = s.replace('"description": "%s"' % de_txt,
                           '"description": "%s"' % jsonstr(T(de_txt, en_txt, "jsonld")))
 
+    # Bildschirmfotos: Deutsch zeigt die deutsche Oberflaeche, alle anderen die englische.
+    # Regel am Dateinamen: img-voyz22-<motiv>-de-<breite>.webp hat immer ein -en-Gegenstueck.
+    s = re.sub(r"(img-voyz22-[a-z]+)-de-", r"\1-en-", s)
+
     # Alt-Texte, Literale, Platzhalter
     for de_txt, en_txt in EN.ALT_EN.items():
         if 'alt="%s"' % de_txt in s:

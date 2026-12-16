@@ -831,5 +831,16 @@
  "Vor dem Kauf": "Antes de comprar",
  "Weiter zum Kauf": "Continuar con la compra",
  "Abbrechen": "Cancelar",
- "voyzSESSION PRO: Testen ohne E-Mail, Online-Abgleich mindestens alle 90 Tage. Was nach der Testphase oder dem Abo gilt: <a href=\"/lizenzvertrag\">Lizenzvertrag</a>.": "voyzSESSION PRO: prueba sin correo electrónico, comprobación en línea al menos cada 90 días. Lo que se aplica tras la prueba o la suscripción: <a href=\"/lizenzvertrag\">contrato de licencia</a>."
+ "voyzSESSION PRO: Testen ohne E-Mail, Online-Abgleich mindestens alle 90 Tage. Was nach der Testphase oder dem Abo gilt: <a href=\"/lizenzvertrag\">Lizenzvertrag</a>.": "voyzSESSION PRO: prueba sin correo electrónico, comprobación en línea al menos cada 90 días. Lo que se aplica tras la prueba o la suscripción: <a href=\"/lizenzvertrag\">contrato de licencia</a>.",
+ "voyzSESSION PRO, Arbeitsfläche: Prompter und Script Editor links, Videobild mit Timecode rechts, darunter die Spuren": "voyzSESSION PRO, espacio de trabajo: prompter y Script Editor a la izquierda, imagen de vídeo con código de tiempo a la derecha, pistas debajo",
+ "voyzSESSION PRO, Script Editor mit der transkribierten Aufnahme neben dem Videobild, darunter die Zeitleiste": "voyzSESSION PRO, Script Editor con la grabación transcrita junto a la imagen de vídeo, línea de tiempo debajo",
+ "voyzSESSION PRO, Zeitleiste: Spuren mit Rollen, Wellenformen und Lautheitsverlauf der Mischung": "voyzSESSION PRO, línea de tiempo: pistas con roles, formas de onda y curva de sonoridad de la mezcla",
+ "ARBEITSFLÄCHE": "ESPACIO DE TRABAJO",
+ "SCRIPT EDITOR": "SCRIPT EDITOR",
+ "ZEITLEISTE": "LÍNEA DE TIEMPO",
+ "MIXER": "MIXER",
+ "Die Arbeitsfläche: Skript, Transkript und Bild über der Zeitleiste. Jeder Bereich lässt sich einzeln ausblenden. Beim Einsprechen folgt der Prompter der Stimme.": "El espacio de trabajo: guion, transcripción e imagen sobre la línea de tiempo. Cada área se puede ocultar por separado. Al grabar, el prompter sigue la voz.",
+ "Der Script Editor: Die Aufnahme erscheint als Transkript. Ein Klick auf ein Wort springt an die Stelle, Löschen schneidet es heraus.": "El Script Editor: la grabación aparece como transcripción. Un clic en una palabra salta a ese punto; al borrarla, se corta del audio.",
+ "Die Zeitleiste: Jede Spur zeigt ihre Rolle, darunter liegt der Lautheitsverlauf der Mischung mit Zielwert und Toleranz.": "La línea de tiempo: cada pista muestra su rol y debajo está la curva de sonoridad de la mezcla con valor objetivo y tolerancia.",
+ "Der Mixer: Kanalzüge mit Klangmodulen, Inserts und Sends sowie Gruppen, AUX-Busse und der Master mit Lautheitsmessung.": "El mixer: canales con módulos de sonido, inserciones y envíos, además de grupos, buses AUX y el máster con medición de sonoridad."
 }

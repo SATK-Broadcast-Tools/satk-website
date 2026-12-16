@@ -58,12 +58,12 @@
  "operatingSystem": "macOS 14+",
  "softwareVersion": "2.2.0",
  "url": "https://pegelwerk.com/es/voyzsession",
- "image": "https://pegelwerk.com/img-voyz-video2-1920.webp",
+ "image": "https://pegelwerk.com/img-voyz22-arbeitsflaeche-en-1920.webp",
  "screenshot": [
-  "https://pegelwerk.com/img-voyz-video2-1920.webp",
-  "https://pegelwerk.com/img-voyz-mixer-1920.webp?v=1",
-  "https://pegelwerk.com/img-voyz-edit-1920.webp?v=1",
-  "https://pegelwerk.com/img-voyz-audio-1920.webp?v=1"
+  "https://pegelwerk.com/img-voyz22-arbeitsflaeche-en-1920.webp",
+  "https://pegelwerk.com/img-voyz22-mixer-en-1920.webp",
+  "https://pegelwerk.com/img-voyz22-zeitleiste-en-1920.webp",
+  "https://pegelwerk.com/img-voyz22-script-en-1920.webp"
  ],
  "offers": [
  {
@@ -248,6 +248,9 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .tour-tab:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 .tour-panel[hidden]{display:none}
 .tour-panel .shot{animation:fade .35s ease}
+/* Handy: vier lange Reiter passen nicht nebeneinander ("ARBEITSFLAECHE" ragte heraus) -- zwei mal zwei. */
+@media(max-width:640px){#tour .tour-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+ #tour .tour-tab{width:100%;min-width:0;padding-left:8px;padding-right:8px;white-space:nowrap}}
 /* Bildunterschrift: klein, gedaempft, dicht am Bild -- sie gehoert zum Fenster, nicht zum Text darunter. */
 .tour-cap{max-width:760px;margin:12px auto 0;color:var(--mu);font-size:13px;line-height:1.6;text-align:center;text-wrap:balance}
 @keyframes fade{from{opacity:0}to{opacity:1}}
@@ -487,54 +490,54 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
  <div class="hero-tour" id="tour">
  <div class="tour-tabs" role="tablist">
- <button class="tour-tab" role="tab" id="tab-video" aria-controls="pan-video" aria-selected="true">VIDEO</button>
- <button class="tour-tab" role="tab" id="tab-audio" aria-controls="pan-audio" aria-selected="false" tabindex="-1">AUDIO</button>
- <button class="tour-tab" role="tab" id="tab-edit" aria-controls="pan-edit" aria-selected="false" tabindex="-1">EDIT</button>
- <button class="tour-tab" role="tab" id="tab-mixer" aria-controls="pan-mixer" aria-selected="false" tabindex="-1">MIXER</button>
+ <button class="tour-tab" role="tab" id="tab-video" aria-controls="pan-video" aria-selected="true" data-i18n="tb_work">ESPACIO DE TRABAJO</button>
+ <button class="tour-tab" role="tab" id="tab-audio" aria-controls="pan-audio" aria-selected="false" tabindex="-1" data-i18n="tb_script">SCRIPT EDITOR</button>
+ <button class="tour-tab" role="tab" id="tab-edit" aria-controls="pan-edit" aria-selected="false" tabindex="-1" data-i18n="tb_time">LÍNEA DE TIEMPO</button>
+ <button class="tour-tab" role="tab" id="tab-mixer" aria-controls="pan-mixer" aria-selected="false" tabindex="-1" data-i18n="tb_mixer">MIXER</button>
  </div>
 
  <div class="tour-panel" role="tabpanel" id="pan-video" aria-labelledby="tab-video">
- <a class="shot" href="/img-voyz-video2-2560.webp" data-lb="tour" data-cap="#cap-video">
- <img src="/img-voyz-video2-1280.webp" width="1280" height="762" fetchpriority="high"
-      srcset="/img-voyz-video2-1280.webp 1280w, /img-voyz-video2-1920.webp 1920w"
+ <a class="shot" href="/img-voyz22-arbeitsflaeche-en-2560.webp" data-lb="tour" data-cap="#cap-video">
+ <img src="/img-voyz22-arbeitsflaeche-en-1280.webp" width="1280" height="762" fetchpriority="high"
+      srcset="/img-voyz22-arbeitsflaeche-en-1280.webp 1280w, /img-voyz22-arbeitsflaeche-en-1920.webp 1920w"
       sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
-      alt="voyzSESSION PRO, página VIDEO: prompter con guion, imagen de vídeo con código de tiempo, pistas en la línea de tiempo">
+      alt="voyzSESSION PRO, espacio de trabajo: prompter y Script Editor a la izquierda, imagen de vídeo con código de tiempo a la derecha, pistas debajo">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-video" data-i18n="t_video">VIDEO: guion, imagen y línea de tiempo en una sola página. Aquí se graba; el prompter sigue la voz.</p>
+ <p class="tour-cap" id="cap-video" data-i18n="t_video">El espacio de trabajo: guion, transcripción e imagen sobre la línea de tiempo. Cada área se puede ocultar por separado. Al grabar, el prompter sigue la voz.</p>
  </div>
 
  <div class="tour-panel" role="tabpanel" id="pan-audio" aria-labelledby="tab-audio" hidden>
- <a class="shot" href="/img-voyz-audio-2560.webp?v=1" data-lb="tour" data-cap="#cap-audio">
- <img src="/img-voyz-audio-1280.webp?v=1" width="1280" height="692" loading="lazy"
-      srcset="/img-voyz-audio-1280.webp?v=1 1280w, /img-voyz-audio-1920.webp?v=1 1920w"
+ <a class="shot" href="/img-voyz22-script-en-2560.webp" data-lb="tour" data-cap="#cap-audio">
+ <img src="/img-voyz22-script-en-1280.webp" width="1280" height="762" loading="lazy"
+      srcset="/img-voyz22-script-en-1280.webp 1280w, /img-voyz22-script-en-1920.webp 1920w"
       sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
-      alt="voyzSESSION PRO, página AUDIO: Script Editor con la grabación transcrita sobre la línea de tiempo">
+      alt="voyzSESSION PRO, Script Editor con la grabación transcrita junto a la imagen de vídeo, línea de tiempo debajo">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-audio" data-i18n="t_audio">AUDIO: el Script Editor. La grabación aparece como transcripción; un clic en una palabra salta a ella y borrarla la corta.</p>
+ <p class="tour-cap" id="cap-audio" data-i18n="t_audio">El Script Editor: la grabación aparece como transcripción. Un clic en una palabra salta a ese punto; al borrarla, se corta del audio.</p>
  </div>
 
  <div class="tour-panel" role="tabpanel" id="pan-edit" aria-labelledby="tab-edit" hidden>
- <a class="shot" href="/img-voyz-edit-2560.webp?v=1" data-lb="tour" data-cap="#cap-edit">
- <img src="/img-voyz-edit-1280.webp?v=1" width="1280" height="697" loading="lazy"
-      srcset="/img-voyz-edit-1280.webp?v=1 1280w, /img-voyz-edit-1920.webp?v=1 1920w"
+ <a class="shot" href="/img-voyz22-zeitleiste-en-2560.webp" data-lb="tour" data-cap="#cap-edit">
+ <img src="/img-voyz22-zeitleiste-en-1280.webp" width="1280" height="762" loading="lazy"
+      srcset="/img-voyz22-zeitleiste-en-1280.webp 1280w, /img-voyz22-zeitleiste-en-1920.webp 1920w"
       sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
-      alt="voyzSESSION PRO, página EDIT: pistas con roles, formas de onda y curva de sonoridad de la mezcla">
+      alt="voyzSESSION PRO, línea de tiempo: pistas con roles, formas de onda y curva de sonoridad de la mezcla">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-edit" data-i18n="t_edit">EDIT: la línea de tiempo. Cada pista muestra su rol y debajo está la curva de sonoridad de la mezcla con objetivo y tolerancia.</p>
+ <p class="tour-cap" id="cap-edit" data-i18n="t_edit">La línea de tiempo: cada pista muestra su rol y debajo está la curva de sonoridad de la mezcla con valor objetivo y tolerancia.</p>
  </div>
 
  <div class="tour-panel" role="tabpanel" id="pan-mixer" aria-labelledby="tab-mixer" hidden>
- <a class="shot" href="/img-voyz-mixer-2560.webp?v=1" data-lb="tour" data-cap="#cap-mixer">
- <img src="/img-voyz-mixer-1280.webp?v=1" width="1280" height="695" loading="lazy"
-      srcset="/img-voyz-mixer-1280.webp?v=1 1280w, /img-voyz-mixer-1920.webp?v=1 1920w"
+ <a class="shot" href="/img-voyz22-mixer-en-2560.webp" data-lb="tour" data-cap="#cap-mixer">
+ <img src="/img-voyz22-mixer-en-1280.webp" width="1280" height="762" loading="lazy"
+      srcset="/img-voyz22-mixer-en-1280.webp 1280w, /img-voyz22-mixer-en-1920.webp 1920w"
       sizes="(max-width: 1120px) calc(100vw - 40px), 1056px"
       alt="voyzSESSION PRO, página MIXER: canales con módulos de sonido, inserciones, envíos, grupos, máster y medición de sonoridad">
  <span class="zoom-ic" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9.5 2.5h4v4M6.5 13.5h-4v-4M13.5 2.5l-4.5 4.5M2.5 13.5 7 9"/></svg></span>
  </a>
- <p class="tour-cap" id="cap-mixer" data-i18n="t_mixer">MIXER: canales con módulos de sonido, inserciones y envíos, además de grupos, buses AUX y el máster con medición de sonoridad.</p>
+ <p class="tour-cap" id="cap-mixer" data-i18n="t_mixer">El mixer: canales con módulos de sonido, inserciones y envíos, además de grupos, buses AUX y el máster con medición de sonoridad.</p>
  </div>
  </div>
 
@@ -1011,10 +1014,14 @@ const i18n = {'es': {
 "b_plugins": "AU, AUv3 y VST3, cinco ranuras de inserción por pista, grupo, AUX y máster, sidechain desde cualquier AUX (macOS)",
 "b_camera": "Todo lo que necesita una sesión remota, integrado: grabación con cualquier herramienta remota, retorno mix-minus, talkback e imagen con timecode y contador de preroll para el locutor (macOS)",
 "b_controller": "MakePro X (MPX), Mackie MCU, Elgato Stream Deck, OSC",
-"t_video": "VIDEO: guion, imagen y línea de tiempo en una sola página. Aquí se graba; el prompter sigue la voz.",
-"t_audio": "AUDIO: el Script Editor. La grabación aparece como transcripción; un clic en una palabra salta a ella y borrarla la corta.",
-"t_edit": "EDIT: la línea de tiempo. Cada pista muestra su rol y debajo está la curva de sonoridad de la mezcla con objetivo y tolerancia.",
-"t_mixer": "MIXER: canales con módulos de sonido, inserciones y envíos, además de grupos, buses AUX y el máster con medición de sonoridad.",
+"t_video": "El espacio de trabajo: guion, transcripción e imagen sobre la línea de tiempo. Cada área se puede ocultar por separado. Al grabar, el prompter sigue la voz.",
+"tb_work": "ESPACIO DE TRABAJO",
+"tb_script": "SCRIPT EDITOR",
+"tb_time": "LÍNEA DE TIEMPO",
+"tb_mixer": "MIXER",
+"t_audio": "El Script Editor: la grabación aparece como transcripción. Un clic en una palabra salta a ese punto; al borrarla, se corta del audio.",
+"t_edit": "La línea de tiempo: cada pista muestra su rol y debajo está la curva de sonoridad de la mezcla con valor objetivo y tolerancia.",
+"t_mixer": "El mixer: canales con módulos de sonido, inserciones y envíos, además de grupos, buses AUX y el máster con medición de sonoridad.",
 "n_label": "Novedades de la versión 2.2",
 "n_title": "Espacio de trabajo, grabación y licencia",
 "n_intro": "La versión 2.2 muestra el vídeo, el prompter y el Script Editor como áreas de una ventana principal, graba muchas pistas durante horas sin que se pierda audio en silencio e inicia sesión con un código por correo.",

@@ -38,9 +38,9 @@ L'app segnala le nuove versioni con l'etichetta UPDATE nella barra superiore.
 
 ### 1.4 Licenza e periodo di prova
 
-Al primo avvio si apre la finestra “voyzSESSION PRO - Licenza”. Mostra due strade affiancate: a sinistra **Prova gratis per 7 giorni**, a destra **Già acquistato?** per l'accesso. Sotto c'è la casella del contratto di licenza. Puoi riaprirla in qualsiasi momento con **Licenza...** nel menu dell'app o con l'etichetta della licenza nella barra superiore.
+Al primo avvio si apre la finestra “voyzSESSION PRO - Licenza”. Mostra due strade affiancate: a sinistra **Prova gratis per 7 giorni**, a destra **Hai già una licenza?** per l'accesso. Sotto c'è la casella del contratto di licenza. Puoi riaprirla in qualsiasi momento con **Licenza...** nel menu dell'app o con l'etichetta della licenza nella barra superiore.
 
-Spunta prima **Accetto il contratto di licenza**. Senza questa casella non partono né la prova né l'accesso; l'app evidenzia allora la riga della casella. **Leggi il contratto di licenza** mostra il contratto nell'app; in seguito lo trovi in **Contratto di licenza...** nel menu dell'app.
+Spunta prima **Accetto il contratto di licenza**. Senza questa casella non partono né la prova né l'accesso; l'app evidenzia allora la riga della casella. **Leggi il contratto di licenza** mostra il contratto nell'app; in seguito lo trovi in **Contratto di licenza...** nel menu dell'app. Dopo il consenso la casella scompare e la finestra indica la versione del contratto accettata.
 
 **Prova:** **Avvia prova** sblocca tutte le funzioni per 7 giorni, senza indirizzo e-mail e una volta per Mac. Un indirizzo per le novità è facoltativo e richiede una propria casella. Un'etichetta nella barra superiore mostra i giorni rimanenti.
 
@@ -49,11 +49,11 @@ Spunta prima **Accetto il contratto di licenza**. Senza questa casella non parto
 1.  Inserisci l'indirizzo e-mail del tuo acquisto e fai clic su **Invia codice**.
 2.  Inserisci il codice di 6 cifre dell'e-mail e fai clic su **Accedi**. In alternativa puoi fare clic sul link nell'e-mail.
 
-Se hai una chiave di licenza, al primo avvio fai clic su **Oppure incolla la chiave di licenza dall'e-mail d'acquisto...** sotto **Già acquistato?** (il link nell'e-mail d'acquisto apre il campo da solo), incollala in **Chiave di licenza** oppure trascina il file `license.lic` sulla finestra, poi fai clic su **Attiva**.
+Se hai una chiave di licenza, al primo avvio fai clic su **Oppure incolla la chiave di licenza dall'e-mail d'acquisto...** sotto **Hai già una licenza?** (il link nell'e-mail d'acquisto apre il campo da solo), incollala in **Chiave di licenza** oppure trascina il file `license.lic` sulla finestra, poi fai clic su **Attiva**.
 
 Il Mac verifica la licenza automaticamente online e per farlo ha bisogno di una connessione a Internet almeno una volta ogni 90 giorni. **Verifica online** avvia subito la verifica. **Disconnetti questo Mac** libera la licenza per un altro Mac. **Acquista licenza** porta al negozio online; con un abbonamento il pulsante si chiama **Gestisci abbonamento**.
 
-Al termine del periodo di prova l'app continua ad aprire progetti, riprodurre e registrare; salvataggio ed esportazione sono bloccati finché non accedi o attivi una licenza. Lo stesso vale se un abbonamento è scaduto o se il Mac non è riuscito a verificare la licenza online in tempo. La copia di ripristino continua in ogni caso, il tuo lavoro non va perso.
+Al termine del periodo di prova l'app continua ad aprire progetti, riprodurre e registrare; salvataggio ed esportazione sono bloccati finché non accedi o attivi una licenza. Lo stesso vale se il Mac non è riuscito a verificare la licenza online in tempo. Se un abbonamento è scaduto, è bloccata solo l'esportazione; il salvataggio resta possibile. La copia di ripristino continua in ogni caso, il tuo lavoro non va perso.
 
 ## 2 L'interfaccia
 
@@ -118,6 +118,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 |-----------------|-------------------------------------------------------------------------------------------------------------|---------------------|
 | voyzSESSION PRO | Informazioni su pegelWERK voyzSESSION PRO..., Stream Deck: installa plug-in..., Stream Deck: carica layout |                     |
 | voyzSESSION PRO | Manuale                                                                                                     | Cmd+Shift+/         |
+| voyzSESSION PRO | Mostra il registro nel Finder                                                                |                     |
 | voyzSESSION PRO | Esci da pegelWERK voyzSESSION PRO                                                                           | Cmd+Q               |
 | Archivio        | Importa AAF... ([sezione 3.5](#k3-5))                                                                       |                     |
 | Archivio        | Reconform... ([sezione 6.13](#k6-13))                                                                       |                     |
@@ -130,6 +131,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 | Modifica        | Seleziona tutto                                                                                             | Cmd+A               |
 | Modifica        | Posiziona..., Blocca posizione, Imposta il punto di sincro al cursore                                       |                     |
 | Modifica        | Aggancia alla griglia (on/off)                                                                              |                     |
+| Modifica        | Coprire con bip, Camuffare voce, Coprire parole con bip... ([sezione 6.14](#k6-14))          |                     |
 | Vista           | Video, Prompter, Editor dello script (on/off) ([sezione 2.2](#k2-2))                                        | Cmd+1, Cmd+2, Cmd+3 |
 | Vista           | Barra di navigazione (on/off) ([sezione 2.4](#k2-4))                                                        |                     |
 | Vista           | Andamento della loudness (on/off) ([sezione 12.12](#k12-12))                                                |                     |
@@ -362,6 +364,7 @@ Lo Script Editor mostra la trascrizione di tutte le tracce voce, ogni traccia ne
 - **Correggere una parola:** doppio clic sulla parola, modifica il testo, premi Return. Cambia solo il testo, non l'audio.
 - **Rimuovi intercalari** cerca parole riempitive come “ehm”, **Ricerca testo** trova punti nella trascrizione.
 - **TEXT EXPORT** salva la trascrizione o i sottotitoli (SRT, VTT, TXT, JSON).
+- **Coprire con bip** e **Camuffare voce:** seleziona le parole e scegli il comando con il clic destro ([sezione 6.14](#k6-14)).
 
 I tempi delle parole servono come orientamento. Per tagli molto precisi conviene ascoltare il risultato.
 
@@ -411,7 +414,7 @@ La metà superiore e la metà inferiore di un take reagiscono in modo diverso:
 
 I pezzi divisi ricevono nomi progressivi, per esempio “Take 3-01” e “Take 3-02”.
 
-Il clic destro su un take offre tra l'altro: **Rinomina ...**, **Sostituisci audio...**, **Esporta clip come file...** ([sezione 12.10](#k12-10)), **Silenzia**, **Rimuovi silenzi (AutoCut)**, **Rimuovi selezione**, **Mantieni solo selezione**, **Fade / Crossfade (F)**, **Dividi qui**, **Abilita lo stretch - poi trascina il bordo**, i comandi del clip gain ([sezione 6.8](#k6-8)), **Take** ([sezione 4.6](#k4-6)), **Posiziona...**, **Sposta al timestamp originale**, **Cerca canali del registratore da campo...**, **Blocca posizione**, **Imposta qui il punto di sincro**, le forme dei fade, **Sposta take**, **Copia take** ed **Elimina**. Un clic destro su un punto vuoto offre “Inserisci audio qui...”.
+Il clic destro su un take offre tra l'altro: **Rinomina ...**, **Sostituisci audio...**, **Esporta clip come file...** ([sezione 12.10](#k12-10)), **Silenzia**, **Rimuovi silenzi (AutoCut)**, **Rimuovi selezione**, **Mantieni solo selezione**, **Fade / Crossfade (F)**, **Dividi qui**, **Abilita lo stretch - poi trascina il bordo**, i comandi del clip gain ([sezione 6.8](#k6-8)), **Coprire con bip** e **Camuffare voce** ([sezione 6.14](#k6-14)), **Take** ([sezione 4.6](#k4-6)), **Posiziona...**, **Sposta al timestamp originale**, **Cerca canali del registratore da campo...**, **Blocca posizione**, **Imposta qui il punto di sincro**, le forme dei fade, **Sposta take**, **Copia take** ed **Elimina**. Un clic destro su un punto vuoto offre “Inserisci audio qui...”.
 
 ### 6.3 Intervallo di tempo su più tracce
 
@@ -442,6 +445,7 @@ Il menu **Modifica** nella barra dei menu contiene gli stessi comandi dei tasti.
 - **Seleziona tutto** seleziona tutti i take.
 - **Posiziona...**, **Blocca posizione** e **Imposta il punto di sincro al cursore** agiscono sul take selezionato ([sezione 6.6](#k6-6)).
 - **Aggancia alla griglia** attiva e disattiva la griglia ([sezione 6.5](#k6-5)).
+- **Coprire con bip**, **Camuffare voce** e **Coprire parole con bip...** sostituiscono dei passaggi con un bip o con una voce camuffata ([sezione 6.14](#k6-14)).
 
 ### 6.5 Griglia e aggancio
 
@@ -454,7 +458,7 @@ Nella barra di trasporto, dopo gli interruttori a bilanciere dello zoom, c'è il
 | Aggancia a regioni e marker                       | La calamita: bordi dei clip, marker, limiti dell'intervallo e testina di riproduzione attirano quando sono vicini, anche con la griglia disattiva. |
 | Griglia relativa (mantieni lo scarto dalla griglia) | Spostando un clip, questo avanza a passi di griglia e mantiene il suo scarto dalla griglia. |
 
-Di fabbrica la griglia è disattiva e la calamita attiva. Con il tasto Alt premuto trascini liberamente. Se un take ha un punto di sincro, spostandolo si aggancia il punto di sincro e non l'inizio del take. L'impostazione viene salvata con il progetto; i progetti delle versioni precedenti si comportano come prima.
+Di fabbrica la griglia è disattiva e la calamita attiva. Con il tasto Alt premuto trascini liberamente. Con lo stretch è il contrario: il bordo si muove liberamente e con Alt si aggancia. Se un take ha un punto di sincro, spostandolo si aggancia il punto di sincro e non l'inizio del take. L'impostazione viene salvata con il progetto; i progetti delle versioni precedenti si comportano come prima.
 
 ### 6.6 Posizionare, bloccare la posizione, punto di sincro e ora originale
 
@@ -566,6 +570,24 @@ Al termine l'app indica quanti clip sono stati spostati, divisi e rimossi e quan
 
 Requisiti: timecode iniziale e frame rate del progetto corrispondono alla EDL (pulsante **PROGETTO...**). Se i tempi non corrispondono, l'app segnala “I tempi della EDL non corrispondono al timecode iniziale del progetto - controllalo nella finestra del progetto”. Se ci sono take con posizione bloccata d'intralcio, Reconform si interrompe con un messaggio. Durante una registrazione o il salvataggio Reconform non è possibile. Un file AAF come ingresso non è ancora supportato.
 
+### 6.14 Coprire passaggi con un bip e camuffare la voce
+
+Singole parole o interi passaggi si possono sostituire con un bip o riprodurre con una voce camuffata. L'app taglia il passaggio e mette un nuovo clip al suo posto. Durata e posizione restano uguali. Cmd+Z annulla il passo.
+
+1.  Seleziona il passaggio: parole nello Script Editor, un intervallo di tempo oppure uno o più take nella timeline.
+2.  Scegli **Coprire con bip** o **Camuffare voce** con il clic destro. Per una selezione nella timeline, gli stessi comandi sono nel menu **Modifica**.
+
+**Camuffare voce** offre sei timbri: **Più grave**, **Più acuta**, **Intensa**, **Due voci**, **Robot** e **Sussurro**.
+
+**Coprire parole con bip...** cerca parole nella trascrizione. Inseriscine una o più, separate da virgole. L'elenco mostra tutte le occorrenze con il tempo e il contesto; un clic su una riga porta a quel punto. Le parole intere sono selezionate, le parti di parola no. Solo il pulsante in basso a destra sostituisce i passaggi selezionati. Il comando richiede una trascrizione ([sezione 5.2](#k5-2)).
+
+Nella trascrizione un passaggio coperto appare come `[Beep]`, anche nei sottotitoli e nei testi esportati. In AAF e AES31 il passaggio sostituito è silenzioso nel file audio allegato.
+
+Tieni presenti due punti se un passaggio deve restare segreto:
+
+- La registrazione originale resta nella cartella del progetto. In questo caso consegna l'esportazione, non il progetto.
+- Una voce camuffata è più difficile da riconoscere, ma non è anonima. Modo di parlare, accento e scelta delle parole restano.
+
 ## 7 Modalità Assist e AUTO MIX
 
 In modalità Assist il mix lo fa l'app. **AUTO MIX** (o Cmd+M) elabora la voce, abbassa musica e ambiente sotto il parlato e porta il mix alla loudness del profilo scelto. Dopo l'avvio è attiva la modalità Assist.
@@ -619,12 +641,12 @@ Ogni traccia ha inoltre bisogno di un ruolo. Il ruolo comunica all'automatismo c
 | Presa diretta             | OT    | stesso volume (0 LU)       | Viene bilanciata rispetto alla voce, con una propria catena vocale                      |
 | Musica                    | MUS   | 4 LU più bassa             | Viene abbassata sotto la voce e la presa diretta                                        |
 | Effetti                   | FX    | 4 LU più bassi             | Vengono abbassati                                                                       |
-| Ambiente                  | ATMO  | 16 LU più basso            | Viene abbassato                                                                         |
+| Ambiente                  | ATMO  | 14 LU più basso            | Viene abbassato                                                                         |
 | Stadio                    | STAD  | 5 LU più basso             | I salti di livello vengono compensati, ma la traccia non viene mai abbassata            |
 | Premix IT                 | IT    | invariato                  | Per un premix già pronto dal montaggio, si comporta come “Nessun ruolo”                 |
 | Nessun ruolo              | RUOLO | invariato                  | Nessuna elaborazione                                                                    |
 
-Le nuove tracce hanno il ruolo Voce. Una traccia di playout mono diventa traccia voce con la voce di menu “Voce - rendi questa una traccia voce”.
+Le nuove tracce hanno il ruolo Voce. Una traccia di playout mono diventa traccia voce con la voce di menu “Voce - rendi questa una traccia voce”. Senza traccia voce guida la presa diretta: musica e ambiente vengono allora abbassati sotto di essa. Dove non c'è musica, l'ambiente sta un po' più alto.
 
 ### 7.2 Avviare AUTO MIX
 
@@ -649,7 +671,7 @@ Musica, effetti, ambiente e presa diretta hanno ciascuno una propria protezione 
 
 Se **AUTO MIX** è illuminato in blu, il mix salvato non corrisponde più al progetto, per esempio dopo una nuova registrazione o un taglio. In questo caso premi di nuovo il pulsante.
 
-I progetti della versione 1.6 richiedono un nuovo **AUTO MIX**, perché nella versione 2.0 la catena del segnale è cambiata.
+Dopo un aggiornamento dell'app, **AUTO MIX** può illuminarsi in blu anche in un progetto non modificato, perché il calcolo è cambiato. In questo caso premi di nuovo il pulsante.
 
 ### 7.4 Possibilità di regolazione in modalità Assist
 
@@ -1430,12 +1452,12 @@ Le modifiche hanno effetto subito.
 
 ### 15.4 Salvataggio, modelli, ripristino
 
-- Salva con Cmd+S, Salva con nome con Cmd+Shift+S oppure tramite il pulsante **FILE**. Un progetto è una cartella con l'estensione `.satkproj`. Le registrazioni vengono salvate direttamente nella sottocartella `audio` del progetto salvato. Per questo conviene salvare un nuovo progetto prima della prima registrazione.
+- Salva con Cmd+S, Salva con nome con Cmd+Shift+S oppure tramite il pulsante **FILE**. Un progetto è una cartella con l'estensione `.voyz`. I progetti delle versioni fino alla 2.2.0 terminano in `.satkproj`; l'app continua ad aprirli e ne mantiene l'estensione al salvataggio. Quelle versioni precedenti non possono aprire `.voyz`. Le registrazioni vengono salvate direttamente nella sottocartella `audio` del progetto salvato. Per questo conviene salvare un nuovo progetto prima della prima registrazione.
 - **Backup del progetto:** a ogni salvataggio l'app archivia il file di progetto salvato fino a quel momento nella sottocartella `Backups` del progetto. Si tratta solo del file di progetto, senza audio. Quanti backup conservare lo imposti in Impostazioni \> **Generale...** (impostazione predefinita 10). Quando il numero è raggiunto, il backup più vecchio viene eliminato.
 - **Tornare a una versione precedente:** nel pulsante **FILE**, **Torna alla versione salvata** apre il progetto come è stato salvato l'ultima volta. Tutte le modifiche dall'ultimo salvataggio vanno perse e questo non si può annullare. In **Torna a un backup** ci sono i backup con data e ora, il più recente per primo. Il backup scelto viene aperto, il progetto salvato resta invariato finché non salvi. Dopo il salvataggio diventa esso stesso un backup. Entrambi i comandi chiedono conferma e sono disponibili solo con un progetto salvato.
 - Cmd+S durante un **AUTO MIX** viene messo in coda ed eseguito al termine.
 - **Modelli:** **FILE** \> **Salva l'attuale come modello...** salva tracce, impostazioni, insert, profilo e testo del prompter, ma non registrazioni, video, capitoli e marker. Crei poi i nuovi progetti con **FILE** \> **Nuovo da modello**. Nel modello le tracce di playout mantengono il loro ruolo e la loro assegnazione alle tracce audio del video. Alla successiva importazione di un video l'app riempie queste tracce ([sezione 3.4](#k3-4)). Anche la destinazione di esportazione viene salvata nel modello.
-- **Salvataggio automatico:** in caso di modifiche l'app salva ogni 30 secondi uno stato di ripristino. Dopo un crash, al successivo avvio chiede se ripristinare o scartare questo stato.
+- **Salvataggio automatico:** in caso di modifiche l'app salva ogni 30 secondi uno stato di ripristino. Dopo un crash lo propone al successivo avvio. **Ripristina** apre questo stato, **Scarta** lo sposta nel Cestino. **Più tardi** o Esc lo lascia al suo posto, e l'app lo chiede di nuovo al successivo avvio.
 - **Registrazione interrotta:** se una registrazione in corso è stata interrotta da un crash, alla successiva apertura l'app segnala “Trovata registrazione interrotta”. **Ripristina** la crea come take, **Scarta** sposta i file nel Cestino. **Più tardi**, Esc o la chiusura della finestra li lasciano invariati, e l'app chiede di nuovo alla successiva apertura.
 - **Uscire:** se ci sono modifiche non salvate, l'app chiede se salvare, scartare o annullare. La stessa domanda compare con Nuovo e Apri.
 
@@ -1553,6 +1575,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Una traccia è sparita dopo l'apertura                             | È nascosta. Una linea blu sotto la traccia precedente indica il punto. Clic destro su un'intestazione di traccia, Mostra tutte le tracce. |
 | Una traccia è muta dopo l'eliminazione di un gruppo               | La sua uscita è su Nessuna uscita. Nel channel strip, sotto USCITA, scegli una nuova destinazione o annulla l'eliminazione con Cmd+Z. |
 | L'app è andata in crash                                           | Al successivo avvio scegli il ripristino. In caso di modifiche l'app salva ogni 30 secondi.                                                                                                |
+| Il supporto chiede il registro | Nel menu dell'app voyzSESSION PRO scegli Mostra il registro nel Finder. Il Finder seleziona il file `voyzSESSION.log`. |
 | Lingua dell'interfaccia errata                                    | Scegli Impostazioni \> Generale \> Lingua e riavvia l'app.                                                                                                                                 |
 
 ### D Marchi

@@ -38,9 +38,9 @@ Neue Versionen meldet die App mit dem Schild UPDATE in der Kopfleiste.
 
 ### 1.4 Lizenz und Testphase
 
-Beim ersten Start öffnet sich das Fenster „voyzSESSION PRO - Lizenz“. Es zeigt zwei Wege nebeneinander: links **7 Tage kostenlos testen**, rechts **Schon gekauft?** für die Anmeldung. Darunter steht der Haken zum Lizenzvertrag. Über **Lizenz...** im App-Menü oder über das Lizenzschild in der Kopfleiste öffnen Sie es jederzeit wieder.
+Beim ersten Start öffnet sich das Fenster „voyzSESSION PRO - Lizenz“. Es zeigt zwei Wege nebeneinander: links **7 Tage kostenlos testen**, rechts **Schon eine Lizenz?** für die Anmeldung. Darunter steht der Haken zum Lizenzvertrag. Über **Lizenz...** im App-Menü oder über das Lizenzschild in der Kopfleiste öffnen Sie es jederzeit wieder.
 
-Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn starten weder die Testphase noch die Anmeldung; die App markiert dann die Zeile mit dem Haken. **Lizenzvertrag lesen** zeigt den Vertrag in der App; später finden Sie ihn unter **Lizenzvertrag...** im App-Menü.
+Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn starten weder die Testphase noch die Anmeldung; die App markiert dann die Zeile mit dem Haken. **Lizenzvertrag lesen** zeigt den Vertrag in der App; später finden Sie ihn unter **Lizenzvertrag...** im App-Menü. Nach der Zustimmung verschwindet der Haken; das Fenster nennt dann die angenommene Fassung des Vertrags.
 
 **Testphase:** **Testphase starten** schaltet alle Funktionen 7 Tage lang frei, ohne E-Mail-Adresse und einmal je Mac. Eine Adresse für Neuigkeiten ist freiwillig und braucht einen eigenen Haken. Ein Schild in der Kopfleiste zeigt die verbleibenden Tage.
 
@@ -49,11 +49,11 @@ Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn starte
 1.  Geben Sie die E-Mail-Adresse Ihres Kaufs ein und klicken Sie auf **Code senden**.
 2.  Geben Sie den 6-stelligen Code aus der E-Mail ein und klicken Sie auf **Anmelden**. Sie können stattdessen auch auf den Link in der E-Mail klicken.
 
-Haben Sie einen Lizenzschlüssel, klicken Sie beim ersten Start unter **Schon gekauft?** auf **Oder Lizenzschlüssel aus der Kaufmail einfügen...** (der Link in der Kaufmail öffnet das Feld von selbst), fügen Sie ihn unter **Lizenzschlüssel** ein oder ziehen Sie die Datei `license.lic` auf das Fenster, und klicken Sie auf **Aktivieren**.
+Haben Sie einen Lizenzschlüssel, klicken Sie beim ersten Start unter **Schon eine Lizenz?** auf **Oder Lizenzschlüssel aus der Kaufmail einfügen...** (der Link in der Kaufmail öffnet das Feld von selbst), fügen Sie ihn unter **Lizenzschlüssel** ein oder ziehen Sie die Datei `license.lic` auf das Fenster, und klicken Sie auf **Aktivieren**.
 
 Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
 
-Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie sich anmelden oder eine Lizenz aktivieren. Dasselbe gilt, wenn ein Abo abgelaufen ist oder der Mac die Lizenz nicht rechtzeitig online prüfen konnte. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
+Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie sich anmelden oder eine Lizenz aktivieren. Dasselbe gilt, wenn der Mac die Lizenz nicht rechtzeitig online prüfen konnte. Ist ein Abo abgelaufen, ist nur der Export gesperrt, Speichern geht weiter. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
 
 ## 2 Die Oberfläche
 
@@ -118,6 +118,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 |-----------------|----------------------------------------------------------------------------------------------|---------------------|
 | voyzSESSION PRO | Über pegelWERK voyzSESSION PRO..., Stream Deck: Plugin installieren..., Stream Deck: Belegung laden | |
 | voyzSESSION PRO | Benutzerhandbuch                                                                             | Cmd+Shift+/         |
+| voyzSESSION PRO | Protokoll im Finder zeigen                                                                   |                     |
 | voyzSESSION PRO | pegelWERK voyzSESSION PRO beenden                                                            | Cmd+Q               |
 | Ablage          | AAF importieren ... ([Abschnitt 3.5](#k3-5))                                                 |                     |
 | Ablage          | Reconform... ([Abschnitt 6.13](#k6-13))                                                      |                     |
@@ -130,6 +131,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Bearbeiten      | Alles auswählen                                                                              | Cmd+A               |
 | Bearbeiten      | Spotten..., Position sperren, Sync-Punkt am Abspielkopf setzen                               |                     |
 | Bearbeiten      | Am Raster einrasten (ein/aus)                                                                |                     |
+| Bearbeiten      | Überpiepen, Stimme verfremden, Wörter überpiepen ... ([Abschnitt 6.14](#k6-14))              |                     |
 | Ansicht         | Video, Prompter, Skript-Editor (je ein/aus) ([Abschnitt 2.2](#k2-2))                         | Cmd+1, Cmd+2, Cmd+3 |
 | Ansicht         | Navigationszeile (ein/aus) ([Abschnitt 2.4](#k2-4))                                          |                     |
 | Ansicht         | Lautheitsverlauf (ein/aus) ([Abschnitt 12.12](#k12-12))                                      |                     |
@@ -362,6 +364,7 @@ Der Script Editor zeigt das Transkript aller Sprecherspuren, jede Spur in ihrer 
 - **Wort korrigieren:** Doppelklick auf das Wort, Text ändern, Return drücken. Dabei ändert sich nur der Text, nicht das Audio.
 - **Füller entfernen** sucht Füllwörter wie „äh“, **Textsuche** findet Stellen im Transkript.
 - **TEXT EXPORT** speichert das Transkript oder Untertitel (SRT, VTT, TXT, JSON).
+- **Überpiepen** und **Stimme verfremden:** Wörter markieren und per Rechtsklick wählen ([Abschnitt 6.14](#k6-14)).
 
 Die Wortzeiten eignen sich zur Orientierung. Für sehr genaue Schnitte sollten Sie das Ergebnis abhören.
 
@@ -411,7 +414,7 @@ Die obere und die untere Hälfte eines Takes reagieren unterschiedlich:
 
 Geteilte Stücke erhalten fortlaufende Namen, zum Beispiel „Take 3-01“ und „Take 3-02“.
 
-Der Rechtsklick auf einen Take bietet unter anderem: **Umbenennen ...**, **Audio ersetzen...**, **Clip als Datei exportieren...** ([Abschnitt 12.10](#k12-10)), **Stummschalten**, **Stille entfernen (AutoCut)**, **Auswahl entfernen**, **Nur Auswahl behalten**, **Fade / Crossfade (F)**, **Hier teilen**, **Dehnen scharfschalten - dann Kante ziehen**, die Clip-Gain-Befehle ([Abschnitt 6.8](#k6-8)), **Takes** ([Abschnitt 4.6](#k4-6)), **Spotten...**, **Zur Originalzeit verschieben**, **Feldrekorder-Kanäle suchen...**, **Position sperren**, **Sync-Punkt hier setzen**, die Blendenformen, **Take verschieben**, **Take kopieren** und **Löschen**. Ein Rechtsklick auf eine leere Stelle bietet „Audio hier einfügen...“.
+Der Rechtsklick auf einen Take bietet unter anderem: **Umbenennen ...**, **Audio ersetzen...**, **Clip als Datei exportieren...** ([Abschnitt 12.10](#k12-10)), **Stummschalten**, **Stille entfernen (AutoCut)**, **Auswahl entfernen**, **Nur Auswahl behalten**, **Fade / Crossfade (F)**, **Hier teilen**, **Dehnen scharfschalten - dann Kante ziehen**, die Clip-Gain-Befehle ([Abschnitt 6.8](#k6-8)), **Überpiepen** und **Stimme verfremden** ([Abschnitt 6.14](#k6-14)), **Takes** ([Abschnitt 4.6](#k4-6)), **Spotten...**, **Zur Originalzeit verschieben**, **Feldrekorder-Kanäle suchen...**, **Position sperren**, **Sync-Punkt hier setzen**, die Blendenformen, **Take verschieben**, **Take kopieren** und **Löschen**. Ein Rechtsklick auf eine leere Stelle bietet „Audio hier einfügen...“.
 
 ### 6.3 Zeitbereich über mehrere Spuren
 
@@ -442,6 +445,7 @@ Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die T
 - **Alles auswählen** wählt alle Takes.
 - **Spotten...**, **Position sperren** und **Sync-Punkt am Abspielkopf setzen** wirken auf den ausgewählten Take ([Abschnitt 6.6](#k6-6)).
 - **Am Raster einrasten** schaltet das Raster ein und aus ([Abschnitt 6.5](#k6-5)).
+- **Überpiepen**, **Stimme verfremden** und **Wörter überpiepen ...** ersetzen Stellen durch einen Piepton oder eine verfremdete Stimme ([Abschnitt 6.14](#k6-14)).
 
 ### 6.5 Raster und Einrasten
 
@@ -454,7 +458,7 @@ In der Transportleiste hinter den Zoom-Wippschaltern sitzt der Rasterknopf. Er z
 | An Clips und Marken einrasten                     | Der Magnet: Clipkanten, Marken, Bereichsgrenzen und der Abspielkopf ziehen an, wenn sie in der Nähe sind, auch bei ausgeschaltetem Raster. |
 | Relatives Raster (Abstand zum Raster halten)      | Beim Verschieben springt ein Clip in Rasterschritten und behält seinen Abstand zum Raster. |
 
-Ab Werk ist das Raster aus und der Magnet an. Mit gedrückter Alt-Taste ziehen Sie frei. Hat ein Take einen Sync-Punkt, rastet beim Verschieben der Sync-Punkt ein und nicht der Anfang des Takes. Die Einstellung wird mit dem Projekt gespeichert; Projekte aus früheren Versionen verhalten sich wie bisher.
+Ab Werk ist das Raster aus und der Magnet an. Mit gedrückter Alt-Taste ziehen Sie frei. Beim Dehnen ist es umgekehrt: Die Kante läuft frei, mit Alt rastet sie ein. Hat ein Take einen Sync-Punkt, rastet beim Verschieben der Sync-Punkt ein und nicht der Anfang des Takes. Die Einstellung wird mit dem Projekt gespeichert; Projekte aus früheren Versionen verhalten sich wie bisher.
 
 ### 6.6 Spotten, Position sperren, Sync-Punkt und Originalzeit
 
@@ -566,6 +570,24 @@ Danach meldet die App, wie viele Clips verschoben, geteilt und entfernt wurden u
 
 Voraussetzungen: Startzeitcode und Bildrate des Projekts passen zur EDL (Knopf **PROJEKT...**). Passen die Zeiten nicht, meldet die App „Die Zeiten der EDL passen nicht zum Startzeitcode des Projekts - bitte im Projektfenster prüfen“. Liegen Takes mit gesperrter Position im Weg, bricht Reconform mit einer Meldung ab. Während einer Aufnahme oder beim Speichern ist Reconform nicht möglich. Eine AAF-Datei als Eingang wird noch nicht unterstützt.
 
+### 6.14 Stellen überpiepen und Stimme verfremden
+
+Einzelne Wörter oder ganze Abschnitte lassen sich durch einen Piepton ersetzen oder mit verfremdeter Stimme wiedergeben. Die App schneidet die Stelle aus und setzt einen neuen Clip an ihren Platz. Länge und Zeitlage bleiben gleich. Cmd+Z macht den Schritt rückgängig.
+
+1.  Wählen Sie die Stelle: Wörter im Script Editor, einen Zeitbereich oder einen oder mehrere Takes in der Zeitleiste.
+2.  Wählen Sie per Rechtsklick **Überpiepen** oder **Stimme verfremden**. Für die Auswahl in der Zeitleiste stehen dieselben Befehle im Menü **Bearbeiten**.
+
+**Stimme verfremden** bietet sechs Klangfarben: **Tiefer**, **Höher**, **Stark**, **Mehrstimmig**, **Roboter** und **Flüstern**.
+
+**Wörter überpiepen ...** sucht Wörter im Transkript. Geben Sie eines oder mehrere ein, durch Kommas getrennt. Die Liste zeigt alle Fundstellen mit Zeit und Umgebung, ein Klick auf eine Zeile springt dorthin. Ganze Wörter sind angehakt, Wortteile nicht. Erst der Knopf unten rechts ersetzt die angehakten Stellen. Der Befehl braucht ein Transkript ([Abschnitt 5.2](#k5-2)).
+
+Im Transkript steht an einer überpiepten Stelle `[Beep]`, auch in exportierten Untertiteln und Texten. In AAF und AES31 ist die ersetzte Stelle in der mitgelieferten Tondatei still.
+
+Beachten Sie zwei Punkte, wenn eine Stelle geheim bleiben soll:
+
+- Die Originalaufnahme bleibt im Projektordner. Geben Sie dann nicht das Projekt weiter, sondern den Export.
+- Eine verfremdete Stimme ist schwerer zu erkennen, aber nicht anonym. Sprechweise, Dialekt und Wortwahl bleiben.
+
 ## 7 Assist-Modus und AUTO MIX
 
 Im Assist-Modus übernimmt die App die Mischung. **AUTO MIX** (oder Cmd+M) bearbeitet die Stimme, senkt Musik und Atmo unter der Sprache ab und bringt die Mischung auf die Lautheit des gewählten Profils. Nach dem Start ist der Assist-Modus aktiv.
@@ -619,12 +641,12 @@ Jede Spur braucht außerdem eine Rolle. Sie teilt der Automatik mit, was auf der
 | O-Ton                    | OT     | gleich laut (0 LU)               | Wird gegen den Sprecher ausgeglichen, eigene Stimmkette                            |
 | Musik                    | MUS    | 4 LU leiser                      | Wird unter Sprecher und O-Ton abgesenkt                                            |
 | Effekt                   | FX     | 4 LU leiser                      | Wird abgesenkt                                                                     |
-| Atmo                     | ATMO   | 16 LU leiser                     | Wird abgesenkt                                                                     |
+| Atmo                     | ATMO   | 14 LU leiser                     | Wird abgesenkt                                                                     |
 | Stadion                  | STAD   | 5 LU leiser                      | Pegelsprünge werden ausgeglichen, die Spur wird aber nie abgesenkt                 |
 | IT-Vormischung           | IT     | unverändert                      | Für eine fertige Vormischung aus dem Schnitt, verhält sich wie „Keine Rolle“ |
 | Keine Rolle              | ROLLE  | unverändert                      | Keine Bearbeitung                                                                  |
 
-Neue Spuren haben die Rolle Sprecher. Eine Mono-Zuspielspur wird über den Menüpunkt „Sprecher - Spur wird Stimmspur“ zur Sprecherspur.
+Neue Spuren haben die Rolle Sprecher. Eine Mono-Zuspielspur wird über den Menüpunkt „Sprecher - Spur wird Stimmspur“ zur Sprecherspur. Ohne Sprecherspur führt der O-Ton: Musik und Atmo werden dann unter ihm abgesenkt. Wo keine Musik spielt, liegt die Atmo etwas höher.
 
 ### 7.2 AUTO MIX starten
 
@@ -649,7 +671,7 @@ Musik, Effekte, Atmo und O-Ton haben je einen eigenen Spitzenschutz. Er greift n
 
 Leuchtet **AUTO MIX** blau, passt die gespeicherte Mischung nicht mehr zum Projekt, etwa nach einer neuen Aufnahme oder einem Schnitt. Drücken Sie den Knopf dann erneut.
 
-Projekte aus Version 1.6 brauchen einen neuen **AUTO MIX**, weil sich die Signalkette in Version 2.0 geändert hat.
+Nach einem Update der App kann **AUTO MIX** auch bei einem unveränderten Projekt blau leuchten, weil sich die Berechnung geändert hat. Drücken Sie den Knopf dann erneut.
 
 ### 7.4 Einstellmöglichkeiten im Assist-Modus
 
@@ -1430,12 +1452,12 @@ Das Fenster ist in die Gruppen **AUDIOGERÄT**, **ROUTING**, **MONITORING UND AU
 
 ### 15.4 Speichern, Vorlagen, Wiederherstellen
 
-- Speichern mit Cmd+S, Speichern unter mit Cmd+Shift+S oder über den Knopf **DATEI**. Ein Projekt ist ein Ordner mit der Endung `.satkproj`. Aufnahmen werden direkt im Unterordner `audio` des gespeicherten Projekts abgelegt. Ein neues Projekt sollte deshalb vor der ersten Aufnahme gespeichert werden.
+- Speichern mit Cmd+S, Speichern unter mit Cmd+Shift+S oder über den Knopf **DATEI**. Ein Projekt ist ein Ordner mit der Endung `.voyz`. Projekte aus Versionen bis 2.2.0 enden auf `.satkproj`; die App öffnet sie weiter und behält ihre Endung beim Speichern. Diese älteren Versionen können `.voyz` nicht öffnen. Aufnahmen werden direkt im Unterordner `audio` des gespeicherten Projekts abgelegt. Ein neues Projekt sollte deshalb vor der ersten Aufnahme gespeichert werden.
 - **Projekt-Backups:** Bei jedem Speichern legt die App die bisher gespeicherte Projektdatei im Unterordner `Backups` des Projekts ab. Das ist nur die Projektdatei, ohne Ton. Wie viele Backups bleiben, stellen Sie unter Einstellungen \> **Allgemein...** ein (Grundeinstellung 10). Ist die Zahl erreicht, fällt das älteste Backup weg.
 - **Zurück zu einer früheren Fassung:** Im Knopf **DATEI** öffnet **Zurück zur gesicherten Fassung** das Projekt so, wie es zuletzt gespeichert wurde. Alle Änderungen seit dem letzten Speichern gehen dabei verloren, und das lässt sich nicht rückgängig machen. Unter **Zurück zu Backup** stehen die Backups mit Datum und Uhrzeit, das neueste zuerst. Das gewählte Backup wird geöffnet, das gespeicherte Projekt bleibt unverändert, bis Sie speichern. Danach wird es selbst zum Backup. Beide Befehle fragen vorher nach und sind nur bei einem gespeicherten Projekt verfügbar.
 - Cmd+S während eines **AUTO MIX** wird vorgemerkt und danach ausgeführt.
 - **Vorlagen:** **DATEI** \> **Aktuelles als Vorlage sichern...** speichert Spuren, Einstellungen, Inserts, Profil und Prompter-Text, aber keine Aufnahmen, kein Video, keine Kapitel und keine Marken. Neue Projekte legen Sie dann mit **DATEI** \> **Neu aus Vorlage** an. Zuspielspuren behalten in der Vorlage ihre Rolle und ihre Zuordnung zu den Tonspuren des Videos. Beim nächsten Videoimport füllt die App diese Spuren ([Abschnitt 3.4](#k3-4)). Auch das Exportziel wird in der Vorlage gespeichert.
-- **Automatische Sicherung:** Die App speichert bei Änderungen alle 30 Sekunden einen Wiederherstellungsstand. Nach einem Absturz fragt sie beim nächsten Start, ob dieser Stand wiederhergestellt oder verworfen werden soll.
+- **Automatische Sicherung:** Die App speichert bei Änderungen alle 30 Sekunden einen Wiederherstellungsstand. Nach einem Absturz bietet sie ihn beim nächsten Start an. **Wiederherstellen** öffnet diesen Stand, **Verwerfen** legt ihn in den Papierkorb. **Später** oder Esc lässt ihn liegen, und die App fragt beim nächsten Start erneut.
 - **Unterbrochene Aufnahme:** Wurde eine laufende Aufnahme durch einen Absturz unterbrochen, meldet die App beim nächsten Öffnen „Unterbrochene Aufnahme gefunden“. **Wiederherstellen** legt sie als Take an, **Verwerfen** legt die Dateien in den Papierkorb. **Später**, Esc oder das Schließen des Fensters lassen sie unverändert liegen, und die App fragt beim nächsten Öffnen erneut.
 - **Beenden:** Bei ungespeicherten Änderungen fragt die App, ob gespeichert, verworfen oder abgebrochen werden soll. Dieselbe Frage erscheint bei Neu und Öffnen.
 
@@ -1553,6 +1575,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Eine Spur ist nach dem Öffnen verschwunden | Sie ist ausgeblendet. Eine blaue Linie unter der Spur davor zeigt die Stelle. Rechtsklick auf einen Spurkopf, Alle Spuren zeigen. |
 | Eine Spur ist nach dem Löschen einer Gruppe stumm | Ihr Ausgang steht auf Kein Ausgang. Im Kanalzug unter AUSGANG ein neues Ziel wählen oder das Löschen mit Cmd+Z zurücknehmen. |
 | Die App ist abgestürzt                                | Beim nächsten Start die Wiederherstellung wählen. Die App sichert bei Änderungen alle 30 Sekunden.                                                                             |
+| Der Support fragt nach dem Protokoll | Im App-Menü voyzSESSION PRO den Eintrag Protokoll im Finder zeigen wählen. Der Finder markiert die Datei `voyzSESSION.log`. |
 | Falsche Sprache der Oberfläche                        | Einstellungen \> Allgemein \> Sprache wählen und die App neu starten.                                                                                                          |
 
 ### D Marken

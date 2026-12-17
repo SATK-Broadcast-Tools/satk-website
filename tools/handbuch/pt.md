@@ -38,9 +38,9 @@ A app anuncia novas versões com a etiqueta ATUALIZAR na barra superior.
 
 ### 1.4 Licença e período de teste
 
-No primeiro arranque abre-se a janela «voyzSESSION PRO - Licença». Mostra dois caminhos lado a lado: à esquerda **Experimente grátis durante 7 dias**, à direita **Já comprou?** para iniciar sessão. Por baixo está a caixa do contrato de licença. Volta a abri-la em qualquer momento com **Licença...** no menu da app ou com a etiqueta de licença na barra superior.
+No primeiro arranque abre-se a janela «voyzSESSION PRO - Licença». Mostra dois caminhos lado a lado: à esquerda **Experimente grátis durante 7 dias**, à direita **Já tem uma licença?** para iniciar sessão. Por baixo está a caixa do contrato de licença. Volta a abri-la em qualquer momento com **Licença...** no menu da app ou com a etiqueta de licença na barra superior.
 
-Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não começa a avaliação nem o início de sessão; a app destaca então a linha da caixa. **Ler o contrato de licença** mostra o contrato na app; mais tarde encontra-o em **Contrato de licença...** no menu da app.
+Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não começa a avaliação nem o início de sessão; a app destaca então a linha da caixa. **Ler o contrato de licença** mostra o contrato na app; mais tarde encontra-o em **Contrato de licença...** no menu da app. Depois de aceitar, a caixa desaparece e a janela indica a versão do contrato aceite.
 
 **Avaliação:** **Iniciar avaliação** desbloqueia todas as funções durante 7 dias, sem endereço de e-mail e uma vez por Mac. Um endereço para novidades é opcional e precisa da sua própria caixa. Uma etiqueta na barra superior mostra os dias restantes.
 
@@ -49,11 +49,11 @@ Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não começa a
 1.  Introduza o endereço de e-mail da sua compra e clique em **Enviar código**.
 2.  Introduza o código de 6 dígitos do e-mail e clique em **Iniciar sessão**. Em alternativa, pode clicar na ligação do e-mail.
 
-Se tiver uma chave de licença, no primeiro arranque clique em **Ou cole a chave de licença do e-mail de compra...** em **Já comprou?** (a ligação do e-mail de compra abre o campo sozinha), cole-a em **Chave de licença** ou arraste o ficheiro `license.lic` para a janela e clique em **Ativar**.
+Se tiver uma chave de licença, no primeiro arranque clique em **Ou cole a chave de licença do e-mail de compra...** em **Já tem uma licença?** (a ligação do e-mail de compra abre o campo sozinha), cole-a em **Chave de licença** ou arraste o ficheiro `license.lic` para a janela e clique em **Ativar**.
 
 O Mac verifica a licença automaticamente online e precisa para isso de uma ligação à Internet pelo menos uma vez a cada 90 dias. **Verificar online** inicia a verificação de imediato. **Terminar sessão neste Mac** liberta a licença para outro Mac. **Comprar licença** leva à loja; numa subscrição, o botão chama-se **Gerir subscrição**.
 
-Depois de terminado o período de teste, a app continua a abrir projetos, reproduzir e gravar; guardar e exportar ficam bloqueados até iniciar sessão ou ativar uma licença. O mesmo acontece se uma subscrição tiver expirado ou se o Mac não tiver conseguido verificar a licença online a tempo. A cópia de recuperação continua em todos os casos, pelo que o seu trabalho não se perde.
+Depois de terminado o período de teste, a app continua a abrir projetos, reproduzir e gravar; guardar e exportar ficam bloqueados até iniciar sessão ou ativar uma licença. O mesmo acontece se o Mac não tiver conseguido verificar a licença online a tempo. Se uma subscrição tiver expirado, só a exportação fica bloqueada; guardar continua a ser possível. A cópia de recuperação continua em todos os casos, pelo que o seu trabalho não se perde.
 
 ## 2 A interface
 
@@ -118,6 +118,7 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 |-----------------|------------------------------------------------------------------------------------------------------------------------|---------------------|
 | voyzSESSION PRO | Acerca do pegelWERK voyzSESSION PRO..., Stream Deck: instalar plug-in..., Stream Deck: carregar layout                 |                     |
 | voyzSESSION PRO | Manual                                                                                                                 | Cmd+Shift+/         |
+| voyzSESSION PRO | Mostrar o registo no Finder                                                                  |                     |
 | voyzSESSION PRO | Sair de pegelWERK voyzSESSION PRO                                                                                      | Cmd+Q               |
 | Ficheiro        | Importar AAF... ([secção 3.5](#k3-5))                                                                                  |                     |
 | Ficheiro        | Reconform... ([secção 6.13](#k6-13))                                                                                   |                     |
@@ -130,6 +131,7 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 | Editar          | Selecionar tudo                                                                                                        | Cmd+A               |
 | Editar          | Posicionar..., Bloquear posição, Definir o ponto de sincronização no cursor de reprodução                              |                     |
 | Editar          | Ajustar à grelha (lig./desl.)                                                                                          |                     |
+| Editar          | Cobrir com bip, Disfarçar voz, Cobrir palavras com bip... ([secção 6.14](#k6-14))            |                     |
 | Visualização    | Vídeo, Prompter, Editor de guião (lig./desl.) ([secção 2.2](#k2-2))                                                    | Cmd+1, Cmd+2, Cmd+3 |
 | Visualização    | Barra de navegação (lig./desl.) ([secção 2.4](#k2-4))                                                                  |                     |
 | Visualização    | Curva de loudness (lig./desl.) ([secção 12.12](#k12-12))                                                               |                     |
@@ -362,6 +364,7 @@ O Script Editor mostra a transcrição de todas as faixas de voz, cada faixa na 
 - **Corrigir uma palavra:** duplo clique na palavra, alterar o texto, premir Return. Só o texto muda, não o áudio.
 - **Remover hesitações** procura palavras de hesitação como «hã», **Pesquisa de texto** encontra pontos na transcrição.
 - **TEXT EXPORT** guarda a transcrição ou legendas (SRT, VTT, TXT, JSON).
+- **Cobrir com bip** e **Disfarçar voz:** marque palavras e escolha o comando com o botão direito ([secção 6.14](#k6-14)).
 
 Os tempos das palavras servem para orientação. Para cortes muito precisos, convém ouvir o resultado.
 
@@ -411,7 +414,7 @@ A metade superior e a metade inferior de um take reagem de forma diferente:
 
 As partes divididas recebem nomes sequenciais, por exemplo «Take 3-01» e «Take 3-02».
 
-O clique com o botão direito num take oferece, entre outros: **Renomear ...**, **Substituir áudio...**, **Exportar clip como ficheiro...** ([secção 12.10](#k12-10)), **Silenciar**, **Remover silêncios (AutoCut)**, **Remover seleção**, **Manter só a seleção**, **Fade / Crossfade (F)**, **Dividir aqui**, **Armar o time stretch - depois arraste a extremidade**, os comandos de clip gain ([secção 6.8](#k6-8)), **Takes** ([secção 4.6](#k4-6)), **Posicionar...**, **Mover para o carimbo temporal original**, **Procurar canais do gravador de campo...**, **Bloquear posição**, **Definir o ponto de sincronização aqui**, as formas de fade, **Mover take**, **Copiar take** e **Eliminar**. Um clique com o botão direito num espaço vazio oferece «Inserir áudio aqui...».
+O clique com o botão direito num take oferece, entre outros: **Renomear ...**, **Substituir áudio...**, **Exportar clip como ficheiro...** ([secção 12.10](#k12-10)), **Silenciar**, **Remover silêncios (AutoCut)**, **Remover seleção**, **Manter só a seleção**, **Fade / Crossfade (F)**, **Dividir aqui**, **Armar o time stretch - depois arraste a extremidade**, os comandos de clip gain ([secção 6.8](#k6-8)), **Cobrir com bip** e **Disfarçar voz** ([secção 6.14](#k6-14)), **Takes** ([secção 4.6](#k4-6)), **Posicionar...**, **Mover para o carimbo temporal original**, **Procurar canais do gravador de campo...**, **Bloquear posição**, **Definir o ponto de sincronização aqui**, as formas de fade, **Mover take**, **Copiar take** e **Eliminar**. Um clique com o botão direito num espaço vazio oferece «Inserir áudio aqui...».
 
 ### 6.3 Intervalo de tempo sobre várias faixas
 
@@ -442,6 +445,7 @@ O menu **Editar** na barra de menus contém os mesmos comandos que as teclas. Me
 - **Selecionar tudo** seleciona todos os takes.
 - **Posicionar...**, **Bloquear posição** e **Definir o ponto de sincronização no cursor de reprodução** atuam sobre o take selecionado ([secção 6.6](#k6-6)).
 - **Ajustar à grelha** liga e desliga a grelha ([secção 6.5](#k6-5)).
+- **Cobrir com bip**, **Disfarçar voz** e **Cobrir palavras com bip...** substituem trechos por um bip ou por uma voz disfarçada ([secção 6.14](#k6-14)).
 
 ### 6.5 Grelha e ajuste
 
@@ -454,7 +458,7 @@ Na barra de transporte, a seguir aos seletores basculantes do zoom, está o bot�
 | Ajustar a regiões e marcadores                    | O íman: as extremidades dos clips, os marcadores, os limites do intervalo e o cursor de reprodução atraem quando estão próximos, mesmo com a grelha desligada. |
 | Grelha relativa (manter o desvio em relação à grelha) | Ao deslocar um clip, este avança em passos de grelha e mantém o seu desvio em relação à grelha. |
 
-De fábrica, a grelha está desligada e o íman ligado. Com a tecla Alt premida arrasta livremente. Se um take tiver um ponto de sincronização, ao deslocar é o ponto de sincronização que se ajusta e não o início do take. A definição é guardada com o projeto; os projetos de versões anteriores comportam-se como antes.
+De fábrica, a grelha está desligada e o íman ligado. Com a tecla Alt premida arrasta livremente. No time stretch é ao contrário: a extremidade move-se livremente e com Alt ajusta-se. Se um take tiver um ponto de sincronização, ao deslocar é o ponto de sincronização que se ajusta e não o início do take. A definição é guardada com o projeto; os projetos de versões anteriores comportam-se como antes.
 
 ### 6.6 Posicionar, bloquear posição, ponto de sincronização e hora original
 
@@ -566,6 +570,24 @@ No fim, a app indica quantos clips foram movidos, divididos e removidos e quanto
 
 Requisitos: o timecode inicial e a taxa de fotogramas do projeto correspondem à EDL (botão **PROJETO...**). Se os tempos não corresponderem, a app indica «Os tempos da EDL não correspondem ao timecode inicial do projeto - verifique-o na janela do projeto». Se houver takes com posição bloqueada no caminho, o Reconform é interrompido com um aviso. Durante uma gravação ou ao guardar, o Reconform não é possível. Um ficheiro AAF como entrada ainda não é suportado.
 
+### 6.14 Cobrir trechos com bip e disfarçar a voz
+
+Palavras isoladas ou trechos inteiros podem ser substituídos por um bip ou reproduzidos com uma voz disfarçada. A app corta o trecho e coloca um novo clip no seu lugar. A duração e a posição mantêm-se. Cmd+Z anula o passo.
+
+1.  Selecione o trecho: palavras no Script Editor, um intervalo de tempo ou um ou vários takes na linha de tempo.
+2.  Escolha **Cobrir com bip** ou **Disfarçar voz** com o botão direito. Para uma seleção na linha de tempo, os mesmos comandos estão no menu **Editar**.
+
+**Disfarçar voz** oferece seis sonoridades: **Mais grave**, **Mais aguda**, **Intensa**, **Duas vozes**, **Robô** e **Sussurro**.
+
+**Cobrir palavras com bip...** procura palavras na transcrição. Introduza uma ou várias, separadas por vírgulas. A lista mostra todas as ocorrências com o tempo e o contexto; um clique numa linha salta para esse ponto. As palavras inteiras estão assinaladas, as partes de palavras não. Só o botão em baixo à direita substitui os trechos assinalados. O comando precisa de uma transcrição ([secção 5.2](#k5-2)).
+
+Na transcrição, um trecho coberto aparece como `[Beep]`, também nas legendas e textos exportados. Em AAF e AES31, o trecho substituído fica em silêncio no ficheiro de áudio incluído.
+
+Tenha em conta dois pontos se um trecho tiver de ficar em segredo:
+
+- A gravação original fica na pasta do projeto. Nesse caso, entregue a exportação e não o projeto.
+- Uma voz disfarçada é mais difícil de reconhecer, mas não é anónima. A maneira de falar, o sotaque e a escolha das palavras mantêm-se.
+
 ## 7 Modo Assist e AUTO MIX
 
 No modo Assist, a app assume a mistura. O **AUTO MIX** (ou Cmd+M) trata a voz, baixa a música e o ambiente por baixo da fala e leva a mistura até à loudness do perfil escolhido. Depois do arranque, o modo Assist está ativo.
@@ -619,12 +641,12 @@ Cada faixa precisa ainda de uma função. Esta indica à automação o que está
 | Som direto                   | OT          | igualmente alto (0 LU)      | É equilibrado em relação ao locutor, cadeia de voz própria                           |
 | Música                       | MUS         | 4 LU mais baixo             | É baixada por baixo do locutor e do som direto                                       |
 | Efeitos                      | FX          | 4 LU mais baixo             | É baixado                                                                            |
-| Ambiente                     | ATMO        | 16 LU mais baixo            | É baixado                                                                            |
+| Ambiente                     | ATMO        | 14 LU mais baixo            | É baixado                                                                            |
 | Estádio                      | STAD        | 5 LU mais baixo             | Os saltos de nível são equilibrados, mas a faixa nunca é baixada                     |
 | Pré-mix IT                   | IT          | inalterado                  | Para um pré-mix final vindo da edição, comporta-se como «Sem função»                 |
 | Sem função                   | FUNC        | inalterado                  | Sem tratamento                                                                       |
 
-As faixas novas têm a função Voz. Uma faixa de playout mono passa a faixa de voz através do item de menu «Voz - converter em faixa de voz».
+As faixas novas têm a função Voz. Uma faixa de playout mono passa a faixa de voz através do item de menu «Voz - converter em faixa de voz». Sem faixa de voz, é o som direto que conduz: a música e o ambiente são então baixados sob ele. Onde não há música, o ambiente fica um pouco mais alto.
 
 ### 7.2 Iniciar o AUTO MIX
 
@@ -649,7 +671,7 @@ A música, os efeitos, o ambiente e o som direto têm cada um a sua própria pro
 
 Se o **AUTO MIX** se acender a azul, a mistura guardada já não corresponde ao projeto, por exemplo depois de uma nova gravação ou de um corte. Prima então o botão de novo.
 
-Os projetos da versão 1.6 precisam de um novo **AUTO MIX**, porque a cadeia de sinal mudou na versão 2.0.
+Depois de uma atualização da app, o **AUTO MIX** pode acender-se a azul mesmo num projeto sem alterações, porque o cálculo mudou. Prima então o botão de novo.
 
 ### 7.4 Opções de ajuste no modo Assist
 
@@ -1430,12 +1452,12 @@ As alterações têm efeito imediato.
 
 ### 15.4 Guardar, modelos, recuperar
 
-- Guardar com Cmd+S, Guardar como com Cmd+Shift+S ou através do botão **FICHEIRO**. Um projeto é uma pasta com a extensão `.satkproj`. As gravações são guardadas diretamente na subpasta `audio` do projeto guardado. Por isso, um projeto novo deve ser guardado antes da primeira gravação.
+- Guardar com Cmd+S, Guardar como com Cmd+Shift+S ou através do botão **FICHEIRO**. Um projeto é uma pasta com a extensão `.voyz`. Os projetos de versões até à 2.2.0 terminam em `.satkproj`; a app continua a abri-los e mantém a extensão ao guardar. Essas versões mais antigas não conseguem abrir `.voyz`. As gravações são guardadas diretamente na subpasta `audio` do projeto guardado. Por isso, um projeto novo deve ser guardado antes da primeira gravação.
 - **Cópias de segurança do projeto:** a cada gravação, a app coloca o ficheiro de projeto guardado anteriormente na subpasta `Backups` do projeto. Trata-se apenas do ficheiro de projeto, sem som. Quantas cópias de segurança se mantêm define-se em Definições \> **Geral...** (predefinição 10). Quando o número é atingido, a cópia mais antiga é eliminada.
 - **Voltar a uma versão anterior:** no botão **FICHEIRO**, **Reverter para a versão guardada** abre o projeto tal como foi guardado pela última vez. Todas as alterações desde a última gravação perdem-se, e isso não pode ser anulado. Em **Reverter para uma cópia de segurança** estão as cópias de segurança com data e hora, a mais recente primeiro. A cópia escolhida é aberta; o projeto guardado mantém-se inalterado até guardar. Depois disso passa ele próprio a cópia de segurança. Ambos os comandos pedem confirmação antes e só estão disponíveis num projeto guardado.
 - Cmd+S durante um **AUTO MIX** fica em espera e é executado a seguir.
 - **Modelos:** **FICHEIRO** \> **Guardar atual como modelo...** guarda as faixas, as definições, os inserts, o perfil e o texto do prompter, mas nenhuma gravação, nenhum vídeo, nenhum capítulo e nenhum marcador. Os projetos novos criam-se então com **FICHEIRO** \> **Novo a partir de modelo**. As faixas de playout mantêm no modelo a sua função e a sua atribuição às faixas de áudio do vídeo. Na importação de vídeo seguinte, a app preenche estas faixas ([secção 3.4](#k3-4)). O destino da exportação também é guardado no modelo.
-- **Cópia de segurança automática:** quando há alterações, a app guarda a cada 30 segundos um estado de recuperação. Depois de uma falha, pergunta no arranque seguinte se esse estado deve ser recuperado ou descartado.
+- **Cópia de segurança automática:** quando há alterações, a app guarda a cada 30 segundos um estado de recuperação. Depois de uma falha, propõe-no no arranque seguinte. **Restaurar** abre esse estado, **Descartar** move-o para o lixo. **Mais tarde** ou Esc deixa-o onde está, e a app volta a perguntar no arranque seguinte.
 - **Gravação interrompida:** se uma gravação em curso tiver sido interrompida por uma falha, a app indica na abertura seguinte «Gravação interrompida encontrada». **Restaurar** cria-a como take, **Descartar** põe os ficheiros no Lixo. **Mais tarde**, Esc ou fechar a janela deixam-na como está, e a app pergunta de novo na abertura seguinte.
 - **Sair:** se houver alterações não guardadas, a app pergunta se devem ser guardadas, descartadas ou se a ação deve ser cancelada. A mesma pergunta aparece em Novo e Abrir.
 
@@ -1553,6 +1575,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Uma faixa desapareceu depois de abrir | Está oculta. Uma linha azul por baixo da faixa anterior mostra o local. Clique com o botão direito num cabeçalho de faixa, Mostrar todas as faixas. |
 | Uma faixa ficou em silêncio depois de eliminar um grupo | A sua saída está em Sem saída. No channel strip, em SAÍDA, escolher um novo destino ou anular a eliminação com Cmd+Z. |
 | A app falhou                                                   | No arranque seguinte, escolher a recuperação. A app guarda a cada 30 segundos quando há alterações.                                                                                             |
+| O suporte pede o registo | No menu da app voyzSESSION PRO, escolha Mostrar o registo no Finder. O Finder seleciona o ficheiro `voyzSESSION.log`. |
 | Idioma errado na interface                                     | Escolher Definições \> Geral \> Idioma e reiniciar a app.                                                                                                                                       |
 
 ### D Marcas

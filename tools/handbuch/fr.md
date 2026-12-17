@@ -38,9 +38,9 @@ L'app signale les nouvelles versions par le badge UPDATE dans la barre d'en-têt
 
 ### 1.4 Licence et période d'essai
 
-Au premier lancement s'ouvre la fenêtre « voyzSESSION PRO - Licence ». Elle propose deux chemins côte à côte : à gauche **Essai gratuit de 7 jours**, à droite **Déjà acheté ?** pour la connexion. En dessous se trouve la case du contrat de licence. Vous la rouvrez à tout moment avec **Licence...** dans le menu de l'app ou avec le badge de licence de la barre d'en-tête.
+Au premier lancement s'ouvre la fenêtre « voyzSESSION PRO - Licence ». Elle propose deux chemins côte à côte : à gauche **Essai gratuit de 7 jours**, à droite **Déjà une licence ?** pour la connexion. En dessous se trouve la case du contrat de licence. Vous la rouvrez à tout moment avec **Licence...** dans le menu de l'app ou avec le badge de licence de la barre d'en-tête.
 
-Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai ni la connexion ne démarrent ; l'app met alors en évidence la ligne de la case. **Lire le contrat de licence** affiche le contrat dans l'app ; vous le retrouvez ensuite sous **Contrat de licence...** dans le menu de l'app.
+Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai ni la connexion ne démarrent ; l'app met alors en évidence la ligne de la case. **Lire le contrat de licence** affiche le contrat dans l'app ; vous le retrouvez ensuite sous **Contrat de licence...** dans le menu de l'app. Une fois l'accord donné, la case disparaît et la fenêtre indique la version acceptée du contrat.
 
 **Essai :** **Démarrer l'essai** débloque toutes les fonctions pendant 7 jours, sans adresse e-mail et une fois par Mac. Une adresse pour les actualités est facultative et nécessite sa propre case. Un badge dans la barre d'en-tête indique les jours restants.
 
@@ -49,11 +49,11 @@ Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai 
 1.  Saisissez l'adresse e-mail de votre achat et cliquez sur **Envoyer le code**.
 2.  Saisissez le code à 6 chiffres reçu par e-mail et cliquez sur **Se connecter**. Vous pouvez aussi cliquer sur le lien de l'e-mail.
 
-Si vous avez une clé de licence, au premier lancement cliquez sous **Déjà acheté ?** sur **Ou collez la clé de licence de l'e-mail d'achat...** (le lien de l'e-mail d'achat ouvre le champ de lui-même), collez-la sous **Clé de licence** ou faites glisser le fichier `license.lic` sur la fenêtre, puis cliquez sur **Activer**.
+Si vous avez une clé de licence, au premier lancement cliquez sous **Déjà une licence ?** sur **Ou collez la clé de licence de l'e-mail d'achat...** (le lien de l'e-mail d'achat ouvre le champ de lui-même), collez-la sous **Clé de licence** ou faites glisser le fichier `license.lic` sur la fenêtre, puis cliquez sur **Activer**.
 
 Le Mac vérifie la licence automatiquement en ligne et a besoin pour cela d'une connexion Internet au moins une fois tous les 90 jours. **Vérifier en ligne** lance la vérification immédiatement. **Déconnecter ce Mac** libère la licence pour un autre Mac. **Acheter une licence** mène à la boutique ; pour un abonnement, le bouton s'appelle **Gérer l'abonnement**.
 
-À la fin de la période d'essai, l'app continue d'ouvrir des projets, de lire et d'enregistrer ; l'enregistrement du projet et l'export sont bloqués jusqu'à ce que vous vous connectiez ou activiez une licence. Il en va de même lorsqu'un abonnement a expiré ou que le Mac n'a pas pu vérifier la licence en ligne à temps. La copie de récupération continue dans tous les cas, votre travail n'est pas perdu.
+À la fin de la période d'essai, l'app continue d'ouvrir des projets, de lire et d'enregistrer ; l'enregistrement du projet et l'export sont bloqués jusqu'à ce que vous vous connectiez ou activiez une licence. Il en va de même lorsque le Mac n'a pas pu vérifier la licence en ligne à temps. Lorsqu'un abonnement a expiré, seul l'export est bloqué ; l'enregistrement du projet reste possible. La copie de récupération continue dans tous les cas, votre travail n'est pas perdu.
 
 ## 2 L'interface
 
@@ -118,6 +118,7 @@ Vous affichez et masquez la barre de navigation via Affichage \> Barre de naviga
 |-----------------|----------------------------------------------------------------------------------------------|---------------------|
 | voyzSESSION PRO | À propos de pegelWERK voyzSESSION PRO..., Stream Deck : installer le plug-in..., Stream Deck : charger une disposition | |
 | voyzSESSION PRO | Manuel                                                                                       | Cmd+Shift+/         |
+| voyzSESSION PRO | Afficher le journal dans le Finder                                                           |                     |
 | voyzSESSION PRO | Quitter pegelWERK voyzSESSION PRO                                                            | Cmd+Q               |
 | Fichier         | Importer un AAF... ([section 3.5](#k3-5))                                                    |                     |
 | Fichier         | Reconform... ([section 6.13](#k6-13))                                                        |                     |
@@ -130,6 +131,7 @@ Vous affichez et masquez la barre de navigation via Affichage \> Barre de naviga
 | Édition         | Tout sélectionner                                                                            | Cmd+A               |
 | Édition         | Positionner..., Verrouiller la position, Placer le point de synchro à la tête de lecture     |                     |
 | Édition         | Aimanter à la grille (activé/désactivé)                                                      |                     |
+| Édition         | Biper, Masquer la voix, Biper des mots... ([section 6.14](#k6-14))                           |                     |
 | Affichage       | Vidéo, Prompteur, Éditeur de script (activé/désactivé) ([section 2.2](#k2-2))                | Cmd+1, Cmd+2, Cmd+3 |
 | Affichage       | Barre de navigation (activée/désactivée) ([section 2.4](#k2-4))                              |                     |
 | Affichage       | Courbe de loudness (activée/désactivée) ([section 12.12](#k12-12))                           |                     |
@@ -362,6 +364,7 @@ Le Script Editor affiche la transcription de toutes les pistes voix, chaque pist
 - **Corriger un mot :** double-cliquez sur le mot, modifiez le texte, appuyez sur Retour. Seul le texte change, pas l'audio.
 - **Retirer les hésitations** recherche les mots de remplissage comme « euh », **Recherche de texte** trouve des passages dans la transcription.
 - **TEXT EXPORT** enregistre la transcription ou des sous-titres (SRT, VTT, TXT, JSON).
+- **Biper** et **Masquer la voix :** sélectionnez des mots et choisissez la commande par clic droit ([section 6.14](#k6-14)).
 
 Les temps des mots servent de repère. Pour des coupes très précises, écoutez le résultat.
 
@@ -411,7 +414,7 @@ La moitié supérieure et la moitié inférieure d'un take réagissent différem
 
 Les morceaux scindés reçoivent des noms numérotés, par exemple « Take 3-01 » et « Take 3-02 ».
 
-Le clic droit sur un take propose entre autres : **Renommer ...**, **Remplacer l'audio...**, **Exporter le clip comme fichier...** ([section 12.10](#k12-10)), **Couper le son**, **Supprimer les silences (AutoCut)**, **Retirer la sélection**, **Ne garder que la sélection**, **Fade / Crossfade (F)**, **Couper ici**, **Armer l'étirement - puis tirer le bord**, les commandes de clip gain ([section 6.8](#k6-8)), **Takes** ([section 4.6](#k4-6)), **Positionner...**, **Déplacer à l'horodatage d'origine**, **Chercher les canaux de l'enregistreur de terrain...**, **Verrouiller la position**, **Placer le point de synchro ici**, les formes de fondu, **Déplacer le take**, **Copier le take** et **Supprimer**. Un clic droit sur un emplacement vide propose « Insérer de l'audio ici... ».
+Le clic droit sur un take propose entre autres : **Renommer ...**, **Remplacer l'audio...**, **Exporter le clip comme fichier...** ([section 12.10](#k12-10)), **Couper le son**, **Supprimer les silences (AutoCut)**, **Retirer la sélection**, **Ne garder que la sélection**, **Fade / Crossfade (F)**, **Couper ici**, **Armer l'étirement - puis tirer le bord**, les commandes de clip gain ([section 6.8](#k6-8)), **Biper** et **Masquer la voix** ([section 6.14](#k6-14)), **Takes** ([section 4.6](#k4-6)), **Positionner...**, **Déplacer à l'horodatage d'origine**, **Chercher les canaux de l'enregistreur de terrain...**, **Verrouiller la position**, **Placer le point de synchro ici**, les formes de fondu, **Déplacer le take**, **Copier le take** et **Supprimer**. Un clic droit sur un emplacement vide propose « Insérer de l'audio ici... ».
 
 ### 6.3 Plage sur plusieurs pistes
 
@@ -442,6 +445,7 @@ Le menu **Édition** de la barre des menus contient les mêmes commandes que les
 - **Tout sélectionner** sélectionne tous les takes.
 - **Positionner...**, **Verrouiller la position** et **Placer le point de synchro à la tête de lecture** agissent sur le take sélectionné ([section 6.6](#k6-6)).
 - **Aimanter à la grille** active et désactive la grille ([section 6.5](#k6-5)).
+- **Biper**, **Masquer la voix** et **Biper des mots...** remplacent des passages par un bip ou par une voix masquée ([section 6.14](#k6-14)).
 
 ### 6.5 Grille et aimantation
 
@@ -454,7 +458,7 @@ Dans la barre de transport, après les interrupteurs à bascule du zoom, se trou
 | Aimanter aux régions et marqueurs                 | L'aimant : bords de clips, marqueurs, limites de plage et tête de lecture attirent lorsqu'ils sont proches, même grille désactivée. |
 | Grille relative (conserver le décalage par rapport à la grille) | Lors du déplacement, un clip avance par pas de grille et conserve son décalage par rapport à la grille. |
 
-Par défaut, la grille est désactivée et l'aimant activé. Avec la touche Alt enfoncée, vous faites glisser librement. Si un take a un point de synchro, c'est le point de synchro qui s'aimante lors du déplacement, et non le début du take. Le réglage est enregistré avec le projet ; les projets des versions précédentes se comportent comme avant.
+Par défaut, la grille est désactivée et l'aimant activé. Avec la touche Alt enfoncée, vous faites glisser librement. Pour l'étirement, c'est l'inverse : le bord se déplace librement et s'aimante avec Alt. Si un take a un point de synchro, c'est le point de synchro qui s'aimante lors du déplacement, et non le début du take. Le réglage est enregistré avec le projet ; les projets des versions précédentes se comportent comme avant.
 
 ### 6.6 Positionner, verrouiller la position, point de synchro et heure d'origine
 
@@ -566,6 +570,24 @@ L'app indique ensuite combien de clips ont été déplacés, scindés et supprim
 
 Conditions : le timecode de départ et la fréquence d'images du projet correspondent à l'EDL (bouton **PROJET...**). Si les temps ne correspondent pas, l'app affiche « Les temps de l'EDL ne correspondent pas au timecode de départ du projet - vérifiez-le dans la fenêtre du projet ». Si des takes à position verrouillée gênent, Reconform s'interrompt avec un message. Pendant un enregistrement ou une sauvegarde, Reconform n'est pas possible. Un fichier AAF en entrée n'est pas encore pris en charge.
 
+### 6.14 Biper des passages et masquer la voix
+
+Des mots isolés ou des passages entiers peuvent être remplacés par un bip ou lus avec une voix masquée. L'app découpe le passage et place un nouveau clip au même endroit. La durée et la position restent identiques. Cmd+Z annule l'étape.
+
+1.  Sélectionnez le passage : des mots dans le Script Editor, une plage de temps, ou un ou plusieurs takes dans la timeline.
+2.  Choisissez **Biper** ou **Masquer la voix** par clic droit. Pour une sélection dans la timeline, les mêmes commandes se trouvent dans le menu **Édition**.
+
+**Masquer la voix** propose six sonorités : **Plus grave**, **Plus aiguë**, **Fortement**, **Deux voix**, **Robot** et **Chuchotement**.
+
+**Biper des mots...** cherche des mots dans la transcription. Saisissez-en un ou plusieurs, séparés par des virgules. La liste montre toutes les occurrences avec l'heure et le contexte ; un clic sur une ligne y amène le curseur de lecture. Les mots entiers sont cochés, les parties de mots ne le sont pas. Seul le bouton en bas à droite remplace les passages cochés. La commande nécessite une transcription ([section 5.2](#k5-2)).
+
+Dans la transcription, un passage bipé apparaît sous la forme `[Beep]`, également dans les sous-titres et textes exportés. En AAF et AES31, le passage remplacé est silencieux dans le fichier audio joint.
+
+Deux points sont à retenir si un passage doit rester secret :
+
+- L'enregistrement original reste dans le dossier du projet. Transmettez alors l'export, pas le projet.
+- Une voix masquée est plus difficile à reconnaître, mais pas anonyme. La façon de parler, l'accent et le choix des mots restent.
+
 ## 7 Mode Assist et AUTO MIX
 
 En mode Assist, l'app se charge du mixage. **AUTO MIX** (ou Cmd+M) traite la voix, abaisse la musique et l'ambiance sous la parole et amène le mix à la loudness du profil choisi. Après le lancement, le mode Assist est actif.
@@ -619,12 +641,12 @@ Chaque piste a en outre besoin d'un rôle. Il indique à l'automatisme ce qui se
 | Son direct         | SD          | aussi fort (0 LU)            | Équilibré par rapport à la voix, chaîne vocale propre                                 |
 | Musique            | MUS         | 4 LU plus bas                | Abaissée sous la voix et le son direct                                                |
 | Effets             | FX          | 4 LU plus bas                | Abaissés                                                                              |
-| Ambiance           | AMB         | 16 LU plus bas               | Abaissée                                                                              |
+| Ambiance           | AMB         | 14 LU plus bas               | Abaissée                                                                              |
 | Stade              | STADE       | 5 LU plus bas                | Les sauts de niveau sont compensés, mais la piste n'est jamais abaissée               |
 | Prémix IT          | IT          | inchangé                     | Pour un prémix final issu du montage, se comporte comme « Aucun rôle »               |
 | Aucun rôle         | ROLE        | inchangé                     | Aucun traitement                                                                      |
 
-Les nouvelles pistes ont le rôle Voix. Une piste de playout mono devient une piste voix avec la commande « Voix - en faire une piste voix ».
+Les nouvelles pistes ont le rôle Voix. Une piste de playout mono devient une piste voix avec la commande « Voix - en faire une piste voix ». Sans piste voix, c'est le son direct qui mène : la musique et l'ambiance sont alors abaissées sous lui. Là où aucune musique ne joue, l'ambiance se place un peu plus haut.
 
 ### 7.2 Lancer l'AUTO MIX
 
@@ -649,7 +671,7 @@ La musique, les effets, l'ambiance et le dialogue disposent chacun de leur propr
 
 Si **AUTO MIX** s'allume en bleu, le mix enregistré ne correspond plus au projet, par exemple après un nouvel enregistrement ou une coupe. Appuyez alors de nouveau sur le bouton.
 
-Les projets de la version 1.6 nécessitent un nouvel **AUTO MIX**, car la chaîne de signal a changé dans la version 2.0.
+Après une mise à jour de l'app, **AUTO MIX** peut s'allumer en bleu même pour un projet inchangé, car le calcul a changé. Appuyez alors de nouveau sur le bouton.
 
 ### 7.4 Réglages possibles en mode Assist
 
@@ -1430,12 +1452,12 @@ Les modifications prennent effet immédiatement.
 
 ### 15.4 Sauvegarde, modèles, restauration
 
-- Enregistrer avec Cmd+S, Enregistrer sous avec Cmd+Shift+S ou via le bouton **FICHIER**. Un projet est un dossier portant l'extension `.satkproj`. Les enregistrements audio sont placés directement dans le sous-dossier `audio` du projet enregistré. Il est donc conseillé d'enregistrer un nouveau projet avant le premier enregistrement audio.
+- Enregistrer avec Cmd+S, Enregistrer sous avec Cmd+Shift+S ou via le bouton **FICHIER**. Un projet est un dossier portant l'extension `.voyz`. Les projets des versions jusqu'à 2.2.0 portent l'extension `.satkproj` ; l'app continue de les ouvrir et conserve leur extension à l'enregistrement. Ces versions plus anciennes ne peuvent pas ouvrir `.voyz`. Les enregistrements audio sont placés directement dans le sous-dossier `audio` du projet enregistré. Il est donc conseillé d'enregistrer un nouveau projet avant le premier enregistrement audio.
 - **Sauvegardes du projet :** à chaque enregistrement, l'app place le fichier de projet enregistré jusque-là dans le sous-dossier `Backups` du projet. Il s'agit uniquement du fichier de projet, sans le son. Vous réglez le nombre de sauvegardes conservées sous Réglages \> **Général...** (10 par défaut). Une fois ce nombre atteint, la sauvegarde la plus ancienne est supprimée.
 - **Revenir à une version antérieure :** dans le bouton **FICHIER**, **Revenir à la version enregistrée** ouvre le projet tel qu'il a été enregistré en dernier. Toutes les modifications depuis le dernier enregistrement sont alors perdues, et cela ne peut pas être annulé. Sous **Revenir à une sauvegarde** figurent les sauvegardes avec date et heure, la plus récente en premier. La sauvegarde choisie est ouverte, le projet enregistré reste inchangé jusqu'à ce que vous enregistriez. Il devient alors lui-même une sauvegarde. Les deux commandes demandent confirmation et ne sont disponibles que pour un projet enregistré.
 - Un Cmd+S pendant un **AUTO MIX** est mis en attente et exécuté ensuite.
 - **Modèles :** **FICHIER** \> **Enregistrer l'actuel comme modèle...** enregistre les pistes, les réglages, les inserts, le profil et le texte du prompteur, mais aucun enregistrement audio, aucune vidéo, aucun chapitre et aucun marqueur. Vous créez ensuite de nouveaux projets avec **FICHIER** \> **Nouveau depuis un modèle**. Dans le modèle, les pistes de playout conservent leur rôle et leur attribution aux pistes audio de la vidéo. Lors du prochain import vidéo, l'app remplit ces pistes ([section 3.4](#k3-4)). La destination d'export est aussi enregistrée dans le modèle.
-- **Sauvegarde automatique :** en cas de modifications, l'app enregistre toutes les 30 secondes un état de restauration. Après un plantage, elle demande au lancement suivant si cet état doit être restauré ou rejeté.
+- **Sauvegarde automatique :** en cas de modifications, l'app enregistre toutes les 30 secondes un état de restauration. Après un plantage, elle propose cet état au lancement suivant. **Restaurer** l'ouvre, **Abandonner** le place dans la corbeille. **Plus tard** ou Échap le laisse en place, et l'app redemande au lancement suivant.
 - **Enregistrement interrompu :** si un enregistrement en cours a été interrompu par un plantage, l'app affiche à l'ouverture suivante « Enregistrement interrompu trouvé ». **Restaurer** le crée sous forme de take, **Abandonner** place les fichiers dans la corbeille. **Plus tard**, Esc ou la fermeture de la fenêtre les laissent en l'état, et l'app pose de nouveau la question à l'ouverture suivante.
 - **Quitter :** en cas de modifications non enregistrées, l'app demande s'il faut enregistrer, rejeter ou annuler. La même question apparaît pour Nouveau et Ouvrir.
 
@@ -1553,6 +1575,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Une piste a disparu après l'ouverture | Elle est masquée. Une ligne bleue sous la piste précédente indique l'endroit. Clic droit sur un en-tête de piste, Afficher toutes les pistes. |
 | Une piste est muette après la suppression d'un groupe | Sa sortie est réglée sur Aucune sortie. Dans la tranche, sous SORTIE, choisir une nouvelle destination ou annuler la suppression avec Cmd+Z. |
 | L'app a planté                                              | Au lancement suivant, choisir la restauration. En cas de modifications, l'app sauvegarde toutes les 30 secondes.                                                                              |
+| Le support demande le journal | Dans le menu de l'app voyzSESSION PRO, choisir Afficher le journal dans le Finder. Le Finder sélectionne le fichier `voyzSESSION.log`. |
 | Mauvaise langue d'interface                                 | Choisir Réglages \> Général \> Langue et redémarrer l'app.                                                                                                                                     |
 
 ### D Marques

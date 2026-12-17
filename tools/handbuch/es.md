@@ -38,9 +38,9 @@ La app avisa de las nuevas versiones con la etiqueta UPDATE en la barra superior
 
 ### 1.4 Licencia y periodo de prueba
 
-En el primer inicio se abre la ventana "voyzSESSION PRO - Licencia". Muestra dos caminos uno al lado del otro: a la izquierda **Prueba gratis 7 días**, a la derecha **¿Ya lo has comprado?** para iniciar sesión. Debajo está la casilla del contrato de licencia. La vuelves a abrir en cualquier momento con **Licencia...** en el menú de la app o con la etiqueta de licencia de la barra superior.
+En el primer inicio se abre la ventana "voyzSESSION PRO - Licencia". Muestra dos caminos uno al lado del otro: a la izquierda **Prueba gratis 7 días**, a la derecha **¿Ya tienes una licencia?** para iniciar sesión. Debajo está la casilla del contrato de licencia. La vuelves a abrir en cualquier momento con **Licencia...** en el menú de la app o con la etiqueta de licencia de la barra superior.
 
-Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se inician ni la prueba ni el inicio de sesión; la app resalta entonces la línea de la casilla. **Leer el contrato de licencia** muestra el contrato en la app; más tarde lo encuentras en **Contrato de licencia...** en el menú de la app.
+Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se inician ni la prueba ni el inicio de sesión; la app resalta entonces la línea de la casilla. **Leer el contrato de licencia** muestra el contrato en la app; más tarde lo encuentras en **Contrato de licencia...** en el menú de la app. Una vez aceptado, la casilla desaparece y la ventana indica la versión del contrato que has aceptado.
 
 **Prueba:** **Iniciar prueba** desbloquea todas las funciones durante 7 días, sin dirección de correo y una vez por Mac. Una dirección para novedades es opcional y necesita su propia casilla. Una etiqueta en la barra superior muestra los días restantes.
 
@@ -49,11 +49,11 @@ Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se inician 
 1.  Escribe la dirección de correo de tu compra y haz clic en **Enviar código**.
 2.  Escribe el código de 6 dígitos del correo y haz clic en **Iniciar sesión**. También puedes hacer clic en el enlace del correo.
 
-Si tienes una clave de licencia, en el primer inicio haz clic en **O pega la clave de licencia del correo de compra...** bajo **¿Ya lo has comprado?** (el enlace del correo de compra abre el campo solo), pégala en **Clave de licencia** o arrastra el archivo `license.lic` a la ventana y haz clic en **Activar**.
+Si tienes una clave de licencia, en el primer inicio haz clic en **O pega la clave de licencia del correo de compra...** bajo **¿Ya tienes una licencia?** (el enlace del correo de compra abre el campo solo), pégala en **Clave de licencia** o arrastra el archivo `license.lic` a la ventana y haz clic en **Activar**.
 
 El Mac comprueba la licencia automáticamente en línea y para ello necesita una conexión a Internet al menos una vez cada 90 días. **Comprobar en línea** lanza la comprobación al momento. **Cerrar sesión en este Mac** libera la licencia para otro Mac. **Comprar licencia** lleva a la tienda; con una suscripción, el botón se llama **Gestionar suscripción**.
 
-Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que inicies sesión o actives una licencia. Lo mismo ocurre si una suscripción ha caducado o si el Mac no pudo comprobar la licencia en línea a tiempo. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
+Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que inicies sesión o actives una licencia. Lo mismo ocurre si el Mac no pudo comprobar la licencia en línea a tiempo. Si una suscripción ha caducado, solo se bloquea la exportación; guardar sigue siendo posible. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
 
 ## 2 La interfaz
 
@@ -118,6 +118,7 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 |---|---|---|
 | voyzSESSION PRO | Acerca de pegelWERK voyzSESSION PRO..., Stream Deck: instalar plug-in..., Stream Deck: cargar disposición | |
 | voyzSESSION PRO | Manual | Cmd+Shift+/ |
+| voyzSESSION PRO | Mostrar el registro en el Finder                                                             |                     |
 | voyzSESSION PRO | Salir de pegelWERK voyzSESSION PRO | Cmd+Q |
 | Archivo | Importar AAF... ([sección 3.5](#k3-5)) | |
 | Archivo | Reconform... ([sección 6.13](#k6-13)) | |
@@ -130,6 +131,7 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 | Edición | Seleccionar todo | Cmd+A |
 | Edición | Posicionar..., Bloquear posición, Poner el punto de sincronía en el cursor de reproducción | |
 | Edición | Ajustar a la cuadrícula (activar/desactivar) | |
+| Edición         | Pitar encima, Distorsionar voz, Pitar palabras... ([sección 6.14](#k6-14))                   |                     |
 | Vista   | Vídeo, Prompter, Editor de guion (activar/desactivar) ([sección 2.2](#k2-2)) | Cmd+1, Cmd+2, Cmd+3 |
 | Vista   | Barra de navegación (activar/desactivar) ([sección 2.4](#k2-4))| |
 | Vista   | Curva de sonoridad (activar/desactivar) ([sección 12.12](#k12-12)) | |
@@ -362,6 +364,7 @@ El Script Editor muestra la transcripción de todas las pistas de voz, cada pist
 - **Corregir una palabra:** doble clic en la palabra, cambia el texto y pulsa Return. Solo cambia el texto, no el audio.
 - **Quitar muletillas** busca muletillas como "eh"; **Buscar texto** encuentra pasajes en la transcripción.
 - **TEXT EXPORT** guarda la transcripción o subtítulos (SRT, VTT, TXT, JSON).
+- **Pitar encima** y **Distorsionar voz:** marca palabras y elige el comando con el clic derecho ([sección 6.14](#k6-14)).
 
 Los tiempos de las palabras sirven como orientación. Para cortes muy precisos conviene escuchar el resultado.
 
@@ -411,7 +414,7 @@ La mitad superior y la mitad inferior de una toma reaccionan de forma distinta:
 
 Los fragmentos divididos reciben nombres consecutivos, por ejemplo "Take 3-01" y "Take 3-02".
 
-El clic derecho en una toma ofrece, entre otras cosas: **Renombrar ...**, **Reemplazar audio...**, **Exportar clip como archivo...** ([sección 12.10](#k12-10)), **Silenciar**, **Eliminar silencios (AutoCut)**, **Quitar selección**, **Conservar solo la selección**, **Fade / Crossfade (F)**, **Dividir aquí**, **Activar estiramiento - luego arrastra el borde**, los comandos de clip gain ([sección 6.8](#k6-8)), **Tomas** ([sección 4.6](#k4-6)), **Posicionar...**, **Mover a la marca de tiempo original**, **Buscar canales de la grabadora de campo...**, **Bloquear posición**, **Poner el punto de sincronía aquí**, las formas de fundido, **Mover toma**, **Copiar toma** y **Eliminar**. Un clic derecho en un lugar vacío ofrece "Insertar audio aquí...".
+El clic derecho en una toma ofrece, entre otras cosas: **Renombrar ...**, **Reemplazar audio...**, **Exportar clip como archivo...** ([sección 12.10](#k12-10)), **Silenciar**, **Eliminar silencios (AutoCut)**, **Quitar selección**, **Conservar solo la selección**, **Fade / Crossfade (F)**, **Dividir aquí**, **Activar estiramiento - luego arrastra el borde**, los comandos de clip gain ([sección 6.8](#k6-8)), **Pitar encima** y **Distorsionar voz** ([sección 6.14](#k6-14)), **Tomas** ([sección 4.6](#k4-6)), **Posicionar...**, **Mover a la marca de tiempo original**, **Buscar canales de la grabadora de campo...**, **Bloquear posición**, **Poner el punto de sincronía aquí**, las formas de fundido, **Mover toma**, **Copiar toma** y **Eliminar**. Un clic derecho en un lugar vacío ofrece "Insertar audio aquí...".
 
 ### 6.3 Rango de tiempo sobre varias pistas
 
@@ -442,6 +445,7 @@ El menú **Edición** de la barra de menús contiene los mismos comandos que las
 - **Seleccionar todo** selecciona todas las tomas.
 - **Posicionar...**, **Bloquear posición** y **Poner el punto de sincronía en el cursor de reproducción** actúan sobre la toma seleccionada ([sección 6.6](#k6-6)).
 - **Ajustar a la cuadrícula** activa y desactiva la cuadrícula ([sección 6.5](#k6-5)).
+- **Pitar encima**, **Distorsionar voz** y **Pitar palabras...** sustituyen pasajes por un pitido o por una voz distorsionada ([sección 6.14](#k6-14)).
 
 ### 6.5 Cuadrícula y ajuste
 
@@ -454,7 +458,7 @@ En la barra de transporte, detrás de los conmutadores basculantes del zoom, est
 | Ajustar a regiones y marcadores                   | El imán: los bordes de clips, los marcadores, los límites de rango y el cursor de reproducción atraen cuando están cerca, también con la cuadrícula desactivada. |
 | Rejilla relativa (mantener el desfase respecto a la rejilla) | Al mover un clip, salta en pasos de cuadrícula y mantiene su desfase respecto a la cuadrícula. |
 
-De fábrica, la cuadrícula está desactivada y el imán activado. Con la tecla Alt pulsada arrastras libremente. Si una toma tiene un punto de sincronía, al moverla se ajusta el punto de sincronía y no el inicio de la toma. El ajuste se guarda con el proyecto; los proyectos de versiones anteriores se comportan como antes.
+De fábrica, la cuadrícula está desactivada y el imán activado. Con la tecla Alt pulsada arrastras libremente. Al estirar es al revés: el borde se mueve libremente y con Alt se ajusta. Si una toma tiene un punto de sincronía, al moverla se ajusta el punto de sincronía y no el inicio de la toma. El ajuste se guarda con el proyecto; los proyectos de versiones anteriores se comportan como antes.
 
 ### 6.6 Posicionar, bloquear posición, punto de sincronía y hora original
 
@@ -566,6 +570,24 @@ Después, la app indica cuántos clips se han movido, dividido y eliminado y cu�
 
 Requisitos: el timecode inicial y la frecuencia de imagen del proyecto encajan con la EDL (botón **PROYECTO...**). Si los tiempos no encajan, la app avisa "Los tiempos de la EDL no encajan con el timecode inicial del proyecto - compruébalo en la ventana del proyecto". Si hay tomas con la posición bloqueada en el camino, Reconform se interrumpe con un aviso. Durante una grabación o al guardar, Reconform no es posible. Todavía no se admite un archivo AAF como entrada.
 
+### 6.14 Pitar pasajes y distorsionar la voz
+
+Puedes sustituir palabras sueltas o pasajes enteros por un pitido o reproducirlos con una voz distorsionada. La app corta el pasaje y coloca un clip nuevo en su lugar. La duración y la posición no cambian. Cmd+Z deshace el paso.
+
+1.  Selecciona el pasaje: palabras en el Script Editor, un rango de tiempo o una o varias tomas en la línea de tiempo.
+2.  Elige **Pitar encima** o **Distorsionar voz** con el clic derecho. Para una selección en la línea de tiempo, los mismos comandos están en el menú **Edición**.
+
+**Distorsionar voz** ofrece seis sonidos: **Más grave**, **Más aguda**, **Intensa**, **Dos voces**, **Robot** y **Susurro**.
+
+**Pitar palabras...** busca palabras en la transcripción. Escribe una o varias, separadas por comas. La lista muestra todas las coincidencias con su tiempo y su contexto; un clic en una línea salta a ese punto. Las palabras completas están marcadas, las partes de palabras no. Solo el botón de abajo a la derecha sustituye los pasajes marcados. El comando necesita una transcripción ([sección 5.2](#k5-2)).
+
+En la transcripción, un pasaje con pitido aparece como `[Beep]`, también en los subtítulos y textos exportados. En AAF y AES31, el pasaje sustituido queda en silencio en el archivo de audio incluido.
+
+Ten en cuenta dos puntos si un pasaje debe permanecer en secreto:
+
+- La grabación original se queda en la carpeta del proyecto. En ese caso entrega la exportación, no el proyecto.
+- Una voz distorsionada es más difícil de reconocer, pero no es anónima. La forma de hablar, el acento y la elección de palabras se mantienen.
+
 ## 7 Modo Assist y AUTO MIX
 
 En el modo Assist, la app se encarga de la mezcla. **AUTO MIX** (o Cmd+M) procesa la voz, baja la música y el ambiente bajo el habla y lleva la mezcla a la sonoridad del perfil elegido. Tras el inicio, el modo Assist está activo.
@@ -619,12 +641,12 @@ Además, cada pista necesita un rol. El rol indica al automatismo qué hay en la
 | Sonido directo | OT | igual de alto (0 LU) | Se nivela respecto al locutor, cadena de voz propia |
 | Música | MUS | 4 LU más bajo | Se baja bajo el locutor y el sonido original |
 | Efectos | FX | 4 LU más bajo | Se baja |
-| Ambiente | ATMO | 16 LU más bajo | Se baja |
+| Ambiente | ATMO | 14 LU más bajo | Se baja |
 | Estadio | STAD | 5 LU más bajo | Se compensan los saltos de nivel, pero la pista nunca se baja |
 | Premezcla IT | IT | sin cambios | Para una premezcla terminada procedente del montaje; se comporta como "Sin rol" |
 | Sin rol | ROL | sin cambios | Sin procesamiento |
 
-Las pistas nuevas tienen el rol Voz. Una pista de playout mono se convierte en pista de voz con la opción de menú "Voz - convertir en pista de voz".
+Las pistas nuevas tienen el rol Voz. Una pista de playout mono se convierte en pista de voz con la opción de menú "Voz - convertir en pista de voz". Sin pista de voz, manda el sonido directo: la música y el ambiente bajan entonces por debajo de él. Donde no suena música, el ambiente queda un poco más alto.
 
 ### 7.2 Iniciar AUTO MIX
 
@@ -649,7 +671,7 @@ La música, los efectos, el ambiente y el sonido original tienen cada uno su pro
 
 Si **AUTO MIX** se ilumina en azul, la mezcla guardada ya no corresponde al proyecto, por ejemplo tras una grabación nueva o un corte. Pulsa entonces el botón de nuevo.
 
-Los proyectos de la versión 1.6 necesitan un nuevo **AUTO MIX**, porque la cadena de señal ha cambiado en la versión 2.0.
+Después de actualizar la app, **AUTO MIX** puede iluminarse en azul incluso en un proyecto sin cambios, porque el cálculo ha cambiado. Pulsa entonces el botón de nuevo.
 
 ### 7.4 Opciones de ajuste en el modo Assist
 
@@ -1430,12 +1452,12 @@ Los cambios se aplican de inmediato.
 
 ### 15.4 Guardar, plantillas, recuperar
 
-- Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.satkproj`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación.
+- Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.voyz`. Los proyectos de versiones hasta la 2.2.0 terminan en `.satkproj`; la app sigue abriéndolos y conserva su extensión al guardar. Esas versiones anteriores no pueden abrir `.voyz`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación.
 - **Copias de seguridad del proyecto:** cada vez que guardas, la app deposita el archivo del proyecto guardado hasta entonces en la subcarpeta `Backups` del proyecto. Es solo el archivo del proyecto, sin audio. Cuántas copias se conservan lo ajustas en Ajustes \> **General...** (por defecto, 10). Al alcanzar ese número, se descarta la copia más antigua.
 - **Volver a una versión anterior:** en el botón **ARCHIVO**, **Volver a la versión guardada** abre el proyecto tal como se guardó por última vez. Se pierden todos los cambios desde el último guardado, y esto no se puede deshacer. En **Volver a una copia de seguridad** aparecen las copias con fecha y hora, la más reciente primero. Se abre la copia elegida; el proyecto guardado no cambia hasta que guardes. Después, él mismo pasa a ser una copia de seguridad. Ambos comandos piden confirmación antes y solo están disponibles con un proyecto guardado.
 - Cmd+S durante un **AUTO MIX** queda anotado y se ejecuta después.
 - **Plantillas:** **ARCHIVO** \> **Guardar el actual como plantilla...** guarda las pistas, los ajustes, los inserts, el perfil y el texto del prompter, pero no las grabaciones, el vídeo, los capítulos ni los marcadores. Los proyectos nuevos los creas después con **ARCHIVO** \> **Nuevo desde plantilla**. En la plantilla, las pistas de playout conservan su rol y su asignación a las pistas de audio del vídeo. En la siguiente importación de vídeo, la app rellena esas pistas ([sección 3.4](#k3-4)). La plantilla guarda también el destino de exportación.
-- **Copia de seguridad automática:** cuando hay cambios, la app guarda cada 30 segundos un estado de recuperación. Tras un cierre inesperado, en el siguiente inicio pregunta si se debe restaurar o descartar ese estado.
+- **Copia de seguridad automática:** cuando hay cambios, la app guarda cada 30 segundos un estado de recuperación. Tras un cierre inesperado, lo ofrece en el siguiente inicio. **Restaurar** abre ese estado, **Descartar** lo mueve a la papelera. **Más tarde** o Esc lo deja donde está, y la app vuelve a preguntar en el siguiente inicio.
 - **Grabación interrumpida:** si un cierre inesperado interrumpió una grabación en curso, la próxima vez que abras el proyecto la app muestra "Se encontró una grabación interrumpida". **Restaurar** la crea como toma, **Descartar** mueve los archivos a la papelera. **Más tarde**, Esc o cerrar la ventana la dejan como está, y la app vuelve a preguntar la próxima vez que lo abras.
 - **Salir:** si hay cambios sin guardar, la app pregunta si se deben guardar, descartar o cancelar. La misma pregunta aparece con Nuevo y Abrir.
 
@@ -1553,6 +1575,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Una pista ha desaparecido al abrir | Está oculta. Una línea azul bajo la pista anterior muestra el lugar. Clic derecho en una cabecera de pista, Mostrar todas las pistas. |
 | Una pista queda en silencio tras eliminar un grupo | Su salida está en Sin salida. En el channel strip, elige un nuevo destino en SALIDA o deshaz la eliminación con Cmd+Z. |
 | La app se ha cerrado inesperadamente | En el siguiente inicio, elige la recuperación. Cuando hay cambios, la app guarda una copia cada 30 segundos. |
+| Soporte pide el registro | En el menú de la app voyzSESSION PRO, elige Mostrar el registro en el Finder. El Finder selecciona el archivo `voyzSESSION.log`. |
 | Idioma de la interfaz incorrecto | Elige Ajustes \> General \> Idioma y reinicia la app. |
 
 ### D Marcas

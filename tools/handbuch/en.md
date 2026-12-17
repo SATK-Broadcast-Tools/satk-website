@@ -38,9 +38,9 @@ The app announces new versions with the UPDATE badge in the header bar.
 
 ### 1.4 License and trial period
 
-At first launch, the "voyzSESSION PRO - License" window opens. It shows two paths side by side: **Try free for 7 days** on the left, **Already bought?** for signing in on the right. Below them is the tick box for the license agreement. You can reopen it at any time with **License...** in the app menu or with the license badge in the header bar.
+At first launch, the "voyzSESSION PRO - License" window opens. It shows two paths side by side: **Try free for 7 days** on the left, **Already have a license?** for signing in on the right. Below them is the tick box for the license agreement. You can reopen it at any time with **License...** in the app menu or with the license badge in the header bar.
 
-First tick **I accept the license agreement**. Without it, neither the trial nor the sign-in starts; the app then highlights the line with the tick box. **Read the license agreement** shows the agreement in the app; later you find it under **License agreement...** in the app menu.
+First tick **I accept the license agreement**. Without it, neither the trial nor the sign-in starts; the app then highlights the line with the tick box. **Read the license agreement** shows the agreement in the app; later you find it under **License agreement...** in the app menu. Once you have agreed, the tick box disappears and the window names the version of the agreement you accepted.
 
 **Trial:** **Start trial** unlocks all features for 7 days, without an email address and once per Mac. An address for news is optional and needs its own tick. A badge in the header bar shows the remaining days.
 
@@ -49,11 +49,11 @@ First tick **I accept the license agreement**. Without it, neither the trial nor
 1.  Enter the email address of your purchase and click **Send code**.
 2.  Enter the 6-digit code from the email and click **Sign in**. You can also click the link in the email instead.
 
-If you have a license key, on first launch click **Or paste the license key from your purchase e-mail ...** under **Already bought?** (the link in the purchase email opens the field by itself), paste it under **License key** or drag the `license.lic` file onto the window, then click **Activate**.
+If you have a license key, on first launch click **Or paste the license key from your purchase e-mail ...** under **Already have a license?** (the link in the purchase email opens the field by itself), paste it under **License key** or drag the `license.lic` file onto the window, then click **Activate**.
 
 The Mac checks the license online automatically and needs an internet connection at least once every 90 days. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
 
-When the trial period has ended, the app still opens projects, plays back and records; saving and export are locked until you sign in or activate a license. The same applies when a subscription has expired or the Mac could not check the license online in time. The recovery copy keeps running in every case, so your work is not lost.
+When the trial period has ended, the app still opens projects, plays back and records; saving and export are locked until you sign in or activate a license. The same applies when the Mac could not check the license online in time. When a subscription has expired, only export is locked and saving keeps working. The recovery copy keeps running in every case, so your work is not lost.
 
 ## 2 The interface
 
@@ -118,6 +118,7 @@ On the left you enter **START**, **END** and **LENGTH** of the range. On the rig
 |-----------------|----------------------------------------------------------------------------------------------|---------------------|
 | voyzSESSION PRO | About pegelWERK voyzSESSION PRO..., Stream Deck: install plugin..., Stream Deck: load layout | |
 | voyzSESSION PRO | User Guide                                                                                   | Cmd+Shift+/         |
+| voyzSESSION PRO | Show log in Finder                                                                           |                     |
 | voyzSESSION PRO | Quit pegelWERK voyzSESSION PRO                                                               | Cmd+Q               |
 | File            | Import AAF... ([Section 3.5](#k3-5))                                                         |                     |
 | File            | Reconform... ([Section 6.13](#k6-13))                                                        |                     |
@@ -130,6 +131,7 @@ On the left you enter **START**, **END** and **LENGTH** of the range. On the rig
 | Edit            | Select All                                                                                   | Cmd+A               |
 | Edit            | Spot..., Lock position, Set sync point at playhead                                           |                     |
 | Edit            | Snap to grid (on/off)                                                                        |                     |
+| Edit            | Beep over, Disguise voice, Beep words... ([Section 6.14](#k6-14))                            |                     |
 | View            | Video, Prompter, Script Editor (each on/off) ([Section 2.2](#k2-2))                          | Cmd+1, Cmd+2, Cmd+3 |
 | View            | Navigation bar (on/off) ([Section 2.4](#k2-4))                                               |                     |
 | View            | Loudness lane (on/off) ([Section 12.12](#k12-12))                                            |                     |
@@ -362,6 +364,7 @@ The Script Editor shows the transcript of all voice tracks, each track in its co
 - **Correcting a word:** Double-click the word, change the text, press Return. This changes only the text, not the audio.
 - **Remove fillers** searches for filler words such as "uh", **Text search** finds passages in the transcript.
 - **TEXT EXPORT** saves the transcript or subtitles (SRT, VTT, TXT, JSON).
+- **Beep over** and **Disguise voice:** mark words and choose the command with a right-click ([Section 6.14](#k6-14)).
 
 The word timings are suitable for orientation. For very precise edits, you should listen to the result.
 
@@ -411,7 +414,7 @@ The upper and lower halves of a take respond differently:
 
 Split pieces get consecutive names, for example "Take 3-01" and "Take 3-02".
 
-Right-clicking a take offers, among other things: **Rename ...**, **Replace audio...**, **Export clip as file...** ([Section 12.10](#k12-10)), **Mute**, **Strip silence (AutoCut)**, **Remove selection**, **Keep only selection**, **Fade / Crossfade (F)**, **Split here**, **Arm stretching - then drag the edge**, the clip gain commands ([Section 6.8](#k6-8)), **Takes** ([Section 4.6](#k4-6)), **Spot...**, **Move to original time stamp**, **Find field recorder channels...**, **Lock position**, **Set sync point here**, the fade shapes, **Move take**, **Copy take** and **Delete**. Right-clicking an empty spot offers "Insert audio here...".
+Right-clicking a take offers, among other things: **Rename ...**, **Replace audio...**, **Export clip as file...** ([Section 12.10](#k12-10)), **Mute**, **Strip silence (AutoCut)**, **Remove selection**, **Keep only selection**, **Fade / Crossfade (F)**, **Split here**, **Arm stretching - then drag the edge**, the clip gain commands ([Section 6.8](#k6-8)), **Beep over** and **Disguise voice** ([Section 6.14](#k6-14)), **Takes** ([Section 4.6](#k4-6)), **Spot...**, **Move to original time stamp**, **Find field recorder channels...**, **Lock position**, **Set sync point here**, the fade shapes, **Move take**, **Copy take** and **Delete**. Right-clicking an empty spot offers "Insert audio here...".
 
 ### 6.3 Time range across several tracks
 
@@ -442,6 +445,7 @@ The **Edit** menu in the menu bar contains the same commands as the keys. Menu a
 - **Select All** selects all takes.
 - **Spot...**, **Lock position** and **Set sync point at playhead** act on the selected take ([Section 6.6](#k6-6)).
 - **Snap to grid** switches the grid on and off ([Section 6.5](#k6-5)).
+- **Beep over**, **Disguise voice** and **Beep words...** replace passages with a beep or a disguised voice ([Section 6.14](#k6-14)).
 
 ### 6.5 Grid and snapping
 
@@ -454,7 +458,7 @@ In the transport bar, after the zoom rocker switches, is the grid button. It sho
 | Snap to regions and markers                       | The magnet: clip edges, markers, range borders and the playhead pull when they are close by, even with the grid switched off. |
 | Relative grid (keep the offset to the grid)       | When you move a clip, it jumps in grid steps and keeps its offset to the grid. |
 
-By default the grid is off and the magnet is on. Hold the Alt key to drag freely. If a take has a sync point, the sync point snaps when you move the take, not the start of the take. The setting is saved with the project; projects from earlier versions behave as before.
+By default the grid is off and the magnet is on. Hold the Alt key to drag freely. When stretching it is the other way round: the edge moves freely and snaps with Alt. If a take has a sync point, the sync point snaps when you move the take, not the start of the take. The setting is saved with the project; projects from earlier versions behave as before.
 
 ### 6.6 Spot, lock position, sync point and original time
 
@@ -566,6 +570,24 @@ Afterwards the app reports how many clips were moved, split and removed and how 
 
 Requirements: the start timecode and frame rate of the project match the EDL (**PROJECT...** button). If the times do not match, the app reports "The EDL times do not fit the project start timecode - check it in the project window". If takes with a locked position are in the way, Reconform stops with a message. Reconform is not possible during a recording or while saving. An AAF file as input is not supported yet.
 
+### 6.14 Beeping over passages and disguising a voice
+
+Single words or whole passages can be replaced with a beep or played back with a disguised voice. The app cuts the passage out and puts a new clip in its place. Length and position stay the same. Cmd+Z undoes the step.
+
+1.  Select the passage: words in the Script Editor, a time range, or one or more takes in the timeline.
+2.  Right-click and choose **Beep over** or **Disguise voice**. For a selection in the timeline, the same commands are in the **Edit** menu.
+
+**Disguise voice** offers six sounds: **Deeper**, **Higher**, **Strongly**, **Two voices**, **Robot** and **Whisper**.
+
+**Beep words...** searches for words in the transcript. Enter one or more, separated by commas. The list shows every match with its time and surrounding text; clicking a line jumps there. Whole words are ticked, parts of words are not. Only the button at the bottom right replaces the ticked passages. The command needs a transcript ([Section 5.2](#k5-2)).
+
+In the transcript, a beeped passage reads `[Beep]`, also in exported subtitles and texts. In AAF and AES31, the replaced passage is silent in the audio file that is included.
+
+Keep two points in mind if a passage must stay secret:
+
+- The original recording stays in the project folder. Pass on the export, not the project.
+- A disguised voice is harder to recognize, but not anonymous. Manner of speaking, dialect and choice of words remain.
+
 ## 7 Assist mode and AUTO MIX
 
 In Assist mode, the app takes care of the mix. **AUTO MIX** (or Cmd+M) processes the voice, lowers music and atmosphere under the speech and brings the mix to the loudness of the selected profile. After launch, Assist mode is active.
@@ -619,12 +641,12 @@ Each track also needs a role. It tells the automatic mix what is on the track. Y
 | Production sound         | OT           | equally loud (0 LU)              | Leveled against the voice, own voice chain                                         |
 | Music                    | MUS          | 4 LU quieter                     | Lowered under voice and production sound                                           |
 | Effects                  | FX           | 4 LU quieter                     | Lowered                                                                            |
-| Atmosphere               | ATMO         | 16 LU quieter                    | Lowered                                                                            |
+| Atmosphere               | ATMO         | 14 LU quieter                    | Lowered                                                                            |
 | Stadium                  | STAD         | 5 LU quieter                     | Level jumps are evened out, but the track is never lowered                         |
 | IT premix                | IT           | unchanged                        | For a finished premix from the edit, behaves like "No role"                        |
 | No role                  | ROLE         | unchanged                        | No processing                                                                      |
 
-New tracks have the role Voice. A mono playout track becomes a voice track with the menu item "Voice - make this a voice track".
+New tracks have the role Voice. A mono playout track becomes a voice track with the menu item "Voice - make this a voice track". Without a voice track, the production sound leads: music and atmosphere are then lowered under it. Where no music plays, the atmosphere sits slightly higher.
 
 ### 7.2 Starting the AUTO MIX
 
@@ -649,7 +671,7 @@ Music, effects, atmosphere and production sound each have their own peak protect
 
 If **AUTO MIX** lights up blue, the saved mix no longer matches the project, for example after a new recording or an edit. Then press the button again.
 
-Projects from version 1.6 need a new **AUTO MIX** because the signal chain changed in version 2.0.
+After an update of the app, **AUTO MIX** can light up blue even for an unchanged project, because the calculation has changed. Then press the button again.
 
 ### 7.4 Settings in Assist mode
 
@@ -1430,12 +1452,12 @@ Changes take effect immediately.
 
 ### 15.4 Saving, templates, recovery
 
-- Save with Cmd+S, Save as with Cmd+Shift+S or with the **FILE** button. A project is a folder with the extension `.satkproj`. Recordings are stored directly in the `audio` subfolder of the saved project. A new project should therefore be saved before the first recording.
+- Save with Cmd+S, Save as with Cmd+Shift+S or with the **FILE** button. A project is a folder with the extension `.voyz`. Projects from versions up to 2.2.0 end in `.satkproj`; the app still opens them and keeps their extension when saving. Those older versions cannot open `.voyz`. Recordings are stored directly in the `audio` subfolder of the saved project. A new project should therefore be saved before the first recording.
 - **Project backups:** Each time you save, the app places the previously saved project file in the `Backups` subfolder of the project. This is only the project file, without audio. You set how many backups are kept under Settings \> **General...** (default 10). When that number is reached, the oldest backup is dropped.
 - **Going back to an earlier version:** In the **FILE** button, **Revert to saved** opens the project as it was last saved. All changes since the last save are lost, and this cannot be undone. Under **Revert to backup** are the backups with date and time, the newest first. The chosen backup is opened, and the saved project stays unchanged until you save. After that it becomes a backup itself. Both commands ask for confirmation first and are only available for a saved project.
 - Cmd+S during an **AUTO MIX** is queued and carried out afterwards.
 - **Templates:** **FILE** \> **Save current as template...** saves tracks, settings, inserts, profile and prompter text, but no recordings, no video, no chapters and no markers. You then create new projects with **FILE** \> **New from template**. In the template, playout tracks keep their role and their assignment to the audio tracks of the video. At the next video import, the app fills these tracks ([Section 3.4](#k3-4)). The export destination is also saved in the template.
-- **Automatic backup:** When there are changes, the app saves a recovery state every 30 seconds. After a crash, it asks at the next start whether this state should be restored or discarded.
+- **Automatic backup:** When there are changes, the app saves a recovery state every 30 seconds. After a crash, it offers this state at the next start. **Restore** opens it, **Discard** moves it to the Trash. **Later** or Esc leaves it in place, and the app asks again at the next start.
 - **Interrupted recording:** If a running recording was interrupted by a crash, the app reports "Interrupted recording found" the next time it opens. **Restore** creates a take from it, **Discard** moves the files to the Trash. **Later**, Esc or closing the window leave it unchanged, and the app asks again the next time it opens.
 - **Quitting:** If there are unsaved changes, the app asks whether to save, discard or cancel. The same question appears with New and Open.
 
@@ -1553,6 +1575,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | A track has disappeared after opening | It is hidden. A blue line below the track before it shows the place. Right-click a track header, Show all tracks. |
 | A track is silent after deleting a group | Its output is set to No Output. In the channel strip, choose a new destination under OUTPUT or undo the deletion with Cmd+Z. |
 | The app has crashed                                     | At the next start, choose recovery. The app backs up every 30 seconds when there are changes.                                                                                  |
+| Support asks for the log | In the app menu voyzSESSION PRO, choose Show log in Finder. The Finder highlights the file `voyzSESSION.log`. |
 | Wrong interface language                                | Choose Settings \> General \> Language and restart the app.                                                                                                                    |
 
 ### D Trademarks

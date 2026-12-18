@@ -459,6 +459,8 @@ The **Edit** menu in the menu bar contains the same commands as the keys. Menu a
 - **Snap to grid** switches the grid on and off ([Section 6.5](#k6-5)).
 - **Beep over**, **Disguise voice** and **Beep words...** replace passages with a beep or a disguised voice ([Section 6.14](#k6-14)).
 - **Shuffle** switches the Shuffle edit mode on and off ([Section 6.3](#k6-3)).
+- **Preview cut** plays up to the selected range, skips it and plays on ([Section 6.15](#k6-15)).
+- **Group regions** and **Ungroup regions** join the selected regions or separate them again ([Section 6.15](#k6-15)).
 
 ### 6.5 Grid and snapping
 
@@ -602,6 +604,19 @@ Keep two points in mind if a passage must stay secret:
 
 - The original recording stays in the project folder. Pass on the export, not the project.
 - A disguised voice is harder to recognize, but not anonymous. Manner of speaking, dialect and choice of words remain.
+
+### 6.15 Preview cut and region groups
+
+**Preview cut:** Select what you want to cut out: a time range across the tracks, or one or more regions. Press **Alt+Space** or choose Edit \> **Preview cut**. Playback starts the PRE time before the range ([Section 4.2](#k4-2)), jumps over the range and plays on until you stop. All tracks jump. You hear how the cut sounds before you make it. Nothing in the project changes. If playback is already running, it starts again before the range.
+
+**Group regions:** Select at least two regions, also on different tracks (Cmd+click), and press **Cmd+G** or choose Edit \> **Group regions**. Two chain links appear before the name of every region in the group. Clicking one region of the group selects the whole group. These then act on all regions of the group:
+
+- Moving, copying, pasting, deleting, nudging and spotting
+- Trimming and extending at the edge, fades: all regions change by the same amount
+- Splitting (Cmd+E): all regions under the playhead are split. What lies to the right of the cut forms a group of its own.
+- Lock position and mute (M)
+
+A pasted copy of a group is a group again. **Cmd+Shift+G** or Edit \> **Ungroup regions** dissolves the group of the selection. Grouping and ungrouping can be undone and are saved with the project.
 
 ## 7 Assist mode and AUTO MIX
 
@@ -1498,6 +1513,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Area       | Key                               | Function                                                     |
 |------------|-----------------------------------|--------------------------------------------------------------|
 | Transport  | Space bar                         | Play, stop                                                   |
+| Transport  | Alt+Space | Preview cut ([Section 6.15](#k6-15)) |
 | Transport  | R                                 | Start or stop recording                                      |
 | Transport  | L                                 | Loop on or off                                               |
 | Transport  | Return, End, Home                 | To the start, to the end, to position 0                      |
@@ -1507,6 +1523,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Markers    | Alt+comma, Alt+period             | Previous or next marker                                      |
 | Edit       | Cmd+Z, Cmd+Shift+Z                | Undo, Redo                                                   |
 | Edit       | Cmd+E                             | Split                                                        |
+| Edit       | Cmd+G, Cmd+Shift+G | Group regions, ungroup regions |
 | Edit       | Cmd+X                             | Cut                                                          |
 | Edit       | Cmd+C, Cmd+V, Cmd+D               | Copy, Paste, Duplicate                                       |
 | Edit       | Cmd+A                             | Select all takes                                             |
@@ -1564,6 +1581,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Stem                            | Single component of the mix as a separate file, for example only the voice           |
 | Sync point                      | Marked place in a take that determines its position when moving and spotting         |
 | Take, region                    | Recorded or imported piece of audio on a track                                       |
+| Region group | Regions that are selected and edited together (Cmd+G) |
 | True peak (dBTP)                | Actual highest peak value of the signal                                              |
 | VCA                             | Fader without audio of its own that changes the volume of its members together       |
 
@@ -1595,6 +1613,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | A track is silent after deleting a group | Its output is set to No Output. In the channel strip, choose a new destination under OUTPUT or undo the deletion with Cmd+Z. |
 | The app has crashed                                     | At the next start, choose recovery. The app backs up every 30 seconds when there are changes.                                                                                  |
 | Support asks for the log | In the app menu voyzSESSION PRO, choose Show log in Finder. The Finder highlights the file `voyzSESSION.log`. |
+| Several regions move together | They are grouped (chain links before the name). Press Cmd+Shift+G to ungroup them. |
 | Wrong interface language                                | Choose Settings \> General \> Language and restart the app.                                                                                                                    |
 
 ### D Trademarks

@@ -459,6 +459,8 @@ O menu **Editar** na barra de menus contém os mesmos comandos que as teclas. Me
 - **Ajustar à grelha** liga e desliga a grelha ([secção 6.5](#k6-5)).
 - **Cobrir com bip**, **Disfarçar voz** e **Cobrir palavras com bip...** substituem trechos por um bip ou por uma voz disfarçada ([secção 6.14](#k6-14)).
 - **Shuffle** liga e desliga o modo de edição Shuffle ([secção 6.3](#k6-3)).
+- **Pré-ouvir o corte** reproduz até ao intervalo selecionado, salta-o e continua ([secção 6.15](#k6-15)).
+- **Agrupar regiões** e **Desagrupar** juntam as regiões selecionadas ou voltam a separá-las ([secção 6.15](#k6-15)).
 
 ### 6.5 Grelha e ajuste
 
@@ -602,6 +604,19 @@ Tenha em conta dois pontos se um trecho tiver de ficar em segredo:
 
 - A gravação original fica na pasta do projeto. Nesse caso, entregue a exportação e não o projeto.
 - Uma voz disfarçada é mais difícil de reconhecer, mas não é anónima. A maneira de falar, o sotaque e a escolha das palavras mantêm-se.
+
+### 6.15 Pré-ouvir o corte e agrupar regiões
+
+**Pré-ouvir o corte:** selecione o que quer cortar: um intervalo de tempo sobre as faixas, ou uma ou várias regiões. Prima **Alt+Espaço** ou escolha Editar \> **Pré-ouvir o corte**. A reprodução começa o tempo PRE antes do intervalo ([secção 4.2](#k4-2)), salta o intervalo e continua até parar. Todas as faixas saltam. Ouve como soa o corte antes de o fazer. O projeto não muda. Se a reprodução já estiver a decorrer, recomeça antes do intervalo.
+
+**Agrupar regiões:** selecione pelo menos duas regiões, também em faixas diferentes (Cmd+clique), e prima **Cmd+G** ou escolha Editar \> **Agrupar regiões**. À frente do nome de cada região do grupo aparecem dois elos. Um clique numa região do grupo seleciona o grupo inteiro. Atuam então sobre todas as regiões do grupo:
+
+- Mover, copiar, colar, apagar, nudge e spot
+- Encurtar e alongar na margem, desvanecimentos: todas as regiões mudam na mesma quantidade
+- Dividir (Cmd+E): todas as regiões sob o cursor são divididas. O que fica à direita do corte forma um grupo próprio.
+- Bloquear a posição e silenciar (M)
+
+Uma cópia colada de um grupo volta a ser um grupo. **Cmd+Shift+G** ou Editar \> **Desagrupar** desfaz o grupo da seleção. Agrupar e desagrupar podem ser anulados e são guardados com o projeto.
 
 ## 7 Modo Assist e AUTO MIX
 
@@ -1498,6 +1513,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Área       | Tecla                                 | Função                                                                     |
 |------------|---------------------------------------|----------------------------------------------------------------------------|
 | Transporte | Barra de espaços                      | Reprodução, paragem                                                        |
+| Transporte | Alt+Espaço | Pré-ouvir o corte ([secção 6.15](#k6-15)) |
 | Transporte | R                                     | Iniciar ou terminar a gravação                                             |
 | Transporte | L                                     | Loop ligado ou desligado                                                   |
 | Transporte | Return, End, Home                     | Para o início, para o fim, para a posição 0                                |
@@ -1507,6 +1523,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Marcadores | Alt+vírgula, Alt+ponto                | Marcador anterior ou seguinte                                              |
 | Edição     | Cmd+Z, Cmd+Shift+Z                    | Anular, refazer                                                            |
 | Edição     | Cmd+E                                 | Dividir                                                                    |
+| Edição     | Cmd+G, Cmd+Shift+G | Agrupar regiões, desagrupar |
 | Edição     | Cmd+X                                 | Cortar                                                                     |
 | Edição     | Cmd+C, Cmd+V, Cmd+D                   | Copiar, colar, duplicar                                                    |
 | Edição     | Cmd+A                                 | Selecionar todos os takes                                                  |
@@ -1564,6 +1581,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Stem                                   | Componente individual da mistura como ficheiro próprio, por exemplo só a voz                |
 | Ponto de sincronização                 | Ponto marcado num take, determinante ao deslocar e ao posicionar                            |
 | Take, região                           | Excerto de áudio gravado ou importado numa faixa                                            |
+| Grupo de regiões | Regiões que são selecionadas e editadas em conjunto (Cmd+G) |
 | True peak (dBTP)                       | Valor de pico máximo real do sinal                                                          |
 | VCA                                    | Fader sem áudio próprio que altera em conjunto o volume dos seus membros                    |
 
@@ -1595,6 +1613,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Uma faixa ficou em silêncio depois de eliminar um grupo | A sua saída está em Sem saída. No channel strip, em SAÍDA, escolher um novo destino ou anular a eliminação com Cmd+Z. |
 | A app falhou                                                   | No arranque seguinte, escolher a recuperação. A app guarda a cada 30 segundos quando há alterações.                                                                                             |
 | O suporte pede o registo | No menu da app voyzSESSION PRO, escolha Mostrar o registo no Finder. O Finder seleciona o ficheiro `voyzSESSION.log`. |
+| Várias regiões movem-se juntas | Estão agrupadas (elos à frente do nome). Cmd+Shift+G desfaz o grupo. |
 | Idioma errado na interface                                     | Escolher Definições \> Geral \> Idioma e reiniciar a app.                                                                                                                                       |
 
 ### D Marcas

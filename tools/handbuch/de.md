@@ -358,7 +358,8 @@ Der Script Editor zeigt das Transkript aller Sprecherspuren, jede Spur in ihrer 
 
 - **Transkribieren** erscheint, solange noch kein Text vorhanden ist. Fehlt der Text nur bei einzelnen Takes, heißt der Knopf **Fehlende transkribieren**.
 - Ein Klick auf ein Wort setzt den Abspielkopf in die Pause davor.
-- **Audio schneiden:** Wörter durch Ziehen markieren und Entf drücken. Die App schneidet das Audio heraus, legt die Schnitte in die nächsten Pausen und schließt die Lücke. Der Vorgang lässt sich in einem Schritt rückgängig machen.
+- **Audio schneiden:** Wörter durch Ziehen markieren und Entf drücken. Die App schneidet das Audio heraus, legt die Schnitte in die nächsten Pausen und schließt die Lücke. Der Vorgang lässt sich in einem Schritt rückgängig machen. Geschnitten wird nur auf den Sprachspuren (Sprecher, O-Ton), auch bei **Füller entfernen**. Musik, Atmo und Effekte laufen ohne Schnitt durch; ihre Automation mit den Ducks des AUTO MIX, die Gruppen- und AUX-Kurven, Marken und Kapitel rücken mit dem Gesprochenen. In einem Projekt mit Video bleibt die Lücke stehen, damit der Ton beim Bild bleibt.
+- **Sätze verschieben:** Wörter markieren und Cmd+X drücken (Cmd+C kopiert nur). Dann auf das Wort klicken, vor dem sie stehen sollen, und Cmd+V drücken. Text und Ton wandern zusammen, die Sprachspuren schaffen an dieser Stelle Platz, Musik und Atmo bleiben unberührt. In einem Projekt mit Video ist Einfügen im Text gesperrt; fügen Sie dort in der Zeitleiste ein.
 - **Wort korrigieren:** Doppelklick auf das Wort, Text ändern, Return drücken. Dabei ändert sich nur der Text, nicht das Audio.
 - **Füller entfernen** sucht Füllwörter wie „äh“, **Textsuche** findet Stellen im Transkript.
 - **TEXT EXPORT** speichert das Transkript oder Untertitel (SRT, VTT, TXT, JSON).

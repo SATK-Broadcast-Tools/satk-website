@@ -358,7 +358,8 @@ El Script Editor muestra la transcripción de todas las pistas de voz, cada pist
 
 - **Transcribir** aparece mientras todavía no haya texto. Si solo falta el texto de algunas tomas, el botón se llama **Transcribir faltantes**.
 - Un clic en una palabra coloca el cursor en la pausa anterior a ella.
-- **Editar el audio:** marca palabras arrastrando y pulsa Supr. La app recorta el audio, coloca los cortes en las pausas más cercanas y cierra el hueco. La operación se puede deshacer en un solo paso.
+- **Editar el audio:** marca palabras arrastrando y pulsa Supr. La app recorta el audio, coloca los cortes en las pausas más cercanas y cierra el hueco. La operación se puede deshacer en un solo paso. Solo se cortan las pistas de voz (Voz, Sonido directo), también con **Quitar muletillas**. La música, el ambiente y los efectos siguen sin corte; su automatización con los ducks del AUTO MIX, las curvas de grupo y AUX, los marcadores y los capítulos se desplazan con el habla. En un proyecto con vídeo el hueco se mantiene, para que el sonido siga con la imagen.
+- **Mover frases:** marca palabras y pulsa Cmd+X (Cmd+C solo copia). Luego haz clic en la palabra delante de la que deben ir y pulsa Cmd+V. El texto y el sonido se mueven juntos, las pistas de voz abren espacio en ese punto y la música y el ambiente no se tocan. En un proyecto con vídeo no se puede pegar en el texto; pega en la línea de tiempo.
 - **Corregir una palabra:** doble clic en la palabra, cambia el texto y pulsa Return. Solo cambia el texto, no el audio.
 - **Quitar muletillas** busca muletillas como "eh"; **Buscar texto** encuentra pasajes en la transcripción.
 - **TEXT EXPORT** guarda la transcripción o subtítulos (SRT, VTT, TXT, JSON).

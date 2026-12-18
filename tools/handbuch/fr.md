@@ -358,7 +358,8 @@ Le Script Editor affiche la transcription de toutes les pistes voix, chaque pist
 
 - **Transcrire** apparaît tant qu'aucun texte n'existe. Si le texte ne manque que pour certains takes, le bouton s'appelle **Transcrire les manquants**.
 - Un clic sur un mot place la tête de lecture dans la pause qui le précède.
-- **Couper l'audio :** sélectionnez des mots en faisant glisser et appuyez sur Suppr. L'app retire l'audio, place les coupes dans les pauses les plus proches et referme le trou. L'opération peut être annulée en une seule étape.
+- **Couper l'audio :** sélectionnez des mots en faisant glisser et appuyez sur Suppr. L'app retire l'audio, place les coupes dans les pauses les plus proches et referme le trou. L'opération peut être annulée en une seule étape. Seules les pistes de parole (Voix, Son direct) sont coupées, y compris avec **Retirer les hésitations**. La musique, l'ambiance et les effets continuent sans coupe ; leur automation avec les ducks de l'AUTO MIX, les courbes de groupe et d'AUX, les marqueurs et les chapitres suivent la parole. Dans un projet avec vidéo, le trou reste, afin que le son reste calé sur l'image.
+- **Déplacer des phrases :** sélectionnez des mots et appuyez sur Cmd+X (Cmd+C copie seulement). Cliquez ensuite sur le mot devant lequel elles doivent se placer et appuyez sur Cmd+V. Le texte et le son se déplacent ensemble, les pistes de parole font de la place à cet endroit, la musique et l'ambiance ne sont pas touchées. Dans un projet avec vidéo, coller dans le texte n'est pas possible ; collez alors dans la timeline.
 - **Corriger un mot :** double-cliquez sur le mot, modifiez le texte, appuyez sur Retour. Seul le texte change, pas l'audio.
 - **Retirer les hésitations** recherche les mots de remplissage comme « euh », **Recherche de texte** trouve des passages dans la transcription.
 - **TEXT EXPORT** enregistre la transcription ou des sous-titres (SRT, VTT, TXT, JSON).

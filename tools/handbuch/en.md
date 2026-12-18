@@ -358,7 +358,8 @@ The Script Editor shows the transcript of all voice tracks, each track in its co
 
 - **Transcribe** appears as long as there is no text yet. If text is missing only for individual takes, the button is called **Transcribe missing**.
 - A click on a word puts the playhead in the pause before it.
-- **Editing audio:** Select words by dragging and press Delete. The app cuts out the audio, places the cuts in the nearest pauses and closes the gap. The operation can be undone in one step.
+- **Editing audio:** Select words by dragging and press Delete. The app cuts out the audio, places the cuts in the nearest pauses and closes the gap. The operation can be undone in one step. Only the speech tracks (Voice, Production sound) are cut, also with **Remove fillers**. Music, ambience and effects play on without a cut; their automation with the AUTO MIX ducks, the group and AUX curves, markers and chapters move with the speech. In a project with video the gap remains, so the sound stays with the picture.
+- **Moving sentences:** Select words and press Cmd+X (Cmd+C only copies). Then click the word they should come before and press Cmd+V. Text and sound move together, the speech tracks make room at that point, and music and ambience stay untouched. In a project with video, pasting in the text is not available; paste in the timeline instead.
 - **Correcting a word:** Double-click the word, change the text, press Return. This changes only the text, not the audio.
 - **Remove fillers** searches for filler words such as "uh", **Text search** finds passages in the transcript.
 - **TEXT EXPORT** saves the transcript or subtitles (SRT, VTT, TXT, JSON).

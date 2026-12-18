@@ -358,7 +358,8 @@ O Script Editor mostra a transcrição de todas as faixas de voz, cada faixa na 
 
 - **Transcrever** aparece enquanto ainda não existe texto. Se o texto faltar apenas em alguns takes, o botão chama-se **Transcrever em falta**.
 - Um clique numa palavra coloca o cursor de reprodução na pausa anterior.
-- **Cortar áudio:** marcar palavras arrastando e premir Delete. A app corta o áudio, coloca os cortes nas pausas mais próximas e fecha o espaço. O processo pode ser anulado num só passo.
+- **Cortar áudio:** marcar palavras arrastando e premir Delete. A app corta o áudio, coloca os cortes nas pausas mais próximas e fecha o espaço. O processo pode ser anulado num só passo. Só são cortadas as faixas de voz (Voz, Som direto), também em **Remover hesitações**. A música, o ambiente e os efeitos continuam sem corte; a sua automação com os ducks do AUTO MIX, as curvas de grupo e AUX, os marcadores e os capítulos acompanham a fala. Num projeto com vídeo o espaço mantém-se, para que o som fique com a imagem.
+- **Mover frases:** marcar palavras e premir Cmd+X (Cmd+C só copia). Depois clicar na palavra antes da qual devem ficar e premir Cmd+V. Texto e som deslocam-se juntos, as faixas de voz abrem espaço nesse ponto e a música e o ambiente ficam intactos. Num projeto com vídeo não é possível colar no texto; cole na timeline.
 - **Corrigir uma palavra:** duplo clique na palavra, alterar o texto, premir Return. Só o texto muda, não o áudio.
 - **Remover hesitações** procura palavras de hesitação como «hã», **Pesquisa de texto** encontra pontos na transcrição.
 - **TEXT EXPORT** guarda a transcrição ou legendas (SRT, VTT, TXT, JSON).

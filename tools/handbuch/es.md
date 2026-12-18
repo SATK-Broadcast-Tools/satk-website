@@ -250,10 +250,13 @@ Se graba en cada pista que esté armada. Puede haber varias pistas armadas a la 
 | M | Silencio | Silenciar la pista |
 | S | Solo | Oír solo esta pista |
 | AC | AutoCut | Corta automáticamente la siguiente grabación en las pausas |
+| MM      | Mic Mix | Mezcla automática de varios micrófonos: la pista que está hablando se mantiene, las demás se atenúan. Cada clic avanza un nivel (MM1 a MM3, luego desactivado) |
 | IMPORT | Importar | Traer un archivo de audio a esta pista |
 | Entrada | Selección de entrada | Entrada de la interfaz que va a la pista |
 
 La tecla I solo aparece en las pistas de voz y solo cuando la monitorización por hardware está desactivada.
+
+La tecla MM aparece en las pistas de voz y de sonido directo. Todas las pistas con MM forman un solo grupo, voz y sonido directo juntos. Actúa a partir de dos pistas, igual en la escucha que en la exportación. MM2 y MM3 dan a una pista prioridad sobre las pistas con MM1. En una pista estéreo cuentan los dos canales. El cue hacia el locutor recibe las pistas sin esta atenuación. Si MM no se puede activar, el sidechain de la pista dependería de su propio grupo ([sección 8.6](#k8-6)); la aplicación lo indica.
 
 Las pistas nuevas se crean con **+ Pistas**, encima de las cabeceras de pista. En la ventana **Pistas nuevas** eliges **Número** (1 a 16), **Formato** (mono o estéreo), **Rol** y **Salida** y haces clic en **Crear**. Las pistas de voz son siempre mono. Por defecto, la salida está en **Grupo del rol**: las pistas de voz van al grupo VOICE y las pistas con cualquier otro rol, al grupo IT. Si falta ese grupo, la pista nueva va al máster. Aquí solo eliges otra salida en el modo Manual ([sección 8.4](#k8-4)). Cada pista nueva recibe la siguiente entrada libre de la interfaz. Un proyecto tiene como máximo 32 pistas.
 

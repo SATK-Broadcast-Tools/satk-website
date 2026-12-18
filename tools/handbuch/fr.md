@@ -250,10 +250,13 @@ L'enregistrement se fait sur chaque piste armée. Plusieurs pistes peuvent être
 | M       | Muet                          | Rendre la piste muette                                                                                                                           |
 | S       | Solo                          | N'écouter que cette piste                                                                                                                        |
 | AC      | AutoCut                       | Coupe automatiquement le prochain enregistrement aux pauses                                                                                      |
+| MM      | Mic Mix | Mixage automatique de plusieurs micros : la piste qui parle reste à niveau, les autres sont atténuées. Chaque clic passe au niveau suivant (MM1 à MM3, puis désactivé) |
 | IMPORT  | Import                        | Charger un fichier audio sur cette piste                                                                                                         |
 | Entrée  | Choix de l'entrée             | Entrée de l'interface envoyée sur la piste                                                                                                       |
 
 La touche I n'apparaît que sur les pistes voix, et seulement lorsque le monitoring matériel est désactivé.
+
+La touche MM apparaît sur les pistes voix et son direct. Toutes les pistes avec MM forment un seul groupe, voix et son direct ensemble. Il agit à partir de deux pistes, à l'écoute comme à l'export. MM2 et MM3 donnent à une piste la priorité sur les pistes en MM1. Sur une piste stéréo, les deux canaux comptent. Le cue vers le comédien reçoit les pistes sans cette atténuation. Si MM ne peut pas être activé, le sidechain de la piste dépendrait de son propre groupe ([section 8.6](#k8-6)) ; l'application le signale.
 
 Vous créez de nouvelles pistes avec **+ Pistes** au-dessus des en-têtes de piste. Dans la fenêtre **Nouvelles pistes**, choisissez **Nombre** (1 à 16), **Format** (mono ou stéréo), **Rôle** et **Sortie**, puis cliquez sur **Créer**. Les pistes voix sont toujours mono. Par défaut, la sortie est réglée sur **Groupe du rôle** : les pistes voix vont dans le groupe VOICE, les pistes de tout autre rôle dans le groupe IT. Si ce groupe n'existe pas, la nouvelle piste va sur le master. Vous ne choisissez une autre sortie ici qu'en mode Manual ([section 8.4](#k8-4)). Chaque nouvelle piste reçoit l'entrée libre suivante de l'interface. Un projet compte au maximum 32 pistes.
 

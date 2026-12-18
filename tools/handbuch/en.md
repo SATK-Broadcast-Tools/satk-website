@@ -250,10 +250,13 @@ Recording takes place on every track that is armed. Several tracks can be armed 
 | M       | Mute                         | Mute the track                                                                                                                                |
 | S       | Solo                         | Hear only this track                                                                                                                          |
 | AC      | AutoCut                      | Automatically cuts the next recording at the pauses                                                                                           |
+| MM      | Mic Mix | Automatic mixing of several microphones: the track that is speaking stays up, the others are lowered. Each click goes one step further (MM1 to MM3, then off) |
 | IMPORT  | Import                       | Bring an audio file onto this track                                                                                                           |
 | Input   | Input selection              | Input of the interface that feeds the track                                                                                                   |
 
 The I button only appears on voice tracks and only when hardware monitoring is switched off.
+
+The MM button appears on voice and production sound tracks. All tracks with MM form one group, voice and production sound together. It works from two tracks, in the monitoring and in the export alike. MM2 and MM3 give a track priority over tracks with MM1. On a stereo track both channels count. The cue to the speaker gets the tracks without this reduction. If MM cannot be switched on, the track's sidechain would depend on its own group ([section 8.6](#k8-6)); the app tells you so.
 
 You create new tracks with **+ Tracks** above the track headers. In the **New Tracks** window, choose **Number** (1 to 16), **Format** (mono or stereo), **Role** and **Output** and click **Create**. Voice tracks are always mono. By default the output is set to **Group of the role**: voice tracks feed the VOICE group, tracks with any other role feed the IT group. If that group does not exist, the new track feeds the master. You can choose a different output here only in Manual mode ([Section 8.4](#k8-4)). Each new track gets the next free input of the interface. A project has at most 32 tracks.
 

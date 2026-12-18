@@ -406,11 +406,13 @@ La mitad superior y la mitad inferior de una toma reaccionan de forma distinta:
 | Duplicar | Cmd+D |
 | Silenciar la toma | M |
 | AutoCut (quitar silencios) | S |
+| Recortar el inicio hasta el cursor, Recortar el final desde el cursor | Q, W |
 | Deshacer, rehacer | Cmd+Z, Cmd+Shift+Z |
 
 - **Copiar** y **Cortar** actúan sobre un rango de tiempo, si hay uno elegido; si no, sobre todas las tomas seleccionadas. De un rango de tiempo solo se toma el fragmento que está dentro del rango. Varias tomas conservan su posición relativa, también entre varias pistas.
 - **Cortar** y **Eliminar** quitan el fragmento del rango de tiempo. El hueco se queda, nada se desplaza. Si no hay ningún rango de tiempo elegido, Supr borra las tomas seleccionadas.
 - **Pegar** inserta el contenido al principio del rango de tiempo elegido; si no hay ninguno, en la posición de reproducción. La pista de destino es la pista superior del rango de tiempo; si no, la pista seleccionada; si no, la pista de la toma seleccionada. Los contenidos de varias pistas ocupan las pistas visibles de debajo en el mismo orden. Lo pegado sobrescribe lo que hay debajo. Si no hay pistas suficientes, la app avisa "No hay suficientes pistas bajo la pista de destino para pegar".
+- **Q** recorta la toma desde su inicio hasta el cursor, **W** desde el cursor hasta su final. Ambas actúan sobre las tomas seleccionadas bajo el cursor; si no, sobre la toma bajo el cursor en cada pista seleccionada. Sin Shuffle el hueco se mantiene, con Shuffle la pista se desplaza ([sección 6.3](#k6-3)).
 
 Los fragmentos divididos reciben nombres consecutivos, por ejemplo "Take 3-01" y "Take 3-02".
 
@@ -434,6 +436,8 @@ Un clic derecho dentro del rango abre un menú con **Cortar**, **Copiar**, **Eli
 
 Cada uno de los dos comandos es un solo paso de deshacer. El vídeo no se desplaza; la app lo indica. Si detrás del borde inicial hay tomas con la posición bloqueada, la app no ejecuta el comando y avisa "... regiones bloqueadas se moverían - desbloquéalas primero". Si no hay ningún rango elegido, avisa "Selecciona primero un rango - arrastra sobre las pistas". Un rango de selección amarillo dentro de una toma también cuenta como rango de tiempo.
 
+**Shuffle:** el botón **SHUFFLE** de la barra de transporte, junto al botón de la cuadrícula, activa y desactiva el modo de edición Shuffle, igual que Edición \> **Shuffle**. Cuando está activo, su texto es azul. En modo Shuffle, **Eliminar** y **Cortar** cierran el hueco, **Pegar** abre espacio, y **Q** y **W** recortan sin dejar hueco. A diferencia de **Eliminar y desplazar**, solo se desplazan las pistas afectadas: en un rango de tiempo, sus pistas; con tomas seleccionadas, las pistas de esas tomas. Las demás pistas, los marcadores, los capítulos, los grupos y los buses AUX no se mueven. Al pegar, todas las pistas de destino se desplazan la longitud de lo copiado para seguir sincronizadas. Una toma bloqueada detrás de la edición impide que su pista se desplace. En un proyecto con vídeo, la imagen no se mueve y la app lo indica. Cada comando es un paso de deshacer. El ajuste se guarda con el proyecto.
+
 ### 6.4 Menú Edición e historial de deshacer
 
 El menú **Edición** de la barra de menús contiene los mismos comandos que las teclas. Menú y teclas activan la misma función.
@@ -446,6 +450,7 @@ El menú **Edición** de la barra de menús contiene los mismos comandos que las
 - **Posicionar...**, **Bloquear posición** y **Poner el punto de sincronía en el cursor de reproducción** actúan sobre la toma seleccionada ([sección 6.6](#k6-6)).
 - **Ajustar a la cuadrícula** activa y desactiva la cuadrícula ([sección 6.5](#k6-5)).
 - **Pitar encima**, **Distorsionar voz** y **Pitar palabras...** sustituyen pasajes por un pitido o por una voz distorsionada ([sección 6.14](#k6-14)).
+- **Shuffle** activa y desactiva el modo de edición Shuffle ([sección 6.3](#k6-3)).
 
 ### 6.5 Cuadrícula y ajuste
 
@@ -1498,6 +1503,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Edición | Supr o Retroceso | Borrar la selección (rango de tiempo, tomas o pistas seleccionadas) |
 | Edición | M | Silenciar la toma |
 | Edición | S | AutoCut |
+| Edición | Q, W | Recortar el inicio hasta el cursor, Recortar el final desde el cursor |
 | Edición | F | Fundido o fundido cruzado |
 | Edición | I | Importar audio en la posición de reproducción |
 | Edición | Cmd+flecha arriba/abajo | Mover la toma a la pista vecina; con Shift, copiarla |

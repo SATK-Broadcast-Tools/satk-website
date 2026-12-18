@@ -406,11 +406,13 @@ A metade superior e a metade inferior de um take reagem de forma diferente:
 | Duplicar                                                       | Cmd+D                  |
 | Silenciar o take                                               | M                      |
 | AutoCut (remover silêncio)                                     | S                      |
+| Cortar o início até ao cursor de reprodução, Cortar o fim a partir do cursor de reprodução | Q, W |
 | Anular, refazer                                                | Cmd+Z, Cmd+Shift+Z     |
 
 - **Copiar** e **Cortar** atuam sobre um intervalo de tempo, se houver um selecionado; caso contrário, sobre todos os takes selecionados. De um intervalo de tempo só é copiado o trecho dentro do intervalo. Vários takes mantêm a sua posição relativa, também em várias faixas.
 - **Cortar** e **Eliminar** removem o trecho do intervalo de tempo. A lacuna mantém-se, nada se desloca. Se não houver intervalo selecionado, Delete elimina os takes selecionados.
 - **Colar** insere o conteúdo no início do intervalo de tempo selecionado ou, caso contrário, na posição de reprodução. A faixa de destino é a faixa superior do intervalo; caso contrário, a faixa selecionada; caso contrário, a faixa do take selecionado. Conteúdos de várias faixas ocupam as faixas visíveis abaixo pela mesma ordem. O que é colado sobrescreve o que está por baixo. Se não houver faixas suficientes, a app indica «Não há faixas suficientes abaixo da faixa de destino para colar».
+- **Q** encurta o take desde o início até ao cursor de reprodução, **W** desde o cursor de reprodução até ao fim. Ambos atuam sobre os takes selecionados sob o cursor de reprodução; caso contrário, sobre o take sob o cursor em cada faixa selecionada. Sem Shuffle o espaço mantém-se, com Shuffle a faixa avança ([secção 6.3](#k6-3)).
 
 As partes divididas recebem nomes sequenciais, por exemplo «Take 3-01» e «Take 3-02».
 
@@ -434,6 +436,8 @@ Um clique com o botão direito dentro do intervalo abre um menu com **Cortar**, 
 
 Cada um dos dois comandos é um único passo de anulação. O vídeo não acompanha; a app avisa disso. Se depois da extremidade inicial houver takes com posição bloqueada, a app não executa o comando e indica «... regiões bloqueadas seriam movidas - desbloquear primeiro». Se não houver intervalo selecionado, indica «Selecione primeiro um intervalo - arraste sobre as faixas». Uma área de seleção amarela dentro de um take também conta como intervalo de tempo.
 
+**Shuffle:** o botão **SHUFFLE** na barra de transporte, ao lado do botão da grelha, liga e desliga o modo de edição Shuffle, tal como Edição \> **Shuffle**. Quando está ligado, o texto fica azul. No modo Shuffle, **Eliminar** e **Cortar** fecham o espaço, **Colar** abre espaço, e **Q** e **W** encurtam sem deixar espaço. Ao contrário de **Eliminar e deslocar**, só avançam as faixas afetadas: num intervalo de tempo, as suas faixas; com takes selecionados, as faixas desses takes. Todas as outras faixas, os marcadores, os capítulos, os grupos e os buses AUX ficam no lugar. Ao colar, todas as faixas de destino deslocam-se o comprimento do que foi copiado, para se manterem sincronizadas. Um take bloqueado depois da edição impede que a sua faixa se desloque. Num projeto com vídeo, a imagem não se move e a app indica-o. Cada comando é um passo de anular. A definição é guardada com o projeto.
+
 ### 6.4 Menu Editar e histórico de anulação
 
 O menu **Editar** na barra de menus contém os mesmos comandos que as teclas. Menu e teclas executam a mesma função.
@@ -446,6 +450,7 @@ O menu **Editar** na barra de menus contém os mesmos comandos que as teclas. Me
 - **Posicionar...**, **Bloquear posição** e **Definir o ponto de sincronização no cursor de reprodução** atuam sobre o take selecionado ([secção 6.6](#k6-6)).
 - **Ajustar à grelha** liga e desliga a grelha ([secção 6.5](#k6-5)).
 - **Cobrir com bip**, **Disfarçar voz** e **Cobrir palavras com bip...** substituem trechos por um bip ou por uma voz disfarçada ([secção 6.14](#k6-14)).
+- **Shuffle** liga e desliga o modo de edição Shuffle ([secção 6.3](#k6-3)).
 
 ### 6.5 Grelha e ajuste
 
@@ -1498,6 +1503,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Edição     | Delete ou Retrocesso                  | Eliminar a seleção (intervalo de tempo, takes ou faixas selecionadas)      |
 | Edição     | M                                     | Silenciar o take                                                           |
 | Edição     | S                                     | AutoCut                                                                    |
+| Edição | Q, W | Cortar o início até ao cursor de reprodução, Cortar o fim a partir do cursor de reprodução |
 | Edição     | F                                     | Fade ou crossfade                                                          |
 | Edição     | I                                     | Importar áudio na posição de reprodução                                    |
 | Edição     | Cmd+seta para cima/baixo              | Deslocar o take para a faixa vizinha, com Shift copiar                     |

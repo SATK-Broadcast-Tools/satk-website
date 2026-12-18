@@ -106,6 +106,8 @@ Sobre la línea de tiempo hay hasta tres áreas. Muestras u ocultas cada una por
 
 Debajo de los botones hay una línea de avisos en la que la app informa del proceso en curso, por ejemplo "Renderizando mezcla...". Los mensajes de éxito aparecen en verde. Si **AUTO MIX** se ilumina en azul, la mezcla guardada ya no corresponde al proyecto y conviene volver a calcularla.
 
+**Velocidad de reproducción:** el botón a la derecha de **SHUFFLE** muestra la velocidad de reproducción, **1x** de fábrica. Un clic abre los pasos de **0.5x** a **3x**; los mismos están en Vista \> **Velocidad de reproducción**. El tono no cambia. Así escuchas entrevistas largas más rápido o revisas un pasaje más despacio. La velocidad solo afecta a la reproducción: la exportación, el bounce y la grabación van siempre a velocidad normal. Durante una grabación, con una pista armada, al monitorizar una entrada y mientras la reducción de ruido funciona en una pista, la reproducción va a 1x; el botón se pone gris. El contador, el cabezal y la imagen muestran el punto que estás oyendo. La velocidad se guarda con el proyecto.
+
 ### 2.4 Barra de navegación
 
 La barra de navegación se muestra y se oculta con Vista \> Barra de navegación. Muestra todo el proyecto como forma de onda. Un clic salta a la posición elegida. Un marco señala la sección visible de la línea de tiempo, que puedes desplazar con el ratón.
@@ -137,6 +139,7 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 | Vista   | Curva de sonoridad (activar/desactivar) ([sección 12.12](#k12-12)) | |
 | Vista   | Zoom: Acercar, Alejar                    | Cmd+=, Cmd+Menos|
 | Vista   | Zoom: Zoom a la selección, Ajustar todo el proyecto| Z, 0|
+| Vista | Velocidad de reproducción: 0.5x a 3x ([sección 2.3](#k2-3)) | |
 | Ajustes | General... | Cmd+, |
 | Ajustes | Audio/vídeo... | |
 | Ajustes | Comandos de teclado... ([sección 15.5](#k15-5)) | Alt+K |

@@ -106,6 +106,8 @@ Por cima da timeline existem até três áreas. Cada uma é mostrada ou ocultada
 
 Por baixo dos botões fica uma linha de mensagens em que a app indica o processo em curso, por exemplo «A gerar o mix...». As mensagens de sucesso aparecem a verde. Se o **AUTO MIX** se acender a azul, a mistura guardada já não corresponde ao projeto e deve ser calculada de novo.
 
+**Velocidade de reprodução:** o botão à direita de **SHUFFLE** mostra a velocidade de reprodução, **1x** de origem. Um clique abre os passos de **0.5x** a **3x**; os mesmos estão em Visualização \> **Velocidade de reprodução**. O tom mantém-se. Assim pode ouvir entrevistas longas mais depressa ou verificar uma passagem mais devagar. A velocidade afeta apenas a reprodução: a exportação, o bounce e a gravação correm sempre à velocidade normal. Durante uma gravação, com uma pista armada, ao monitorizar uma entrada e enquanto a redução de ruído estiver ativa numa pista, a reprodução corre a 1x; o botão fica então cinzento. O contador, a cabeça de reprodução e a imagem mostram o ponto que está a ouvir. A velocidade é guardada com o projeto.
+
 ### 2.4 Barra de navegação
 
 A barra de navegação é mostrada e ocultada através de Visualização \> Barra de navegação. Mostra o projeto inteiro como forma de onda. Um clique salta para o ponto escolhido. Uma moldura assinala o excerto visível da timeline, que pode deslocar com o rato.
@@ -137,6 +139,7 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 | Visualização    | Curva de loudness (lig./desl.) ([secção 12.12](#k12-12))                                                               |                     |
 | Visualização    | Zoom: Aproximar, Afastar                                                                                               | Cmd+=, Cmd+Menos        |
 | Visualização    | Zoom: Zoom à seleção, Ajustar o projeto inteiro                                                                        | Z, 0                |
+| Visualização | Velocidade de reprodução: 0.5x a 3x ([secção 2.3](#k2-3)) | |
 | Definições      | Geral...                                                                                                               | Cmd+,               |
 | Definições      | Áudio/vídeo...                                                                                                         |                     |
 | Definições      | Comandos de teclado... ([secção 15.5](#k15-5))                                                                         | Alt+K               |

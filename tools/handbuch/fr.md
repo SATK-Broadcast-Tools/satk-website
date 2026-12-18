@@ -106,6 +106,8 @@ Au-dessus de la timeline se trouvent jusqu'à trois zones. Vous affichez ou masq
 
 Sous les boutons se trouve une ligne d'information dans laquelle l'app indique l'opération en cours, par exemple « Rendu du mix... ». Les messages de réussite s'affichent en vert. Si **AUTO MIX** s'allume en bleu, le mix enregistré ne correspond plus au projet et doit être recalculé.
 
+**Vitesse de lecture :** le bouton à droite de **SHUFFLE** indique la vitesse de lecture, **1x** par défaut. Un clic ouvre les paliers de **0.5x** à **3x** ; les mêmes se trouvent sous Affichage \> **Vitesse de lecture**. La hauteur reste inchangée. Vous écoutez ainsi de longues interviews plus vite ou vérifiez un passage plus lentement. La vitesse ne concerne que la lecture : l'export, le bounce et l'enregistrement se font toujours à vitesse normale. Pendant un enregistrement, avec une piste armée, pendant l'écoute d'une entrée et tant que la réduction de bruit tourne sur une piste, la lecture se fait à 1x ; le bouton passe alors au gris. Le compteur, la tête de lecture et l'image montrent l'endroit que vous entendez. La vitesse est enregistrée avec le projet.
+
 ### 2.4 Barre de navigation
 
 Vous affichez et masquez la barre de navigation via Affichage \> Barre de navigation. Elle représente tout le projet par sa forme d'onde. Un clic saute à l'endroit choisi. Un cadre marque la partie visible de la timeline, que vous pouvez déplacer avec la souris.
@@ -137,6 +139,7 @@ Vous affichez et masquez la barre de navigation via Affichage \> Barre de naviga
 | Affichage       | Courbe de loudness (activée/désactivée) ([section 12.12](#k12-12))                           |                     |
 | Affichage       | Zoom avant, Zoom arrière                                                               | Cmd+=, Cmd+Moins        |
 | Affichage       | Zoom sur la sélection, Afficher tout le projet                                         | Z, 0                |
+| Affichage | Vitesse de lecture : 0.5x à 3x ([section 2.3](#k2-3)) | |
 | Réglages        | Général...                                                                                   | Cmd+,               |
 | Réglages        | Audio/vidéo...                                                                               |                     |
 | Réglages        | Raccourcis clavier... ([section 15.5](#k15-5))                                               | Alt+K               |

@@ -106,7 +106,7 @@ Por cima da timeline existem até três áreas. Cada uma é mostrada ou ocultada
 
 Por baixo dos botões fica uma linha de mensagens em que a app indica o processo em curso, por exemplo «A gerar o mix...». As mensagens de sucesso aparecem a verde. Se o **AUTO MIX** se acender a azul, a mistura guardada já não corresponde ao projeto e deve ser calculada de novo.
 
-**Velocidade de reprodução:** o botão à direita de **SHUFFLE** mostra a velocidade de reprodução, **1x** de origem. Um clique abre os passos de **0.5x** a **3x**; os mesmos estão em Visualização \> **Velocidade de reprodução**. O tom mantém-se. Assim pode ouvir entrevistas longas mais depressa ou verificar uma passagem mais devagar. A velocidade afeta apenas a reprodução: a exportação, o bounce e a gravação correm sempre à velocidade normal. Durante uma gravação, com uma pista armada, ao monitorizar uma entrada e enquanto a redução de ruído estiver ativa numa pista, a reprodução corre a 1x; o botão fica então cinzento. O contador, a cabeça de reprodução e a imagem mostram o ponto que está a ouvir. A velocidade é guardada com o projeto.
+**Velocidade de reprodução:** o botão à direita de **SHUFFLE** mostra a velocidade de reprodução, **1x** de origem. Um clique abre os passos de **0.5x** a **3x**; os mesmos estão em Visualização \> **Velocidade de reprodução**. O tom mantém-se. Assim pode ouvir entrevistas longas mais depressa ou verificar uma passagem mais devagar. A velocidade afeta apenas a reprodução: a exportação, o bounce e a gravação correm sempre à velocidade normal. Durante uma gravação, com uma pista armada, ao monitorizar uma entrada e quando o computador não acompanha (então até parar, com um aviso), a reprodução corre a 1x; o botão fica então cinzento. A redução de ruído acompanha a velocidade escolhida. O contador, a cabeça de reprodução e a imagem mostram o ponto que está a ouvir. A velocidade é guardada com o projeto.
 
 ### 2.4 Barra de navegação
 
@@ -408,6 +408,7 @@ A metade superior e a metade inferior de um take reagem de forma diferente:
 | Silenciar o take                                               | M                      |
 | AutoCut (remover silêncio)                                     | S                      |
 | Cortar o início até ao cursor de reprodução, Cortar o fim a partir do cursor de reprodução | Q, W |
+| Guardar a seleção na caixa 1 a 9 ([secção 6.11](#k6-11)) | Cmd+Alt+1 a 9 |
 | Anular, refazer                                                | Cmd+Z, Cmd+Shift+Z     |
 
 - **Copiar** e **Cortar** atuam sobre um intervalo de tempo, se houver um selecionado; caso contrário, sobre todos os takes selecionados. De um intervalo de tempo só é copiado o trecho dentro do intervalo. Vários takes mantêm a sua posição relativa, também em várias faixas.
@@ -540,6 +541,8 @@ Por baixo das faixas pode mostrar-se a faixa **Curva de loudness**, que indica o
 - **Colocar:** um duplo clique coloca o ficheiro na posição de reprodução, na faixa selecionada. Em alternativa, arraste o ficheiro para a timeline.
 - As regiões aparecem indentadas por baixo do seu ficheiro. Um clique mostra a região na timeline; ao arrastar, só essa região é colocada.
 - **Com o botão direito:** Importar para a faixa selecionada, Mostrar no Finder, Remover da lista de clips, Remover não utilizado.
+
+**Caixa 1 a 9 e favoritos:** Cmd+Alt+1 a 9 (também Edição \> **Guardar a seleção na caixa**) guarda a seleção da timeline como cópia na caixa 1 a 9, tal como copiar: um clip, vários clips ou um intervalo em várias pistas. O original fica, e a área de transferência também. As caixas estão no topo da mediateca. Um duplo clique insere a entrada na cabeça de reprodução a partir da pista selecionada e segue o botão **SHUFFLE** como colar; anular retira-a num passo. Clique direito: Inserir na cabeça de reprodução, Mudar o nome, Adicionar aos favoritos, Remover da caixa. Um clique direito no cabeçalho muda o nome do grupo. Só se guarda o excerto, com nome, nível, fades, correção do ganho do clip e texto, dentro do projeto. Os **FAVORITOS** estão disponíveis em todos os projetos; um favorito removido leva os seus ficheiros. As entradas da caixa não se arrastam para a timeline.
 
 Também se dispensa o painel: selecione a faixa e prima a tecla I. O ficheiro escolhido é inserido na posição de reprodução.
 
@@ -1486,6 +1489,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Edição     | M                                     | Silenciar o take                                                           |
 | Edição     | S                                     | AutoCut                                                                    |
 | Edição | Q, W | Cortar o início até ao cursor de reprodução, Cortar o fim a partir do cursor de reprodução |
+| Edição | Cmd+Alt+1 a 9 | Guardar a seleção na caixa 1 a 9 ([secção 6.11](#k6-11)) |
 | Edição     | F                                     | Fade ou crossfade                                                          |
 | Edição     | I                                     | Importar áudio na posição de reprodução                                    |
 | Edição     | Cmd+seta para cima/baixo              | Deslocar o take para a faixa vizinha, com Shift copiar                     |

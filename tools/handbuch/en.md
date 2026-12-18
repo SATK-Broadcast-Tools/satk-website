@@ -106,7 +106,7 @@ Above the timeline there are up to three areas. You show or hide each one separa
 
 Below the buttons is a hint line in which the app reports the current operation, for example "Mix rendering...". Success messages appear in green. If **AUTO MIX** lights up blue, the saved mix no longer matches the project and should be recalculated.
 
-**Playback speed:** The button to the right of **SHUFFLE** shows the playback speed, **1x** by default. A click opens the steps from **0.5x** to **3x**; the same steps are under View \> **Playback speed**. The pitch stays the same. This lets you listen through long interviews faster or check a passage more slowly. The speed only affects playback: export, bounce and recording always run at normal speed. While recording, with an armed track, while monitoring an input and while noise reduction is running on a track, playback runs at 1x; the button then turns grey. Counter, playhead and picture show the position you are hearing. The speed is saved with the project.
+**Playback speed:** The button to the right of **SHUFFLE** shows the playback speed, **1x** by default. A click opens the steps from **0.5x** to **3x**; the same steps are under View \> **Playback speed**. The pitch stays the same. This lets you listen through long interviews faster or check a passage more slowly. The speed only affects playback: export, bounce and recording always run at normal speed. While recording, with an armed track, while monitoring an input and when the computer cannot keep up (then until you stop, with a notice), playback runs at 1x; the button then turns grey. Noise reduction keeps running at the chosen speed. Counter, playhead and picture show the position you are hearing. The speed is saved with the project.
 
 ### 2.4 Navigation bar
 
@@ -408,6 +408,7 @@ The upper and lower halves of a take respond differently:
 | Mute take                                                 | M                   |
 | AutoCut (cut out silence)                                 | S                   |
 | Trim start to playhead, Trim end to playhead | Q, W |
+| Store selection in bin 1 to 9 ([section 6.11](#k6-11)) | Cmd+Alt+1 to 9 |
 | Undo, Redo                                                | Cmd+Z, Cmd+Shift+Z  |
 
 - **Copy** and **Cut** act on a time range if one is selected, otherwise on all selected takes. From a time range only the piece inside the range is taken. Several takes keep their position relative to each other, also across several tracks.
@@ -540,6 +541,8 @@ Below the tracks you can show the **Loudness lane**, which shows how loud the fi
 - **Placing:** A double-click puts the file on the selected track at the playback position. Alternatively, drag the file into the timeline.
 - Regions are listed indented under their file. A click shows the region in the timeline; when dragging, only this region is placed.
 - **Right-click:** Import to the selected track, Show in Finder, Remove from clip list, Remove unused.
+
+**Bin 1 to 9 and favorites:** Cmd+Alt+1 to 9 (also Edit \> **Store selection in the bin**) stores the timeline selection as a copy in bin 1 to 9, exactly like copying: one clip, several clips or a time range across several tracks. The original stays, and so does the clipboard. The bins are at the top of the media pool. A double-click inserts the entry at the playhead from the selected track onwards and follows the **SHUFFLE** switch like pasting; undo takes it back in one step. Right-click: Insert at the playhead, Rename, Add to favorites, Remove from the bin. A right-click on the heading renames the group. Only the excerpt is stored, with name, level, fades, clip gain correction and text, inside the project. **FAVORITES** are available in every project; a removed favorite takes its files with it. Bin entries cannot be dragged onto the timeline.
 
 It also works without the bin: select a track and press the I key. The chosen file is inserted at the playback position.
 
@@ -1486,6 +1489,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Edit       | M                                 | Mute take                                                    |
 | Edit       | S                                 | AutoCut                                                      |
 | Edit | Q, W | Trim start to playhead, Trim end to playhead |
+| Edit | Cmd+Alt+1 to 9 | Store selection in bin 1 to 9 ([section 6.11](#k6-11)) |
 | Edit       | F                                 | Fade or crossfade                                            |
 | Edit       | I                                 | Import audio at the playback position                        |
 | Edit       | Cmd+Up/Down Arrow                 | Move the take to the neighboring track, with Shift copy it   |

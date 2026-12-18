@@ -106,7 +106,7 @@ Sopra la timeline ci sono fino a tre aree. Mostri o nascondi ciascuna separatame
 
 Sotto i pulsanti c'è una riga di avviso in cui l'app segnala l'operazione in corso, per esempio “Calcolo del mix...”. I messaggi di conferma compaiono in verde. Se **AUTO MIX** è illuminato in blu, il mix salvato non corrisponde più al progetto e va ricalcolato.
 
-**Velocità di riproduzione:** il pulsante a destra di **SHUFFLE** mostra la velocità di riproduzione, **1x** di fabbrica. Un clic apre i passi da **0.5x** a **3x**; gli stessi sono in Vista \> **Velocità di riproduzione**. L'intonazione resta invariata. Così ascolti interviste lunghe più velocemente o controlli un passaggio più lentamente. La velocità riguarda solo la riproduzione: esportazione, bounce e registrazione vanno sempre a velocità normale. Durante una registrazione, con una traccia armata, mentre ascolti un ingresso e finché la riduzione del rumore è attiva su una traccia, la riproduzione va a 1x; il pulsante diventa grigio. Contatore, testina e immagine mostrano il punto che stai ascoltando. La velocità viene salvata con il progetto.
+**Velocità di riproduzione:** il pulsante a destra di **SHUFFLE** mostra la velocità di riproduzione, **1x** di fabbrica. Un clic apre i passi da **0.5x** a **3x**; gli stessi sono in Vista \> **Velocità di riproduzione**. L'intonazione resta invariata. Così ascolti interviste lunghe più velocemente o controlli un passaggio più lentamente. La velocità riguarda solo la riproduzione: esportazione, bounce e registrazione vanno sempre a velocità normale. Durante una registrazione, con una traccia armata, mentre ascolti un ingresso e quando il computer non ce la fa (allora fino allo stop, con un avviso), la riproduzione va a 1x; il pulsante diventa grigio. La riduzione del rumore segue la velocità scelta. Contatore, testina e immagine mostrano il punto che stai ascoltando. La velocità viene salvata con il progetto.
 
 ### 2.4 Barra di navigazione
 
@@ -408,6 +408,7 @@ La metà superiore e la metà inferiore di un take reagiscono in modo diverso:
 | Silenziare il take                                             | M                     |
 | AutoCut (rimuove il silenzio)                                  | S                     |
 | Taglia l'inizio fino alla testina, Taglia la fine dalla testina | Q, W |
+| Riponi la selezione nel raccoglitore 1-9 ([sezione 6.11](#k6-11)) | Cmd+Alt+1-9 |
 | Annullare, ripetere                                            | Cmd+Z, Cmd+Shift+Z    |
 
 - **Copia** e **Taglia** agiscono su un intervallo di tempo, se ne è selezionato uno, altrimenti su tutti i take selezionati. Di un intervallo di tempo viene ripreso solo il pezzo che si trova nell'intervallo. Più take mantengono la loro posizione reciproca, anche su più tracce.
@@ -540,6 +541,8 @@ Sotto le tracce puoi mostrare la corsia **Andamento della loudness**, che indica
 - **Posizionare:** un doppio clic colloca il file nella posizione di riproduzione sulla traccia selezionata. In alternativa trascina il file nella timeline.
 - Le regioni sono elencate con un rientro sotto il loro file. Un clic mostra la regione nella timeline, trascinando viene posizionata solo questa regione.
 - **Con il clic destro:** Importa nella traccia selezionata, Mostra nel Finder, Rimuovi dall'elenco clip, Rimuovi inutilizzati.
+
+**Raccoglitore 1-9 e preferiti:** Cmd+Alt+1-9 (anche Modifica \> **Riponi la selezione nel raccoglitore**) ripone la selezione della timeline come copia nel raccoglitore 1-9, esattamente come copiare: un clip, più clip o un intervallo su più tracce. L'originale resta, e anche gli appunti. I raccoglitori sono in cima alla mediateca. Un doppio clic inserisce la voce alla testina a partire dalla traccia selezionata e segue il pulsante **SHUFFLE** come incollare; annulla la ritira in un passo. Clic destro: Inserisci alla testina, Rinomina, Aggiungi ai preferiti, Rimuovi dal raccoglitore. Un clic destro sull'intestazione rinomina il gruppo. Viene salvato solo l'estratto, con nome, livello, dissolvenze, correzione del clip gain e testo, nel progetto. I **PREFERITI** sono disponibili in ogni progetto; un preferito rimosso porta con sé i suoi file. Le voci del raccoglitore non si trascinano nella timeline.
 
 Anche senza l'archivio puoi procedere così: seleziona la traccia e premi il tasto I. Il file scelto viene inserito nella posizione di riproduzione.
 
@@ -1486,6 +1489,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Modifica   | M                                   | Silenzia il take                                                          |
 | Modifica   | S                                   | AutoCut                                                                   |
 | Modifica | Q, W | Taglia l'inizio fino alla testina, Taglia la fine dalla testina |
+| Modifica | Cmd+Alt+1-9 | Riponi la selezione nel raccoglitore 1-9 ([sezione 6.11](#k6-11)) |
 | Modifica   | F                                   | Fade o crossfade                                                          |
 | Modifica   | I                                   | Importa audio nella posizione di riproduzione                             |
 | Modifica   | Cmd+freccia su/giù                  | Sposta il take sulla traccia adiacente, con Shift copia                   |

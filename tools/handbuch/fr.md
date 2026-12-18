@@ -106,7 +106,7 @@ Au-dessus de la timeline se trouvent jusqu'à trois zones. Vous affichez ou masq
 
 Sous les boutons se trouve une ligne d'information dans laquelle l'app indique l'opération en cours, par exemple « Rendu du mix... ». Les messages de réussite s'affichent en vert. Si **AUTO MIX** s'allume en bleu, le mix enregistré ne correspond plus au projet et doit être recalculé.
 
-**Vitesse de lecture :** le bouton à droite de **SHUFFLE** indique la vitesse de lecture, **1x** par défaut. Un clic ouvre les paliers de **0.5x** à **3x** ; les mêmes se trouvent sous Affichage \> **Vitesse de lecture**. La hauteur reste inchangée. Vous écoutez ainsi de longues interviews plus vite ou vérifiez un passage plus lentement. La vitesse ne concerne que la lecture : l'export, le bounce et l'enregistrement se font toujours à vitesse normale. Pendant un enregistrement, avec une piste armée, pendant l'écoute d'une entrée et tant que la réduction de bruit tourne sur une piste, la lecture se fait à 1x ; le bouton passe alors au gris. Le compteur, la tête de lecture et l'image montrent l'endroit que vous entendez. La vitesse est enregistrée avec le projet.
+**Vitesse de lecture :** le bouton à droite de **SHUFFLE** indique la vitesse de lecture, **1x** par défaut. Un clic ouvre les paliers de **0.5x** à **3x** ; les mêmes se trouvent sous Affichage \> **Vitesse de lecture**. La hauteur reste inchangée. Vous écoutez ainsi de longues interviews plus vite ou vérifiez un passage plus lentement. La vitesse ne concerne que la lecture : l'export, le bounce et l'enregistrement se font toujours à vitesse normale. Pendant un enregistrement, avec une piste armée, pendant l'écoute d'une entrée et quand l'ordinateur ne suit pas (alors jusqu'à l'arrêt, avec un avis), la lecture se fait à 1x ; le bouton passe alors au gris. La réduction de bruit suit la vitesse choisie. Le compteur, la tête de lecture et l'image montrent l'endroit que vous entendez. La vitesse est enregistrée avec le projet.
 
 ### 2.4 Barre de navigation
 
@@ -411,6 +411,7 @@ La moitié supérieure et la moitié inférieure d'un take réagissent différem
 | Rendre le take muet                                          | M                        |
 | AutoCut (retirer les silences)                               | S                        |
 | Couper le début jusqu'à la tête de lecture, Couper la fin à partir de la tête de lecture | Q, W |
+| Ranger la sélection dans le bac 1 à 9 ([section 6.11](#k6-11)) | Cmd+Alt+1 à 9 |
 | Annuler, rétablir                                            | Cmd+Z, Cmd+Shift+Z       |
 
 - **Copier** et **Couper** agissent sur une plage si une plage est sélectionnée, sinon sur tous les takes sélectionnés. D'une plage, seul le morceau situé dans la plage est repris. Plusieurs takes conservent leur position relative, y compris sur plusieurs pistes.
@@ -544,6 +545,8 @@ Sous les pistes, vous pouvez afficher la piste **Courbe de loudness**, qui montr
 - **Placer :** un double-clic place le fichier à la position de lecture sur la piste sélectionnée. Vous pouvez aussi faire glisser le fichier dans la timeline.
 - Les régions figurent en retrait sous leur fichier. Un clic montre la région dans la timeline, et en la faisant glisser, seule cette région est déposée.
 - **Par clic droit :** Importer sur la piste sélectionnée, Afficher dans le Finder, Retirer de la liste des clips, Retirer l'inutilisé...
+
+**Bac 1 à 9 et favoris :** Cmd+Alt+1 à 9 (aussi Édition \> **Ranger la sélection dans le bac**) range la sélection de la timeline comme copie dans le bac 1 à 9, exactement comme copier : un clip, plusieurs clips ou une plage sur plusieurs pistes. L'original reste, le presse-papiers aussi. Les bacs se trouvent en haut de la médiathèque. Un double-clic insère l'entrée à la tête de lecture à partir de la piste sélectionnée et suit le bouton **SHUFFLE** comme coller ; annuler le retire en une étape. Clic droit : Insérer à la tête de lecture, Renommer, Ajouter aux favoris, Retirer du bac. Un clic droit sur l'en-tête renomme le groupe. Seul l'extrait est enregistré, avec nom, niveau, fondus, correction du gain de clip et texte, dans le projet. Les **FAVORIS** sont disponibles dans chaque projet ; un favori retiré emporte ses fichiers. Les entrées du bac ne se glissent pas dans la timeline.
 
 Sans le chutier, vous pouvez aussi procéder ainsi : sélectionnez une piste et appuyez sur la touche I. Le fichier choisi est inséré à la position de lecture.
 
@@ -1508,6 +1511,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Édition    | M                                  | Rendre le take muet                                          |
 | Édition    | S                                  | AutoCut                                                      |
 | Édition | Q, W | Couper le début jusqu'à la tête de lecture, Couper la fin à partir de la tête de lecture |
+| Édition | Cmd+Alt+1 à 9 | Ranger la sélection dans le bac 1 à 9 ([section 6.11](#k6-11)) |
 | Édition    | F                                  | Fondu ou fondu enchaîné                                      |
 | Édition    | I                                  | Importer de l'audio à la position de lecture                 |
 | Édition    | Cmd+flèche haut/bas                | Déplacer le take sur la piste voisine, le copier avec Shift  |

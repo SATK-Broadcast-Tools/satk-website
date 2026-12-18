@@ -106,7 +106,7 @@ Sobre la línea de tiempo hay hasta tres áreas. Muestras u ocultas cada una por
 
 Debajo de los botones hay una línea de avisos en la que la app informa del proceso en curso, por ejemplo "Renderizando mezcla...". Los mensajes de éxito aparecen en verde. Si **AUTO MIX** se ilumina en azul, la mezcla guardada ya no corresponde al proyecto y conviene volver a calcularla.
 
-**Velocidad de reproducción:** el botón a la derecha de **SHUFFLE** muestra la velocidad de reproducción, **1x** de fábrica. Un clic abre los pasos de **0.5x** a **3x**; los mismos están en Vista \> **Velocidad de reproducción**. El tono no cambia. Así escuchas entrevistas largas más rápido o revisas un pasaje más despacio. La velocidad solo afecta a la reproducción: la exportación, el bounce y la grabación van siempre a velocidad normal. Durante una grabación, con una pista armada, al monitorizar una entrada y mientras la reducción de ruido funciona en una pista, la reproducción va a 1x; el botón se pone gris. El contador, el cabezal y la imagen muestran el punto que estás oyendo. La velocidad se guarda con el proyecto.
+**Velocidad de reproducción:** el botón a la derecha de **SHUFFLE** muestra la velocidad de reproducción, **1x** de fábrica. Un clic abre los pasos de **0.5x** a **3x**; los mismos están en Vista \> **Velocidad de reproducción**. El tono no cambia. Así escuchas entrevistas largas más rápido o revisas un pasaje más despacio. La velocidad solo afecta a la reproducción: la exportación, el bounce y la grabación van siempre a velocidad normal. Durante una grabación, con una pista armada, al monitorizar una entrada y cuando el ordenador no puede seguir (entonces hasta que la detengas, con un aviso), la reproducción va a 1x; el botón se pone gris. La reducción de ruido sigue la velocidad elegida. El contador, el cabezal y la imagen muestran el punto que estás oyendo. La velocidad se guarda con el proyecto.
 
 ### 2.4 Barra de navegación
 
@@ -411,6 +411,7 @@ La mitad superior y la mitad inferior de una toma reaccionan de forma distinta:
 | Silenciar la toma | M |
 | AutoCut (quitar silencios) | S |
 | Recortar el inicio hasta el cursor, Recortar el final desde el cursor | Q, W |
+| Guardar la selección en la bandeja 1 a 9 ([sección 6.11](#k6-11)) | Cmd+Alt+1 a 9 |
 | Deshacer, rehacer | Cmd+Z, Cmd+Shift+Z |
 
 - **Copiar** y **Cortar** actúan sobre un rango de tiempo, si hay uno elegido; si no, sobre todas las tomas seleccionadas. De un rango de tiempo solo se toma el fragmento que está dentro del rango. Varias tomas conservan su posición relativa, también entre varias pistas.
@@ -544,6 +545,8 @@ Bajo las pistas se puede mostrar el carril **Curva de sonoridad**, que muestra l
 - **Colocar:** un doble clic coloca el archivo en la posición de reproducción de la pista seleccionada. También puedes arrastrar el archivo a la línea de tiempo.
 - Las regiones aparecen sangradas debajo de su archivo. Un clic muestra la región en la línea de tiempo; al arrastrar se coloca solo esa región.
 - **Con clic derecho:** Importar a la pista seleccionada, Mostrar en el Finder, Quitar de la lista de clips, Quitar material sin usar.
+
+**Bandeja 1 a 9 y favoritos:** Cmd+Alt+1 a 9 (también Edición \> **Guardar la selección en la bandeja**) guarda la selección de la línea de tiempo como copia en la bandeja 1 a 9, igual que copiar: un clip, varios clips o un rango en varias pistas. El original se mantiene, y el portapapeles también. Las bandejas están arriba en la mediateca. Un doble clic inserta la entrada en el cabezal a partir de la pista seleccionada y sigue el botón **SHUFFLE** como pegar; deshacer la retira en un paso. Clic derecho: Insertar en el cabezal, Cambiar nombre, Añadir a favoritos, Quitar de la bandeja. Un clic derecho en el encabezado cambia el nombre del grupo. Solo se guarda el fragmento, con nombre, nivel, fundidos, corrección de ganancia de clip y texto, dentro del proyecto. Los **FAVORITOS** están disponibles en todos los proyectos; un favorito eliminado se lleva sus archivos. Las entradas de la bandeja no se pueden arrastrar a la línea de tiempo.
 
 Sin la bandeja también es posible: selecciona una pista y pulsa la tecla I. El archivo elegido se inserta en la posición de reproducción.
 
@@ -1508,6 +1511,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Edición | M | Silenciar la toma |
 | Edición | S | AutoCut |
 | Edición | Q, W | Recortar el inicio hasta el cursor, Recortar el final desde el cursor |
+| Edición | Cmd+Alt+1 a 9 | Guardar la selección en la bandeja 1 a 9 ([sección 6.11](#k6-11)) |
 | Edición | F | Fundido o fundido cruzado |
 | Edición | I | Importar audio en la posición de reproducción |
 | Edición | Cmd+flecha arriba/abajo | Mover la toma a la pista vecina; con Shift, copiarla |

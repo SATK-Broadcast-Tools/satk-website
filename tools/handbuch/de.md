@@ -106,7 +106,7 @@ Während der Testphase zeigt ein Schild mit der Aufschrift TRIAL die verbleibend
 
 Unter den Knöpfen liegt eine Hinweiszeile, in der die App den aktuellen Vorgang meldet, etwa „Mix wird erzeugt...“. Erfolgsmeldungen erscheinen in Grün. Leuchtet **AUTO MIX** blau, passt die gespeicherte Mischung nicht mehr zum Projekt und sollte neu berechnet werden.
 
-**Wiedergabetempo:** Der Knopf rechts neben **SHUFFLE** zeigt das Tempo der Wiedergabe, ab Werk **1x**. Ein Klick öffnet die Stufen von **0.5x** bis **3x**, dieselben stehen unter Ansicht \> **Wiedergabetempo**. Die Tonhöhe bleibt gleich. So hören Sie lange Interviews schneller durch oder prüfen eine Stelle langsamer. Das Tempo wirkt nur auf die Wiedergabe: Export, Bounce und Aufnahme laufen immer im normalen Tempo. Während einer Aufnahme, bei einer scharf geschalteten Spur, beim Mithören eines Eingangs und solange die Rauschminderung auf einer Spur läuft, spielt die Wiedergabe mit 1x; der Knopf wird dann grau. Zähler, Abspielkopf und Bild zeigen die Stelle, die gerade zu hören ist. Das Tempo wird mit dem Projekt gespeichert.
+**Wiedergabetempo:** Der Knopf rechts neben **SHUFFLE** zeigt das Tempo der Wiedergabe, ab Werk **1x**. Ein Klick öffnet die Stufen von **0.5x** bis **3x**, dieselben stehen unter Ansicht \> **Wiedergabetempo**. Die Tonhöhe bleibt gleich. So hören Sie lange Interviews schneller durch oder prüfen eine Stelle langsamer. Das Tempo wirkt nur auf die Wiedergabe: Export, Bounce und Aufnahme laufen immer im normalen Tempo. Während einer Aufnahme, bei einer scharf geschalteten Spur, beim Mithören eines Eingangs und wenn der Rechner nicht mitkommt (dann bis zum Stopp, mit Hinweis), spielt die Wiedergabe mit 1x; der Knopf wird dann grau. Die Rauschminderung läuft im Tempo mit. Zähler, Abspielkopf und Bild zeigen die Stelle, die gerade zu hören ist. Das Tempo wird mit dem Projekt gespeichert.
 
 ### 2.4 Navigationszeile
 
@@ -411,6 +411,7 @@ Die obere und die untere Hälfte eines Takes reagieren unterschiedlich:
 | Take stummschalten                                        | M                   |
 | AutoCut (Stille herausschneiden)                          | S                   |
 | Anfang bis zum Abspielkopf kürzen, Ende ab dem Abspielkopf kürzen | Q, W |
+| Auswahl in Ablage 1 bis 9 legen ([Abschnitt 6.11](#k6-11)) | Cmd+Alt+1 bis 9 |
 | Widerrufen, Wiederholen                                   | Cmd+Z, Cmd+Shift+Z  |
 
 - **Kopieren** und **Ausschneiden** wirken auf einen Zeitbereich, wenn einer gewählt ist, sonst auf alle ausgewählten Takes. Von einem Zeitbereich wird nur das Stück im Bereich übernommen. Mehrere Takes behalten ihre Lage zueinander, auch über mehrere Spuren.
@@ -544,6 +545,8 @@ Unter den Spuren lässt sich die Bahn **Lautheitsverlauf** einblenden, die zeigt
 - **Platzieren:** Ein Doppelklick legt die Datei an der Abspielposition auf die ausgewählte Spur. Alternativ ziehen Sie die Datei in die Zeitleiste.
 - Regionen stehen eingerückt unter ihrer Datei. Ein Klick zeigt die Region in der Zeitleiste, beim Ziehen wird nur diese Region abgelegt.
 - **Per Rechtsklick:** Auf die ausgewählte Spur importieren, Im Finder zeigen, Aus der Clipliste entfernen, Ungenutzte entfernen.
+
+**Ablage 1 bis 9 und Favoriten:** Cmd+Alt+1 bis 9 (auch Bearbeiten \> **Auswahl in die Ablage legen**) legt die Auswahl der Zeitleiste als Kopie in die Ablage 1 bis 9, genau wie Kopieren: einen Clip, mehrere Clips oder einen Zeitbereich über mehrere Spuren. Das Original bleibt, die Zwischenablage auch. Die Ablagen stehen oben in der Medienablage. Ein Doppelklick fügt den Eintrag am Abspielkopf ab der ausgewählten Spur ein und folgt dabei dem Schalter **SHUFFLE** wie Einfügen; Widerrufen nimmt es in einem Schritt zurück. Per Rechtsklick: Am Abspielkopf einfügen, Umbenennen, Zu den Favoriten, Aus der Ablage entfernen. Ein Rechtsklick auf die Überschrift benennt die Gruppe um. Gespeichert wird nur der Ausschnitt, mit Name, Pegel, Blenden, Clip-Gain-Korrektur und Text, und zwar im Projekt. **FAVORITEN** stehen in jedem Projekt zur Verfügung; ein entfernter Favorit nimmt seine Dateien mit. Ablage-Einträge lassen sich nicht in die Zeitleiste ziehen.
 
 Ohne die Ablage geht es auch so: Spur auswählen und die Taste I drücken. Die gewählte Datei wird an der Abspielposition eingefügt.
 
@@ -1508,6 +1511,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Bearbeiten | M                                 | Take stummschalten                                           |
 | Bearbeiten | S                                 | AutoCut                                                      |
 | Bearbeiten | Q, W | Anfang bis zum Abspielkopf kürzen, Ende ab dem Abspielkopf kürzen |
+| Bearbeiten | Cmd+Alt+1 bis 9 | Auswahl in Ablage 1 bis 9 legen ([Abschnitt 6.11](#k6-11)) |
 | Bearbeiten | F                                 | Blende oder Crossfade                                        |
 | Bearbeiten | I                                 | Audio an der Abspielposition importieren                     |
 | Bearbeiten | Cmd+Pfeil nach oben/unten         | Take auf Nachbarspur verschieben, mit Shift kopieren         |

@@ -1160,7 +1160,7 @@ A subfolder with the delivery name is created in the destination folder. The fil
 
 | Row                                        | Content                                                                                                | Default          |
 |--------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------|
-| Audio mix                                  | Finished mix (stereo)                                                                                  | on, WAV 24-bit   |
+| Audio mix                                  | Finished mix (stereo or mono)                                                                                  | on, WAV 24-bit   |
 | Voice stem                                 | Only the voice or voices, for example for a later remix                                                | off              |
 | Every track individually (one file per track, before groups and master) | One file per track with the track's fader, pan and automation, but without groups, master and normalization. Format as for the voice stem | off |
 
@@ -1171,6 +1171,8 @@ Available formats: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC and 
 | Sample rate                   | Project, 44.1, 48, 88.2 or 96 kHz       | MP2 and MP3 at most 48 kHz, Opus always 48 kHz  |
 | Bit depth (WAV, AIFF, FLAC)   | 16-bit with dither, 24-bit, 32-bit float| FLAC at most 24-bit                             |
 | Bitrate (MP3, AAC, MP2, Opus) | 128, 192, 256 or 320 kbit/s             | 384 kbit/s with MP2 only                        |
+
+**Mono:** In the **Audio mix** row, choose **Stereo** or **Mono** to the right of the format. The mono file has one channel and contains the average of the left and right channel of the finished mix. Whatever sits in the centre, such as the voice, plays as loud on two speakers as in the stereo mix. A meter that measures the file on its own shows 3 LU less than the target. The message after the export says so. Wide stereo parts lose level in mono. From a difference of 1 LU, the app reports how much quieter the mono mix is than the stereo mix. Mono has lower bitrates: MP2 at most 192 kbit/s, AAC and Opus at most 256 kbit/s. According to its own requirements, Apple Podcasts accepts mono files only as MP3.
 
 WAV files get a timestamp according to the BWF standard, based on the start timecode of the project.
 
@@ -1210,11 +1212,11 @@ For podcasts, open the Chapters window (Window \> Chapters, Cmd+Shift+K):
 2.  Enter a title, optionally an image and a link. Chapters without a title are not exported.
 3.  Under **PROJECT...** \> EPISODE, enter title, author, show, comment and cover. The cover must be square and 1400 to 3000 pixels in size, chapter images at least 600 pixels.
 
-On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Name>-chapters.json` according to the Podcasting 2.0 standard is created, including chapter images.
+On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Name>-chapters.json` according to the Podcasting 2.0 standard is created, including chapter images. With three chapters or more, the export also writes `<Name>-youtube-chapters.txt` with timestamps and titles to paste into the video description on YouTube. The first chapter is listed at 00:00. YouTube requires at least three chapters of at least 10 seconds each. If a chapter is shorter, the file is not written, and the message after the export gives the reason. Chapters, the chapter file and the YouTube list are only created when the **Audio mix** is exported.
 
 ### 12.6 Subtitles and transcript
 
-You export subtitles in the Script Editor (**SCRIPT** button) with **TEXT EXPORT**. You can choose SubRip (.srt), WebVTT (.vtt), plain text (.txt) and JSON (Podcast 2.0).
+You export subtitles in the Script Editor (**SCRIPT** button) with **TEXT EXPORT**. You can choose SubRip (.srt), WebVTT (.vtt), plain text (.txt) and JSON (Podcast 2.0). The same menu has two switches. **Speaker names** (on by default) writes the speakers' names into plain text and subtitles: in SubRip before the text whenever another speaker begins, in WebVTT as a speaker tag on each subtitle. Subtitles only name speakers when there is more than one. **Timestamps in the text** (off by default) puts the time in front of each paragraph of the plain text, for example `[00:01:35]`. The paragraphs are the same as in the Script Editor.
 
 ### 12.7 Exporting only a range
 

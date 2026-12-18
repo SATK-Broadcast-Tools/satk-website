@@ -1160,7 +1160,7 @@ Dans le dossier de destination, un sous-dossier portant le nom de la livraison e
 
 | Ligne                                            | Contenu                                                                                                       | Réglage par défaut |
 |--------------------------------------------------|---------------------------------------------------------------------------------------------------------------|--------------------|
-| Mix audio                                        | Mix final (stéréo)                                                                                            | activé, WAV 24 bits |
+| Mix audio                                        | Mix final (stéréo ou mono)                                                                                            | activé, WAV 24 bits |
 | Stem voix                                        | Uniquement la ou les voix, par exemple pour un remixage ultérieur                                             | désactivé          |
 | Chaque piste séparément (un fichier par piste, avant groupes et master) | Un fichier par piste avec le fader, le pan et l'automation de la piste, mais sans groupes, master ni normalisation. Format identique au stem voix | désactivé |
 
@@ -1171,6 +1171,8 @@ Formats disponibles : WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC e
 | Fréquence d'échantillonnage   | Projet, 44,1, 48, 88,2 ou 96 kHz                 | MP2 et MP3 48 kHz au maximum, Opus toujours 48 kHz   |
 | Résolution (WAV, AIFF, FLAC)  | 16 bits avec dither, 24 bits, 32 bits flottant   | FLAC 24 bits au maximum                              |
 | Débit (MP3, AAC, MP2, Opus)   | 128, 192, 256 ou 320 kbit/s                      | 384 kbit/s uniquement en MP2                         |
+
+**Mono :** dans la ligne **Mix audio**, choisissez **Stereo** ou **Mono** à droite du format. Le fichier mono a un seul canal et contient la moyenne des canaux gauche et droit du mix final. Ce qui se trouve au centre, comme la voix, sonne aussi fort sur deux enceintes que dans le mix stéréo. Un indicateur qui mesure le fichier seul affiche 3 LU de moins que la cible. Le message après l'export le précise. Les parties stéréo larges perdent du niveau en mono. À partir d'un écart de 1 LU, l'application indique de combien le mix mono est moins fort que le mix stéréo. Le mono a des débits plus faibles : MP2 192 kbit/s au maximum, AAC et Opus 256 kbit/s au maximum. Selon ses propres exigences, Apple Podcasts n'accepte les fichiers mono qu'en MP3.
 
 Les fichiers WAV reçoivent un horodatage selon la norme BWF, calculé à partir du timecode de départ du projet.
 
@@ -1210,11 +1212,11 @@ Pour les podcasts, ouvrez la fenêtre Chapitres (Fenêtre \> Chapitres, Cmd+Shif
 2.  Saisir le titre, et en option une image et un lien. Les chapitres sans titre ne sont pas exportés.
 3.  Sous **PROJET...** \> ÉPISODE, saisir le titre, l'auteur, l'émission, le commentaire et l'image de couverture. L'image de couverture doit être carrée et mesurer de 1400 à 3000 pixels, les images de chapitre au moins 600 pixels.
 
-Lors de l'export, le mix reçoit des informations ID3 et des chapitres. Un fichier de chapitres `<Nom>-chapters.json` selon la norme Podcasting 2.0 est en outre créé, avec les images de chapitre.
+Lors de l'export, le mix reçoit des informations ID3 et des chapitres. Un fichier de chapitres `<Nom>-chapters.json` selon la norme Podcasting 2.0 est en outre créé, avec les images de chapitre. À partir de trois chapitres, l'export crée aussi `<Nom>-youtube-chapters.txt` avec les horodatages et les titres à coller dans la description de la vidéo sur YouTube. Le premier chapitre y figure à 00:00. YouTube exige au moins trois chapitres d'au moins 10 secondes chacun. Si un chapitre est plus court, le fichier n'est pas créé et le message après l'export en donne la raison. Les chapitres, le fichier de chapitres et la liste YouTube ne sont créés que si le **Mix audio** est exporté.
 
 ### 12.6 Sous-titres et transcription
 
-Vous exportez les sous-titres dans le Script Editor (bouton **SCRIPT**) avec **TEXT EXPORT**. Les formats proposés sont SubRip (.srt), WebVTT (.vtt), texte brut (.txt) et JSON (Podcast 2.0).
+Vous exportez les sous-titres dans le Script Editor (bouton **SCRIPT**) avec **TEXT EXPORT**. Les formats proposés sont SubRip (.srt), WebVTT (.vtt), texte brut (.txt) et JSON (Podcast 2.0). Le même menu contient deux options. **Noms des intervenants** (activé par défaut) écrit les noms des intervenants dans le texte brut et les sous-titres : en SubRip avant le texte dès qu'un autre intervenant commence, en WebVTT sous forme de balise d'intervenant pour chaque sous-titre. Les sous-titres ne nomment les intervenants que s'il y en a plus d'un. **Horodatage dans le texte** (désactivé par défaut) place l'heure devant chaque paragraphe du texte brut, par exemple `[00:01:35]`. Les paragraphes sont les mêmes que dans le Script Editor.
 
 ### 12.7 Exporter seulement une plage
 

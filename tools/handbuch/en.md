@@ -403,11 +403,13 @@ The upper and lower halves of a take respond differently:
 | Duplicate                                                 | Cmd+D               |
 | Mute take                                                 | M                   |
 | AutoCut (cut out silence)                                 | S                   |
+| Trim start to playhead, Trim end to playhead | Q, W |
 | Undo, Redo                                                | Cmd+Z, Cmd+Shift+Z  |
 
 - **Copy** and **Cut** act on a time range if one is selected, otherwise on all selected takes. From a time range only the piece inside the range is taken. Several takes keep their position relative to each other, also across several tracks.
 - **Cut** and **Delete** remove the piece in the time range. The gap remains, nothing moves up. If no time range is selected, Delete deletes the selected takes.
 - **Paste** inserts the content at the start of the selected time range, otherwise at the playback position. The target track is the top track of the time range, otherwise the selected track, otherwise the track of the selected take. Content from several tracks fills the visible tracks below in the same order. Pasted content overwrites what lies underneath. If there are not enough tracks, the app reports "Not enough tracks below the target track to paste".
+- **Q** trims the take from its start to the playhead, **W** from the playhead to its end. Both act on selected takes under the playhead, otherwise on the take under the playhead in each selected track. Without Shuffle the gap remains, with Shuffle the track moves up ([Section 6.3](#k6-3)).
 
 Split pieces get consecutive names, for example "Take 3-01" and "Take 3-02".
 
@@ -431,6 +433,8 @@ Right-clicking inside the range opens a menu with **Cut**, **Copy**, **Delete**,
 
 Each of the two commands is one undo step. The video does not move along, and the app points this out. If takes with a locked position lie after the start edge, the app does not carry out the command and reports "... locked regions would move - unlock them first". If no range is selected, it reports "Select a time range first - drag over the tracks". A yellow selection inside a take also counts as a time range.
 
+**Shuffle:** The **SHUFFLE** button in the transport bar next to the grid button switches the Shuffle edit mode on and off, as does Edit \> **Shuffle**. When it is on, its text is blue. In Shuffle mode, **Delete** and **Cut** close the gap, **Paste** makes room, and **Q** and **W** trim without leaving a gap. Unlike **Delete and move**, only the affected tracks move up: for a time range its tracks, for selected takes their tracks. All other tracks, markers, chapters, groups and AUX buses stay where they are. When pasting, all target tracks move by the length of what was copied so that they stay in sync. A locked take after the edit prevents its track from moving. In a project with video the picture does not move, and the app points this out. Each command is one undo step. The setting is saved with the project.
+
 ### 6.4 Edit menu and Undo History
 
 The **Edit** menu in the menu bar contains the same commands as the keys. Menu and keys trigger the same function.
@@ -442,6 +446,7 @@ The **Edit** menu in the menu bar contains the same commands as the keys. Menu a
 - **Select All** selects all takes.
 - **Spot...**, **Lock position** and **Set sync point at playhead** act on the selected take ([Section 6.6](#k6-6)).
 - **Snap to grid** switches the grid on and off ([Section 6.5](#k6-5)).
+- **Shuffle** switches the Shuffle edit mode on and off ([Section 6.3](#k6-3)).
 
 ### 6.5 Grid and snapping
 
@@ -1476,6 +1481,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Edit       | Delete or Backspace               | Delete the selection (time range, takes or selected tracks)  |
 | Edit       | M                                 | Mute take                                                    |
 | Edit       | S                                 | AutoCut                                                      |
+| Edit | Q, W | Trim start to playhead, Trim end to playhead |
 | Edit       | F                                 | Fade or crossfade                                            |
 | Edit       | I                                 | Import audio at the playback position                        |
 | Edit       | Cmd+Up/Down Arrow                 | Move the take to the neighboring track, with Shift copy it   |

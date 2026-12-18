@@ -403,11 +403,13 @@ La metà superiore e la metà inferiore di un take reagiscono in modo diverso:
 | Duplicare                                                      | Cmd+D                 |
 | Silenziare il take                                             | M                     |
 | AutoCut (rimuove il silenzio)                                  | S                     |
+| Taglia l'inizio fino alla testina, Taglia la fine dalla testina | Q, W |
 | Annullare, ripetere                                            | Cmd+Z, Cmd+Shift+Z    |
 
 - **Copia** e **Taglia** agiscono su un intervallo di tempo, se ne è selezionato uno, altrimenti su tutti i take selezionati. Di un intervallo di tempo viene ripreso solo il pezzo che si trova nell'intervallo. Più take mantengono la loro posizione reciproca, anche su più tracce.
 - **Taglia** ed **Elimina** rimuovono il pezzo nell'intervallo di tempo. Il vuoto resta, nulla si sposta. Se non è selezionato alcun intervallo di tempo, Canc elimina i take selezionati.
 - **Incolla** inserisce il contenuto all'inizio dell'intervallo di tempo selezionato, altrimenti nella posizione di riproduzione. La traccia di destinazione è la traccia più in alto dell'intervallo di tempo, altrimenti la traccia selezionata, altrimenti la traccia del take selezionato. I contenuti di più tracce occupano le tracce visibili sottostanti nello stesso ordine. Ciò che viene incollato sovrascrive quello che si trova sotto. Se le tracce non bastano, l'app segnala “Non ci sono abbastanza tracce sotto la traccia di destinazione per incollare”.
+- **Q** accorcia il take dall'inizio fino alla testina, **W** dalla testina fino alla fine. Entrambi agiscono sui take selezionati sotto la testina, altrimenti sul take sotto la testina in ogni traccia selezionata. Senza Shuffle lo spazio resta, con Shuffle la traccia scorre in avanti ([sezione 6.3](#k6-3)).
 
 I pezzi divisi ricevono nomi progressivi, per esempio “Take 3-01” e “Take 3-02”.
 
@@ -431,6 +433,8 @@ Un clic destro nell'intervallo apre un menu con **Taglia**, **Copia**, **Elimina
 
 Ciascuno dei due comandi è un singolo passo di annullamento. Il video non si sposta, l'app lo segnala. Se dopo il bordo iniziale ci sono take con posizione bloccata, l'app non esegue il comando e segnala “... regioni bloccate verrebbero spostate - sbloccale prima”. Se non è selezionato alcun intervallo, segnala “Seleziona prima un intervallo - trascina sulle tracce”. Anche un'area gialla selezionata all'interno di un take conta come intervallo di tempo.
 
+**Shuffle:** il pulsante **SHUFFLE** nella barra di trasporto, accanto al pulsante della griglia, attiva e disattiva la modalità di editing Shuffle, così come Modifica \> **Shuffle**. Quando è attivo, il testo è blu. In modalità Shuffle, **Elimina** e **Taglia** chiudono lo spazio, **Incolla** fa posto, e **Q** e **W** accorciano senza lasciare spazio. A differenza di **Elimina e sposta**, scorrono solo le tracce interessate: per un intervallo di tempo le sue tracce, per i take selezionati le loro tracce. Tutte le altre tracce, i marker, i capitoli, i gruppi e i bus AUX restano dove sono. Incollando, tutte le tracce di destinazione si spostano della lunghezza di ciò che è stato copiato, così restano sincronizzate. Un take bloccato dopo la modifica impedisce alla sua traccia di spostarsi. In un progetto con video l'immagine non si sposta e l'app lo segnala. Ogni comando è un passo di annullamento. L'impostazione viene salvata con il progetto.
+
 ### 6.4 Menu Modifica e cronologia annullamenti
 
 Il menu **Modifica** nella barra dei menu contiene gli stessi comandi dei tasti. Menu e tasti attivano la stessa funzione.
@@ -442,6 +446,7 @@ Il menu **Modifica** nella barra dei menu contiene gli stessi comandi dei tasti.
 - **Seleziona tutto** seleziona tutti i take.
 - **Posiziona...**, **Blocca posizione** e **Imposta il punto di sincro al cursore** agiscono sul take selezionato ([sezione 6.6](#k6-6)).
 - **Aggancia alla griglia** attiva e disattiva la griglia ([sezione 6.5](#k6-5)).
+- **Shuffle** attiva e disattiva la modalità di editing Shuffle ([sezione 6.3](#k6-3)).
 
 ### 6.5 Griglia e aggancio
 
@@ -1476,6 +1481,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Modifica   | Canc o Backspace                    | Elimina la selezione (intervallo di tempo, take o tracce selezionate)     |
 | Modifica   | M                                   | Silenzia il take                                                          |
 | Modifica   | S                                   | AutoCut                                                                   |
+| Modifica | Q, W | Taglia l'inizio fino alla testina, Taglia la fine dalla testina |
 | Modifica   | F                                   | Fade o crossfade                                                          |
 | Modifica   | I                                   | Importa audio nella posizione di riproduzione                             |
 | Modifica   | Cmd+freccia su/giù                  | Sposta il take sulla traccia adiacente, con Shift copia                   |

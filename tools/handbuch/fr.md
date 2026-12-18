@@ -403,11 +403,13 @@ La moitié supérieure et la moitié inférieure d'un take réagissent différem
 | Dupliquer                                                    | Cmd+D                    |
 | Rendre le take muet                                          | M                        |
 | AutoCut (retirer les silences)                               | S                        |
+| Couper le début jusqu'à la tête de lecture, Couper la fin à partir de la tête de lecture | Q, W |
 | Annuler, rétablir                                            | Cmd+Z, Cmd+Shift+Z       |
 
 - **Copier** et **Couper** agissent sur une plage si une plage est sélectionnée, sinon sur tous les takes sélectionnés. D'une plage, seul le morceau situé dans la plage est repris. Plusieurs takes conservent leur position relative, y compris sur plusieurs pistes.
 - **Couper** et **Supprimer** retirent le morceau situé dans la plage. Le vide reste, rien n'est décalé. Si aucune plage n'est sélectionnée, Suppr supprime les takes sélectionnés.
 - **Coller** insère le contenu au début de la plage sélectionnée, sinon à la position de lecture. La piste cible est la piste la plus haute de la plage, sinon la piste sélectionnée, sinon la piste du take sélectionné. Un contenu issu de plusieurs pistes occupe les pistes visibles en dessous, dans le même ordre. Ce qui est collé écrase ce qui se trouve en dessous. S'il n'y a pas assez de pistes, l'app affiche « Pas assez de pistes sous la piste cible pour coller ».
+- **Q** raccourcit la prise de son début jusqu'à la tête de lecture, **W** de la tête de lecture jusqu'à sa fin. Les deux agissent sur les prises sélectionnées sous la tête de lecture, sinon sur la prise sous la tête de lecture dans chaque piste sélectionnée. Sans Shuffle, l'espace reste, avec Shuffle la piste se resserre ([section 6.3](#k6-3)).
 
 Les morceaux scindés reçoivent des noms numérotés, par exemple « Take 3-01 » et « Take 3-02 ».
 
@@ -431,6 +433,8 @@ Un clic droit dans la plage ouvre un menu avec **Couper**, **Copier**, **Supprim
 
 Chacune des deux commandes forme une seule étape d'annulation. La vidéo n'est pas décalée, l'app le signale. Si des takes à position verrouillée se trouvent après le bord de début, l'app n'exécute pas la commande et affiche « ... régions verrouillées seraient déplacées - déverrouillez-les d'abord ». Si aucune plage n'est sélectionnée, elle affiche « Sélectionnez d'abord une plage - faites glisser sur les pistes ». Une zone de sélection jaune à l'intérieur d'un take compte aussi comme plage.
 
+**Shuffle :** le bouton **SHUFFLE** dans la barre de transport, à côté du bouton de grille, active et désactive le mode d'édition Shuffle, tout comme Édition \> **Shuffle**. Quand il est activé, son texte est bleu. En mode Shuffle, **Supprimer** et **Couper** referment l'espace, **Coller** fait de la place, et **Q** et **W** raccourcissent sans laisser d'espace. Contrairement à **Supprimer et décaler**, seules les pistes concernées se resserrent : pour une plage, ses pistes, pour des prises sélectionnées, leurs pistes. Toutes les autres pistes, les marqueurs, les chapitres, les groupes et les bus AUX restent en place. Au collage, toutes les pistes cibles se décalent de la longueur de ce qui a été copié, afin de rester synchrones. Une prise verrouillée après l'édition empêche sa piste de se décaler. Dans un projet avec vidéo, l'image ne bouge pas et l'application le signale. Chaque commande est une étape d'annulation. Le réglage est enregistré avec le projet.
+
 ### 6.4 Menu Édition et historique des annulations
 
 Le menu **Édition** de la barre des menus contient les mêmes commandes que les touches. Le menu et les touches déclenchent la même fonction.
@@ -442,6 +446,7 @@ Le menu **Édition** de la barre des menus contient les mêmes commandes que les
 - **Tout sélectionner** sélectionne tous les takes.
 - **Positionner...**, **Verrouiller la position** et **Placer le point de synchro à la tête de lecture** agissent sur le take sélectionné ([section 6.6](#k6-6)).
 - **Aimanter à la grille** active et désactive la grille ([section 6.5](#k6-5)).
+- **Shuffle** active et désactive le mode d'édition Shuffle ([section 6.3](#k6-3)).
 
 ### 6.5 Grille et aimantation
 
@@ -1476,6 +1481,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Édition    | Suppr ou retour arrière            | Supprimer la sélection (plage, takes ou pistes sélectionnées) |
 | Édition    | M                                  | Rendre le take muet                                          |
 | Édition    | S                                  | AutoCut                                                      |
+| Édition | Q, W | Couper le début jusqu'à la tête de lecture, Couper la fin à partir de la tête de lecture |
 | Édition    | F                                  | Fondu ou fondu enchaîné                                      |
 | Édition    | I                                  | Importer de l'audio à la position de lecture                 |
 | Édition    | Cmd+flèche haut/bas                | Déplacer le take sur la piste voisine, le copier avec Shift  |

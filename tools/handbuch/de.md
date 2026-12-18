@@ -403,11 +403,13 @@ Die obere und die untere Hälfte eines Takes reagieren unterschiedlich:
 | Duplizieren                                               | Cmd+D               |
 | Take stummschalten                                        | M                   |
 | AutoCut (Stille herausschneiden)                          | S                   |
+| Anfang bis zum Abspielkopf kürzen, Ende ab dem Abspielkopf kürzen | Q, W |
 | Widerrufen, Wiederholen                                   | Cmd+Z, Cmd+Shift+Z  |
 
 - **Kopieren** und **Ausschneiden** wirken auf einen Zeitbereich, wenn einer gewählt ist, sonst auf alle ausgewählten Takes. Von einem Zeitbereich wird nur das Stück im Bereich übernommen. Mehrere Takes behalten ihre Lage zueinander, auch über mehrere Spuren.
 - **Ausschneiden** und **Löschen** entfernen das Stück im Zeitbereich. Die Lücke bleibt stehen, nichts rückt nach. Ist kein Zeitbereich gewählt, löscht Entf die ausgewählten Takes.
 - **Einfügen** setzt den Inhalt am Anfang des gewählten Zeitbereichs ein, sonst an der Abspielposition. Zielspur ist die oberste Spur des Zeitbereichs, sonst die ausgewählte Spur, sonst die Spur des ausgewählten Takes. Inhalte von mehreren Spuren belegen die sichtbaren Spuren darunter in derselben Reihenfolge. Eingefügtes überschreibt, was darunter liegt. Reichen die Spuren nicht aus, meldet die App „Unter der Zielspur sind nicht genug Spuren zum Einfügen“.
+- **Q** kürzt den Take vom Anfang bis zum Abspielkopf, **W** vom Abspielkopf bis zum Ende. Beide wirken auf ausgewählte Takes unter dem Abspielkopf, sonst auf den Take unter dem Abspielkopf in jeder ausgewählten Spur. Ohne Shuffle bleibt die Lücke, mit Shuffle rückt die Spur nach ([Abschnitt 6.3](#k6-3)).
 
 Geteilte Stücke erhalten fortlaufende Namen, zum Beispiel „Take 3-01“ und „Take 3-02“.
 
@@ -431,6 +433,8 @@ Ein Rechtsklick in den Bereich öffnet ein Menü mit **Ausschneiden**, **Kopiere
 
 Beide Befehle sind je ein Rückgängig-Schritt. Das Video rückt nicht mit, darauf weist die App hin. Liegen hinter der Anfangskante Takes mit gesperrter Position, führt die App den Befehl nicht aus und meldet „... gesperrte Regionen würden wandern - zuerst entsperren“. Ist kein Bereich gewählt, meldet sie „Zuerst einen Zeitbereich auswählen - über die Spuren ziehen“. Ein gelber Auswahlbereich innerhalb eines Takes zählt ebenfalls als Zeitbereich.
 
+**Shuffle:** Der Knopf **SHUFFLE** in der Transportleiste neben dem Rasterknopf schaltet den Bearbeitungsmodus Shuffle ein und aus, ebenso Bearbeiten \> **Shuffle**. Ist er an, ist die Schrift blau. Im Modus Shuffle schließen **Löschen** und **Ausschneiden** die Lücke, **Einfügen** schafft Platz, und **Q** und **W** kürzen ohne Lücke. Anders als bei **Löschen und nachrücken** rücken nur die betroffenen Spuren nach: bei einem Zeitbereich seine Spuren, bei ausgewählten Takes deren Spuren. Alle anderen Spuren, Marken, Kapitel, Gruppen und AUX-Busse bleiben stehen. Beim Einfügen rücken alle Zielspuren um die Länge des Kopierten, damit sie zueinander synchron bleiben. Ein gesperrter Take hinter der Bearbeitung verhindert das Nachrücken seiner Spur. In einem Projekt mit Video rückt das Bild nicht mit, die App weist darauf hin. Jeder Befehl ist ein Undo-Schritt. Die Einstellung wird mit dem Projekt gespeichert.
+
 ### 6.4 Menü Bearbeiten und Undo-Verlauf
 
 Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die Tasten. Menü und Tasten lösen dieselbe Funktion aus.
@@ -442,6 +446,7 @@ Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die T
 - **Alles auswählen** wählt alle Takes.
 - **Spotten...**, **Position sperren** und **Sync-Punkt am Abspielkopf setzen** wirken auf den ausgewählten Take ([Abschnitt 6.6](#k6-6)).
 - **Am Raster einrasten** schaltet das Raster ein und aus ([Abschnitt 6.5](#k6-5)).
+- **Shuffle** schaltet den Bearbeitungsmodus Shuffle ein und aus ([Abschnitt 6.3](#k6-3)).
 
 ### 6.5 Raster und Einrasten
 
@@ -1476,6 +1481,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Bearbeiten | Entf oder Rücktaste               | Auswahl löschen (Zeitbereich, Takes oder ausgewählte Spuren) |
 | Bearbeiten | M                                 | Take stummschalten                                           |
 | Bearbeiten | S                                 | AutoCut                                                      |
+| Bearbeiten | Q, W | Anfang bis zum Abspielkopf kürzen, Ende ab dem Abspielkopf kürzen |
 | Bearbeiten | F                                 | Blende oder Crossfade                                        |
 | Bearbeiten | I                                 | Audio an der Abspielposition importieren                     |
 | Bearbeiten | Cmd+Pfeil nach oben/unten         | Take auf Nachbarspur verschieben, mit Shift kopieren         |

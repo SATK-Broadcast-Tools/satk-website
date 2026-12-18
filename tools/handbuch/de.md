@@ -1182,7 +1182,7 @@ Im Zielordner entsteht ein Unterordner mit dem Liefernamen. Die Dateien heißen 
 
 | Zeile                                      | Inhalt                                                                                                 | Grundeinstellung |
 |--------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------|
-| Audio-Mix                                  | Fertige Mischung (stereo)                                                                              | ein, WAV 24 Bit  |
+| Audio-Mix                                  | Fertige Mischung (Stereo oder Mono)                                                                              | ein, WAV 24 Bit  |
 | Voice-Stem                                 | Nur die Stimme bzw. Stimmen, zum Beispiel für eine spätere Neumischung                                 | aus              |
 | Jede Spur einzeln (eine Datei je Spur, vor Gruppen und Master) | Eine Datei je Spur mit Fader, Pan und Automation der Spur, aber ohne Gruppen, Master und Normalisierung. Format wie beim Voice-Stem | aus |
 
@@ -1193,6 +1193,8 @@ Verfügbare Formate: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC un
 | Abtastrate                    | Projekt, 44,1, 48, 88,2 oder 96 kHz     | MP2 und MP3 höchstens 48 kHz, Opus immer 48 kHz |
 | Bittiefe (WAV, AIFF, FLAC)    | 16 Bit mit Dither, 24 Bit, 32 Bit Float | FLAC höchstens 24 Bit                           |
 | Bitrate (MP3, AAC, MP2, Opus) | 128, 192, 256 oder 320 kbit/s           | 384 kbit/s nur bei MP2                          |
+
+**Mono:** In der Zeile **Audio-Mix** wählen Sie rechts neben dem Format **Stereo** oder **Mono**. Die Mono-Datei hat einen Kanal und enthält den Mittelwert aus linkem und rechtem Kanal der fertigen Mischung. Was in der Mitte steht, etwa die Stimme, klingt auf zwei Lautsprechern so laut wie in der Stereomischung. Ein Messgerät, das die Datei allein misst, zeigt 3 LU weniger als das Ziel. Die Meldung nach dem Export sagt das dazu. Breite Stereoanteile verlieren in Mono an Pegel. Ab 1 LU Unterschied meldet die App, um wie viel die Mono-Mischung leiser ist als die Stereomischung. Für Mono gelten kleinere Bitraten: MP2 höchstens 192 kbit/s, AAC und Opus höchstens 256 kbit/s. Apple Podcasts nimmt Mono-Dateien laut eigenen Vorgaben nur als MP3 an.
 
 WAV-Dateien erhalten einen Zeitstempel nach dem BWF-Standard, ausgehend vom Startzeitcode des Projekts.
 
@@ -1232,11 +1234,11 @@ Für Podcasts öffnen Sie das Fenster Kapitel (Fenster \> Kapitel, Cmd+Shift+K):
 2.  Titel eintragen, optional ein Bild und einen Link. Kapitel ohne Titel werden nicht exportiert.
 3.  Unter **PROJEKT...** \> FOLGE Titel, Autor, Sendung, Kommentar und Titelbild eintragen. Das Titelbild muss quadratisch sein und 1400 bis 3000 Pixel groß, Kapitelbilder mindestens 600 Pixel.
 
-Beim Export erhält der Mix ID3-Angaben und Kapitel. Zusätzlich entsteht eine Kapiteldatei `<Name>-chapters.json` nach dem Standard Podcasting 2.0 samt Kapitelbildern.
+Beim Export erhält der Mix ID3-Angaben und Kapitel. Zusätzlich entsteht eine Kapiteldatei `<Name>-chapters.json` nach dem Standard Podcasting 2.0 samt Kapitelbildern. Ab drei Kapiteln entsteht außerdem `<Name>-youtube-chapters.txt` mit Zeitmarken und Titeln zum Einfügen in die Videobeschreibung bei YouTube. Das erste Kapitel steht dort auf 00:00. YouTube verlangt mindestens drei Kapitel von je mindestens 10 Sekunden. Ist ein Kapitel kürzer, entsteht die Datei nicht, und die Meldung nach dem Export nennt den Grund. Kapitel, Kapiteldatei und YouTube-Liste entstehen nur, wenn der **Audio-Mix** exportiert wird.
 
 ### 12.6 Untertitel und Transkript
 
-Untertitel exportieren Sie im Script Editor (Taste **SKRIPT**) mit **TEXT EXPORT**. Zur Auswahl stehen SubRip (.srt), WebVTT (.vtt), Klartext (.txt) und JSON (Podcast 2.0).
+Untertitel exportieren Sie im Script Editor (Taste **SKRIPT**) mit **TEXT EXPORT**. Zur Auswahl stehen SubRip (.srt), WebVTT (.vtt), Klartext (.txt) und JSON (Podcast 2.0). Im selben Menü stehen zwei Schalter. **Sprechernamen** (ab Werk an) schreibt die Namen der Sprecher in Klartext und Untertitel: in SubRip vor den Text, sobald ein anderer Sprecher beginnt, in WebVTT als Sprecher-Kennzeichnung je Untertitel. Untertitel nennen Namen nur, wenn mehr als ein Sprecher vorkommt. **Zeitmarken im Text** (ab Werk aus) setzt im Klartext vor jeden Absatz die Zeit, zum Beispiel `[00:01:35]`. Die Absätze sind dieselben wie im Script Editor.
 
 ### 12.7 Nur einen Bereich exportieren
 

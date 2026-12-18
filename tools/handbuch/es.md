@@ -1182,7 +1182,7 @@ En la carpeta de destino se crea una subcarpeta con el nombre de la entrega. Los
 
 | Fila | Contenido | Valor por defecto |
 |---|---|---|
-| Mezcla de audio | Mezcla terminada (estéreo) | activado, WAV 24 bits |
+| Mezcla de audio | Mezcla terminada (estéreo o mono) | activado, WAV 24 bits |
 | Stem de voz | Solo la voz o las voces, por ejemplo para una remezcla posterior | desactivado |
 | Cada pista por separado (un archivo por pista, antes de grupos y máster) | Un archivo por pista con el fader, el pan y la automatización de la pista, pero sin grupos, master ni normalización. Formato igual que el stem de voz | desactivado |
 
@@ -1193,6 +1193,8 @@ Formatos disponibles: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC y
 | Frecuencia de muestreo | Proyecto, 44,1, 48, 88,2 o 96 kHz | MP2 y MP3 como máximo 48 kHz, Opus siempre 48 kHz |
 | Profundidad de bits (WAV, AIFF, FLAC) | 16 bits con dither, 24 bits, 32 bits float | FLAC como máximo 24 bits |
 | Tasa de bits (MP3, AAC, MP2, Opus) | 128, 192, 256 o 320 kbit/s | 384 kbit/s solo con MP2 |
+
+**Mono:** en la fila **Mezcla de audio**, elige **Stereo** o **Mono** a la derecha del formato. El archivo mono tiene un solo canal y contiene la media de los canales izquierdo y derecho de la mezcla terminada. Lo que está en el centro, como la voz, suena igual de fuerte en dos altavoces que en la mezcla estéreo. Un medidor que mida solo el archivo indica 3 LU menos que el objetivo. El mensaje tras la exportación lo indica. Las partes estéreo amplias pierden nivel en mono. A partir de una diferencia de 1 LU, la app indica cuánto más baja es la mezcla mono que la estéreo. En mono las tasas de bits son menores: MP2 como máximo 192 kbit/s, AAC y Opus como máximo 256 kbit/s. Según sus propios requisitos, Apple Podcasts solo acepta archivos mono en MP3.
 
 Los archivos WAV reciben una marca de tiempo según el estándar BWF, a partir del código de tiempo inicial del proyecto.
 
@@ -1232,11 +1234,11 @@ Para los podcasts abres la ventana Capítulos (Ventana \> Capítulos, Cmd+Shift+
 2.  Escribe el título y, si quieres, una imagen y un enlace. Los capítulos sin título no se exportan.
 3.  En **PROYECTO...** \> EPISODIO escribe el título, el autor, el programa, el comentario y la imagen de portada. La imagen de portada debe ser cuadrada y medir de 1400 a 3000 píxeles; las imágenes de capítulo, al menos 600 píxeles.
 
-Al exportar, la mezcla recibe datos ID3 y capítulos. Además se crea un archivo de capítulos `<Nombre>-chapters.json` según el estándar Podcasting 2.0, junto con las imágenes de los capítulos.
+Al exportar, la mezcla recibe datos ID3 y capítulos. Además se crea un archivo de capítulos `<Nombre>-chapters.json` según el estándar Podcasting 2.0, junto con las imágenes de los capítulos. A partir de tres capítulos se crea además `<Nombre>-youtube-chapters.txt` con marcas de tiempo y títulos para pegar en la descripción del vídeo en YouTube. El primer capítulo aparece en 00:00. YouTube exige al menos tres capítulos de al menos 10 segundos cada uno. Si un capítulo es más corto, el archivo no se crea y el mensaje tras la exportación indica el motivo. Los capítulos, el archivo de capítulos y la lista de YouTube solo se crean si se exporta la **Mezcla de audio**.
 
 ### 12.6 Subtítulos y transcripción
 
-Los subtítulos se exportan en el Script Editor (botón **GUION**) con **TEXT EXPORT**. Puedes elegir SubRip (.srt), WebVTT (.vtt), texto sin formato (.txt) y JSON (Podcast 2.0).
+Los subtítulos se exportan en el Script Editor (botón **GUION**) con **TEXT EXPORT**. Puedes elegir SubRip (.srt), WebVTT (.vtt), texto sin formato (.txt) y JSON (Podcast 2.0). En el mismo menú hay dos opciones. **Nombres de los hablantes** (activado de serie) escribe los nombres de los hablantes en el texto sin formato y en los subtítulos: en SubRip delante del texto cuando empieza otro hablante, en WebVTT como etiqueta de hablante en cada subtítulo. Los subtítulos solo nombran a los hablantes si hay más de uno. **Marcas de tiempo en el texto** (desactivado de serie) pone la hora delante de cada párrafo del texto sin formato, por ejemplo `[00:01:35]`. Los párrafos son los mismos que en el Script Editor.
 
 ### 12.7 Exportar solo un rango
 

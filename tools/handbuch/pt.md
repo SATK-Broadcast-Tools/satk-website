@@ -1182,7 +1182,7 @@ Na pasta de destino é criada uma subpasta com o nome da entrega. Os ficheiros c
 
 | Linha                                           | Conteúdo                                                                                                       | Predefinição       |
 |-------------------------------------------------|----------------------------------------------------------------------------------------------------------------|--------------------|
-| Mix de áudio                                    | Mistura final (estéreo)                                                                                        | ligado, WAV 24 bits |
+| Mix de áudio                                    | Mistura final (estéreo ou mono)                                                                                        | ligado, WAV 24 bits |
 | Stem de voz                                     | Só a voz ou as vozes, por exemplo para uma nova mistura posterior                                              | desligado          |
 | Cada faixa em separado (um ficheiro por faixa, antes de grupos e master) | Um ficheiro por faixa com o fader, o pan e a automação da faixa, mas sem grupos, master e normalização. Formato como no stem de voz | desligado |
 
@@ -1193,6 +1193,8 @@ Formatos disponíveis: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC 
 | Frequência de amostragem           | Projeto, 44,1, 48, 88,2 ou 96 kHz               | MP2 e MP3 no máximo 48 kHz, Opus sempre 48 kHz        |
 | Profundidade de bits (WAV, AIFF, FLAC) | 16 bits com dither, 24 bits, 32 bits float  | FLAC no máximo 24 bits                                |
 | Taxa de bits (MP3, AAC, MP2, Opus) | 128, 192, 256 ou 320 kbit/s                     | 384 kbit/s só em MP2                                  |
+
+**Mono:** na linha **Mix de áudio**, escolhe-se **Stereo** ou **Mono** à direita do formato. O ficheiro mono tem um só canal e contém a média dos canais esquerdo e direito da mistura final. O que está ao centro, como a voz, soa tão alto em duas colunas como na mistura estéreo. Um medidor que meça só o ficheiro indica menos 3 LU do que o alvo. A mensagem após a exportação refere-o. As partes estéreo largas perdem nível em mono. A partir de uma diferença de 1 LU, a app indica quanto mais baixa é a mistura mono do que a estéreo. Em mono as taxas de bits são menores: MP2 no máximo 192 kbit/s, AAC e Opus no máximo 256 kbit/s. Segundo os seus próprios requisitos, o Apple Podcasts só aceita ficheiros mono em MP3.
 
 Os ficheiros WAV recebem uma marca temporal conforme a norma BWF, a partir do timecode inicial do projeto.
 
@@ -1232,11 +1234,11 @@ Para podcasts, abra a janela Capítulos (Janela \> Capítulos, Cmd+Shift+K):
 2.  Introduzir o título e, opcionalmente, uma imagem e uma ligação. Os capítulos sem título não são exportados.
 3.  Em **PROJETO...** \> EPISÓDIO, introduzir o título, o autor, o programa, um comentário e a imagem de capa. A imagem de capa tem de ser quadrada e ter 1400 a 3000 píxeis; as imagens dos capítulos, pelo menos 600 píxeis.
 
-Na exportação, o mix recebe dados ID3 e capítulos. Além disso, é criado um ficheiro de capítulos `<Nome>-chapters.json` conforme a norma Podcasting 2.0, incluindo as imagens dos capítulos.
+Na exportação, o mix recebe dados ID3 e capítulos. Além disso, é criado um ficheiro de capítulos `<Nome>-chapters.json` conforme a norma Podcasting 2.0, incluindo as imagens dos capítulos. A partir de três capítulos é criado também `<Nome>-youtube-chapters.txt` com marcas de tempo e títulos para colar na descrição do vídeo no YouTube. O primeiro capítulo aparece em 00:00. O YouTube exige pelo menos três capítulos de pelo menos 10 segundos cada. Se um capítulo for mais curto, o ficheiro não é criado e a mensagem após a exportação indica o motivo. Capítulos, ficheiro de capítulos e lista do YouTube só são criados quando o **Mix de áudio** é exportado.
 
 ### 12.6 Legendas e transcrição
 
-As legendas exportam-se no Script Editor (botão **GUIÃO**), com **TEXT EXPORT**. Estão disponíveis SubRip (.srt), WebVTT (.vtt), texto simples (.txt) e JSON (Podcast 2.0).
+As legendas exportam-se no Script Editor (botão **GUIÃO**), com **TEXT EXPORT**. Estão disponíveis SubRip (.srt), WebVTT (.vtt), texto simples (.txt) e JSON (Podcast 2.0). No mesmo menu há duas opções. **Nomes dos oradores** (ligado de origem) escreve os nomes dos oradores no texto simples e nas legendas: em SubRip antes do texto sempre que começa outro orador, em WebVTT como etiqueta de orador em cada legenda. As legendas só indicam nomes se houver mais de um orador. **Marcas de tempo no texto** (desligado de origem) coloca a hora antes de cada parágrafo do texto simples, por exemplo `[00:01:35]`. Os parágrafos são os mesmos do Script Editor.
 
 ### 12.7 Exportar só um intervalo
 

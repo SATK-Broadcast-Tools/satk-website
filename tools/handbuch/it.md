@@ -360,7 +360,8 @@ Lo Script Editor mostra la trascrizione di tutte le tracce voce, ogni traccia ne
 
 - **Trascrivi** compare finché non c'è ancora testo. Se il testo manca solo in alcuni take, il pulsante si chiama **Trascrivi mancanti**.
 - Un clic su una parola porta la testina nella pausa precedente.
-- **Tagliare l'audio:** seleziona le parole trascinando e premi Canc. L'app taglia via l'audio, colloca i tagli nelle pause più vicine e chiude il vuoto. L'operazione si può annullare in un solo passaggio.
+- **Tagliare l'audio:** seleziona le parole trascinando e premi Canc. L'app taglia via l'audio, colloca i tagli nelle pause più vicine e chiude il vuoto. L'operazione si può annullare in un solo passaggio. Vengono tagliate solo le tracce del parlato (Voce, Presa diretta), anche con **Rimuovi intercalari**. Musica, ambiente ed effetti proseguono senza taglio; la loro automazione con i ducking dell'AUTO MIX, le curve di gruppo e AUX, i marker e i capitoli seguono il parlato. In un progetto con video lo spazio resta, così il suono resta sincronizzato con l'immagine.
+- **Spostare frasi:** seleziona le parole e premi Cmd+X (Cmd+C copia soltanto). Poi fai clic sulla parola davanti alla quale devono stare e premi Cmd+V. Testo e suono si spostano insieme, le tracce del parlato fanno spazio in quel punto, musica e ambiente restano intatti. In un progetto con video non si può incollare nel testo; incolla nella timeline.
 - **Correggere una parola:** doppio clic sulla parola, modifica il testo, premi Return. Cambia solo il testo, non l'audio.
 - **Rimuovi intercalari** cerca parole riempitive come “ehm”, **Ricerca testo** trova punti nella trascrizione.
 - **TEXT EXPORT** salva la trascrizione o i sottotitoli (SRT, VTT, TXT, JSON).

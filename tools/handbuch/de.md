@@ -455,6 +455,8 @@ Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die T
 - **Spotten...**, **Position sperren** und **Sync-Punkt am Abspielkopf setzen** wirken auf den ausgewählten Take ([Abschnitt 6.6](#k6-6)).
 - **Am Raster einrasten** schaltet das Raster ein und aus ([Abschnitt 6.5](#k6-5)).
 - **Shuffle** schaltet den Bearbeitungsmodus Shuffle ein und aus ([Abschnitt 6.3](#k6-3)).
+- **Schnitt vorhören** spielt bis zum gewählten Bereich, überspringt ihn und spielt weiter ([Abschnitt 6.14](#k6-14)).
+- **Regionen gruppieren** und **Gruppe auflösen** fassen die ausgewählten Regionen zusammen bzw. trennen sie wieder ([Abschnitt 6.14](#k6-14)).
 
 ### 6.5 Raster und Einrasten
 
@@ -580,6 +582,19 @@ Zugeordnet wird über das Quellmaterial: Band, Clipname und Quell-Timecode. Gek�
 Danach meldet die App, wie viele Clips verschoben, geteilt und entfernt wurden und wie viele Marken neu sind. Reconform ist ein einziger Rückgängig-Schritt.
 
 Voraussetzungen: Startzeitcode und Bildrate des Projekts passen zur EDL (Knopf **PROJEKT...**). Passen die Zeiten nicht, meldet die App „Die Zeiten der EDL passen nicht zum Startzeitcode des Projekts - bitte im Projektfenster prüfen“. Liegen Takes mit gesperrter Position im Weg, bricht Reconform mit einer Meldung ab. Während einer Aufnahme oder beim Speichern ist Reconform nicht möglich. Eine AAF-Datei als Eingang wird noch nicht unterstützt.
+
+### 6.14 Schnitt vorhören und Regionen gruppieren
+
+**Schnitt vorhören:** Wählen Sie den Bereich aus, den Sie herausschneiden möchten: einen Zeitbereich über die Spuren oder eine oder mehrere Regionen. Drücken Sie **Alt+Leertaste** oder wählen Sie Bearbeiten \> **Schnitt vorhören**. Die Wiedergabe beginnt um den PRE-Wert vor dem Bereich ([Abschnitt 4.2](#k4-2)), springt über den Bereich und spielt danach weiter, bis Sie stoppen. Alle Spuren springen mit. So hören Sie, wie der Schnitt klingt, bevor Sie ihn ausführen. Am Projekt ändert sich nichts. Läuft die Wiedergabe schon, beginnt sie neu vor dem Bereich.
+
+**Regionen gruppieren:** Wählen Sie mindestens zwei Regionen aus, auch auf verschiedenen Spuren (Cmd+Klick), und drücken Sie **Cmd+G** oder wählen Sie Bearbeiten \> **Regionen gruppieren**. Vor dem Namen jeder Region der Gruppe erscheinen zwei Kettenglieder. Ein Klick auf eine Region der Gruppe wählt die ganze Gruppe aus. Auf alle Regionen der Gruppe wirken dann:
+
+- Verschieben, Kopieren, Einfügen, Löschen, Nudge und Spotten
+- Kürzen und Verlängern an der Kante, Blenden: alle Regionen ändern sich um denselben Betrag
+- Teilen (Cmd+E): alle Regionen unter dem Abspielkopf werden geteilt. Was rechts vom Schnitt liegt, bildet eine eigene Gruppe.
+- Position sperren und Stummschalten (M)
+
+Eine eingefügte Kopie einer Gruppe ist wieder eine Gruppe. **Cmd+Shift+G** oder Bearbeiten \> **Gruppe auflösen** löst die Gruppe der Auswahl wieder auf. Gruppieren und Auflösen lassen sich rückgängig machen und werden mit dem Projekt gespeichert.
 
 ## 7 Assist-Modus und AUTO MIX
 
@@ -1476,6 +1491,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Bereich    | Taste                             | Funktion                                                     |
 |------------|-----------------------------------|--------------------------------------------------------------|
 | Transport  | Leertaste                         | Wiedergabe, Stopp                                            |
+| Transport  | Alt+Leertaste | Schnitt vorhören ([Abschnitt 6.14](#k6-14)) |
 | Transport  | R                                 | Aufnahme starten oder beenden                                |
 | Transport  | L                                 | Loop ein oder aus                                            |
 | Transport  | Return, Ende, Pos1                | Zum Anfang, zum Ende, auf Position 0                         |
@@ -1485,6 +1501,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Marken     | Alt+Komma, Alt+Punkt              | Vorige oder nächste Marke                                    |
 | Bearbeiten | Cmd+Z, Cmd+Shift+Z                | Widerrufen, Wiederholen                                      |
 | Bearbeiten | Cmd+E                             | Teilen                                                       |
+| Bearbeiten | Cmd+G, Cmd+Shift+G | Regionen gruppieren, Gruppe auflösen |
 | Bearbeiten | Cmd+X                             | Ausschneiden                                                 |
 | Bearbeiten | Cmd+C, Cmd+V, Cmd+D               | Kopieren, Einfügen, Duplizieren                              |
 | Bearbeiten | Cmd+A                             | Alle Takes auswählen                                         |
@@ -1542,6 +1559,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Stem                            | Einzelner Bestandteil der Mischung als eigene Datei, zum Beispiel nur die Stimme     |
 | Sync-Punkt                      | Markierte Stelle in einem Take, die beim Verschieben und Spotten maßgeblich ist |
 | Take, Region                    | Aufgenommenes oder importiertes Stück Audio auf einer Spur                           |
+| Regionen-Gruppe | Regionen, die zusammen ausgewählt und bearbeitet werden (Cmd+G) |
 | True Peak (dBTP)                | Tatsächlicher höchster Spitzenwert des Signals                                       |
 | VCA                             | Fader ohne eigenes Audio, der die Lautstärke seiner Mitglieder gemeinsam verändert |
 
@@ -1572,6 +1590,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Eine Spur ist nach dem Öffnen verschwunden | Sie ist ausgeblendet. Eine blaue Linie unter der Spur davor zeigt die Stelle. Rechtsklick auf einen Spurkopf, Alle Spuren zeigen. |
 | Eine Spur ist nach dem Löschen einer Gruppe stumm | Ihr Ausgang steht auf Kein Ausgang. Im Kanalzug unter AUSGANG ein neues Ziel wählen oder das Löschen mit Cmd+Z zurücknehmen. |
 | Die App ist abgestürzt                                | Beim nächsten Start die Wiederherstellung wählen. Die App sichert bei Änderungen alle 30 Sekunden.                                                                             |
+| Mehrere Regionen bewegen sich zusammen | Sie sind gruppiert (Kettenglieder vor dem Namen). Mit Cmd+Shift+G die Gruppe auflösen. |
 | Falsche Sprache der Oberfläche                        | Einstellungen \> Allgemein \> Sprache wählen und die App neu starten.                                                                                                          |
 
 ### D Marken

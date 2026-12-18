@@ -455,6 +455,8 @@ Il menu **Modifica** nella barra dei menu contiene gli stessi comandi dei tasti.
 - **Posiziona...**, **Blocca posizione** e **Imposta il punto di sincro al cursore** agiscono sul take selezionato ([sezione 6.6](#k6-6)).
 - **Aggancia alla griglia** attiva e disattiva la griglia ([sezione 6.5](#k6-5)).
 - **Shuffle** attiva e disattiva la modalità di editing Shuffle ([sezione 6.3](#k6-3)).
+- **Pre-ascolta il taglio** riproduce fino all'intervallo selezionato, lo salta e continua ([sezione 6.14](#k6-14)).
+- **Raggruppa regioni** e **Separa il gruppo** uniscono le regioni selezionate o le separano di nuovo ([sezione 6.14](#k6-14)).
 
 ### 6.5 Griglia e aggancio
 
@@ -580,6 +582,19 @@ L'abbinamento avviene tramite il materiale sorgente: nastro, nome del clip e tim
 Al termine l'app indica quanti clip sono stati spostati, divisi e rimossi e quanti marker sono nuovi. Reconform è un singolo passo di annullamento.
 
 Requisiti: timecode iniziale e frame rate del progetto corrispondono alla EDL (pulsante **PROGETTO...**). Se i tempi non corrispondono, l'app segnala “I tempi della EDL non corrispondono al timecode iniziale del progetto - controllalo nella finestra del progetto”. Se ci sono take con posizione bloccata d'intralcio, Reconform si interrompe con un messaggio. Durante una registrazione o il salvataggio Reconform non è possibile. Un file AAF come ingresso non è ancora supportato.
+
+### 6.14 Pre-ascoltare il taglio e raggruppare regioni
+
+**Pre-ascolta il taglio:** seleziona ciò che vuoi tagliare: un intervallo di tempo sulle tracce, oppure una o più regioni. Premi **Alt+Spazio** o scegli Modifica \> **Pre-ascolta il taglio**. La riproduzione parte il tempo PRE prima dell'intervallo ([sezione 4.2](#k4-2)), lo salta e continua finché non la fermi. Tutte le tracce saltano. Senti come suona il taglio prima di farlo. Il progetto non cambia. Se la riproduzione è già in corso, riparte prima dell'intervallo.
+
+**Raggruppa regioni:** seleziona almeno due regioni, anche su tracce diverse (Cmd+clic), e premi **Cmd+G** o scegli Modifica \> **Raggruppa regioni**. Davanti al nome di ogni regione del gruppo compaiono due anelli di catena. Un clic su una regione del gruppo seleziona tutto il gruppo. Agiscono allora su tutte le regioni del gruppo:
+
+- Spostare, copiare, incollare, eliminare, nudge e spot
+- Accorciare e allungare dal bordo, dissolvenze: tutte le regioni cambiano della stessa quantità
+- Dividere (Cmd+E): vengono divise tutte le regioni sotto la testina. Ciò che sta a destra del taglio forma un gruppo a sé.
+- Bloccare la posizione e silenziare (M)
+
+Una copia incollata di un gruppo è di nuovo un gruppo. **Cmd+Maiusc+G** o Modifica \> **Separa il gruppo** scioglie il gruppo della selezione. Raggruppare e separare si possono annullare e vengono salvati con il progetto.
 
 ## 7 Modalità Assist e AUTO MIX
 
@@ -1476,6 +1491,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Area       | Tasto                               | Funzione                                                                  |
 |------------|-------------------------------------|---------------------------------------------------------------------------|
 | Trasporto  | Barra spaziatrice                   | Riproduzione, stop                                                        |
+| Trasporto  | Alt+Spazio | Pre-ascolta il taglio ([sezione 6.14](#k6-14)) |
 | Trasporto  | R                                   | Avvia o termina la registrazione                                          |
 | Trasporto  | L                                   | Loop on o off                                                             |
 | Trasporto  | Return, Fine, Home                  | All'inizio, alla fine, alla posizione 0                                   |
@@ -1485,6 +1501,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Marker     | Alt+virgola, Alt+punto              | Marker precedente o successivo                                            |
 | Modifica   | Cmd+Z, Cmd+Shift+Z                  | Annulla, ripeti                                                           |
 | Modifica   | Cmd+E                               | Dividi                                                                    |
+| Modifica   | Cmd+G, Cmd+Maiusc+G | Raggruppa regioni, separa il gruppo |
 | Modifica   | Cmd+X                               | Taglia                                                                    |
 | Modifica   | Cmd+C, Cmd+V, Cmd+D                 | Copia, incolla, duplica                                                   |
 | Modifica   | Cmd+A                               | Seleziona tutti i take                                                    |
@@ -1542,6 +1559,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Stem                              | Singolo elemento del mix come file separato, per esempio solo la voce                     |
 | Punto di sincro                   | Punto segnato in un take, determinante per lo spostamento e il posizionamento             |
 | Take, regione                     | Pezzo di audio registrato o importato su una traccia                                      |
+| Gruppo di regioni | Regioni che vengono selezionate e modificate insieme (Cmd+G) |
 | True peak (dBTP)                  | Valore di picco massimo effettivo del segnale                                             |
 | VCA                               | Fader senza audio proprio che cambia insieme il volume dei suoi membri                    |
 
@@ -1572,6 +1590,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Una traccia è sparita dopo l'apertura                             | È nascosta. Una linea blu sotto la traccia precedente indica il punto. Clic destro su un'intestazione di traccia, Mostra tutte le tracce. |
 | Una traccia è muta dopo l'eliminazione di un gruppo               | La sua uscita è su Nessuna uscita. Nel channel strip, sotto USCITA, scegli una nuova destinazione o annulla l'eliminazione con Cmd+Z. |
 | L'app è andata in crash                                           | Al successivo avvio scegli il ripristino. In caso di modifiche l'app salva ogni 30 secondi.                                                                                                |
+| Più regioni si spostano insieme | Sono raggruppate (anelli di catena davanti al nome). Cmd+Maiusc+G scioglie il gruppo. |
 | Lingua dell'interfaccia errata                                    | Scegli Impostazioni \> Generale \> Lingua e riavvia l'app.                                                                                                                                 |
 
 ### D Marchi

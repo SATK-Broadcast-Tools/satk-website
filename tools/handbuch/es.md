@@ -455,6 +455,8 @@ El menú **Edición** de la barra de menús contiene los mismos comandos que las
 - **Posicionar...**, **Bloquear posición** y **Poner el punto de sincronía en el cursor de reproducción** actúan sobre la toma seleccionada ([sección 6.6](#k6-6)).
 - **Ajustar a la cuadrícula** activa y desactiva la cuadrícula ([sección 6.5](#k6-5)).
 - **Shuffle** activa y desactiva el modo de edición Shuffle ([sección 6.3](#k6-3)).
+- **Preescuchar el corte** reproduce hasta el rango seleccionado, lo salta y sigue ([sección 6.14](#k6-14)).
+- **Agrupar regiones** y **Desagrupar** unen las regiones seleccionadas o las vuelven a separar ([sección 6.14](#k6-14)).
 
 ### 6.5 Cuadrícula y ajuste
 
@@ -580,6 +582,19 @@ La asignación se hace mediante el material de origen: cinta, nombre del clip y 
 Después, la app indica cuántos clips se han movido, dividido y eliminado y cuántos marcadores son nuevos. Reconform es un único paso de deshacer.
 
 Requisitos: el timecode inicial y la frecuencia de imagen del proyecto encajan con la EDL (botón **PROYECTO...**). Si los tiempos no encajan, la app avisa "Los tiempos de la EDL no encajan con el timecode inicial del proyecto - compruébalo en la ventana del proyecto". Si hay tomas con la posición bloqueada en el camino, Reconform se interrumpe con un aviso. Durante una grabación o al guardar, Reconform no es posible. Todavía no se admite un archivo AAF como entrada.
+
+### 6.14 Preescuchar el corte y agrupar regiones
+
+**Preescuchar el corte:** seleccione lo que quiere cortar: un rango de tiempo sobre las pistas, o una o varias regiones. Pulse **Alt+Espacio** o elija Edición \> **Preescuchar el corte**. La reproducción empieza el tiempo PRE antes del rango ([sección 4.2](#k4-2)), salta el rango y sigue hasta que la detenga. Todas las pistas saltan. Así oye cómo suena el corte antes de hacerlo. El proyecto no cambia. Si la reproducción ya está en marcha, vuelve a empezar antes del rango.
+
+**Agrupar regiones:** seleccione al menos dos regiones, también en pistas distintas (Cmd+clic), y pulse **Cmd+G** o elija Edición \> **Agrupar regiones**. Delante del nombre de cada región del grupo aparecen dos eslabones. Un clic en una región del grupo selecciona todo el grupo. Actúan entonces sobre todas las regiones del grupo:
+
+- Mover, copiar, pegar, borrar, desplazar y situar (spot)
+- Recortar y alargar en el borde, fundidos: todas las regiones cambian en la misma cantidad
+- Dividir (Cmd+E): se dividen todas las regiones bajo el cursor. Lo que queda a la derecha del corte forma un grupo propio.
+- Bloquear la posición y silenciar (M)
+
+Una copia pegada de un grupo vuelve a ser un grupo. **Cmd+Mayús+G** o Edición \> **Desagrupar** disuelve el grupo de la selección. Agrupar y desagrupar se pueden deshacer y se guardan con el proyecto.
 
 ## 7 Modo Assist y AUTO MIX
 
@@ -1476,6 +1491,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Ámbito | Tecla | Función |
 |---|---|---|
 | Transporte | Barra espaciadora | Reproducción, parada |
+| Transporte | Alt+Espacio | Preescuchar el corte ([sección 6.14](#k6-14)) |
 | Transporte | R | Iniciar o terminar la grabación |
 | Transporte | L | Activar o desactivar el loop |
 | Transporte | Return, Fin, Inicio | Al principio, al final, a la posición 0 |
@@ -1485,6 +1501,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Marcadores | Alt+coma, Alt+punto | Marcador anterior o siguiente |
 | Edición | Cmd+Z, Cmd+Shift+Z | Deshacer, rehacer |
 | Edición | Cmd+E | Dividir |
+| Edición | Cmd+G, Cmd+Mayús+G | Agrupar regiones, desagrupar |
 | Edición | Cmd+X | Cortar |
 | Edición | Cmd+C, Cmd+V, Cmd+D | Copiar, pegar, duplicar |
 | Edición | Cmd+A | Seleccionar todas las tomas |
@@ -1544,6 +1561,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Toma, región | Fragmento de audio grabado o importado en una pista |
 | True peak (dBTP) | Valor de pico máximo real de la señal |
 | VCA | Fader sin audio propio que cambia a la vez el volumen de sus miembros |
+| Grupo de regiones | Regiones que se seleccionan y editan juntas (Cmd+G) |
 
 ### C Solución de problemas
 
@@ -1572,6 +1590,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Una pista ha desaparecido al abrir | Está oculta. Una línea azul bajo la pista anterior muestra el lugar. Clic derecho en una cabecera de pista, Mostrar todas las pistas. |
 | Una pista queda en silencio tras eliminar un grupo | Su salida está en Sin salida. En el channel strip, elige un nuevo destino en SALIDA o deshaz la eliminación con Cmd+Z. |
 | La app se ha cerrado inesperadamente | En el siguiente inicio, elige la recuperación. Cuando hay cambios, la app guarda una copia cada 30 segundos. |
+| Varias regiones se mueven juntas | Están agrupadas (eslabones delante del nombre). Cmd+Mayús+G disuelve el grupo. |
 | Idioma de la interfaz incorrecto | Elige Ajustes \> General \> Idioma y reinicia la app. |
 
 ### D Marcas

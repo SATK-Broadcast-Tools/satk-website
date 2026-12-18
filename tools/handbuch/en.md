@@ -455,6 +455,8 @@ The **Edit** menu in the menu bar contains the same commands as the keys. Menu a
 - **Spot...**, **Lock position** and **Set sync point at playhead** act on the selected take ([Section 6.6](#k6-6)).
 - **Snap to grid** switches the grid on and off ([Section 6.5](#k6-5)).
 - **Shuffle** switches the Shuffle edit mode on and off ([Section 6.3](#k6-3)).
+- **Preview cut** plays up to the selected range, skips it and plays on ([Section 6.14](#k6-14)).
+- **Group regions** and **Ungroup regions** join the selected regions or separate them again ([Section 6.14](#k6-14)).
 
 ### 6.5 Grid and snapping
 
@@ -580,6 +582,19 @@ Matching is done via the source material: tape, clip name and source timecode. S
 Afterwards the app reports how many clips were moved, split and removed and how many markers are new. Reconform is a single undo step.
 
 Requirements: the start timecode and frame rate of the project match the EDL (**PROJECT...** button). If the times do not match, the app reports "The EDL times do not fit the project start timecode - check it in the project window". If takes with a locked position are in the way, Reconform stops with a message. Reconform is not possible during a recording or while saving. An AAF file as input is not supported yet.
+
+### 6.14 Preview cut and region groups
+
+**Preview cut:** Select what you want to cut out: a time range across the tracks, or one or more regions. Press **Alt+Space** or choose Edit \> **Preview cut**. Playback starts the PRE time before the range ([Section 4.2](#k4-2)), jumps over the range and plays on until you stop. All tracks jump. You hear how the cut sounds before you make it. Nothing in the project changes. If playback is already running, it starts again before the range.
+
+**Group regions:** Select at least two regions, also on different tracks (Cmd+click), and press **Cmd+G** or choose Edit \> **Group regions**. Two chain links appear before the name of every region in the group. Clicking one region of the group selects the whole group. These then act on all regions of the group:
+
+- Moving, copying, pasting, deleting, nudging and spotting
+- Trimming and extending at the edge, fades: all regions change by the same amount
+- Splitting (Cmd+E): all regions under the playhead are split. What lies to the right of the cut forms a group of its own.
+- Lock position and mute (M)
+
+A pasted copy of a group is a group again. **Cmd+Shift+G** or Edit \> **Ungroup regions** dissolves the group of the selection. Grouping and ungrouping can be undone and are saved with the project.
 
 ## 7 Assist mode and AUTO MIX
 
@@ -1476,6 +1491,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Area       | Key                               | Function                                                     |
 |------------|-----------------------------------|--------------------------------------------------------------|
 | Transport  | Space bar                         | Play, stop                                                   |
+| Transport  | Alt+Space | Preview cut ([Section 6.14](#k6-14)) |
 | Transport  | R                                 | Start or stop recording                                      |
 | Transport  | L                                 | Loop on or off                                               |
 | Transport  | Return, End, Home                 | To the start, to the end, to position 0                      |
@@ -1485,6 +1501,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Markers    | Alt+comma, Alt+period             | Previous or next marker                                      |
 | Edit       | Cmd+Z, Cmd+Shift+Z                | Undo, Redo                                                   |
 | Edit       | Cmd+E                             | Split                                                        |
+| Edit       | Cmd+G, Cmd+Shift+G | Group regions, ungroup regions |
 | Edit       | Cmd+X                             | Cut                                                          |
 | Edit       | Cmd+C, Cmd+V, Cmd+D               | Copy, Paste, Duplicate                                       |
 | Edit       | Cmd+A                             | Select all takes                                             |
@@ -1542,6 +1559,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Stem                            | Single component of the mix as a separate file, for example only the voice           |
 | Sync point                      | Marked place in a take that determines its position when moving and spotting         |
 | Take, region                    | Recorded or imported piece of audio on a track                                       |
+| Region group | Regions that are selected and edited together (Cmd+G) |
 | True peak (dBTP)                | Actual highest peak value of the signal                                              |
 | VCA                             | Fader without audio of its own that changes the volume of its members together       |
 
@@ -1572,6 +1590,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | A track has disappeared after opening | It is hidden. A blue line below the track before it shows the place. Right-click a track header, Show all tracks. |
 | A track is silent after deleting a group | Its output is set to No Output. In the channel strip, choose a new destination under OUTPUT or undo the deletion with Cmd+Z. |
 | The app has crashed                                     | At the next start, choose recovery. The app backs up every 30 seconds when there are changes.                                                                                  |
+| Several regions move together | They are grouped (chain links before the name). Press Cmd+Shift+G to ungroup them. |
 | Wrong interface language                                | Choose Settings \> General \> Language and restart the app.                                                                                                                    |
 
 ### D Trademarks

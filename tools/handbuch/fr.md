@@ -455,6 +455,8 @@ Le menu **Édition** de la barre des menus contient les mêmes commandes que les
 - **Positionner...**, **Verrouiller la position** et **Placer le point de synchro à la tête de lecture** agissent sur le take sélectionné ([section 6.6](#k6-6)).
 - **Aimanter à la grille** active et désactive la grille ([section 6.5](#k6-5)).
 - **Shuffle** active et désactive le mode d'édition Shuffle ([section 6.3](#k6-3)).
+- **Pré-écouter la coupe** lit jusqu'à la plage sélectionnée, la saute et continue ([section 6.14](#k6-14)).
+- **Grouper les régions** et **Dissocier le groupe** réunissent les régions sélectionnées ou les séparent à nouveau ([section 6.14](#k6-14)).
 
 ### 6.5 Grille et aimantation
 
@@ -580,6 +582,19 @@ L'association se fait par le matériau source : bande, nom du clip et timecode s
 L'app indique ensuite combien de clips ont été déplacés, scindés et supprimés et combien de marqueurs sont nouveaux. Reconform forme une seule étape d'annulation.
 
 Conditions : le timecode de départ et la fréquence d'images du projet correspondent à l'EDL (bouton **PROJET...**). Si les temps ne correspondent pas, l'app affiche « Les temps de l'EDL ne correspondent pas au timecode de départ du projet - vérifiez-le dans la fenêtre du projet ». Si des takes à position verrouillée gênent, Reconform s'interrompt avec un message. Pendant un enregistrement ou une sauvegarde, Reconform n'est pas possible. Un fichier AAF en entrée n'est pas encore pris en charge.
+
+### 6.14 Pré-écouter la coupe et grouper les régions
+
+**Pré-écouter la coupe :** sélectionnez ce que vous voulez couper : une plage temporelle sur les pistes, ou une ou plusieurs régions. Appuyez sur **Alt+Espace** ou choisissez Édition \> **Pré-écouter la coupe**. La lecture commence avant la plage, de la durée PRE ([section 4.2](#k4-2)), saute la plage et continue jusqu'à l'arrêt. Toutes les pistes sautent. Vous entendez la coupe avant de la faire. Le projet ne change pas. Si la lecture est déjà en cours, elle reprend avant la plage.
+
+**Grouper les régions :** sélectionnez au moins deux régions, aussi sur des pistes différentes (Cmd+clic), et appuyez sur **Cmd+G** ou choisissez Édition \> **Grouper les régions**. Deux maillons apparaissent devant le nom de chaque région du groupe. Un clic sur une région du groupe sélectionne tout le groupe. Agissent alors sur toutes les régions du groupe :
+
+- Déplacer, copier, coller, supprimer, décaler et placer (spot)
+- Raccourcir et allonger au bord, fondus : toutes les régions changent de la même valeur
+- Scinder (Cmd+E) : toutes les régions sous la tête de lecture sont scindées. Ce qui est à droite de la coupe forme un groupe à part.
+- Verrouiller la position et couper le son (M)
+
+Une copie collée d'un groupe est de nouveau un groupe. **Cmd+Maj+G** ou Édition \> **Dissocier le groupe** dissout le groupe de la sélection. Grouper et dissocier peuvent être annulés et sont enregistrés avec le projet.
 
 ## 7 Mode Assist et AUTO MIX
 
@@ -1476,6 +1491,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Domaine    | Touche                             | Fonction                                                     |
 |------------|------------------------------------|--------------------------------------------------------------|
 | Transport  | Barre d'espace                     | Lecture, arrêt                                               |
+| Transport  | Alt+Espace | Pré-écouter la coupe ([section 6.14](#k6-14)) |
 | Transport  | R                                  | Lancer ou terminer l'enregistrement                          |
 | Transport  | L                                  | Boucle activée ou désactivée                                 |
 | Transport  | Retour, Fin, Début                 | Au début, à la fin, à la position 0                          |
@@ -1485,6 +1501,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Marqueurs  | Alt+virgule, Alt+point             | Marqueur précédent ou suivant                                |
 | Édition    | Cmd+Z, Cmd+Shift+Z                 | Annuler, rétablir                                            |
 | Édition    | Cmd+E                              | Scinder                                                      |
+| Édition    | Cmd+G, Cmd+Maj+G | Grouper les régions, dissocier le groupe |
 | Édition    | Cmd+X                              | Couper                                                       |
 | Édition    | Cmd+C, Cmd+V, Cmd+D                | Copier, coller, dupliquer                                    |
 | Édition    | Cmd+A                              | Sélectionner tous les takes                                  |
@@ -1542,6 +1559,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Stem                            | Élément isolé du mix sous forme de fichier séparé, par exemple la voix seule                    |
 | Point de synchro                | Endroit marqué dans un take, déterminant lors du déplacement et du positionnement |
 | Take, région                    | Morceau d'audio enregistré ou importé sur une piste                                             |
+| Groupe de régions | Régions sélectionnées et modifiées ensemble (Cmd+G) |
 | True Peak (dBTP)                | Valeur crête maximale réelle du signal                                                          |
 | VCA                             | Fader sans audio propre, qui modifie ensemble le volume de ses membres |
 
@@ -1572,6 +1590,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Une piste a disparu après l'ouverture | Elle est masquée. Une ligne bleue sous la piste précédente indique l'endroit. Clic droit sur un en-tête de piste, Afficher toutes les pistes. |
 | Une piste est muette après la suppression d'un groupe | Sa sortie est réglée sur Aucune sortie. Dans la tranche, sous SORTIE, choisir une nouvelle destination ou annuler la suppression avec Cmd+Z. |
 | L'app a planté                                              | Au lancement suivant, choisir la restauration. En cas de modifications, l'app sauvegarde toutes les 30 secondes.                                                                              |
+| Plusieurs régions bougent ensemble | Elles sont groupées (maillons devant le nom). Cmd+Maj+G dissout le groupe. |
 | Mauvaise langue d'interface                                 | Choisir Réglages \> Général \> Langue et redémarrer l'app.                                                                                                                                     |
 
 ### D Marques

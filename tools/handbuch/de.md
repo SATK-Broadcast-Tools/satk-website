@@ -106,6 +106,8 @@ Während der Testphase zeigt ein Schild mit der Aufschrift TRIAL die verbleibend
 
 Unter den Knöpfen liegt eine Hinweiszeile, in der die App den aktuellen Vorgang meldet, etwa „Mix wird erzeugt...“. Erfolgsmeldungen erscheinen in Grün. Leuchtet **AUTO MIX** blau, passt die gespeicherte Mischung nicht mehr zum Projekt und sollte neu berechnet werden.
 
+**Wiedergabetempo:** Der Knopf rechts neben **SHUFFLE** zeigt das Tempo der Wiedergabe, ab Werk **1x**. Ein Klick öffnet die Stufen von **0.5x** bis **3x**, dieselben stehen unter Ansicht \> **Wiedergabetempo**. Die Tonhöhe bleibt gleich. So hören Sie lange Interviews schneller durch oder prüfen eine Stelle langsamer. Das Tempo wirkt nur auf die Wiedergabe: Export, Bounce und Aufnahme laufen immer im normalen Tempo. Während einer Aufnahme, bei einer scharf geschalteten Spur, beim Mithören eines Eingangs und solange die Rauschminderung auf einer Spur läuft, spielt die Wiedergabe mit 1x; der Knopf wird dann grau. Zähler, Abspielkopf und Bild zeigen die Stelle, die gerade zu hören ist. Das Tempo wird mit dem Projekt gespeichert.
+
 ### 2.4 Navigationszeile
 
 Die Navigationszeile blenden Sie über Ansicht \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Ein Rahmen markiert den sichtbaren Ausschnitt der Zeitleiste, den Sie mit der Maus verschieben können.
@@ -135,6 +137,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Ansicht         | Lautheitsverlauf (ein/aus) ([Abschnitt 12.12](#k12-12))                                      |                     |
 | Ansicht         | Zoom: Einzoomen, Auszoomen                                                                   | Cmd+=, Cmd+Minus    |
 | Ansicht         | Zoom: Auf Auswahl zoomen, Ganzes Projekt zeigen                                              | Z, 0                |
+| Ansicht | Wiedergabetempo: 0.5x bis 3x ([Abschnitt 2.3](#k2-3)) | |
 | Einstellungen   | Allgemein...                                                                                 | Cmd+,               |
 | Einstellungen   | Audio/Video...                                                                               |                     |
 | Einstellungen   | Tastaturbefehle... ([Abschnitt 15.5](#k15-5))                                                | Alt+K               |

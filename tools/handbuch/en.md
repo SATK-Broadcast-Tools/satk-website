@@ -106,6 +106,8 @@ Above the timeline there are up to three areas. You show or hide each one separa
 
 Below the buttons is a hint line in which the app reports the current operation, for example "Mix rendering...". Success messages appear in green. If **AUTO MIX** lights up blue, the saved mix no longer matches the project and should be recalculated.
 
+**Playback speed:** The button to the right of **SHUFFLE** shows the playback speed, **1x** by default. A click opens the steps from **0.5x** to **3x**; the same steps are under View \> **Playback speed**. The pitch stays the same. This lets you listen through long interviews faster or check a passage more slowly. The speed only affects playback: export, bounce and recording always run at normal speed. While recording, with an armed track, while monitoring an input and while noise reduction is running on a track, playback runs at 1x; the button then turns grey. Counter, playhead and picture show the position you are hearing. The speed is saved with the project.
+
 ### 2.4 Navigation bar
 
 You show and hide the navigation bar with View \> Navigation bar. It shows the entire project as a waveform. A click jumps to the chosen position. A frame marks the visible section of the timeline, which you can move with the mouse.
@@ -135,6 +137,7 @@ On the left you enter **START**, **END** and **LENGTH** of the range. On the rig
 | View            | Loudness lane (on/off) ([Section 12.12](#k12-12))                                            |                     |
 | View            | Zoom in, Zoom out                                                                      | Cmd+=, Cmd+Minus        |
 | View            | Zoom to selection, Zoom to fit the project                                             | Z, 0                |
+| View | Playback speed: 0.5x to 3x ([section 2.3](#k2-3)) | |
 | Settings        | General...                                                                                   | Cmd+,               |
 | Settings        | Audio/Video...                                                                               |                     |
 | Settings        | Key commands... ([Section 15.5](#k15-5))                                                     | Alt+K               |

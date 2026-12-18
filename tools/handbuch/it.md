@@ -106,6 +106,8 @@ Sopra la timeline ci sono fino a tre aree. Mostri o nascondi ciascuna separatame
 
 Sotto i pulsanti c'è una riga di avviso in cui l'app segnala l'operazione in corso, per esempio “Calcolo del mix...”. I messaggi di conferma compaiono in verde. Se **AUTO MIX** è illuminato in blu, il mix salvato non corrisponde più al progetto e va ricalcolato.
 
+**Velocità di riproduzione:** il pulsante a destra di **SHUFFLE** mostra la velocità di riproduzione, **1x** di fabbrica. Un clic apre i passi da **0.5x** a **3x**; gli stessi sono in Vista \> **Velocità di riproduzione**. L'intonazione resta invariata. Così ascolti interviste lunghe più velocemente o controlli un passaggio più lentamente. La velocità riguarda solo la riproduzione: esportazione, bounce e registrazione vanno sempre a velocità normale. Durante una registrazione, con una traccia armata, mentre ascolti un ingresso e finché la riduzione del rumore è attiva su una traccia, la riproduzione va a 1x; il pulsante diventa grigio. Contatore, testina e immagine mostrano il punto che stai ascoltando. La velocità viene salvata con il progetto.
+
 ### 2.4 Barra di navigazione
 
 Mostri e nascondi la barra di navigazione da Vista \> Barra di navigazione. Mostra l'intero progetto come forma d'onda. Un clic salta al punto scelto. Una cornice indica la porzione visibile della timeline, che puoi spostare con il mouse.
@@ -135,6 +137,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 | Vista           | Andamento della loudness (on/off) ([sezione 12.12](#k12-12))                                                |                     |
 | Vista           | Zoom: Zoom avanti, Zoom indietro                                                                            | Cmd+=, Cmd+Meno     |
 | Vista           | Zoom: Zoom sulla selezione, Adatta tutto il progetto                                                        | Z, 0                |
+| Vista | Velocità di riproduzione: da 0.5x a 3x ([sezione 2.3](#k2-3)) | |
 | Impostazioni    | Generale...                                                                                                 | Cmd+,               |
 | Impostazioni    | Audio/video...                                                                                              |                     |
 | Impostazioni    | Comandi da tastiera... ([sezione 15.5](#k15-5))                                                             | Alt+K               |

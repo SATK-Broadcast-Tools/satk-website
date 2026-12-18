@@ -252,10 +252,13 @@ Si registra su ogni traccia armata. Più tracce possono essere armate contempora
 | M        | Mute                          | Silenzia la traccia                                                                                                                             |
 | S        | Solo                          | Ascolta solo questa traccia                                                                                                                     |
 | AC       | AutoCut                       | Taglia automaticamente la registrazione successiva in corrispondenza delle pause                                                                |
+| MM      | Mic Mix | Mix automatico di più microfoni: la traccia che sta parlando resta in primo piano, le altre vengono attenuate. Ogni clic passa al livello successivo (da MM1 a MM3, poi spento) |
 | IMPORT   | Importa                       | Porta un file audio su questa traccia                                                                                                           |
 | Ingresso | Selezione ingresso            | Ingresso dell'interfaccia che va sulla traccia                                                                                                  |
 
 Il tasto I compare solo sulle tracce voce e solo quando il monitoraggio hardware è disattivato.
+
+Il tasto MM compare sulle tracce voce e di presa diretta. Tutte le tracce con MM formano un unico gruppo, voce e presa diretta insieme. Agisce da due tracce in su, allo stesso modo in ascolto e nell'esportazione. MM2 e MM3 danno a una traccia la precedenza sulle tracce con MM1. Su una traccia stereo contano entrambi i canali. Il cue verso lo speaker riceve le tracce senza questa attenuazione. Se MM non si può attivare, il sidechain della traccia dipenderebbe dal suo stesso gruppo ([sezione 8.6](#k8-6)); l'app lo segnala.
 
 Crei nuove tracce con **+ Tracce** sopra le intestazioni delle tracce. Nella finestra **Nuove tracce** scegli **Numero** (da 1 a 16), **Formato** (mono o stereo), **Ruolo** e **Uscita** e fai clic su **Crea**. Le tracce voce sono sempre mono. Nell'impostazione predefinita l'uscita è **Gruppo del ruolo**: le tracce voce vanno nel gruppo VOICE, le tracce con qualsiasi altro ruolo nel gruppo IT. Se questo gruppo manca, la nuova traccia va sul master. Un'altra uscita si sceglie qui solo in modalità Manual ([sezione 8.4](#k8-4)). Ogni nuova traccia riceve il successivo ingresso libero dell'interfaccia. Un progetto ha al massimo 32 tracce.
 

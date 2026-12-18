@@ -252,10 +252,13 @@ Aufgenommen wird auf jede Spur, die scharf geschaltet ist. Es können mehrere Sp
 | M       | Stumm                        | Spur stummschalten                                                                                                                        |
 | S       | Solo                         | Nur diese Spur hören                                                                                                                      |
 | AC      | AutoCut                      | Schneidet die nächste Aufnahme automatisch an den Pausen                                                                                  |
+| MM      | Mic Mix | Automatische Mischung mehrerer Mikrofone: die gerade sprechende Spur ist laut, die anderen werden abgesenkt. Jeder Klick eine Stufe weiter (MM1 bis MM3, dann aus) |
 | IMPORT  | Import                       | Audiodatei auf diese Spur holen                                                                                                           |
 | Eingang | Eingangswahl                 | Eingang des Interfaces, der auf die Spur geht                                                                                             |
 
 Die Taste I erscheint nur auf Sprecherspuren und nur dann, wenn das Hardware-Monitoring ausgeschaltet ist.
+
+Die Taste MM erscheint auf Sprecher- und O-Ton-Spuren. Alle Spuren mit MM bilden eine gemeinsame Gruppe, Sprecher und O-Ton zusammen. Sie wirkt ab zwei Spuren, in der Abhöre wie im Export. MM2 und MM3 geben einer Spur Vorrang vor Spuren mit MM1. Bei einer Stereospur zählen beide Kanäle. Der Cue zum Sprecher bekommt die Spuren ohne diese Absenkung. Lässt sich MM nicht einschalten, hinge die Seitenkette der Spur von ihrer eigenen Gruppe ab ([Abschnitt 8.6](#k8-6)); die App meldet das.
 
 Neue Spuren legen Sie mit **+ Spuren** über den Spurköpfen an. Im Fenster **Neue Spuren** wählen Sie **Anzahl** (1 bis 16), **Format** (Mono oder Stereo), **Rolle** und **Ausgang** und klicken auf **Anlegen**. Sprecherspuren sind immer mono. Der Ausgang steht in der Grundeinstellung auf **Gruppe der Rolle**: Sprecherspuren laufen in die Gruppe VOICE, Spuren mit jeder anderen Rolle in die Gruppe IT. Fehlt diese Gruppe, läuft die neue Spur auf den Master. Einen anderen Ausgang wählen Sie hier nur im Manual-Modus ([Abschnitt 8.4](#k8-4)). Jede neue Spur bekommt den nächsten freien Eingang des Interfaces. Ein Projekt hat höchstens 32 Spuren.
 

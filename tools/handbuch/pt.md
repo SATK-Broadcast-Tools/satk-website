@@ -252,10 +252,13 @@ Grava-se em todas as faixas que estejam armadas. Podem estar várias faixas arma
 | M       | Mute                                 | Silenciar a faixa                                                                                                                              |
 | S       | Solo                                 | Ouvir só esta faixa                                                                                                                            |
 | AC      | AutoCut                              | Corta automaticamente a próxima gravação nas pausas                                                                                            |
+| MM      | Mic Mix | Mistura automática de vários microfones: a faixa que está a falar mantém-se, as outras são atenuadas. Cada clique avança um nível (MM1 a MM3, depois desligado) |
 | IMPORT  | Importar                             | Trazer um ficheiro de áudio para esta faixa                                                                                                    |
 | Entrada | Seleção de entrada                   | Entrada da interface que vai para a faixa                                                                                                      |
 
 O botão I só aparece em faixas de voz e só quando a monitorização por hardware está desligada.
+
+O botão MM aparece em faixas de voz e de som direto. Todas as faixas com MM formam um único grupo, voz e som direto juntos. Atua a partir de duas faixas, igual na monitorização e na exportação. MM2 e MM3 dão a uma faixa prioridade sobre as faixas com MM1. Numa faixa estéreo contam os dois canais. O cue para o locutor recebe as faixas sem esta atenuação. Se não for possível ligar o MM, o sidechain da faixa dependeria do seu próprio grupo ([secção 8.6](#k8-6)); a app indica-o.
 
 Novas faixas criam-se com **+ Faixas**, por cima dos cabeçalhos das faixas. Na janela **Novas faixas**, escolha **Número** (1 a 16), **Formato** (mono ou estéreo), **Função** e **Saída** e clique em **Criar**. As faixas de voz são sempre mono. Por predefinição, a saída está em **Grupo da função**: as faixas de voz vão para o grupo VOICE, as faixas com qualquer outra função vão para o grupo IT. Se esse grupo não existir, a nova faixa vai para o master. Só no modo Manual é possível escolher aqui outra saída ([secção 8.4](#k8-4)). Cada nova faixa recebe a próxima entrada livre da interface. Um projeto tem no máximo 32 faixas.
 

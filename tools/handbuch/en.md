@@ -202,14 +202,14 @@ If the video has more than two audio tracks, which is common with MXF, the "Whic
 
 - Check each track you need. By default, no track is selected.
 - With the bracket next to a pair (1+2, 3+4 and so on) you create two mono tracks as one stereo track.
-- **Choose the role for each row:** No role, IT premix, Voice, Production sound, Music, Atmosphere, Stadium or Effects. The role later controls the AUTO MIX ([Chapter 7](#k7)).
+- **Choose the role for each row:** IT premix, Voice, Production sound, Music, Atmosphere, Stadium or Effects. The role later controls the AUTO MIX ([Chapter 7](#k7)).
 - **Import** applies the selection. If you close the window instead, the entire import is canceled.
 
-Videos with one or two audio tracks are taken over without asking, with the role "No role".
+Videos with one or two audio tracks are imported without asking and without a role (**No role**).
 
 **With a template:** If the project contains empty playback tracks from a template ([Section 15.4](#k15-4)), the sound of the video goes onto these tracks. The window is then preset, with checkboxes and roles as in the template. A note says how many tracks go onto the existing tracks of the template. You confirm with **Import**, so that you see a different track count in the new material before it takes effect. For videos with one or two audio tracks, the app assigns the tracks without asking. The window is only preset if track number and format (mono or stereo) match the template; otherwise new tracks are created as before.
 
-You take over a sequence from the video edit with an AAF file ([Section 3.5](#k3-5)).
+You import a sequence from the video edit with an AAF file ([Section 3.5](#k3-5)).
 
 ### 3.5 Importing a sequence from the edit (AAF)
 
@@ -221,13 +221,13 @@ With File \> **Import AAF...** you bring the audio tracks of a sequence from the
 4.  If media files are not at the path stated in the AAF, "Media files not found" appears. With **Choose folder...** the app searches for them in a folder and its subfolders; with **Import without them** the affected clips are missing.
 5.  Check the roles (see below) and confirm.
 
-The media can be embedded in the AAF or linked as separate files, including MXF OP-Atom from Avid. Clips, clip names, fades, track pan and pan automation are taken over. Mono pairs that form a stereo track in the edit are combined into stereo tracks. In an empty project, the app takes over the start timecode of the sequence. If the project already contains material, the clips are placed according to the timecode of the project.
+The media can be embedded in the AAF or linked as separate files, including MXF OP-Atom from Avid. Clips, clip names, fades, track pan and pan automation are imported. Mono pairs that form a stereo track in the edit are combined into stereo tracks. In an empty project, the app takes over the start timecode of the sequence. If the project already contains material, the clips are placed according to the timecode of the project.
 
 **Roles:** So that the AUTO MIX treats the tracks correctly, each track gets a role ([Section 7.1](#k7-1)).
 
 - **From the track names:** If a mono track is called, for example, "Voice", "Voiceover", "Narrator", "Sprecher" or "Kommentar", it becomes a voice track. Names such as "Music", "Atmo" or "FX" result in the matching role.
 - **From the content:** For tracks without a role in their name, the app listens to the sound and suggests a role in the "Roles from the content" window: production sound, music, effects or atmosphere. Speech is always suggested as production sound, because the voice track for the narration is usually only created afterwards, during recording. Check the suggestions and change them if necessary. **Without content roles** imports these tracks without a role.
-- **Clips without speech on speech tracks:** If a production sound or voice track contains a clip without speech, such as a noise or room tone, the AUTO MIX would level it like speech. The app lists such clips. Checked clips go onto a separate track with a matching role. **Leave clips on their tracks** takes over everything unchanged.
+- **Clips without speech on speech tracks:** If a production sound or voice track contains a clip without speech, such as a noise or room tone, the AUTO MIX would level it like speech. The app lists such clips. Checked clips go onto a separate track with a matching role. **Leave clips on their tracks** imports everything unchanged.
 
 After the import, a report summarizes what was imported and what was not. Not imported are, among other things, clip and track effects, time warps (the clips play at original speed), pan on individual clips and special fade shapes, which are replaced by the standard shape. For clips with more than two channels, channels 1 and 2 are imported. The import is not possible during a recording or while saving.
 
@@ -724,7 +724,7 @@ After an update of the app, **AUTO MIX** can light up blue even for an unchanged
 - Insert slots for plugins are visible, but only active in Manual mode.
 - You can view outputs, sends, groups and AUX buses, but change them only in Manual mode.
 
-If you want to mix yourself, switch to Manual mode with **MANUAL**. The AUTO MIX mix is taken over completely as the starting point ([Chapter 8](#k8)).
+If you want to mix yourself, switch to Manual mode with **MANUAL**. The AUTO MIX mix is adopted completely as the starting point ([Chapter 8](#k8)).
 
 ## 8 Manual mode: mixer, channel strip, groups, master
 
@@ -734,7 +734,7 @@ In Manual mode, voyzSESSION PRO is a full-featured DAW and you do the mixing you
 
 Click **MANUAL** in the transport bar. The switch also works during playback and is crossfaded without clicks.
 
-The usual workflow: record in Assist mode and run **AUTO MIX**, then switch to Manual mode. Channel strip, modules, level lines and ducking are taken over exactly as they last sounded. Afterwards you correct the passages you want to be different.
+The usual workflow: record in Assist mode and run **AUTO MIX**, then switch to Manual mode. Channel strip, modules, level lines and ducking are kept exactly as they last sounded. Afterwards you correct the passages you want to be different.
 
 | Function                      | Assist                       | Manual                                                 |
 |-------------------------------|------------------------------|--------------------------------------------------------|
@@ -1257,7 +1257,7 @@ The "Normalize to -23 LUFS (...)" checkbox brings the file to the target loudnes
 
 ### 12.4 Video and MXF
 
-In the **VIDEO** group you choose **Video (MOV/MP4)** or **MXF (broadcast)**. The option that matches the loaded video is active. The picture is taken over unchanged and the new sound is inserted. If a range is selected ([Section 12.7](#k12-7)), both options are locked. You can stop embedding the video with **Cancel** in the progress window: the partly written video file is removed, the audio files already written stay.
+In the **VIDEO** group you choose **Video (MOV/MP4)** or **MXF (broadcast)**. The option that matches the loaded video is active. The picture is kept unchanged and the new sound is inserted. If a range is selected ([Section 12.7](#k12-7)), both options are locked. You can stop embedding the video with **Cancel** in the progress window: the partly written video file is removed, the audio files already written stay.
 
 For MXF there are additional settings:
 
@@ -1312,21 +1312,21 @@ In the **FOR OTHER PROGRAMS** group you choose additions to the delivery.
 |------------------------------------------------|------------------------------------------------------------------------------------|-----------------------------------|
 | Edit list for other DAWs (AES31, .adl)         | Edit list for opening the project in another DAW                                   | Project saved, no range           |
 | Music report (CSV and PDF)                     | List of all music cues as a table (CSV) and as a PDF                               | At least one music cue            |
-| Project for other DAWs with media (AAF, .aaf)  | AAF file with all tracks and clips plus a folder with copies of the audio files    | Project saved, no range           |
+| Project for other DAWs with media (AAF, .aaf)  | AAF file with all tracks and regions plus a folder with copies of the audio files    | Project saved, no range           |
 | Cart data for radio automation (in the WAV of the mix) | Cart data in the WAV file of the mix | **Audio mix** as WAV or MP2 (.wav) |
 
 **Project with media (AAF):** The file `<Name>.aaf` is created, and next to it the folder `<Name>_AAF_Media` with copies of the audio files used. The AAF points to these copies, so the delivery folder is complete.
 
 The AAF contains:
 
-- every track with its clips: position, entry point into the source file and length;
-- the clip level including the clip gain line;
+- every track with its regions: position, entry point into the source file and length;
+- the region level including the clip gain line;
 - fades and crossfades;
 - start timecode and frame rate of the project.
 
 Stereo tracks are written as two mono tracks (left and right). Fade shapes that AAF does not know go out as linear fades.
 
-Not included in the AAF are faders, pan, automation, plugins and the built-in processing (sound modules). The mixing is done in the receiving program. Muted clips and clips with a sample rate different from the project are missing. The message after the export names what was left out or adjusted, for example "AAF written - 2 regions left out (muted, unsaved or at another sample rate)". If the project has not been saved yet, "Save the project first - the AAF points at its audio files." appears.
+Not included in the AAF are faders, pan, automation, plugins and the built-in processing (sound modules). The mixing is done in the receiving program. Muted regions and regions with a sample rate different from the project are missing. The message after the export names what was left out or adjusted, for example "AAF written - 2 regions left out (muted, unsaved or at another sample rate)". If the project has not been saved yet, "Save the project first - the AAF points at its audio files." appears.
 
 **Music report:** It lists every music cue in chronological order, for example for reporting to a collecting society. Every region on a track with the role Music counts. Muted or inactive tracks and muted regions are left out. Muting by automation, solo on other tracks and passages covered by other regions are not taken into account. In case of doubt the list may therefore contain one cue more than can be heard.
 

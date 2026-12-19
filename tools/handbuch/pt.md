@@ -202,12 +202,12 @@ Se o vídeo tiver mais de duas faixas de áudio, o que acontece com frequência 
 
 - Assinale cada faixa necessária. Na predefinição não está selecionada nenhuma faixa.
 - Com o parêntese ao lado de um par (1+2, 3+4, etc.), cria duas faixas mono como uma faixa estéreo.
-- **Escolha a função de cada linha:** Sem função, Pré-mistura IT, Voz, Som direto, Música, Ambiente, Estádio ou Efeitos. A função controla mais tarde o AUTO MIX ([capítulo 7](#k7)).
+- **Escolha a função de cada linha:** Pré-mistura IT, Voz, Som direto, Música, Ambiente, Estádio ou Efeitos. A função controla mais tarde o AUTO MIX ([capítulo 7](#k7)).
 - **Importar** aplica a seleção. Se, em vez disso, fechar a janela, toda a importação é cancelada.
 
 Os vídeos com uma ou duas faixas de áudio são importados sem pergunta, com a definição «Sem função».
 
-**Com um modelo de sessão:** se o projeto contiver faixas de reprodução vazias de um modelo ([secção 15.4](#k15-4)), o som do vídeo vai para essas faixas. A janela aparece então pré-preenchida, com as marcas e as funções como no modelo. Uma indicação diz quantas faixas vão para as faixas já existentes do modelo. Confirma com **Importar**, para ver um número de faixas diferente no material novo antes de ter efeito. Nos vídeos com uma ou duas faixas de áudio, a app faz a atribuição sem pergunta. Só há pré-preenchimento quando o número da faixa e o formato (mono ou estéreo) correspondem ao modelo; caso contrário, são criadas faixas novas, como até aqui.
+**Com um modelo:** se o projeto contiver faixas de reprodução vazias de um modelo ([secção 15.4](#k15-4)), o som do vídeo vai para essas faixas. A janela aparece então pré-preenchida, com as marcas e as funções como no modelo. Uma indicação diz quantas faixas vão para as faixas já existentes do modelo. Confirma com **Importar**, para ver um número de faixas diferente no material novo antes de ter efeito. Nos vídeos com uma ou duas faixas de áudio, a app faz a atribuição sem pergunta. Só há pré-preenchimento quando o número da faixa e o formato (mono ou estéreo) correspondem ao modelo; caso contrário, são criadas faixas novas, como até aqui.
 
 Uma sequência da edição de vídeo é importada através de um ficheiro AAF ([secção 3.5](#k3-5)).
 
@@ -405,8 +405,8 @@ A metade superior e a metade inferior de um take reagem de forma diferente:
 |----------------------------------|-------------------------------------------------------------------|
 | Metade inferior                  | Deslocar o take                                                   |
 | Metade superior                  | Marcar uma área de seleção amarela no take                        |
-| Extremidade esquerda ou direita  | Encurtar ou alongar o take (trim)                                 |
-| Pega de fade no canto            | Ajustar o fade in ou o fade out                                   |
+| Extremidade esquerda ou direita  | Encurtar ou alongar o take                                 |
+| Pega de fade no canto            | Ajustar o fade-in ou o fade-out                                   |
 | Área livre de uma faixa          | Abrir um intervalo de tempo sobre várias faixas ([secção 6.3](#k6-3)) |
 
 - Cmd+clique acrescenta takes à seleção, Cmd+A seleciona todos os takes.
@@ -553,7 +553,7 @@ Ocultar e a altura da faixa só alteram a visualização e não são passos de d
 | Para o início, para o fim    | Return, End                                                                           |
 | Bobinar                      | Vírgula, ponto (1 segundo cada)                                                       |
 
-Por baixo das faixas pode mostrar-se a faixa **Curva de loudness**, que indica o volume da mistura final ao longo do tempo ([secção 12.12](#k12-12)).
+Por baixo das faixas pode mostrar-se a pista **Curva de loudness**, que indica o volume da mistura final ao longo do tempo ([secção 12.12](#k12-12)).
 
 ### 6.11 Painel multimédia
 
@@ -625,7 +625,7 @@ Tenha em conta dois pontos se um trecho tiver de ficar em segredo:
 
 **Agrupar regiões:** selecione pelo menos duas regiões, também em faixas diferentes (Cmd+clique), e prima **Cmd+G** ou escolha Editar \> **Agrupar regiões**. À frente do nome de cada região do grupo aparecem dois elos. Um clique numa região do grupo seleciona o grupo inteiro. Atuam então sobre todas as regiões do grupo:
 
-- Mover, copiar, colar, eliminar, deslocar e posicionar
+- Mover, copiar, colar, eliminar, deslocar com as setas e posicionar
 - Encurtar e alongar na margem, fades: todas as regiões mudam na mesma quantidade
 - Dividir (Cmd+E): todas as regiões sob o cursor de reprodução são divididas. O que fica à direita do corte forma um grupo próprio.
 - Bloquear a posição e silenciar (M)
@@ -748,7 +748,7 @@ Processo habitual: gravar no modo Assist e executar o **AUTO MIX**, depois mudar
 | Saturate e reverberação           | não audíveis                   | audíveis                                                |
 | Normalização                      | sempre, pelo AUTO MIX          | só com a opção «Normalizar» assinalada na janela de exportação |
 
-Se a mistura saturar no modo Manual, um limitador na saída protege o ouvido. A app avisa então que a exportação teria clipping. Nesse caso, baixe o fader do master ou assinale a opção «Normalizar» na exportação.
+Se a mistura tiver clipping no modo Manual, um limitador na saída protege o ouvido. A app avisa então que a exportação teria clipping. Nesse caso, baixe o fader do master ou assinale a opção «Normalizar» na exportação.
 
 ### 8.2 Mixer
 
@@ -826,7 +826,7 @@ Os destinos que criariam um ciclo de realimentação ficam bloqueados e têm a i
 
 **S e M em grupos e buses AUX:** **M** silencia a saída e os envios do bus. **S** coloca o bus em solo. As faixas e os buses que entram nele continuam audíveis.
 
-**Alterar nome e eliminar:** um clique no nome de um channel strip de grupo ou AUX abre um menu com **Alterar nome do grupo...** ou **Alterar nome do AUX...** e **Eliminar grupo** ou **Eliminar AUX**. Eliminar só é possível no modo Manual. VOICE e IT podem ser renomeados e eliminados da mesma forma. Se o bus ainda estiver em uso, uma pergunta de confirmação indica as saídas, os envios e os sidechains que apontam para ele. Depois de eliminado, essas saídas ficam em **Sem saída**. As faixas afetadas ficam, portanto, em silêncio até escolher uma nova saída. Os envios e os sidechains para o bus são removidos. Desfazer (Cmd+Z) repõe tudo, também um grupo VOICE ou IT eliminado. As faixas novas de uma função cujo grupo falte vão para o master.
+**Alterar nome e eliminar:** um clique no nome de um channel strip de grupo ou AUX abre um menu com **Alterar nome do grupo...** ou **Alterar nome do AUX...** e **Eliminar grupo** ou **Eliminar AUX**. Eliminar só é possível no modo Manual. O nome de VOICE e IT também pode ser alterado e os dois grupos podem ser eliminados da mesma forma. Se o bus ainda estiver em uso, uma pergunta de confirmação indica as saídas, os envios e os sidechains que apontam para ele. Depois de eliminado, essas saídas ficam em **Sem saída**. As faixas afetadas ficam, portanto, em silêncio até escolher uma nova saída. Os envios e os sidechains para o bus são removidos. Desfazer (Cmd+Z) repõe tudo, também um grupo VOICE ou IT eliminado. As faixas novas de uma função cujo grupo falte vão para o master.
 
 Um projeto pode ter até 32 grupos e buses AUX próprios. VOICE e IT não contam para este limite.
 
@@ -947,7 +947,7 @@ A barra de controlos tem dois grupos, cada um com um botão de ligar/desligar pr
 | FREQUENCY SKEW | -10 a +10    | 0            | Desloca a deteção e a reparação para frequências mais graves ou mais agudas  |
 | CLICK WIDENING | 0 a 10 ms    | 4 ms         | Prolonga a reparação em torno de cada clique, para cliques com cauda         |
 
-Um duplo clique repõe a predefinição de um controlo; com a tecla Shift premida, arrasta com precisão. **CLICKS ONLY** reproduz apenas o que o de-click remove. Isto só atua na reprodução e nunca na exportação. O de-plosive trabalha ao vivo e sem latência com definições fixas. Só atua em faixas de voz.
+Um duplo clique repõe a predefinição de um controlo; com a tecla Shift premida, arrasta com precisão. **CLICKS ONLY** reproduz apenas o que o de-click remove. Isto só atua na reprodução e nunca na exportação. O de-plosive trabalha em tempo real e sem latência com definições fixas. Só atua em faixas de voz.
 
 O REPAIR não tem presets de fábrica; é possível guardar presets próprios. No modo Assist, o de-click não trabalha nas faixas de voz. O estado indica aí «Assist: ajuste fixo, ligar/desligar com REPR». No modo Manual, o de-click e o de-plosive ligam-se no módulo.
 
@@ -1218,7 +1218,7 @@ Em vez de exportar de imediato, pode juntar várias exportações com **Adiciona
 
 A janela de exportação está organizada em grupos: **NOME E DESTINO**, **INTERVALO**, **VÍDEO**, **ÁUDIO**, **PARA OUTROS PROGRAMAS** e **LOUDNESS**. Se uma caixa estiver bloqueada, o motivo aparece ao lado, por exemplo «Sem vídeo no projeto», «Intervalo definido - apenas áudio» ou «Apenas com uma fonte MXF».
 
-**Destino:** na linha **Destino** da janela de exportação, escolhe «Perguntar em cada exportação», um dos destinos usados recentemente ou **Escolher pasta...**, por exemplo uma pasta num servidor. O destino é guardado no projeto e, por isso, também nos modelos de sessão. Se não estiver acessível na exportação, por exemplo porque a unidade do servidor não está ligada, ou se faltarem permissões de escrita, a exportação é cancelada com uma mensagem, em vez de guardar os ficheiros noutro local. A janela mostra então «Destino inacessível - o servidor está ligado?».
+**Destino:** na linha **Destino** da janela de exportação, escolhe «Perguntar em cada exportação», um dos destinos usados recentemente ou **Escolher pasta...**, por exemplo uma pasta num servidor. O destino é guardado no projeto e, por isso, também nos modelos. Se não estiver acessível na exportação, por exemplo porque a unidade do servidor não está ligada, ou se faltarem permissões de escrita, a exportação é cancelada com uma mensagem, em vez de guardar os ficheiros noutro local. A janela mostra então «Destino inacessível - o servidor está ligado?».
 
 Na pasta de destino é criada uma subpasta com o nome da entrega. Os ficheiros chamam-se, por exemplo, `Beitrag_2026-11-19_v1_mix.wav` e `Beitrag_2026-11-19_v1_voice.wav`. A cada nova exportação, o número de versão aumenta (v2, v3, etc.).
 
@@ -1242,7 +1242,7 @@ Formatos disponíveis: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC 
 
 Os ficheiros WAV recebem uma marca temporal conforme a norma BWF, a partir do timecode inicial do projeto.
 
-**Cada faixa em separado:** os ficheiros ficam na mesma pasta de entrega e têm o número e o nome da faixa, por exemplo `Beitrag_2026-12-04_v1_01_Sprecher.wav`. Todos os ficheiros têm a mesma duração e começam no início da timeline. Por isso podem ser alinhados uns por baixo dos outros diretamente noutro programa. Os ficheiros das faixas não são limitados. Se uma faixa passar de 0 dBFS, a app indica, depois da exportação, que há ficheiros de faixa a saturar. Nesse caso, escolha no stem de voz WAV com 32 bits float.
+**Cada faixa em separado:** os ficheiros ficam na mesma pasta de entrega e têm o número e o nome da faixa, por exemplo `Beitrag_2026-12-04_v1_01_Sprecher.wav`. Todos os ficheiros têm a mesma duração e começam no início da timeline. Por isso podem ser alinhados uns por baixo dos outros diretamente noutro programa. Os ficheiros das faixas não são limitados. Se uma faixa passar de 0 dBFS, a app indica, depois da exportação, que há ficheiros de faixa com clipping. Nesse caso, escolha no stem de voz WAV com 32 bits float.
 
 A lista de edição para outras DAWs está no grupo **PARA OUTROS PROGRAMAS** ([secção 12.8](#k12-8)).
 
@@ -1264,9 +1264,9 @@ No MXF há definições adicionais:
 - **Perfil de entrega:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. Se a normalização estiver ligada ([secção 12.3](#k12-3)), na exportação MXF o perfil de loudness segue o perfil de entrega. A janela mostra então «O perfil de loudness segue o perfil de entrega: ...», e a linha da normalização já indica o novo alvo. A app altera o perfil de loudness do projeto na exportação em conformidade e menciona a alteração no aviso após a exportação. Com Desfazer, reverte a alteração. O nível dos takes, as linhas do AUTO MIX e o nível das regiões não se alteram.
 - **Número de faixas:** 8 ou 16 faixas de áudio. Os perfis de entrega JP ARIB - RDD9 e FR CST - AS-10 só permitem 8 faixas de áudio. Com eles, a app muda para 8 e avisa.
 - Predefinição para as faixas de áudio, por exemplo «Mistura 1+2, voz 7+8». Em «Os meus presets» ficam as atribuições que guardou.
-- **Atribuição de faixas:** para cada faixa (T1 a T8 ou T16) define o que está nela (mistura L ou R, voz, silêncio ou um canal da fonte). A designação de uma faixa é apenas um nome e não altera o seu conteúdo.
+- **Atribuição de faixas:** para cada faixa (T1 a T8 ou T16) define o que está nela (mistura L ou R, voz, silêncio ou um canal da fonte). O rótulo de uma faixa é apenas um nome e não altera o seu conteúdo.
 
-Com **Guardar atribuição como preset...** na lista de predefinições, guarda a atribuição atual com um nome. São guardados o número de faixas e o conteúdo e a designação de cada faixa.
+Com **Guardar atribuição como preset...** na lista de predefinições, guarda a atribuição atual com um nome. São guardados o número de faixas e o conteúdo e o rótulo de cada faixa.
 
 Ao lado do MXF é criada automaticamente uma folha de atribuição (`<Nome>_tracks.txt`) que descreve a atribuição real das faixas.
 
@@ -1312,21 +1312,21 @@ No grupo **PARA OUTROS PROGRAMAS** escolhe anexos para a entrega.
 |-------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------|
 | Lista de edição para outras DAWs (AES31, .adl)  | Lista de edição para abrir o projeto noutra DAW                                             | Projeto guardado, sem intervalo       |
 | Relatório de música (CSV e PDF)                 | Lista de todos os trechos musicais como tabela (CSV) e como PDF                             | Pelo menos um trecho musical          |
-| Projeto para outras DAW com ficheiros multimédia (AAF, .aaf) | Ficheiro AAF com todas as faixas e clips, com uma pasta com cópias dos ficheiros de áudio   | Projeto guardado, sem intervalo       |
+| Projeto para outras DAW com ficheiros multimédia (AAF, .aaf) | Ficheiro AAF com todas as faixas e regiões, com uma pasta com cópias dos ficheiros de áudio   | Projeto guardado, sem intervalo       |
 | Dados cart para a automação de rádio (no WAV da mistura) | Dados cart no ficheiro WAV da mistura | **Mistura de áudio** como WAV ou MP2 (.wav) |
 
 **Projeto com ficheiros multimédia (AAF):** são criados o ficheiro `<Nome>.aaf` e, ao lado, a pasta `<Nome>_AAF_Media` com cópias dos ficheiros de áudio utilizados. O AAF aponta para estas cópias, pelo que a pasta de entrega fica completa.
 
 O AAF contém:
 
-- cada faixa com os seus clips: posição, ponto de entrada no ficheiro de origem e duração;
-- o nível do clip com a linha de clip gain;
+- cada faixa com as suas regiões: posição, ponto de entrada no ficheiro de origem e duração;
+- o nível das regiões com a linha de clip gain;
 - fades e crossfades;
 - o timecode inicial e a taxa de fotogramas do projeto.
 
 As faixas estéreo são escritas como duas faixas mono (esquerda e direita). As formas de fade que o AAF não conhece saem como fade linear.
 
-O AAF não contém fader, pan, automação, plug-ins nem o processamento integrado (módulos de som). A mistura é feita no programa que recebe. Faltam os clips silenciados e os clips com uma frequência de amostragem diferente da do projeto. O que foi omitido ou adaptado é indicado no aviso após a exportação, por exemplo «AAF escrito - 2 regiões omitidas (mudas, não guardadas ou com outra frequência de amostragem)». Se o projeto ainda não estiver guardado, aparece «Guarde primeiro o projeto - o AAF aponta para os seus ficheiros de áudio.»
+O AAF não contém fader, pan, automação, plug-ins nem o processamento integrado (módulos de som). A mistura é feita no programa que recebe. Faltam as regiões silenciadas e as regiões com uma frequência de amostragem diferente da do projeto. O que foi omitido ou adaptado é indicado no aviso após a exportação, por exemplo «AAF escrito - 2 regiões omitidas (mudas, não guardadas ou com outra frequência de amostragem)». Se o projeto ainda não estiver guardado, aparece «Guarde primeiro o projeto - o AAF aponta para os seus ficheiros de áudio.»
 
 **Relatório de música:** lista cada trecho musical por ordem cronológica, por exemplo para a declaração a uma sociedade de gestão de direitos. Conta cada região numa faixa com a função Música. As faixas silenciadas ou desativadas e as regiões silenciadas ficam de fora. Os silenciamentos por automação, o solo de outras faixas e os trechos cobertos por outras regiões não são tidos em conta. Por isso, em caso de dúvida, a lista pode conter um trecho a mais do que se ouve.
 
@@ -1505,8 +1505,8 @@ As alterações têm efeito imediato.
 ### 15.4 Guardar, modelos, recuperar
 
 - Guardar com Cmd+S, Guardar como com Cmd+Shift+S ou através do botão **FICHEIRO**. Um projeto é uma pasta com a extensão `.voyz`. Os projetos de versões até à 2.2.0 terminam em `.satkproj`; a app continua a abri-los e mantém a extensão ao guardar. Essas versões mais antigas não conseguem abrir `.voyz`. As gravações são guardadas diretamente na subpasta `audio` do projeto guardado. Por isso, um projeto novo deve ser guardado antes da primeira gravação.
-- **Cópias de segurança do projeto:** a cada gravação, a app coloca o ficheiro de projeto guardado anteriormente na subpasta `Backups` do projeto. Trata-se apenas do ficheiro de projeto, sem som. Quantas cópias de segurança se mantêm define-se em Definições \> **Geral...** (predefinição 10). Quando o número é atingido, a cópia mais antiga é eliminada.
-- **Voltar a uma versão anterior:** no botão **FICHEIRO**, **Reverter para a versão guardada** abre o projeto tal como foi guardado pela última vez. Todas as alterações desde a última gravação perdem-se, e isso não pode ser desfeito. Em **Reverter para uma cópia de segurança** estão as cópias de segurança com data e hora, a mais recente primeiro. A cópia escolhida é aberta; o projeto guardado mantém-se inalterado até guardar. Depois disso passa ele próprio a cópia de segurança. Ambos os comandos pedem confirmação antes e só estão disponíveis num projeto guardado.
+- **Cópias de segurança do projeto:** cada vez que guarda, a app coloca o ficheiro de projeto guardado anteriormente na subpasta `Backups` do projeto. Trata-se apenas do ficheiro de projeto, sem som. Quantas cópias de segurança se mantêm define-se em Definições \> **Geral...** (predefinição 10). Quando o número é atingido, a cópia mais antiga é eliminada.
+- **Voltar a uma versão anterior:** no botão **FICHEIRO**, **Reverter para a versão guardada** abre o projeto tal como foi guardado pela última vez. Todas as alterações feitas desde a última vez que guardou perdem-se, e isso não pode ser desfeito. Em **Reverter para uma cópia de segurança** estão as cópias de segurança com data e hora, a mais recente primeiro. A cópia escolhida é aberta; o projeto guardado mantém-se inalterado até guardar. Depois disso passa ele próprio a cópia de segurança. Ambos os comandos pedem confirmação antes e só estão disponíveis num projeto guardado.
 - Cmd+S durante um **AUTO MIX** fica em espera e é executado a seguir.
 - **Modelos:** **FICHEIRO** \> **Guardar atual como modelo...** guarda as faixas, as definições, os inserts, o perfil e o texto do prompter, mas nenhuma gravação, nenhum vídeo, nenhum capítulo e nenhum marcador. Os projetos novos criam-se então com **FICHEIRO** \> **Novo a partir de modelo**. As faixas de reprodução mantêm no modelo a sua função e a sua atribuição às faixas de áudio do vídeo. Na importação de vídeo seguinte, a app preenche estas faixas ([secção 3.4](#k3-4)). O destino da exportação também é guardado no modelo.
 - **Cópia de segurança automática:** quando há alterações, a app guarda a cada 30 segundos um estado de recuperação. Depois de uma falha, propõe-no no arranque seguinte. **Restaurar** abre esse estado, **Descartar** move-o para o lixo. **Mais tarde** ou Esc deixa-o onde está, e a app volta a perguntar no arranque seguinte.

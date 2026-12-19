@@ -202,7 +202,7 @@ Hat das Video mehr als zwei Tonspuren, was bei MXF häufig vorkommt, erscheint d
 
 - Setzen Sie bei jeder benötigten Spur einen Haken. In der Grundeinstellung ist keine Spur ausgewählt.
 - Mit der Klammer neben einem Paar (1+2, 3+4 usw.) legen Sie zwei Monospuren als eine Stereospur an.
-- **Wählen Sie für jede Zeile die Rolle:** Keine Rolle, IT-Vormischung, Sprecher, O-Ton, Musik, Atmo, Stadion oder Effekte. Die Rolle steuert später den AUTO MIX ([Kapitel 7](#k7)).
+- **Wählen Sie für jede Zeile die Rolle:** IT-Vormischung, Sprecher, O-Ton, Musik, Atmo, Stadion oder Effekte. Die Rolle steuert später den AUTO MIX ([Kapitel 7](#k7)).
 - **Importieren** übernimmt die Auswahl. Wenn Sie das Fenster stattdessen schließen, wird der gesamte Import abgebrochen.
 
 Videos mit einer oder zwei Tonspuren werden ohne Rückfrage ohne Rolle übernommen.
@@ -862,11 +862,11 @@ Auch ein Pre-Fader-Send verstummt, wenn die Spur stummgeschaltet ist. Im Assist-
 
 **Plugins:** Im Fenster eines Plugins auf einer Spur steht oben die Zeile **Sidechain**. Dort wählen Sie **Keine Sidechain** oder einen Bus. Hat das Plugin keinen Sidechain-Eingang, ist die Auswahl gesperrt. Busse, die eine Rückkopplung ergeben würden, sind gesperrt und tragen den Zusatz „(würde eine Rückkopplung ergeben)“. Die Wahl lässt sich rückgängig machen.
 
-**EQ-Bänder:** Glocken und Regale im EQ-Modul einer Spur haben die Taste **SC**. Sie wählt, worauf der Detektor des Bandes hört: **Eigenes Bandsignal** oder einen Bus. Die Sidechain wirkt zusammen mit **DYN** ([Abschnitt 9.3](#k9-3)). Im Menü **ANALYZER** blendet der Eintrag **SC** das Spektrum der Sidechain als gestrichelte Linie in der Farbe des Bandes ein, auf derselben Skala wie die Schwelle. **SC** stellen Sie nur im Manual-Modus ein. Auf Gruppen, AUX-Bussen und Master gibt es die Taste nicht.
+**EQ-Bänder:** Bell- und Shelf-Bänder im EQ-Modul einer Spur haben die Taste **SC**. Sie wählt, worauf der Detektor des Bandes hört: **Eigenes Bandsignal** oder einen Bus. Die Sidechain wirkt zusammen mit **DYN** ([Abschnitt 9.3](#k9-3)). Im Menü **ANALYZER** blendet der Eintrag **SC** das Spektrum der Sidechain als gestrichelte Linie in der Farbe des Bandes ein, auf derselben Skala wie der Threshold. **SC** stellen Sie nur im Manual-Modus ein. Auf Gruppen, AUX-Bussen und Master gibt es die Taste nicht.
 
 Wird ein Bus gelöscht, verlieren alle Plugins und EQ-Bänder, die auf ihn hören, ihre Sidechain. Bei EQ-Bändern schaltet sich dabei auch **DYN** aus.
 
-**Trailer:** Mit der Mischart **Trailer / Promo** legt der AUTO MIX den AUX-Bus „Sprecher-Key“ ohne Ausgang an. Alle Sprecher- und O-Ton-Spuren speisen ihn über einen Pre-Fader-Send mit 0 dB. Auf Musik- und Atmo-Spuren belegt der AUTO MIX im EQ-Modul vier dynamische Glocken bei 500 Hz, 1 kHz, 2 kHz und 4 kHz, die auf diesen Bus hören. Effekt-Spuren bekommen keine solchen Bänder. Im Assist-Modus sehen Sie die Bänder per Rechtsklick auf **EQ** \> **Ansehen...**, im Manual-Modus können Sie sie ändern. Mit einer anderen Mischart entfernt der nächste AUTO MIX die Bänder. Der AUX-Bus bleibt bestehen, bis Sie ihn löschen.
+**Trailer:** Mit der Mischart **Trailer / Promo** legt der AUTO MIX den AUX-Bus „Sprecher-Key“ ohne Ausgang an. Alle Sprecher- und O-Ton-Spuren speisen ihn über einen Pre-Fader-Send mit 0 dB. Auf Musik- und Atmo-Spuren belegt der AUTO MIX im EQ-Modul vier dynamische Bell-Bänder bei 500 Hz, 1 kHz, 2 kHz und 4 kHz, die auf diesen Bus hören. Effekt-Spuren bekommen keine solchen Bänder. Im Assist-Modus sehen Sie die Bänder per Rechtsklick auf **EQ** \> **Ansehen...**, im Manual-Modus können Sie sie ändern. Mit einer anderen Mischart entfernt der nächste AUTO MIX die Bänder. Der AUX-Bus bleibt bestehen, bis Sie ihn löschen.
 
 ### 8.7 VCA und Links
 
@@ -979,11 +979,11 @@ Die Reglerleiste gilt für das gewählte Band. Gruppe **BAND**:
 |-----------|-----------------------------------------------------------|
 | FREQ (Hz) | Frequenz in Hz                                            |
 | GAIN (dB) | -18 bis +18 dB                                            |
-| Q         | Glocken 0,15 bis 14, Regale 0,1 bis 10, Sperren 0,3 bis 4 |
+| Q         | Bell 0,15 bis 14, Shelf 0,1 bis 10, Low Cut und High Cut 0,3 bis 4 |
 
 Dazu kommen der Ein/Aus-Knopf des Bandes und **SOLO**. SOLO (oder Alt+Klick auf einen Bandpunkt, solange gehalten) spielt nur den Frequenzbereich dieses Bandes ab. Das funktioniert auch im Assist-Modus und wirkt sich nie auf den Export aus.
 
-Gruppe **DYNAMICS**: Glocken und Regale lassen sich mit **DYN** dynamisch schalten. Das Band reagiert dann auf den Pegel und senkt eine Frequenz zum Beispiel nur ab, wenn sie zu laut wird. Regler: **RANGE** (-24 bis +24 dB), **THRESHOLD** (-80 bis 0 dB), **ATTACK** (0,1 bis 500 ms), **RELEASE** (5 ms bis 5 s). Mit **AUTO** passt sich die Rücklaufzeit dem Material an, der Regler RELEASE ruht dann.
+Gruppe **DYNAMICS**: Bell- und Shelf-Bänder lassen sich mit **DYN** dynamisch schalten. Das Band reagiert dann auf den Pegel und senkt eine Frequenz zum Beispiel nur ab, wenn sie zu laut wird. Regler: **RANGE** (-24 bis +24 dB), **THRESHOLD** (-80 bis 0 dB), **ATTACK** (0,1 bis 500 ms), **RELEASE** (5 ms bis 5 s). Mit **AUTO** passt sich die Rücklaufzeit dem Material an, der Regler RELEASE ruht dann.
 
 **Sidechain:** Mit **SC** hört das dynamische Band auf einen AUX-Bus statt auf das eigene Signal. Das Menü bietet „Eigenes Bandsignal“ und die vorhandenen AUX-Busse. Ein Bus, der eine Rückkopplung ergeben würde, ist gesperrt und trägt den Zusatz „(würde eine Rückkopplung ergeben)“. Ohne AUX-Bus steht dort „Kein AUX-Bus“. SC wirkt zusammen mit DYN. Die Zeile neben den Reglern lautet dann zum Beispiel „Detektor hört ... (Sidechain)“. Im Analyzer erscheint der Pegel der Sidechain als gestrichelte Linie in der Farbe des Bandes, beschriftet mit SC. Sidechain gibt es auf Spuren, nicht auf Gruppen und Master. Wie Sie einen AUX-Bus anlegen, steht in Kapitel 8.
 
@@ -1037,7 +1037,7 @@ Der De-Esser macht scharfe S-, Sch- und Z-Laute weicher, ohne die Stimme dumpf k
 
 In der Chipleiste unter der Grafik stehen die Umschalter **SINGLE VOCAL** / **ALLROUND** (einzelne Stimme oder gemischtes Material) und **WIDE** / **SPLIT** (das ganze Signal absenken oder nur den scharfen Frequenzbereich).
 
-Die Grafik hat zwei Teile. Links zeigt **DETECTOR BAND** den Frequenzbereich, auf den der De-Esser reagiert (bei SPLIT: DETECTOR BAND - SPLIT REDUCTION). Die Grenzen lassen sich dort ziehen. Rechts steht der Pegelverlauf: Detektorpegel als Fläche, Eingang als Linie, Absenkung in Cyan. Die Schwelle ist eine Linie, die sich ziehen lässt. Rechts daneben zeigen DET und GR den Detektorpegel und die Absenkung.
+Die Grafik hat zwei Teile. Links zeigt **DETECTOR BAND** den Frequenzbereich, auf den der De-Esser reagiert (bei SPLIT: DETECTOR BAND - SPLIT REDUCTION). Die Grenzen lassen sich dort ziehen. Rechts steht der Pegelverlauf: Detektorpegel als Fläche, Eingang als Linie, Absenkung in Cyan. Der Threshold ist eine Linie, die sich ziehen lässt. Rechts daneben zeigen DET und GR den Detektorpegel und die Absenkung.
 
 | Regler    | Bereich                  | Funktion                           |
 |-----------|--------------------------|------------------------------------|
@@ -1057,7 +1057,7 @@ Der Kompressor gleicht laute und leise Stellen an, damit die Stimme gleichmäßi
 
 In der Chipleiste unter der Grafik wählen Sie die Arbeitsweise: **SMOOTH** (weich, am Mittelwert orientiert), **CLEAN** (spitzenorientiert, für Sprache) oder **BUS** (spitzenorientiert, Stereo gekoppelt, für Gruppen und Master). Die Infozeile daneben beschreibt, was in der gewählten Arbeitsweise fest eingestellt ist.
 
-Die Grafik zeigt links die Kennlinie (TRANSFER CURVE). Rechts läuft der Pegelverlauf: Eingang als Fläche, Ausgang als Linie, Pegelreduktion in Cyan. Die Schwelle ist eine Linie mit ihrem Wert und lässt sich in der Grafik ziehen. Rechts zeigen IN, OUT und GR die Pegel.
+Die Grafik zeigt links die Kennlinie (TRANSFER CURVE). Rechts läuft der Pegelverlauf: Eingang als Fläche, Ausgang als Linie, Pegelreduktion in Cyan. Der Threshold ist eine Linie mit ihrem Wert und lässt sich in der Grafik ziehen. Rechts zeigen IN, OUT und GR die Pegel.
 
 | Regler    | Bereich                | Funktion                         |
 |-----------|------------------------|----------------------------------|
@@ -1073,7 +1073,7 @@ Die Grafik zeigt links die Kennlinie (TRANSFER CURVE). Rechts läuft der Pegelve
 
 Die Gruppen heißen LEVEL, TIME und OUTPUT. HOLD und RANGE wirken nur bei CLEAN und BUS. Bei SMOOTH zeigen sie keinen Wert. **AUTO** unter RELEASE passt die Rücklaufzeit dem Material an. Bei SMOOTH bewegt sie sich zwischen dem 0,75- und dem 1,5-Fachen des eingestellten Werts, die Skalenenden des Reglers zeigen diesen Bereich. **AUTO** unter MAKEUP gibt es bei CLEAN und BUS. Der Knopf zeigt den Ausgleich in dB.
 
-Der Preset-Knopf in der Kopfzeile nennt das Preset, dem die Einstellung entspricht. Steht ein Sternchen dahinter, sind Ratio und Schwelle aus der Stimme gemessen. Ein Preset setzt Arbeitsweise, Ratio, Knee, Zeiten und Mix, aber nicht Threshold und Makeup. Werks-Presets für Spuren: Sprache - Broadcast, Sprache - sanft, Musik - Bus-Glue, Musik - dichtes Bett, Atmo - Fläche, Effekte - Spitzen abfangen. Für Gruppen und Master: Master - Glue, Master - Dichte, Master - Spitzenkontrolle, Gruppe - Dialog, Gruppe - Musik. „Werte des AUTO MIX“ stellt die Einstellung der Automatik wieder her.
+Der Preset-Knopf in der Kopfzeile nennt das Preset, dem die Einstellung entspricht. Steht ein Sternchen dahinter, sind Ratio und Threshold aus der Stimme gemessen. Ein Preset setzt Arbeitsweise, Ratio, Knee, Zeiten und Mix, aber nicht Threshold und Makeup. Werks-Presets für Spuren: Sprache - Broadcast, Sprache - sanft, Musik - Bus-Glue, Musik - dichtes Bett, Atmo - Fläche, Effekte - Spitzen abfangen. Für Gruppen und Master: Master - Glue, Master - Dichte, Master - Spitzenkontrolle, Gruppe - Dialog, Gruppe - Musik. „Werte des AUTO MIX“ stellt die Einstellung der Automatik wieder her.
 
 ### 9.7 BRTH: De-Breath
 
@@ -1312,21 +1312,21 @@ In der Gruppe **FÜR ANDERE PROGRAMME** wählen Sie Beilagen zur Lieferung.
 |------------------------------------------------|------------------------------------------------------------------------------------|-----------------------------------|
 | Schnittliste für andere DAWs (AES31, .adl)     | Schnittliste zum Öffnen des Projekts in einer anderen DAW                          | Projekt gespeichert, kein Bereich |
 | Musikmeldung (CSV und PDF)                     | Liste aller Musikstellen als Tabelle (CSV) und als PDF                             | mindestens eine Musikstelle       |
-| Projekt für andere DAWs mit Medien (AAF, .aaf) | AAF-Datei mit allen Spuren und Clips samt einem Ordner mit Kopien der Audiodateien | Projekt gespeichert, kein Bereich |
+| Projekt für andere DAWs mit Medien (AAF, .aaf) | AAF-Datei mit allen Spuren und Regionen samt einem Ordner mit Kopien der Audiodateien | Projekt gespeichert, kein Bereich |
 | Cart-Daten für die Sendeautomation (in der WAV der Mischung) | Cart-Daten in der WAV-Datei der Mischung | **Audio-Mix** als WAV oder MP2 (.wav) |
 
 **Projekt mit Medien (AAF):** Es entstehen die Datei `<Name>.aaf` und daneben der Ordner `<Name>_AAF_Media` mit Kopien der verwendeten Audiodateien. Das AAF verweist auf diese Kopien, der Lieferordner ist also vollständig.
 
 Das AAF enthält:
 
-- jede Spur mit ihren Clips: Position, Einstieg in die Quelldatei und Länge;
-- den Clip-Pegel samt Clip-Gain-Linie;
+- jede Spur mit ihren Regionen: Position, Einstieg in die Quelldatei und Länge;
+- den Pegel der Regionen samt Clip-Gain-Linie;
 - Blenden und Crossfades;
 - Startzeitcode und Bildrate des Projekts.
 
 Stereospuren werden als zwei Monospuren (links und rechts) geschrieben. Blendenformen, die AAF nicht kennt, gehen als lineare Blende hinaus.
 
-Nicht im AAF sind Fader, Pan, Automation, Plugins und die eingebaute Bearbeitung (Klangmodule). Gemischt wird im empfangenden Programm. Stummgeschaltete Clips und Clips mit einer anderen Abtastrate als das Projekt fehlen. Was ausgelassen oder angepasst wurde, nennt die Meldung nach dem Export, zum Beispiel „AAF geschrieben - 2 Regionen ausgelassen (stumm, ungespeichert oder andere Abtastrate)“. Ist das Projekt noch nicht gespeichert, erscheint „Bitte zuerst das Projekt speichern - das AAF verweist auf seine Audiodateien.“
+Nicht im AAF sind Fader, Pan, Automation, Plugins und die eingebaute Bearbeitung (Klangmodule). Gemischt wird im empfangenden Programm. Stummgeschaltete Regionen und Regionen mit einer anderen Abtastrate als das Projekt fehlen. Was ausgelassen oder angepasst wurde, nennt die Meldung nach dem Export, zum Beispiel „AAF geschrieben - 2 Regionen ausgelassen (stumm, ungespeichert oder andere Abtastrate)“. Ist das Projekt noch nicht gespeichert, erscheint „Bitte zuerst das Projekt speichern - das AAF verweist auf seine Audiodateien.“
 
 **Musikmeldung:** Sie listet jede Musikstelle in zeitlicher Reihenfolge, etwa für die Meldung an eine Verwertungsgesellschaft. Gezählt wird jede Region auf einer Spur mit der Rolle Musik. Stumme oder inaktive Spuren und stumme Regionen fallen heraus. Stummschaltungen durch Automation, Solo anderer Spuren und von anderen Regionen überdeckte Stellen werden nicht berücksichtigt. Die Liste kann deshalb im Zweifel eine Stelle mehr enthalten, als zu hören ist.
 

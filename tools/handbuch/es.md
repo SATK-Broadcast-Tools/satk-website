@@ -202,7 +202,7 @@ Si el vídeo tiene más de dos pistas de audio, algo frecuente en MXF, aparece l
 
 - Marca cada pista que necesites. Por defecto no hay ninguna pista seleccionada.
 - Con el corchete junto a una pareja (1+2, 3+4, etc.) creas dos pistas mono como una pista estéreo.
-- **Elige el rol de cada fila:** Sin rol, Premezcla IT, Voz, Sonido directo, Música, Ambiente, Estadio o Efectos. El rol controla después AUTO MIX ([capítulo 7](#k7)).
+- **Elige el rol de cada fila:** Premezcla IT, Voz, Sonido directo, Música, Ambiente, Estadio o Efectos. El rol controla después AUTO MIX ([capítulo 7](#k7)).
 - **Importar** adopta la selección. Si en cambio cierras la ventana, se cancela toda la importación.
 
 Los vídeos con una o dos pistas de audio se adoptan sin preguntar y sin rol.
@@ -527,7 +527,7 @@ En la línea de clip gain de la toma pones puntos con un clic, los arrastras al 
 
 La toma se mide tal como suena antes del channel strip y del fader, es decir, con la línea de clip gain. Los fundidos no cuentan. El resultado se escribe como corrección propia, aparece después en el control y se puede deshacer o quitar con **Restablecer corrección de clip gain**. El AUTO MIX la respeta. Las tomas en silencio o demasiado cortas para una medición de sonoridad se omiten. Si el margen de la línea de clip gain no alcanza, la app avisa "limitado por el rango de clip gain".
 
-El menú solo aparece en la vista de forma de onda de la pista. En la vista Volume, el clic derecho solo ofrece restablecer la automatización.
+El menú solo aparece en la vista de forma de onda de la pista. En la vista Volumen, el clic derecho solo ofrece restablecer la automatización.
 
 ### 6.9 Duplicar, ocultar y desactivar pistas, altura de pista
 
@@ -663,7 +663,7 @@ En **PROYECTO...** \> Perfil de sonoridad fijas para qué norma entregas. El per
 | Podcast / tertulia | PODCAST |
 | Audiolibro / radioteatro | AUDIOLIBRO |
 
-El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, el locutor queda más denso por encima y, bajo el locutor, la música solo cede en su rango de frecuencias. Los graves y los medios bajos se mantienen. Para ello, el AUTO MIX crea el bus AUX "Key de voz" y equipa las pistas de música y ambiente con bandas de EQ dinámicas que lo escuchan ([sección 8.6](#k8-6)).
+El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, el locutor queda más cerca por encima y, bajo el locutor, la música solo cede en su rango de frecuencias. Los graves y los medios bajos se mantienen. Para ello, el AUTO MIX crea el bus AUX "Key de voz" y equipa las pistas de música y ambiente con bandas de EQ dinámicas que lo escuchan ([sección 8.6](#k8-6)).
 
 **Estilo de mezcla propio:** si un estilo de mezcla te sirve en lo esencial, pero corriges los mismos faders después de cada AUTO MIX, guarda esa corrección como estilo de mezcla propio. Solo conserva las relaciones de nivel entre los roles, no el sonido: el ecualizador, el compresor y el resto del procesado siguen viniendo de los roles y del estilo de mezcla en el que se basa.
 
@@ -748,7 +748,7 @@ Flujo habitual: grabar en el modo Assist y ejecutar **AUTO MIX**, y después pas
 | Saturate y reverberación | no se oyen | se oyen |
 | Normalización | siempre, mediante AUTO MIX | solo con la casilla "Normalizar" de la ventana de exportación |
 
-Si la mezcla satura en el modo Manual, un limitador en la salida protege el oído. La app avisa entonces de que la exportación recortaría (clipping). En ese caso, baja el fader del máster o marca la casilla "Normalizar" al exportar.
+Si la mezcla satura en el modo Manual, un limitador en la salida protege el oído. La app avisa entonces de que la exportación saturaría. En ese caso, baja el fader del máster o marca la casilla "Normalizar" al exportar.
 
 ### 8.2 Mezclador
 
@@ -862,7 +862,7 @@ Con un sidechain, un plug-in o una banda de EQ reacciona a una señal distinta d
 
 **Plug-ins:** en la ventana de un plug-in de una pista, arriba, está la línea **Sidechain**. Allí eliges **Sin sidechain** o un bus. Si el plug-in no tiene entrada sidechain, la selección está bloqueada. Los buses que crearían un bucle de realimentación están bloqueados y llevan el añadido "(crearía un bucle de realimentación)". La elección se puede deshacer.
 
-**Bandas de EQ:** las campanas y los shelvings del módulo EQ de una pista tienen el botón **SC**. Elige a qué escucha el detector de la banda: **Señal propia de la banda** o un bus. El sidechain actúa junto con **DYN** ([sección 9.3](#k9-3)). En el menú **ANALYZER**, la opción **SC** muestra el espectro del sidechain como línea discontinua del color de la banda, en la misma escala que el threshold. **SC** solo se ajusta en el modo Manual. En grupos, buses AUX y máster no existe este botón.
+**Bandas de EQ:** las campanas y los shelves del módulo EQ de una pista tienen el botón **SC**. Elige a qué escucha el detector de la banda: **Señal propia de la banda** o un bus. El sidechain actúa junto con **DYN** ([sección 9.3](#k9-3)). En el menú **ANALYZER**, la opción **SC** muestra el espectro del sidechain como línea discontinua del color de la banda, en la misma escala que el threshold. **SC** solo se ajusta en el modo Manual. En grupos, buses AUX y máster no existe este botón.
 
 Si se elimina un bus, todos los plug-ins y bandas de EQ que lo escuchan pierden su sidechain. En las bandas de EQ se desactiva además **DYN**.
 
@@ -875,7 +875,7 @@ Si se elimina un bus, todos los plug-ins y bandas de EQ que lo escuchan pierden 
 - **Asignar:** haz clic en el channel strip en el campo **VCA** y elige **Sin VCA**, un VCA existente o **Nuevo VCA**. Un VCA nuevo se llama "VCA 1", "VCA 2", etc. Un proyecto tiene hasta ocho VCA.
 - **Channel strip del VCA:** está detrás de los buses AUX y tiene fader, **S**, **M** y modo de automatización. Encima del fader aparece el número de miembros. **S** y **M** actúan sobre todos los miembros. Con un clic derecho eliges **Renombrar VCA...** o **Eliminar VCA**. Después de eliminarlo, los miembros suenan sin la aportación del VCA.
 - **Los miembros del VCA siguen al VCA:** esta opción está en el menú contextual del mezclador. Por defecto está activada. El fader de un miembro muestra entonces la suma de su propio valor y el VCA, y al moverlo cambia su propio valor. Si la opción está desactivada, el fader se queda en su propio valor y una marca muestra la suma. Al final del recorrido del fader y con un VCA en -inf, esto vale también con la opción activada.
-- **Línea de tiempo:** en la vista Volume de un miembro, una línea azul con el rótulo VCA muestra lo que actúa al final: curva propia, valor del VCA y curva del VCA. Solo sirve de indicación. Lo que se edita es la curva propia.
+- **Línea de tiempo:** en la vista Volumen de un miembro, una línea azul con el rótulo VCA muestra lo que actúa al final: curva propia, valor del VCA y curva del VCA. Solo sirve de indicación. Lo que se edita es la curva propia.
 - Si el grupo VOICE es miembro de un VCA, el fader de ese VCA es fijo en el modo Assist, igual que el fader de VOICE.
 
 **Links:** un Link une pistas de modo que el volumen, el silencio, el solo y el armado para grabar reaccionan juntos. Haz clic en el channel strip de una pista en el campo **LINK** y elige **Sin Link**, un Link existente o **Nuevo Link**. Un Link nuevo se llama "Link 1", "Link 2", etc. Un proyecto tiene hasta 16 Links. En el submenú **Ajustes de ...** encontrarás **Link activo**, **Vincular volumen**, **Vincular silencio**, **Vincular solo**, **Vincular grabación**, **Renombrar Link...** y **Eliminar Link**.
@@ -1077,21 +1077,21 @@ El botón de presets de la cabecera indica el preset al que corresponde el ajust
 
 ### 9.7 BRTH: De-Breath
 
-De-Breath baja las respiraciones entre las frases sin alterar el habla. Las respiraciones se detectan por su sonido, no solo por el volumen. La ventana se llama DE-BREATH.
+De-Breath atenúa las respiraciones entre las frases sin alterar el habla. Las respiraciones se detectan por su sonido, no solo por el volumen. La ventana se llama DE-BREATH.
 
 [[IMG:debreath-2.png|El módulo DE-BREATH con vista general y lupa]]
 
 El gráfico muestra arriba toda la pista y, debajo, una lupa alrededor del cursor de reproducción con la forma de onda antes y después del procesamiento. La leyenda distingue "Grabación", "Atenuada" y "Dudosa".
 
 - Un clic en una respiración detectada la excluye del procesamiento; otro clic la vuelve a incluir.
-- Un clic en una respiración dudosa la baja.
+- Un clic en una respiración dudosa la atenúa.
 - Con la tecla Alt pulsada arrastras sobre una respiración y la marcas a mano.
 
 Al pasar el ratón sobre una respiración, un aviso indica su estado y lo que hace un clic.
 
-Barra de chips: la sensibilidad avanza con cada clic: **NORMAL**, **THOROUGH** (toma también respiraciones cortas y suaves), **CAREFUL** (solo baja respiraciones claras). En el modo Assist está fija en NORMAL. **BREATHS ONLY** reproduce solo las respiraciones, solo en la escucha y nunca en la exportación. La línea de información indica la latencia (0 ms) y, por ejemplo, "Respiraciones encontradas: 12, 2 a mano, 1 dudosas".
+Barra de chips: la sensibilidad avanza con cada clic: **NORMAL**, **THOROUGH** (toma también respiraciones cortas y suaves), **CAREFUL** (solo atenúa respiraciones claras). En el modo Assist está fija en NORMAL. **BREATHS ONLY** reproduce solo las respiraciones, solo en la escucha y nunca en la exportación. La línea de información indica la latencia (0 ms) y, por ejemplo, "Respiraciones encontradas: 12, 2 a mano, 1 dudosas".
 
-En el grupo **REDUCTION**, **RANGE** ajusta cuánto se baja cada respiración detectada (0 a 24 dB, valor por defecto 12 dB). Un doble clic en el control abre un campo de entrada. El grupo **HELP** resume el manejo.
+En el grupo **REDUCTION**, **RANGE** ajusta cuánto se atenúa cada respiración detectada (0 a 24 dB, valor por defecto 12 dB). Un doble clic en el control abre un campo de entrada. El grupo **HELP** resume el manejo.
 
 De-Breath actúa donde está BRTH en la cadena (estándar: detrás del compresor). Actúa en la reproducción y en la exportación, pero no durante la grabación, y solo en las pistas de voz. En el modo Assist, De-Breath está activado por defecto y se activa y desactiva con el botón BRTH.
 
@@ -1263,10 +1263,10 @@ Con MXF hay ajustes adicionales:
 
 - **Perfil de entrega:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. Si la normalización está activada ([sección 12.3](#k12-3)), en la exportación MXF el perfil de sonoridad se rige por el perfil de entrega. La ventana muestra entonces "El perfil de sonoridad sigue al perfil de entrega: ...", y la línea de la normalización ya indica el nuevo objetivo. La app cambia el perfil de sonoridad del proyecto en consecuencia al exportar e indica el cambio en el mensaje tras la exportación. Con Deshacer anulas el cambio. Los niveles de las tomas, las líneas de AUTO MIX y el clip gain no cambian.
 - **Número de pistas:** 8 o 16 pistas de audio. Los perfiles de entrega JP ARIB - RDD9 y FR CST - AS-10 solo admiten 8 pistas de audio. Con ellos, la app cambia a 8 y lo indica.
-- Preajuste para las pistas de audio, por ejemplo "Mezcla 1+2, voz 7+8". En "Mis presets" están tus asignaciones guardadas.
+- Preset para las pistas de audio, por ejemplo "Mezcla 1+2, voz 7+8". En "Mis presets" están tus asignaciones guardadas.
 - **Asignación de pistas:** para cada pista (T1 a T8 o T16) fijas qué lleva (mezcla L o R, voz, silencio o un canal de la fuente). La denominación de una pista es solo un nombre y no cambia su contenido.
 
-Con **Guardar asignación como preset...** en la lista de preajustes guardas la asignación actual con un nombre. Se guardan el número de pistas y el contenido y la denominación de cada pista.
+Con **Guardar asignación como preset...** en la lista de presets guardas la asignación actual con un nombre. Se guardan el número de pistas y el contenido y la denominación de cada pista.
 
 Junto al MXF se crea automáticamente una hoja de asignación (`<Nombre>_tracks.txt`) que describe la asignación real de las pistas.
 
@@ -1312,21 +1312,21 @@ En el grupo **PARA OTROS PROGRAMAS** eliges los complementos de la entrega.
 |---|---|---|
 | Lista de edición para otras DAW (AES31, .adl) | Lista de edición para abrir el proyecto en otra DAW | Proyecto guardado, sin rango |
 | Informe de música (CSV y PDF) | Lista de todos los pasajes musicales como tabla (CSV) y como PDF | Al menos un pasaje musical |
-| Proyecto para otras DAW con medios (AAF, .aaf) | Archivo AAF con todas las pistas y clips, junto con una carpeta con copias de los archivos de audio | Proyecto guardado, sin rango |
+| Proyecto para otras DAW con medios (AAF, .aaf) | Archivo AAF con todas las pistas y regiones, junto con una carpeta con copias de los archivos de audio | Proyecto guardado, sin rango |
 | Datos cart para la automatización radiofónica (en el WAV de la mezcla) | Datos cart en el archivo WAV de la mezcla | **Mezcla de audio** como WAV o MP2 (.wav) |
 
 **Proyecto con medios (AAF):** se crean el archivo `<Nombre>.aaf` y, al lado, la carpeta `<Nombre>_AAF_Media` con copias de los archivos de audio utilizados. El AAF remite a esas copias, así que la carpeta de entrega está completa.
 
 El AAF contiene:
 
-- cada pista con sus clips: posición, punto de entrada en el archivo de origen y duración;
-- el nivel del clip junto con la línea de clip gain;
+- cada pista con sus regiones: posición, punto de entrada en el archivo de origen y duración;
+- el nivel de las regiones junto con la línea de clip gain;
 - fundidos y fundidos cruzados;
 - el código de tiempo inicial y la velocidad de fotogramas del proyecto.
 
 Las pistas estéreo se escriben como dos pistas mono (izquierda y derecha). Las formas de fundido que AAF no conoce salen como fundido lineal.
 
-El AAF no incluye faders, pan, automatización, plug-ins ni el procesamiento integrado (módulos de sonido). La mezcla se hace en el programa que lo recibe. Faltan los clips silenciados y los clips con una frecuencia de muestreo distinta de la del proyecto. Lo que se ha omitido o adaptado lo indica el mensaje tras la exportación, por ejemplo "AAF escrito - 2 regiones omitidas (silenciadas, sin guardar o con otra frecuencia de muestreo)". Si el proyecto aún no está guardado, aparece "Guarda primero el proyecto: el AAF apunta a sus archivos de audio."
+El AAF no incluye faders, pan, automatización, plug-ins ni el procesamiento integrado (módulos de sonido). La mezcla se hace en el programa que lo recibe. Faltan las regiones silenciadas y las regiones con una frecuencia de muestreo distinta de la del proyecto. Lo que se ha omitido o adaptado lo indica el mensaje tras la exportación, por ejemplo "AAF escrito - 2 regiones omitidas (silenciadas, sin guardar o con otra frecuencia de muestreo)". Si el proyecto aún no está guardado, aparece "Guarda primero el proyecto: el AAF apunta a sus archivos de audio."
 
 **Informe de música:** enumera cada pasaje musical en orden cronológico, por ejemplo para declararlo a una entidad de gestión de derechos. Cuenta cada región de una pista con el rol Música. Quedan fuera las pistas silenciadas o desactivadas y las regiones silenciadas. No se tienen en cuenta los silencios por automatización, el solo de otras pistas ni los puntos tapados por otras regiones. Por eso, en caso de duda, la lista puede contener un pasaje más de los que se oyen.
 
@@ -1614,7 +1614,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | La propia voz se oye por duplicado o con eco | La voz llega a la vez por la interfaz y por el software. En A/V..., activa Monitorización directa por hardware o desactiva el Direct Monitor en la interfaz. |
 | AUTO MIX no se inicia | Desactiva el solo, termina la grabación en curso y pasa al modo Assist. Debe haber al menos una toma. |
 | AUTO MIX se ilumina en azul | La mezcla guardada ya no corresponde al proyecto. Vuelve a ejecutar AUTO MIX. |
-| Aviso de que la exportación recortaría (modo Manual) | Baja el fader del máster o activa "Normalizar" al exportar. |
+| Aviso de que la exportación saturaría (modo Manual) | Baja el fader del máster o activa "Normalizar" al exportar. |
 | Falta un plug-in en la lista | En el menú de la ranura, elige Volver a escanear plug-ins... Los instrumentos no se ofrecen nunca. |
 | Un plug-in hace que la app se cierre inesperadamente | El plug-in pasa a la lista de bloqueo en el siguiente inicio. Tras una actualización del plug-in, vuelve a escanear. |
 | El prompter no sigue la voz | Permite el reconocimiento de voz en macOS y activa el dictado. Con LANG ajusta el idioma del texto. |

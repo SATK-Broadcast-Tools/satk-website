@@ -202,7 +202,7 @@ Se il video ha più di due tracce audio, cosa frequente con gli MXF, compare la 
 
 - Metti una spunta su ogni traccia che ti serve. Nell'impostazione predefinita non è selezionata alcuna traccia.
 - Con la parentesi accanto a una coppia (1+2, 3+4 ecc.) crei due tracce mono come un'unica traccia stereo.
-- **Scegli per ogni riga il ruolo:** Nessun ruolo, Premix IT, Voce, Presa diretta, Musica, Ambiente, Stadio o Effetti. Il ruolo guida in seguito AUTO MIX ([capitolo 7](#k7)).
+- **Scegli per ogni riga il ruolo:** Premix IT, Voce, Presa diretta, Musica, Ambiente, Stadio o Effetti. Il ruolo guida in seguito AUTO MIX ([capitolo 7](#k7)).
 - **Importa** applica la scelta. Se invece chiudi la finestra, l'intera importazione viene annullata.
 
 I video con una o due tracce audio vengono importati senza domande e senza ruolo.
@@ -266,7 +266,7 @@ Si registra su ogni traccia armata. Più tracce possono essere armate contempora
 | IMPORT   | Importa                       | Porta un file audio su questa traccia                                                                                                           |
 | Ingresso | Selezione ingresso            | Ingresso dell'interfaccia che va sulla traccia                                                                                                  |
 
-Il tasto I compare solo sulle tracce voce e solo quando il monitoraggio hardware è disattivato.
+Il tasto I compare solo sulle tracce voce e solo quando l'ascolto hardware diretto è disattivato.
 
 Il tasto MM compare sulle tracce voce e di presa diretta. Tutte le tracce con MM formano un unico gruppo, voce e presa diretta insieme. Agisce da due tracce in su, allo stesso modo in ascolto e nell'esportazione. MM2 e MM3 danno a una traccia la precedenza sulle tracce con MM1. Su una traccia stereo contano entrambi i canali. Il cue verso lo speaker riceve le tracce senza questa attenuazione. Se MM non si può attivare, il sidechain della traccia dipenderebbe dal suo stesso gruppo ([sezione 8.6](#k8-6)); l'app lo segnala.
 
@@ -595,7 +595,7 @@ L'abbinamento avviene tramite il materiale sorgente: nastro, nome della clip e t
 - I take che si trovano su un punto di taglio modificato vengono divisi lì.
 - Il materiale nei segmenti rimossi dal montaggio viene rimosso.
 - Ogni nuovo punto del montaggio riceve un marker “Nuovo nel montaggio”. Lì bisogna registrare di nuovo.
-- L'audio del montaggio, cioè l'audio del video e le tracce del file video, non viene spostato. Carica poi la nuova versione del video: il suo audio viene ripreso di nuovo.
+- L'audio del montaggio, cioè l'audio del video e le tracce del file video, non viene spostato. Carica poi la nuova versione del video: il suo audio viene recuperato di nuovo.
 
 Al termine l'app indica quante regioni sono state spostate, divise e rimosse e quanti marker sono nuovi. Reconform è un singolo passo di annullamento.
 
@@ -1257,7 +1257,7 @@ La spunta “Normalizza a -23 LUFS (...)” porta il file alla loudness di desti
 
 ### 12.4 Video e MXF
 
-Nel gruppo **VIDEO** scegli **Video (MOV/MP4)** o **MXF (broadcast)**. È attiva l'opzione adatta al video caricato. L'immagine viene ripresa invariata e viene inserito il nuovo audio. Se è scelto un intervallo ([sezione 12.7](#k12-7)), entrambe le opzioni sono bloccate. L'inserimento del video si può interrompere con **Annulla** nella finestra di avanzamento: il file video iniziato viene eliminato, i file audio già scritti restano.
+Nel gruppo **VIDEO** scegli **Video (MOV/MP4)** o **MXF (broadcast)**. È attiva l'opzione adatta al video caricato. L'immagine resta invariata e viene inserito il nuovo audio. Se è scelto un intervallo ([sezione 12.7](#k12-7)), entrambe le opzioni sono bloccate. L'inserimento del video si può interrompere con **Annulla** nella finestra di avanzamento: il file video iniziato viene eliminato, i file audio già scritti restano.
 
 Per l'MXF ci sono impostazioni aggiuntive:
 
@@ -1312,21 +1312,21 @@ Nel gruppo **PER ALTRI PROGRAMMI** scegli gli allegati alla consegna.
 |------------------------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------|
 | Lista di montaggio per altre DAW (AES31, .adl) | Lista di montaggio per aprire il progetto in un'altra DAW                               | Progetto salvato, nessun intervallo |
 | Elenco musiche (CSV e PDF)                     | Elenco di tutti i brani musicali come tabella (CSV) e come PDF                          | almeno un brano musicale            |
-| Progetto per altre DAW con media (AAF, .aaf)   | File AAF con tutte le tracce e le clip più una cartella con le copie dei file audio     | Progetto salvato, nessun intervallo |
+| Progetto per altre DAW con media (AAF, .aaf)   | File AAF con tutte le tracce e le regioni più una cartella con le copie dei file audio     | Progetto salvato, nessun intervallo |
 | Dati cart per l'automazione radio (nel WAV del mix) | Dati cart nel file WAV del mix | **Mix audio** come WAV o MP2 (.wav) |
 
 **Progetto con media (AAF):** vengono creati il file `<Nome>.aaf` e accanto la cartella `<Nome>_AAF_Media` con le copie dei file audio usati. L'AAF rimanda a queste copie, quindi la cartella di consegna è completa.
 
 L'AAF contiene:
 
-- ogni traccia con le sue clip: posizione, punto di ingresso nel file sorgente e lunghezza;
-- il livello della clip compresa la linea di clip gain;
+- ogni traccia con le sue regioni: posizione, punto di ingresso nel file sorgente e lunghezza;
+- il livello delle regioni compresa la linea di clip gain;
 - dissolvenze e dissolvenze incrociate;
 - timecode iniziale e frame rate del progetto.
 
 Le tracce stereo vengono scritte come due tracce mono (sinistra e destra). Le forme di dissolvenza che AAF non conosce escono come dissolvenze lineari.
 
-Nell'AAF non ci sono fader, pan, automazione, plug-in e l'elaborazione integrata (moduli audio). Il mix si fa nel programma che riceve il file. Mancano le clip silenziate e le clip con una frequenza di campionamento diversa da quella del progetto. Ciò che è stato escluso o adattato è indicato nel messaggio dopo l'esportazione, per esempio “AAF scritto - 2 regioni escluse (mute, non salvate o con altra frequenza di campionamento)”. Se il progetto non è ancora salvato, compare “Salva prima il progetto: l'AAF rimanda ai suoi file audio.”
+Nell'AAF non ci sono fader, pan, automazione, plug-in e l'elaborazione integrata (moduli audio). Il mix si fa nel programma che riceve il file. Mancano le regioni silenziate e le regioni con una frequenza di campionamento diversa da quella del progetto. Ciò che è stato escluso o adattato è indicato nel messaggio dopo l'esportazione, per esempio “AAF scritto - 2 regioni escluse (mute, non salvate o con altra frequenza di campionamento)”. Se il progetto non è ancora salvato, compare “Salva prima il progetto: l'AAF rimanda ai suoi file audio.”
 
 **Elenco musiche:** elenca ogni brano musicale in ordine cronologico, per esempio per la dichiarazione a una società di gestione collettiva. Viene contata ogni regione su una traccia con il ruolo Musica. Le tracce mute o disattivate e le regioni silenziate vengono escluse. Silenziamenti tramite automazione, il solo di altre tracce e i punti coperti da altre regioni non vengono considerati. Nel dubbio l'elenco può quindi contenere un brano in più di quanto si sente.
 
@@ -1632,7 +1632,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Una traccia è sparita dopo l'apertura                             | È nascosta. Una linea blu sotto la traccia precedente indica il punto. Clic destro su un'intestazione di traccia, Mostra tutte le tracce. |
 | Una traccia è muta dopo l'eliminazione di un gruppo               | La sua uscita è su Nessuna uscita. Nel channel strip, sotto USCITA, scegli una nuova destinazione o annulla l'eliminazione con Cmd+Z. |
 | L'app è andata in crash                                           | Al successivo avvio scegli il ripristino. In caso di modifiche l'app salva ogni 30 secondi.                                                                                                |
-| Il supporto chiede il registro | Nel menu dell'app voyzSESSION PRO scegli Mostra il registro nel Finder. Il Finder seleziona il file `voyzSESSION.log`. |
+| L'assistenza chiede il registro | Nel menu dell'app voyzSESSION PRO scegli Mostra il registro nel Finder. Il Finder seleziona il file `voyzSESSION.log`. |
 | Più regioni si spostano insieme | Sono raggruppate (anelli di catena davanti al nome). Cmd+Shift+G scioglie il gruppo.  |
 | Lingua dell'interfaccia errata                                    | Scegli Impostazioni \> Generale \> Lingua e riavvia l'app.                                                                                                                                 |
 

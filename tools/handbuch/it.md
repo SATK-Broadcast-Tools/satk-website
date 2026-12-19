@@ -645,7 +645,7 @@ In modalità Assist il mix lo fa l'app. **AUTO MIX** (o Cmd+M) elabora la voce, 
 
 ### 7.1 Preparazione: profilo, stile di mix e ruoli
 
-In **PROGETTO...** \> Profilo di loudness stabilisci per quale norma consegni. Il profilo determina solo la consegna: la loudness di destinazione, il picco massimo ammesso (true peak) e la normalizzazione. Come suona il mix lo determina lo stile di mix (vedi sotto).
+In **PROGETTO...** \> Profilo di loudness stabilisci per quale norma consegni. Il profilo determina solo la consegna: la loudness obiettivo, il picco massimo ammesso (true peak) e la normalizzazione. Come suona il mix lo determina lo stile di mix (vedi sotto).
 
 | Gruppo    | Profilo                  | Loudness                      | True Peak        |
 |-----------|--------------------------|-------------------------------|------------------|
@@ -672,17 +672,17 @@ In **PROGETTO...** \> Profilo di loudness stabilisci per quale norma consegni. I
 
 L'impostazione predefinita è **Servizio / magazine**. Lo stile di mix imposta i valori di partenza, per esempio quanto il tappeto sta sotto la voce. Con **Trailer / promo** musica ed effetti guidano il mix e la voce sta sopra a distanza più ravvicinata.
 
-Con **Servizio / magazine** e **Trailer / promo** AUTO MIX abbassa musica e ambiente sotto la voce e la presa diretta in due modi. Una curva di volume riduce il livello e bande EQ dinamiche abbassano in più la gamma della voce. I bassi scendono quindi meno dei medi. Le bande ascoltano il bus AUX “Key voce”, che AUTO MIX crea a questo scopo ([sezione 8.6](#k8-6)). Con gli altri stili di mix agisce solo la curva di volume.
+Con **Servizio / magazine** e **Trailer / promo** AUTO MIX abbassa musica e ambiente sotto la voce e la presa diretta in due modi. Una curva di volume riduce il livello e bande EQ dinamiche abbassano inoltre la gamma di frequenze della voce. I bassi scendono quindi meno dei medi. Le bande ascoltano il bus AUX “Key voce”, che AUTO MIX crea a questo scopo ([sezione 8.6](#k8-6)). Con gli altri stili di mix agisce solo la curva di volume.
 
 **Stile di mix personale:** se uno stile di mix va bene nel complesso, ma dopo ogni AUTO MIX correggi sempre gli stessi fader, salva questa correzione come stile di mix personale. Conserva solo i rapporti di livello tra i ruoli, non il suono: EQ, compressore e il resto dell'elaborazione continuano a venire dai ruoli e dallo stile di mix su cui si basa.
 
 1. Scegli lo stile di mix più vicino a quello che vuoi e fai clic su **AUTO MIX**.
-2. Sposta i fader finché il bilanciamento è giusto, per esempio voce e presa diretta +2,5 dB, effetti -2 dB.
+2. Sposta i fader finché il bilanciamento non è giusto, per esempio voce e presa diretta +2,5 dB, effetti -2 dB.
 3. Fai clic sul tasto dello stile di mix e scegli **Salva come stile di mix personale...**. La finestra mostra per ogni ruolo la media dei suoi fader; lì puoi ancora cambiare i valori. Inserisci un nome e fai clic su **Salva**.
 
 In modalità Assist i fader tornano poi indietro di quel valore, di solito a 0: quella parte ora sta nello stile di mix e AUTO MIX la applica. In modalità Manual i fader restano dove sono; lo stile di mix personale ha effetto al prossimo AUTO MIX in modalità Assist.
 
-Gli stili di mix personali compaiono sotto **Stili di mix personali** nell'elenco del tasto accanto ad **AUTO MIX** e in **PROGETTO...** nella riga **Stile di mix**. Il tasto mostra allora il loro nome. Il progetto salva una copia dei valori e quindi suona uguale anche su un altro computer. **Mostra stili di mix personali nel Finder** apre la cartella con i file; da lì puoi passarli a un altro computer o eliminarli. Se salvi con un nome già esistente, l'app chiede se sostituirlo.
+Gli stili di mix personali compaiono sotto **Stili di mix personali** nell'elenco del tasto accanto ad **AUTO MIX** e in **PROGETTO...** nella riga **Stile di mix**. Il tasto mostra allora il nome dello stile scelto. Il progetto salva una copia dei valori e quindi suona uguale anche su un altro computer. **Mostra stili di mix personali nel Finder** apre la cartella con i file; da lì puoi passarli a un altro computer o eliminarli. Se salvi con un nome già esistente, l'app chiede se sostituirlo.
 
 I progetti salvati con i precedenti profili Trailer, Documentario, Sport, Podcast o Audiolibro si aprono con il profilo di loudness e lo stile di mix corrispondenti.
 
@@ -690,13 +690,13 @@ Ogni traccia ha inoltre bisogno di un ruolo. Il ruolo comunica all'automatismo c
 
 | Ruolo                     | Sigla | Livello rispetto alla voce | Elaborazione da parte dell'automatismo                                                  |
 |---------------------------|-------|----------------------------|-----------------------------------------------------------------------------------------|
-| Voce                      | VOCE  | Livello di riferimento     | La voce viene elaborata e il suo livello viene livellato                                |
+| Voce                      | VOCE  | Livello di riferimento     | La voce viene elaborata e livellata                                |
 | Presa diretta             | PD    | stesso volume (0 LU)       | Viene bilanciata rispetto alla voce, con una propria catena vocale                      |
 | Musica                    | MUS   | 4 LU più bassa             | Viene abbassata sotto la voce e la presa diretta                                        |
 | Effetti                   | FX    | 4 LU più bassi             | Vengono abbassati                                                                       |
 | Ambiente                  | AMB   | 14 LU più basso            | Viene abbassato                                                                         |
 | Stadio                    | STAD  | 5 LU più basso             | I salti di livello vengono compensati, ma la traccia non viene mai abbassata            |
-| Premix IT                 | IT    | invariato                  | Per un premix già pronto dal montaggio, si comporta come “Nessun ruolo”                 |
+| Premix IT                 | IT    | invariato                  | Per un premix già pronto proveniente dal montaggio, si comporta come “Nessun ruolo”                 |
 | Nessun ruolo              | RUOLO | invariato                  | Nessuna elaborazione                                                                    |
 
 Le nuove tracce hanno il ruolo Voce. Una traccia contributi mono diventa traccia voce con la voce di menu “Voce - rendi questa una traccia voce”. Senza traccia voce guida la presa diretta: musica e ambiente vengono allora abbassati sotto di essa. Dove non c'è musica, l'ambiente sta un po' più alto.
@@ -827,7 +827,7 @@ Ogni traccia, ogni gruppo e ogni bus AUX ha un'uscita. Un gruppo raccoglie le tr
 - **Nuovo gruppo** e **Nuovo AUX:** crea il bus e vi instrada la traccia
 - **Nessuna uscita:** la traccia non entra nel mix.
 
-Le destinazioni che creerebbero un anello di feedback sono bloccate e portano l'aggiunta “(creerebbe un anello di feedback)”. Se la traccia cliccata fa parte di più tracce selezionate, la scelta vale per tutte quelle selezionate. Così con **Nuovo gruppo** metti più tracce su un nuovo gruppo in un solo passo. Le uscite si cambiano solo in modalità Manual. In modalità Assist la prima voce **Modifica in Manual** passa alla modalità Manual. Ogni modifica si può annullare.
+Le destinazioni che creerebbero un anello di feedback sono bloccate e riportano l'indicazione “(creerebbe un anello di feedback)”. Se la traccia cliccata fa parte di più tracce selezionate, la scelta vale per tutte quelle selezionate. Così con **Nuovo gruppo** metti più tracce su un nuovo gruppo in un solo passo. Le uscite si cambiano solo in modalità Manual. In modalità Assist la prima voce **Modifica in Manual** passa alla modalità Manual. Ogni modifica si può annullare.
 
 **Gruppo nel gruppo:** anche gruppi e bus AUX hanno un campo sotto **USCITA**. Con esso instradi un gruppo in un altro gruppo o in un bus AUX. Un bus con **Nessuna uscita** non suona nel mix.
 
@@ -863,19 +863,19 @@ Anche un send pre-fader tace quando la traccia è in mute. In modalità Assist l
 
 ### 8.6 Sidechain
 
-Tramite un sidechain un plug-in o una banda EQ reagisce a un segnale diverso dal proprio. Un esempio: la musica si abbassa solo quando qualcuno parla. La sorgente è sempre il segnale che entra in un bus AUX o in un tuo gruppo. Una procedura tipica:
+Tramite un sidechain, un plug-in o una banda EQ reagisce a un segnale diverso dal proprio. Un esempio: la musica si abbassa solo quando qualcuno parla. La sorgente è sempre il segnale che entra in un bus AUX o in un tuo gruppo. Una procedura tipica:
 
 1.  Sulla traccia voce crea un send con **Nuovo AUX** e alzalo.
 2.  Imposta l'uscita del nuovo bus AUX su **Nessuna uscita**. Così non suona nel mix e serve solo come sorgente.
 3.  Nel plug-in o nella banda EQ della traccia musicale scegli questo bus AUX come sidechain.
 
-**Plug-in:** nella finestra di un plug-in su una traccia c'è in alto la riga **Sidechain**. Lì scegli **Nessun sidechain** o un bus. Se il plug-in non ha un ingresso sidechain, la selezione è bloccata. I bus che creerebbero un anello di feedback sono bloccati e portano l'aggiunta “(creerebbe un anello di feedback)”. La scelta si può annullare.
+**Plug-in:** nella finestra di un plug-in su una traccia c'è in alto la riga **Sidechain**. Lì scegli **Nessun sidechain** o un bus. Se il plug-in non ha un ingresso sidechain, la selezione è bloccata. I bus che creerebbero un anello di feedback sono bloccati e riportano l'indicazione “(creerebbe un anello di feedback)”. La scelta si può annullare.
 
-**Bande EQ:** campane e shelf nel modulo EQ di una traccia hanno il tasto **SC**. Il tasto sceglie che cosa ascolta il rilevatore della banda: **Segnale proprio della banda** o un bus. Il sidechain agisce insieme a **DYN** ([sezione 9.3](#k9-3)). Nel menu **ANALYZER** la voce **SC** mostra lo spettro del sidechain come linea tratteggiata nel colore della banda, sulla stessa scala del threshold. **SC** si imposta solo in modalità Manual. Su gruppi, bus AUX e master il tasto non c'è.
+**Bande EQ:** le campane e gli shelf nel modulo EQ di una traccia hanno il tasto **SC**. Il tasto sceglie che cosa ascolta il rilevatore della banda: **Segnale proprio della banda** o un bus. Il sidechain agisce insieme a **DYN** ([sezione 9.3](#k9-3)). Nel menu **ANALYZER** la voce **SC** mostra lo spettro del sidechain come linea tratteggiata nel colore della banda, sulla stessa scala del threshold. **SC** si imposta solo in modalità Manual. Su gruppi, bus AUX e master il tasto non c'è.
 
 Se un bus viene eliminato, tutti i plug-in e le bande EQ che lo ascoltano perdono il loro sidechain. Nelle bande EQ si disattiva anche **DYN**.
 
-**Key voce di AUTO MIX:** con gli stili di mix **Servizio / magazine** e **Trailer / promo** AUTO MIX crea il bus AUX “Key voce” senza uscita se il progetto contiene musica o ambiente. Tutte le tracce voce e di presa diretta lo alimentano con un send pre-fader a 0 dB. Sulle tracce di musica e ambiente AUTO MIX assegna nel modulo EQ quattro campane dinamiche a 500 Hz, 1 kHz, 2 kHz e 4 kHz, che ascoltano questo bus. Le bande completano il ducking nell'automazione del volume ([sezione 7.1](#k7-1)). Non ricevono queste bande le tracce di effetti né le tracce di cui conservi l'automazione con **Mantieni i miei**. In modalità Assist vedi le bande con clic destro su **EQ** \> **Visualizza...**, in modalità Manual puoi modificarle. Con un altro stile di mix il successivo AUTO MIX rimuove le bande. Il bus AUX resta finché non lo elimini.
+**Key voce di AUTO MIX:** con gli stili di mix **Servizio / magazine** e **Trailer / promo** AUTO MIX crea il bus AUX “Key voce” senza uscita se il progetto contiene musica o ambiente. Tutte le tracce voce e di presa diretta lo alimentano con un send pre-fader a 0 dB. Sulle tracce di musica e ambiente AUTO MIX imposta nel modulo EQ quattro campane dinamiche a 500 Hz, 1 kHz, 2 kHz e 4 kHz, che ascoltano questo bus. Le bande completano il ducking nell'automazione del volume ([sezione 7.1](#k7-1)). Non ricevono queste bande le tracce di effetti né le tracce di cui conservi l'automazione con **Mantieni i miei**. In modalità Assist vedi le bande con clic destro su **EQ** \> **Visualizza...**, in modalità Manual puoi modificarle. Con un altro stile di mix il successivo AUTO MIX rimuove le bande. Il bus AUX resta finché non lo elimini.
 
 ### 8.7 VCA e Link
 
@@ -994,7 +994,7 @@ Si aggiungono il pulsante on/off della banda e **SOLO**. SOLO (oppure Alt+clic s
 
 Gruppo **DYNAMICS**: con **DYN** campane e shelf diventano dinamici. La banda reagisce allora al livello e abbassa una frequenza, per esempio, solo quando diventa troppo forte. Controlli: **RANGE** (da -24 a +24 dB), **THRESHOLD** (da -80 a 0 dB), **ATTACK** (da 0,1 a 500 ms), **RELEASE** (da 5 ms a 5 s). Con **AUTO** il tempo di rilascio si adatta al materiale e il controllo RELEASE resta inattivo.
 
-**Sidechain:** con **SC** la banda dinamica ascolta un bus AUX invece del proprio segnale. Il menu offre “Segnale proprio della banda” e i bus AUX esistenti. Un bus che creerebbe un anello di feedback è bloccato e porta l'aggiunta “(creerebbe un anello di feedback)”. Senza bus AUX compare “Nessun bus AUX”. SC agisce insieme a DYN. La riga accanto ai controlli dice allora per esempio “Il rilevatore ascolta ... (sidechain)”. Nell'analizzatore il livello del sidechain compare come linea tratteggiata nel colore della banda, con la scritta SC. Il sidechain esiste sulle tracce, non su gruppi e master. Come si crea un bus AUX è spiegato nel capitolo 8.
+**Sidechain:** con **SC** la banda dinamica ascolta un bus AUX invece del proprio segnale. Il menu offre “Segnale proprio della banda” e i bus AUX esistenti. Un bus che creerebbe un anello di feedback è bloccato e riporta l'indicazione “(creerebbe un anello di feedback)”. Senza bus AUX compare “Nessun bus AUX”. SC agisce insieme a DYN. La riga accanto ai controlli dice allora per esempio “Il rilevatore ascolta ... (sidechain)”. Nell'analizzatore il livello del sidechain compare come linea tratteggiata nel colore della banda, con la scritta SC. Il sidechain esiste sulle tracce, non su gruppi e master. Come si crea un bus AUX è spiegato nel capitolo 8.
 
 **Analizzatore:** mostra livelli di banda a 1/6 di ottava. Il menu **ANALYZER** offre:
 
@@ -1257,7 +1257,7 @@ La lista di montaggio per altre DAW si trova nel gruppo **PER ALTRI PROGRAMMI** 
 
 ### 12.3 Normalizzare
 
-La spunta “Normalizza a -23 LUFS (...)” porta il file alla loudness di destinazione del profilo e limita i picchi con un limiter true peak. Il valore nell'etichetta dipende dal profilo. Con il profilo Studio 0 dB si normalizza invece a un livello di picco di 0 dBTP.
+La spunta “Normalizza a -23 LUFS (...)” porta il file alla loudness obiettivo del profilo e limita i picchi con un limiter true peak. Il valore nell'etichetta dipende dal profilo. Con il profilo Studio 0 dB si normalizza invece a un livello di picco di 0 dBTP.
 
 - In modalità Assist normalizza già AUTO MIX. L'esportazione restituisce il mix finito.
 - In modalità Manual si normalizza solo se la spunta è attiva. Una riga nella finestra indica di quanto il file si scosterà allora dal tuo ascolto.

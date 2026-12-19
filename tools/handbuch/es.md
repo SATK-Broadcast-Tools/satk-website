@@ -645,7 +645,7 @@ En el modo Assist, la app se encarga de la mezcla. **AUTO MIX** (o Cmd+M) proces
 
 ### 7.1 Preparación: perfil, estilo de mezcla y roles
 
-En **PROYECTO...** \> Perfil de sonoridad fijas para qué norma entregas. El perfil determina solo la entrega: la sonoridad objetivo, el pico máximo admisible (true peak) y la normalización. Cómo suena la mezcla lo determina el estilo de mezcla (ver más abajo).
+En **PROYECTO...** \> Perfil de sonoridad eliges la norma para la que entregas. El perfil determina solo la entrega: la sonoridad objetivo, el pico máximo admisible (true peak) y la normalización. Cómo suena la mezcla lo determina el estilo de mezcla (ver más abajo).
 
 | Grupo | Perfil | Sonoridad | True peak |
 |---|---|---|---|
@@ -670,30 +670,30 @@ En **PROYECTO...** \> Perfil de sonoridad fijas para qué norma entregas. El per
 | Podcast / tertulia | PODCAST |
 | Audiolibro / radioteatro | AUDIOLIBRO |
 
-El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, y el locutor queda más cerca por encima.
+El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, y la voz queda por encima, pero a menor distancia.
 
-Con **Reportaje / magacín** y **Tráiler / promo**, el AUTO MIX baja la música y el ambiente bajo la voz y el sonido directo de dos maneras. Una curva de volumen reduce el nivel y unas bandas de EQ dinámicas bajan además el rango de la voz. Por eso los graves bajan menos que los medios. Las bandas escuchan el bus AUX "Key de voz", que el AUTO MIX crea para ello ([sección 8.6](#k8-6)). Con los demás estilos de mezcla solo actúa la curva de volumen.
+Con **Reportaje / magacín** y **Tráiler / promo**, AUTO MIX baja la música y el ambiente por debajo de la voz y el sonido directo de dos maneras. Una curva de volumen reduce el nivel y unas bandas de EQ dinámicas bajan además el rango de frecuencias de la voz. Por eso los graves bajan menos que los medios. Las bandas escuchan el bus AUX "Key de voz", que AUTO MIX crea para ello ([sección 8.6](#k8-6)). Con los demás estilos de mezcla solo actúa la curva de volumen.
 
 **Estilo de mezcla propio:** si un estilo de mezcla te sirve en lo esencial, pero corriges los mismos faders después de cada AUTO MIX, guarda esa corrección como estilo de mezcla propio. Solo conserva las relaciones de nivel entre los roles, no el sonido: el ecualizador, el compresor y el resto del procesado siguen viniendo de los roles y del estilo de mezcla en el que se basa.
 
 1. Elige el estilo de mezcla más cercano a lo que buscas y haz clic en **AUTO MIX**.
-2. Mueve los faders hasta que el equilibrio sea el correcto, por ejemplo locutor y sonido directo +2,5 dB, efectos -2 dB.
+2. Mueve los faders hasta que el equilibrio sea el correcto, por ejemplo voz y sonido directo +2,5 dB, efectos -2 dB.
 3. Haz clic en el botón del estilo de mezcla y elige **Guardar como estilo de mezcla propio...**. La ventana muestra para cada rol la media de sus faders; ahí todavía puedes cambiar los valores. Escribe un nombre y haz clic en **Guardar**.
 
 En el modo Assist, los faders retroceden después ese valor, normalmente hasta 0: esa parte está ahora en el estilo de mezcla y AUTO MIX la aplica. En el modo Manual los faders se quedan donde están; el estilo de mezcla propio se aplica en el próximo AUTO MIX en el modo Assist.
 
-Los estilos de mezcla propios aparecen en **Estilos de mezcla propios** en la lista del botón junto a **AUTO MIX** y en **PROYECTO...**, en la fila **Estilo de mezcla**. El botón muestra entonces su nombre. El proyecto guarda una copia de los valores y por eso suena igual en otro ordenador. **Mostrar estilos de mezcla propios en el Finder** abre la carpeta con los archivos; desde ahí puedes pasarlos a otro ordenador o eliminarlos. Si guardas con un nombre que ya existe, la app pregunta si debe reemplazarlo.
+Los estilos de mezcla propios aparecen en **Estilos de mezcla propios** en la lista del botón junto a **AUTO MIX** y en **PROYECTO...**, en la fila **Estilo de mezcla**. El botón muestra entonces el nombre del estilo elegido. El proyecto guarda una copia de los valores y por eso suena igual en otro ordenador. **Mostrar estilos de mezcla propios en el Finder** abre la carpeta con los archivos; desde ahí puedes pasarlos a otro ordenador o eliminarlos. Si guardas con un nombre que ya existe, la app pregunta si debe reemplazarlo.
 
 Los proyectos guardados con los antiguos perfiles Trailer, Documental, Deportes, Podcast o Audiolibro se abren con el perfil de sonoridad y el estilo de mezcla correspondientes.
 
 Además, cada pista necesita un rol. El rol indica al automatismo qué hay en la pista. Lo eliges con el botón de rol de la cabecera de pista o en el mezclador.
 
-| Rol | Abreviatura | Nivel respecto al locutor | Procesamiento del automatismo |
+| Rol | Abreviatura | Nivel respecto a la voz | Procesamiento del automatismo |
 |---|---|---|---|
 | Voz | VOZ | Nivel de referencia | La voz se procesa y se nivela |
-| Sonido directo | SD | igual de alto (0 LU) | Se nivela respecto al locutor, cadena de voz propia |
-| Música | MUS | 4 LU más bajo | Se baja bajo el locutor y el sonido directo |
-| Efectos | FX | 4 LU más bajo | Se baja |
+| Sonido directo | SD | igual de alto (0 LU) | Se nivela respecto a la voz, con cadena de voz propia |
+| Música | MUS | 4 LU más bajo | Se baja por debajo de la voz y el sonido directo |
+| Efectos | FX | 4 LU más bajo | Se bajan |
 | Ambiente | AMB | 14 LU más bajo | Se baja |
 | Estadio | EST | 5 LU más bajo | Se compensan los saltos de nivel, pero la pista nunca se baja |
 | Premezcla IT | IT | sin cambios | Para una premezcla terminada procedente del montaje; se comporta como "Sin rol" |
@@ -827,7 +827,7 @@ Cada pista, cada grupo y cada bus AUX tiene una salida. Un grupo reúne las pist
 - **Nuevo grupo** y **Nuevo AUX:** crea el bus y dirige la pista a él
 - **Sin salida:** la pista no entra en la mezcla.
 
-Los destinos que crearían un bucle de realimentación están bloqueados y llevan el añadido "(crearía un bucle de realimentación)". Si la pista en la que haces clic forma parte de varias pistas marcadas, la elección vale para todas las marcadas. Así, con **Nuevo grupo** pones varias pistas en un grupo nuevo en un solo paso. Las salidas solo se cambian en el modo Manual. En el modo Assist, la primera opción, **Editar en Manual**, pasa al modo Manual. Cada cambio se puede deshacer.
+Los destinos que crearían un bucle de realimentación están bloqueados y llevan la indicación "(crearía un bucle de realimentación)". Si la pista en la que haces clic forma parte de varias pistas marcadas, la elección vale para todas las marcadas. Así, con **Nuevo grupo** pones varias pistas en un grupo nuevo en un solo paso. Las salidas solo se cambian en el modo Manual. En el modo Assist, la primera opción, **Editar en Manual**, pasa al modo Manual. Cada cambio se puede deshacer.
 
 **Grupo dentro de grupo:** los grupos y los buses AUX también tienen un campo bajo **SALIDA**. Con él diriges un grupo a otro grupo o a un bus AUX. Un bus con **Sin salida** no suena en la mezcla.
 
@@ -869,13 +869,13 @@ Con un sidechain, un plug-in o una banda de EQ reacciona a una señal distinta d
 2.  Pon la salida del nuevo bus AUX en **Sin salida**. Así no suena en la mezcla y solo sirve de fuente.
 3.  En el plug-in o en la banda de EQ de la pista de música, elige este bus AUX como sidechain.
 
-**Plug-ins:** en la ventana de un plug-in de una pista, arriba, está la línea **Sidechain**. Allí eliges **Sin sidechain** o un bus. Si el plug-in no tiene entrada sidechain, la selección está bloqueada. Los buses que crearían un bucle de realimentación están bloqueados y llevan el añadido "(crearía un bucle de realimentación)". La elección se puede deshacer.
+**Plug-ins:** en la ventana de un plug-in de una pista, arriba, está la línea **Sidechain**. Allí eliges **Sin sidechain** o un bus. Si el plug-in no tiene entrada sidechain, la selección está bloqueada. Los buses que crearían un bucle de realimentación están bloqueados y llevan la indicación "(crearía un bucle de realimentación)". La elección se puede deshacer.
 
-**Bandas de EQ:** las campanas y los shelves del módulo EQ de una pista tienen el botón **SC**. Elige a qué escucha el detector de la banda: **Señal propia de la banda** o un bus. El sidechain actúa junto con **DYN** ([sección 9.3](#k9-3)). En el menú **ANALYZER**, la opción **SC** muestra el espectro del sidechain como línea discontinua del color de la banda, en la misma escala que el threshold. **SC** solo se ajusta en el modo Manual. En grupos, buses AUX y máster no existe este botón.
+**Bandas de EQ:** las campanas y los shelves del módulo EQ de una pista tienen el botón **SC**. Con él eliges qué escucha el detector de la banda: **Señal propia de la banda** o un bus. El sidechain actúa junto con **DYN** ([sección 9.3](#k9-3)). En el menú **ANALYZER**, la opción **SC** muestra el espectro del sidechain como línea discontinua del color de la banda, en la misma escala que el threshold. **SC** solo se ajusta en el modo Manual. En grupos, buses AUX y máster no existe este botón.
 
 Si se elimina un bus, todos los plug-ins y bandas de EQ que lo escuchan pierden su sidechain. En las bandas de EQ se desactiva además **DYN**.
 
-**Key de voz del AUTO MIX:** con los estilos de mezcla **Reportaje / magacín** y **Tráiler / promo**, el AUTO MIX crea el bus AUX "Key de voz" sin salida si el proyecto contiene música o ambiente. Todas las pistas de voz y de sonido directo lo alimentan mediante un envío pre-fader a 0 dB. En las pistas de música y ambiente, el AUTO MIX coloca en el módulo EQ cuatro campanas dinámicas a 500 Hz, 1 kHz, 2 kHz y 4 kHz que escuchan este bus. Las bandas complementan el ducking de la automatización de volumen ([sección 7.1](#k7-1)). No reciben esas bandas las pistas de efectos ni las pistas cuya automatización conservas con **Mantener las mías**. En el modo Assist ves las bandas con un clic derecho en **EQ** \> **Ver...**; en el modo Manual puedes cambiarlas. Con otro estilo de mezcla, el siguiente AUTO MIX quita las bandas. El bus AUX se mantiene hasta que lo eliminas.
+**Key de voz de AUTO MIX:** con los estilos de mezcla **Reportaje / magacín** y **Tráiler / promo**, AUTO MIX crea el bus AUX "Key de voz" sin salida si el proyecto contiene música o ambiente. Todas las pistas de voz y de sonido directo lo alimentan mediante un envío pre-fader a 0 dB. En las pistas de música y ambiente, AUTO MIX coloca en el módulo EQ cuatro campanas dinámicas a 500 Hz, 1 kHz, 2 kHz y 4 kHz que escuchan este bus. Las bandas complementan el ducking de la automatización de volumen ([sección 7.1](#k7-1)). No reciben esas bandas las pistas de efectos ni las pistas cuya automatización conservas con **Mantener las mías**. En el modo Assist ves las bandas con un clic derecho en **EQ** \> **Ver...**; en el modo Manual puedes cambiarlas. Con otro estilo de mezcla, el siguiente AUTO MIX quita las bandas. El bus AUX se mantiene hasta que lo elimines.
 
 ### 8.7 VCA y Links
 
@@ -994,7 +994,7 @@ Además están el botón de encendido de la banda y **SOLO**. SOLO (o Alt+clic e
 
 Grupo **DYNAMICS**: las campanas y los shelves se pueden hacer dinámicos con **DYN**. La banda reacciona entonces al nivel y baja una frecuencia, por ejemplo, solo cuando se vuelve demasiado alta. Controles: **RANGE** (-24 a +24 dB), **THRESHOLD** (-80 a 0 dB), **ATTACK** (0,1 a 500 ms), **RELEASE** (5 ms a 5 s). Con **AUTO**, el tiempo de liberación se adapta al material y el control RELEASE queda en reposo.
 
-**Sidechain:** con **SC**, la banda dinámica escucha un bus AUX en lugar de su propia señal. El menú ofrece "Señal propia de la banda" y los buses AUX existentes. Un bus que crearía un bucle de realimentación está bloqueado y lleva el añadido "(crearía un bucle de realimentación)". Sin bus AUX aparece "Ningún bus AUX". SC actúa junto con DYN. La línea junto a los controles dice entonces, por ejemplo, "El detector escucha ... (sidechain)". En el analizador, el nivel del sidechain aparece como línea discontinua del color de la banda, rotulada SC. El sidechain existe en las pistas, no en grupos ni en el máster. Cómo crear un bus AUX se explica en el capítulo 8.
+**Sidechain:** con **SC**, la banda dinámica escucha un bus AUX en lugar de su propia señal. El menú ofrece "Señal propia de la banda" y los buses AUX existentes. Un bus que crearía un bucle de realimentación está bloqueado y lleva la indicación "(crearía un bucle de realimentación)". Sin bus AUX aparece "Ningún bus AUX". SC actúa junto con DYN. La línea junto a los controles dice entonces, por ejemplo, "El detector escucha ... (sidechain)". En el analizador, el nivel del sidechain aparece como línea discontinua del color de la banda, rotulada SC. El sidechain existe en las pistas, no en grupos ni en el máster. Cómo crear un bus AUX se explica en el capítulo 8.
 
 **Analizador:** muestra niveles por bandas de sexto de octava. El menú **ANALYZER** ofrece:
 

@@ -670,19 +670,19 @@ Under **PROJECT...** \> Loudness profile you specify which standard you deliver 
 | Podcast / talk          | PODCAST    |
 | Audiobook / radio drama | AUDIOBOOK  |
 
-The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, and the voice sits closer on top.
+The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, and the voice sits above them by a smaller margin.
 
-With **Report / magazine** and **Trailer / promo**, the AUTO MIX lowers music and atmosphere under voice and production sound in two ways. A volume curve reduces the level, and dynamic EQ bands additionally lower the range of the voice. As a result, the bass drops less than the mids. The bands listen to the AUX bus "Voice key", which the AUTO MIX creates for this purpose ([Section 8.6](#k8-6)). With the other mix styles, only the volume curve is used.
+With **Report / magazine** and **Trailer / promo**, the AUTO MIX lowers music and atmosphere under voice and production sound in two ways. A volume curve reduces the level, and dynamic EQ bands also lower the frequency range of the voice. As a result, the bass drops less than the mids. The bands listen to the AUX bus "Voice key", which the AUTO MIX creates for this purpose ([Section 8.6](#k8-6)). With the other mix styles, only the volume curve is used.
 
-**Own mix style:** If a mix style is basically right but you correct the same faders after every AUTO MIX, save that correction as an own mix style. It only keeps the level ratios between the roles, not the sound: EQ, compressor and the rest of the processing still come from the roles and from the mix style it builds on.
+**Your own mix style:** If a mix style is basically right but you correct the same faders after every AUTO MIX, save that correction as your own mix style. It only keeps the level ratios between the roles, not the sound: EQ, compressor and the rest of the processing still come from the roles and from the mix style it builds on.
 
 1. Choose the mix style closest to what you want and click **AUTO MIX**.
 2. Move the faders until the balance is right, for example voice and production sound +2.5 dB, effects -2 dB.
 3. Click the mix style button and choose **Save as own mix style...**. The window shows the average fader value per role; you can still change the values there. Enter a name and click **Save**.
 
-In Assist mode the faders then go back by that value, usually to 0: the share is now part of the mix style, and AUTO MIX applies it. In Manual mode the faders stay where they are; the own mix style takes effect at the next AUTO MIX in Assist mode.
+In Assist mode the faders then go back by that value, usually to 0: that amount is now part of the mix style, and AUTO MIX applies it. In Manual mode the faders stay where they are; your own mix style takes effect at the next AUTO MIX in Assist mode.
 
-Own mix styles are listed under **Own mix styles** in the list of the button next to **AUTO MIX** and under **PROJECT...** in the **Mix style** row. The button then shows their name. The project stores a copy of the values, so it sounds the same on another computer. **Show own mix styles in Finder** opens the folder with the files; from there you can pass them on to another computer or delete them. If you save under an existing name, the app asks whether to replace it.
+Your own mix styles are listed under **Own mix styles** in the list of the button next to **AUTO MIX** and under **PROJECT...** in the **Mix style** row. The button then shows the name of the selected style. The project stores a copy of the values, so it sounds the same on another computer. **Show own mix styles in Finder** opens the folder with the files; from there you can pass them on to another computer or delete them. If you save under an existing name, the app asks whether to replace it.
 
 Projects saved with the earlier profiles Trailer, Documentary, Sports, Podcast or Audiobook open with the matching loudness profile and the matching mix style.
 
@@ -691,7 +691,7 @@ Each track also needs a role. It tells the automatic mix what is on the track. Y
 | Role                     | Abbreviation | Level relative to the voice      | Processing by the automatic mix                                                    |
 |--------------------------|--------------|----------------------------------|------------------------------------------------------------------------------------|
 | Voice                    | VOICE        | Reference level                  | The voice is processed and leveled                                                 |
-| Production sound         | DIAL         | equally loud (0 LU)              | Leveled against the voice, own voice chain                                         |
+| Production sound         | DIAL         | equally loud (0 LU)              | Leveled to match the voice, with its own voice chain                                         |
 | Music                    | MUS          | 4 LU quieter                     | Lowered under voice and production sound                                           |
 | Effects                  | FX           | 4 LU quieter                     | Lowered                                                                            |
 | Atmosphere               | ATMO         | 14 LU quieter                    | Lowered                                                                            |
@@ -827,7 +827,7 @@ Every track, every group and every AUX bus has an output. A group collects the t
 - **New Group** and **New AUX:** creates the bus and routes the track to it
 - **No Output:** the track does not go into the mix.
 
-Destinations that would create a feedback loop are locked and carry the addition "(would create a feedback loop)". If the clicked track belongs to several selected tracks, the choice applies to all selected tracks. This way, **New Group** puts several tracks on a new group in one step. You change outputs only in Manual mode. In Assist mode the first item, **Edit in Manual**, switches to Manual mode. Every change can be undone.
+Destinations that would create a feedback loop are locked and marked "(would create a feedback loop)". If the clicked track belongs to several selected tracks, the choice applies to all selected tracks. This way, **New Group** puts several tracks on a new group in one step. You change outputs only in Manual mode. In Assist mode the first item, **Edit in Manual**, switches to Manual mode. Every change can be undone.
 
 **Group in group:** Groups and AUX buses also have a field below **OUTPUT**. With it you route a group into another group or an AUX bus. A bus with **No Output** is not heard in the mix.
 
@@ -869,13 +869,13 @@ With a sidechain, a plugin or an EQ band reacts to a signal other than its own. 
 2.  Set the output of the new AUX bus to **No Output**. It is then not heard in the mix and serves only as a source.
 3.  In the plugin or the EQ band of the music track, choose this AUX bus as the sidechain.
 
-**Plugins:** In the window of a plugin on a track, the **Sidechain** line is at the top. There you choose **No sidechain** or a bus. If the plugin has no sidechain input, the selection is locked. Buses that would create a feedback loop are locked and carry the addition "(would create a feedback loop)". The choice can be undone.
+**Plugins:** In the window of a plugin on a track, the **Sidechain** line is at the top. There you choose **No sidechain** or a bus. If the plugin has no sidechain input, the selection is locked. Buses that would create a feedback loop are locked and marked "(would create a feedback loop)". The choice can be undone.
 
 **EQ bands:** Bells and shelves in the EQ module of a track have the **SC** button. It chooses what the band's detector listens to: **Own band signal** or a bus. The sidechain works together with **DYN** ([Section 9.3](#k9-3)). In the **ANALYZER** menu, the **SC** item shows the spectrum of the sidechain as a dashed line in the color of the band, on the same scale as the threshold. You set **SC** only in Manual mode. Groups, AUX buses and the master do not have this button.
 
 If a bus is deleted, all plugins and EQ bands that listen to it lose their sidechain. For EQ bands, **DYN** is switched off as well.
 
-**Voice key of the AUTO MIX:** With the mix styles **Report / magazine** and **Trailer / promo**, the AUTO MIX creates the AUX bus "Voice key" without an output if the project contains music or atmosphere. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX assigns four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. The bands complement the ducking in the volume automation ([Section 7.1](#k7-1)). Effects tracks do not get such bands, nor do tracks whose automation you leave in place with **Keep mine**. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
+**Voice key of the AUTO MIX:** With the mix styles **Report / magazine** and **Trailer / promo**, the AUTO MIX creates the AUX bus "Voice key" without an output if the project contains music or atmosphere. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX sets up four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. The bands complement the ducking in the volume automation ([Section 7.1](#k7-1)). Effects tracks do not get such bands, nor do tracks whose automation you leave in place with **Keep mine**. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
 
 ### 8.7 VCA and links
 
@@ -994,7 +994,7 @@ In addition there are the band's on/off button and **SOLO**. SOLO (or Alt-click 
 
 **DYNAMICS** group: Bells and shelves can be made dynamic with **DYN**. The band then reacts to the level and, for example, lowers a frequency only when it becomes too loud. Controls: **RANGE** (-24 to +24 dB), **THRESHOLD** (-80 to 0 dB), **ATTACK** (0.1 to 500 ms), **RELEASE** (5 ms to 5 s). With **AUTO** the release time adapts to the material, and the RELEASE control is then idle.
 
-**Sidechain:** With **SC** the dynamic band listens to an AUX bus instead of its own signal. The menu offers "Own band signal" and the existing AUX buses. A bus that would create a feedback loop is locked and carries the addition "(would create a feedback loop)". Without an AUX bus it says "No AUX bus". SC works together with DYN. The line next to the controls then reads, for example, "Detector listens to ... (sidechain)". In the analyzer the level of the sidechain appears as a dashed line in the color of the band, labeled SC. Sidechain is available on tracks, not on groups and the master. Chapter 8 describes how to create an AUX bus.
+**Sidechain:** With **SC** the dynamic band listens to an AUX bus instead of its own signal. The menu offers "Own band signal" and the existing AUX buses. A bus that would create a feedback loop is locked and marked "(would create a feedback loop)". Without an AUX bus it says "No AUX bus". SC works together with DYN. The line next to the controls then reads, for example, "Detector listens to ... (sidechain)". In the analyzer the level of the sidechain appears as a dashed line in the color of the band, labeled SC. Sidechain is available on tracks, not on groups and the master. Chapter 8 describes how to create an AUX bus.
 
 **Analyzer:** It shows sixth-octave band levels. The **ANALYZER** menu offers:
 

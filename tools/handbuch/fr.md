@@ -659,7 +659,7 @@ Sous **PROJET...** \> Profil de loudness, vous définissez la norme pour laquell
 | Autres    | Livre audio             | -18 LUFS                 | -3 dBTP            |
 | Autres    | Studio 0 dB             | pas de cible de loudness | crête à 0 dBTP     |
 
-**Style de mixage :** il définit la façon dont l'AUTO MIX pondère les pistes, indépendamment du profil de loudness. Vous le choisissez avec la touche à côté de **AUTO MIX** dans la barre de transport ou sous **PROJET...** à la ligne **Style de mixage**. Un changement peut être annulé.
+**Style de mixage :** il définit la façon dont l'AUTO MIX pondère les pistes, indépendamment du profil de loudness. Vous le choisissez avec la touche à côté d'**AUTO MIX** dans la barre de transport ou sous **PROJET...** à la ligne **Style de mixage**. Un changement peut être annulé.
 
 | Style de mixage             | Touche de la barre |
 |-----------------------------|--------------------|
@@ -670,19 +670,19 @@ Sous **PROJET...** \> Profil de loudness, vous définissez la norme pour laquell
 | Podcast / talk              | PODCAST            |
 | Livre audio / fiction radio | LIVRE AUDIO        |
 
-Le réglage par défaut est **Reportage / magazine**. Le style de mixage fixe les valeurs de départ, par exemple la distance entre le tapis et la voix. Avec **Bande-annonce / promo**, la musique et les effets mènent, et la voix se place plus près au-dessus.
+Le réglage par défaut est **Reportage / magazine**. Le style de mixage fixe les valeurs de départ, par exemple de combien le tapis se situe sous la voix. Avec **Bande-annonce / promo**, la musique et les effets mènent, et la voix se place au-dessus avec un écart plus faible.
 
-Avec **Reportage / magazine** et **Bande-annonce / promo**, l'AUTO MIX abaisse la musique et l'ambiance sous la voix et le son direct de deux façons. Une courbe de volume réduit le niveau, et des bandes d'EQ dynamiques abaissent en plus la plage de la voix. Les basses baissent donc moins que les médiums. Les bandes écoutent le bus AUX « Key voix », que l'AUTO MIX crée à cet effet ([section 8.6](#k8-6)). Avec les autres styles de mixage, seule la courbe de volume agit.
+Avec **Reportage / magazine** et **Bande-annonce / promo**, l'AUTO MIX abaisse la musique et l'ambiance sous la voix et le son direct de deux façons. Une courbe de volume réduit le niveau, et des bandes d'EQ dynamiques abaissent en plus la plage de fréquences de la voix. Les basses baissent donc moins que les médiums. Les bandes écoutent le bus AUX « Key voix », que l'AUTO MIX crée à cet effet ([section 8.6](#k8-6)). Avec les autres styles de mixage, seule la courbe de volume agit.
 
-**Style de mixage personnel :** si un style de mixage vous convient dans l'ensemble, mais que vous corrigez les mêmes faders après chaque AUTO MIX, enregistrez cette correction comme style de mixage personnel. Il ne retient que les rapports de niveau entre les rôles, pas le son : l'égaliseur, le compresseur et le reste du traitement viennent toujours des rôles et du style de mixage sur lequel il repose.
+**Style de mixage personnel :** si un style de mixage vous convient dans l'ensemble, mais que vous corrigiez les mêmes faders après chaque AUTO MIX, enregistrez cette correction comme style de mixage personnel. Il ne retient que les rapports de niveau entre les rôles, pas le son : l'égaliseur, le compresseur et le reste du traitement viennent toujours des rôles et du style de mixage sur lequel il repose.
 
 1. Choisissez le style de mixage le plus proche de ce que vous voulez et cliquez sur **AUTO MIX**.
 2. Déplacez les faders jusqu'à ce que l'équilibre soit bon, par exemple voix et son direct +2,5 dB, effets -2 dB.
 3. Cliquez sur la touche du style de mixage et choisissez **Enregistrer comme style de mixage personnel...**. La fenêtre indique pour chaque rôle la moyenne de ses faders ; vous pouvez encore modifier les valeurs. Saisissez un nom et cliquez sur **Enregistrer**.
 
-En mode Assist, les faders reculent ensuite de cette valeur, le plus souvent jusqu'à 0 : la part se trouve désormais dans le style de mixage, et l'AUTO MIX l'applique. En mode Manual, les faders restent en place ; le style de mixage personnel s'applique au prochain AUTO MIX en mode Assist.
+En mode Assist, les faders sont ensuite ramenés de cette valeur, le plus souvent à 0 : cette part est désormais intégrée au style de mixage, et l'AUTO MIX l'applique. En mode Manual, les faders restent en place ; le style de mixage personnel s'applique au prochain AUTO MIX en mode Assist.
 
-Les styles de mixage personnels figurent sous **Styles de mixage personnels** dans la liste de la touche à côté de **AUTO MIX** et sous **PROJET...** à la ligne **Style de mixage**. La touche affiche alors leur nom. Le projet enregistre une copie des valeurs et sonne donc de la même façon sur un autre ordinateur. **Afficher les styles de mixage personnels dans le Finder** ouvre le dossier des fichiers ; de là, vous pouvez les transmettre à un autre ordinateur ou les supprimer. Si vous enregistrez sous un nom existant, l'app demande s'il faut le remplacer.
+Les styles de mixage personnels figurent sous **Styles de mixage personnels** dans la liste de la touche à côté d'**AUTO MIX** et sous **PROJET...** à la ligne **Style de mixage**. La touche affiche alors leur nom. Le projet enregistre une copie des valeurs et sonne donc de la même façon sur un autre ordinateur. **Afficher les styles de mixage personnels dans le Finder** ouvre le dossier des fichiers ; de là, vous pouvez les transmettre à un autre ordinateur ou les supprimer. Si vous enregistrez sous un nom existant, l'app demande s'il faut le remplacer.
 
 Les projets enregistrés avec les anciens profils Trailer, Documentaire, Sport, Podcast ou Livre audio s'ouvrent avec le profil de loudness et le style de mixage correspondants.
 
@@ -690,13 +690,13 @@ Chaque piste a en outre besoin d'un rôle. Il indique à l'automatisme ce qui se
 
 | Rôle               | Abréviation | Niveau par rapport à la voix | Traitement par l'automatisme                                                          |
 |--------------------|-------------|------------------------------|---------------------------------------------------------------------------------------|
-| Voix               | VOIX        | Niveau de référence          | La voix est traitée et son niveau est égalisé                                         |
-| Son direct         | DIR         | aussi fort (0 LU)            | Équilibré par rapport à la voix, chaîne vocale propre                                 |
+| Voix               | VOIX        | Niveau de référence          | La voix est traitée et son niveau est stabilisé                                         |
+| Son direct         | DIR         | aussi fort (0 LU)            | Équilibré par rapport à la voix, avec sa propre chaîne vocale                                 |
 | Musique            | MUS         | 4 LU plus bas                | Abaissée sous la voix et le son direct                                                |
 | Effets             | FX          | 4 LU plus bas                | Abaissés                                                                              |
 | Ambiance           | AMB         | 14 LU plus bas               | Abaissée                                                                              |
 | Stade              | STADE       | 5 LU plus bas                | Les sauts de niveau sont compensés, mais la piste n'est jamais abaissée               |
-| Prémix IT          | IT          | inchangé                     | Pour un prémix final issu du montage, se comporte comme « Aucun rôle »               |
+| Prémix IT          | IT          | inchangé                     | Pour un prémix déjà prêt issu du montage, se comporte comme « Aucun rôle »               |
 | Aucun rôle         | ROLE        | inchangé                     | Aucun traitement                                                                      |
 
 Les nouvelles pistes ont le rôle Voix. Une piste hors voix mono devient une piste voix avec la commande « Voix - en faire une piste voix ». Sans piste voix, c'est le son direct qui mène : la musique et l'ambiance sont alors abaissées sous lui. Là où aucune musique ne joue, l'ambiance se place un peu plus haut.
@@ -716,7 +716,7 @@ Avant le calcul, l'app règle en mode Assist tous les faders de la table de mixa
 
 Toutes les décisions de l'automatisme peuvent être consultées et modifiées :
 
-- **Ligne de clip gain de la voix :** le volume de la parole est égalisé par une ligne sur le take, dans une plage allant jusqu'à 9 dB vers le haut ou vers le bas. Votre propre correction se superpose en seconde couche.
+- **Ligne de clip gain de la voix :** le volume de la parole est stabilisé par une ligne sur le take, dans une plage allant jusqu'à 9 dB vers le haut ou vers le bas. Votre propre correction se superpose en seconde couche.
 - **Ducking sous forme d'automation de volume :** l'abaissement de la musique et de l'ambiance sous la parole figure sous forme de courbe dans l'automation de volume de la piste concernée.
 - **Valeurs dans la tranche :** l'EQ, le compresseur, le De-Esser et les autres modules reçoivent les valeurs calculées. Clic droit sur une touche \> **Afficher...** montre le module verrouillé avec ces valeurs.
 
@@ -863,7 +863,7 @@ Un send pré-fader se tait lui aussi quand la piste est en mute. En mode Assist,
 
 ### 8.6 Sidechain
 
-Grâce à un sidechain, un plug-in ou une bande d'EQ réagit à un autre signal que le sien. Exemple : la musique ne recule que lorsque quelqu'un parle. La source est toujours le signal qui entre dans un bus AUX ou dans un groupe propre. Déroulement typique :
+Grâce à un sidechain, un plug-in ou une bande d'EQ réagit à un autre signal que le sien. Exemple : la musique ne recule que lorsque quelqu'un parle. La source est toujours le signal qui entre dans un bus AUX ou dans l'un de vos propres groupes. Déroulement typique :
 
 1.  Sur la piste voix, créez un send avec **Nouvel AUX** et montez-le.
 2.  Réglez la sortie du nouveau bus AUX sur **Aucune sortie**. Il n'est alors pas entendu et sert uniquement de source.

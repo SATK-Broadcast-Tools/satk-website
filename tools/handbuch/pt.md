@@ -9,7 +9,7 @@ Nas produções sobre imagem, carrega um vídeo, grava o texto em sincronia com 
 |                   | Modo Assist                                                  | Modo Manual                                           |
 |-------------------|--------------------------------------------------------------|-------------------------------------------------------|
 | Pensado para      | Locutores, redatores e editores sem conhecimentos de som     | Técnicos de som e engenheiros de som                  |
-| Quem mistura      | A automação (AUTO MIX)                                       | O próprio utilizador, com todas as funções de uma DAW profissional   |
+| Quem mistura      | O automatismo (AUTO MIX)                                       | O próprio utilizador, com todas as funções de uma DAW profissional   |
 | Utilização típica | Gravação e entrega rápida                                    | Edição e mistura fina                                 |
 | Resultado         | Mistura conforme a norma de loudness escolhida, com um clique | Controlo total sobre faders, plug-ins e automação     |
 
@@ -670,11 +670,11 @@ Em **PROJETO...** \> Perfil de loudness define para que norma entrega. O perfil 
 | Podcast / conversa       | PODCAST        |
 | Audiolivro / radioteatro | AUDIOLIVRO     |
 
-A predefinição é **Reportagem / magazine**. O estilo de mistura define os valores iniciais, por exemplo a que distância o fundo fica por baixo da voz. Em **Trailer / promo**, a música e os efeitos estão em primeiro plano, e a voz fica mais próxima por cima.
+A predefinição é **Reportagem / magazine**. O estilo de mistura define os valores iniciais, por exemplo a que distância o fundo fica por baixo da voz. Em **Trailer / promo**, a música e os efeitos estão em primeiro plano, e a voz fica por cima, mas a menor distância.
 
-Em **Reportagem / magazine** e **Trailer / promo**, o AUTO MIX baixa a música e o ambiente por baixo da voz e do som direto de duas formas. Uma curva de volume reduz o nível, e bandas de EQ dinâmicas baixam ainda a gama da voz. Por isso, os graves descem menos do que os médios. As bandas ouvem o bus AUX «Key de voz», que o AUTO MIX cria para este fim ([secção 8.6](#k8-6)). Nos outros estilos de mistura atua apenas a curva de volume.
+Em **Reportagem / magazine** e **Trailer / promo**, o AUTO MIX baixa a música e o ambiente de duas formas quando há voz ou som direto. Uma curva de volume reduz o nível, e bandas de EQ dinâmicas baixam ainda a gama de frequências da voz. Por isso, os graves descem menos do que os médios. As bandas ouvem o bus AUX «Key de voz», que o AUTO MIX cria para este fim ([secção 8.6](#k8-6)). Nos outros estilos de mistura atua apenas a curva de volume.
 
-**Estilo de mistura próprio:** se um estilo de mistura serve no essencial, mas corrige os mesmos faders depois de cada AUTO MIX, guarde essa correção como estilo de mistura próprio. São guardadas apenas as relações de nível entre as funções, não o som: o EQ, o compressor e o resto do processamento continuam a vir das funções e do estilo de mistura em que se baseia.
+**Estilo de mistura próprio:** se um estilo de mistura lhe serve no essencial, mas tem de corrigir os mesmos faders depois de cada AUTO MIX, guarde essa correção como estilo de mistura próprio. São guardadas apenas as relações de nível entre as funções, não o som: o EQ, o compressor e o resto do processamento continuam a vir das funções e do estilo de mistura em que o estilo próprio se baseia.
 
 1. Escolha o estilo de mistura mais próximo do que pretende e clique em **AUTO MIX**.
 2. Mova os faders até o equilíbrio estar certo, por exemplo voz e som direto +2,5 dB, efeitos -2 dB.
@@ -682,24 +682,24 @@ Em **Reportagem / magazine** e **Trailer / promo**, o AUTO MIX baixa a música e
 
 No modo Assist, os faders recuam depois esse valor, normalmente até 0: essa parte está agora no estilo de mistura e o AUTO MIX aplica-a. No modo Manual, os faders ficam onde estão; o estilo de mistura próprio aplica-se no próximo AUTO MIX no modo Assist.
 
-Os estilos de mistura próprios aparecem em **Estilos de mistura próprios** na lista do botão ao lado de **AUTO MIX** e em **PROJETO...**, na linha **Estilo de mistura**. O botão mostra então o seu nome. O projeto guarda uma cópia dos valores e por isso soa igual noutro computador. **Mostrar estilos de mistura próprios no Finder** abre a pasta com os ficheiros; daí pode passá-los para outro computador ou eliminá-los. Se guardar com um nome que já existe, a app pergunta se o deve substituir.
+Os estilos de mistura próprios aparecem em **Estilos de mistura próprios** na lista do botão ao lado de **AUTO MIX** e em **PROJETO...**, na linha **Estilo de mistura**. O botão mostra então o nome do estilo escolhido. O projeto guarda uma cópia dos valores e por isso soa igual noutro computador. **Mostrar estilos de mistura próprios no Finder** abre a pasta com os ficheiros; daí pode passá-los para outro computador ou eliminá-los. Se guardar com um nome que já existe, a app pergunta se o deve substituir.
 
 Os projetos guardados com os antigos perfis Trailer, Documentário, Desporto, Podcast ou Audiolivro abrem com o perfil de loudness e o estilo de mistura correspondentes.
 
-Cada faixa precisa ainda de uma função. Esta indica à automação o que está na faixa. Escolhe a função através do botão de função no cabeçalho da faixa ou no mixer.
+Cada faixa precisa ainda de uma função. Esta indica ao automatismo o que está na faixa. Escolhe a função através do botão de função no cabeçalho da faixa ou no mixer.
 
-| Função                       | Abreviatura | Nível em relação à voz     | Tratamento pela automação                                                            |
+| Função                       | Abreviatura | Nível em relação à voz     | Tratamento pelo automatismo                                                            |
 |------------------------------|-------------|-----------------------------|--------------------------------------------------------------------------------------|
 | Voz                          | VOZ         | Nível de referência         | A voz é tratada e o nível é equilibrado                                              |
 | Som direto                   | SD          | igualmente alto (0 LU)      | É equilibrado em relação à voz, cadeia de voz própria                           |
-| Música                       | MUS         | 4 LU mais baixo             | É baixada por baixo da voz e do som direto                                       |
-| Efeitos                      | FX          | 4 LU mais baixo             | É baixado                                                                            |
+| Música                       | MUS         | 4 LU mais baixo             | É baixada quando há voz ou som direto                                       |
+| Efeitos                      | FX          | 4 LU mais baixo             | São baixados                                                                            |
 | Ambiente                     | AMB         | 14 LU mais baixo            | É baixado                                                                            |
 | Estádio                      | EST         | 5 LU mais baixo             | Os saltos de nível são equilibrados, mas a faixa nunca é baixada                     |
-| Pré-mistura IT               | IT          | inalterado                  | Para uma pré-mistura final vinda da edição, comporta-se como «Sem função»                 |
+| Pré-mistura IT               | IT          | inalterado                  | Para uma pré-mistura já pronta vinda da edição, comporta-se como «Sem função»                 |
 | Sem função                   | FUNC        | inalterado                  | Sem tratamento                                                                       |
 
-As faixas novas têm a função Voz. Uma faixa de reprodução mono passa a faixa de voz através do item de menu «Voz - converter em faixa de voz». Sem faixa de voz, é o som direto que conduz: a música e o ambiente são então baixados sob ele. Onde não há música, o ambiente fica um pouco mais alto.
+As faixas novas têm a função Voz. Uma faixa de reprodução mono passa a faixa de voz através do item de menu «Voz - converter em faixa de voz». Sem faixa de voz, é o som direto que serve de referência: a música e o ambiente são então baixados quando ele se ouve. Onde não há música, o ambiente fica um pouco mais alto.
 
 ### 7.2 Iniciar o AUTO MIX
 
@@ -714,7 +714,7 @@ O **AUTO MIX** não arranca durante uma gravação («Não durante a gravação.
 
 ### 7.3 Resultado do AUTO MIX
 
-Todas as decisões da automação podem ser vistas e alteradas:
+Todas as decisões do automatismo podem ser vistas e alteradas:
 
 - **Linha de clip gain da voz:** o volume da fala é equilibrado através de uma linha no take, num intervalo de até 9 dB para cima ou para baixo. A sua própria correção fica como segunda camada por cima.
 - **Ducking como automação de volume:** a redução da música e do ambiente por baixo da fala está como curva na automação de volume da respetiva faixa.
@@ -729,7 +729,7 @@ Depois de uma atualização da app, o **AUTO MIX** pode acender-se a azul mesmo 
 ### 7.4 Opções de ajuste no modo Assist
 
 - Os faders das faixas podem ser movidos. Os faders do grupo VOICE e do master estão fixos no modo Assist (indicação **FIXED**).
-- Os botões do channel strip só ligam e desligam os módulos. O ajuste dos módulos fica a cargo da automação.
+- Os botões do channel strip só ligam e desligam os módulos. O ajuste dos módulos fica a cargo do automatismo.
 - Os slots de insert para plug-ins são visíveis, mas só ficam ativos no modo Manual.
 - As saídas, os envios, os grupos e os buses AUX podem ser vistos, mas só podem ser alterados no modo Manual.
 
@@ -866,7 +866,7 @@ Também um envio pré-fader fica em silêncio quando a faixa está silenciada. N
 Através de um sidechain, um plug-in ou uma banda de EQ reage a um sinal diferente do seu. Um exemplo: a música só recua quando há fala. A fonte é sempre o sinal que entra num bus AUX ou num grupo próprio. Um procedimento típico:
 
 1.  Na faixa de voz, crie um envio com **Novo AUX** e suba-o.
-2.  Coloque a saída do novo bus AUX em **Sem saída**. Assim não soa e serve apenas de fonte.
+2.  Coloque a saída do novo bus AUX em **Sem saída**. Assim não se ouve na mistura e serve apenas de fonte.
 3.  No plug-in ou na banda de EQ da faixa de música, escolha este bus AUX como sidechain.
 
 **Plug-ins:** na janela de um plug-in numa faixa, em cima, está a linha **Sidechain**. Aí escolhe **Sem sidechain** ou um bus. Se o plug-in não tiver entrada de sidechain, a escolha fica bloqueada. Os buses que criariam um ciclo de realimentação ficam bloqueados e têm a indicação «(criaria um ciclo de realimentação)». A escolha pode ser desfeita.
@@ -875,7 +875,7 @@ Através de um sidechain, um plug-in ou uma banda de EQ reage a um sinal diferen
 
 Se um bus for eliminado, todos os plug-ins e bandas de EQ que o ouvem perdem o sidechain. Nas bandas de EQ, o **DYN** também se desliga.
 
-**Key de voz do AUTO MIX:** com os estilos de mistura **Reportagem / magazine** e **Trailer / promo**, o AUTO MIX cria o bus AUX «Key de voz» sem saída se o projeto contiver música ou ambiente. Todas as faixas de voz e de som direto alimentam-no através de um envio pré-fader a 0 dB. Nas faixas de música e de ambiente, o AUTO MIX coloca no módulo EQ quatro bells dinâmicas a 500 Hz, 1 kHz, 2 kHz e 4 kHz, que ouvem este bus. As bandas complementam o ducking na automação de volume ([secção 7.1](#k7-1)). Não recebem estas bandas as faixas de efeitos nem as faixas cuja automação conserva com **Manter as minhas**. No modo Assist, vê as bandas com um clique com o botão direito em **EQ** \> **Ver...**; no modo Manual pode alterá-las. Com outro estilo de mistura, o AUTO MIX seguinte remove as bandas. O bus AUX mantém-se até o eliminar.
+**Key de voz do AUTO MIX:** com os estilos de mistura **Reportagem / magazine** e **Trailer / promo**, o AUTO MIX cria o bus AUX «Key de voz» sem saída se o projeto contiver música ou ambiente. Todas as faixas de voz e de som direto o alimentam através de um envio pré-fader a 0 dB. Nas faixas de música e de ambiente, o AUTO MIX coloca no módulo EQ quatro bells dinâmicas a 500 Hz, 1 kHz, 2 kHz e 4 kHz, que ouvem este bus. As bandas complementam o ducking na automação de volume ([secção 7.1](#k7-1)). Não recebem estas bandas as faixas de efeitos nem as faixas cuja automação conserva com **Manter as minhas**. No modo Assist, vê as bandas com um clique com o botão direito em **EQ** \> **Ver...**; no modo Manual pode alterá-las. Com outro estilo de mistura, o AUTO MIX seguinte remove as bandas. O bus AUX mantém-se até o eliminar.
 
 ### 8.7 VCA e links
 
@@ -928,7 +928,7 @@ As designações dos controlos, interruptores, separadores e grupos estão em in
 - «Ainda não analisado - grave um take ou execute o AUTO MIX»
 - «Assist: só de leitura - edite no Manual»
 
-**Voltar ao AUTO MIX** repõe os valores da automação. Este botão existe em EQ, COMP, DE-ESS, TAME e SATURATE.
+**Voltar ao AUTO MIX** repõe os valores do automatismo. Este botão existe em EQ, COMP, DE-ESS, TAME e SATURATE.
 
 **Utilização**
 
@@ -1605,7 +1605,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Pre-roll, post-roll                    | Avanço antes e continuação depois de uma gravação                                           |
 | Punch                                  | Gravação só num intervalo definido, para substituir um trecho                               |
 | Reconform                              | Adaptação do projeto a uma montagem de imagem alterada                                      |
-| Função                                 | Tipo de conteúdo de uma faixa (voz, música, etc.), controla a automação                     |
+| Função                                 | Tipo de conteúdo de uma faixa (voz, música, etc.), controla o automatismo                     |
 | Armar                                  | Preparar uma faixa para a gravação                                                          |
 | Envio (send)                           | Derivação de um sinal para um bus AUX, além da saída                                        |
 | Sidechain                              | Sinal externo a que um plug-in ou uma banda de EQ reage                                     |

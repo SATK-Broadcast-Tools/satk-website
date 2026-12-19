@@ -235,7 +235,7 @@ Tras la importación, un informe resume lo que se ha adoptado y lo que no. No se
 
 - Se incorporan las pistas, las regiones con posición, duración y nombre, los fundidos, las regiones y pistas silenciadas, el panorama, los grupos de regiones, el texto existente con los hablantes y la bandeja.
 - **Incorporar los niveles de las regiones y el volumen de las pistas** está desactivado de forma predeterminada, como con AAF. Si se activa, se incorporan los niveles de las regiones, las curvas de nivel y el volumen de las pistas.
-- En un proyecto vacío se incorporan también los capítulos, las marcas y los datos del episodio. Si el proyecto ya contiene material, los capítulos se convierten en marcas.
+- En un proyecto vacío se incorporan también los capítulos, los marcadores y los datos del episodio. Si el proyecto ya contiene material, los capítulos se convierten en marcadores.
 - Las pistas Speak, Interview, Ambience y Music reciben su rol a partir del nombre.
 - Los efectos y el solo no se incorporan. El informe tras la importación los indica.
 - Los archivos de audio del proyecto deben estar disponibles. Si no, la aplicación pregunta por la carpeta.
@@ -334,9 +334,9 @@ Requisitos: el proyecto está guardado, el prompter está visible, el transporte
 | Clic en el rótulo | Nombrar el marcador |
 | Doble clic en la banderita | Borrar el marcador (se puede deshacer) |
 
-**Marcas de un archivo:** si un archivo WAV importado contiene marcas, por ejemplo de una grabadora, la aplicación las coloca en su sitio e indica cuántas son. Deshacer quita primero solo las marcas, la importación se mantiene.
+**Marcadores de un archivo:** si un archivo WAV importado contiene marcadores, por ejemplo de una grabadora, la aplicación los coloca en su sitio e indica cuántos son. Deshacer quita primero solo los marcadores, la importación se mantiene.
 
-**Temporizadores para la automatización de radio:** un clic derecho en la banderita abre un menú. En **Temporizador para la automatización de radio (cart)** eliges qué ocurre en ese punto, por ejemplo «Termina la intro, empieza la voz» o «Iniciar el siguiente elemento». La marca lleva entonces el identificador como nombre, por ejemplo `INTe`. **Sin temporizador** lo retira. La [sección 12.8](#k12-8) explica cómo llegan los temporizadores al archivo.
+**Marcas de tiempo para la automatización radiofónica:** un clic derecho en la banderita abre un menú. En **Marca de tiempo para la automatización radiofónica (cart)** eliges qué ocurre en ese punto, por ejemplo «Termina la intro, empieza la voz» o «Iniciar el siguiente elemento». El marcador lleva entonces el identificador como nombre, por ejemplo `INTe`. **Sin marca de tiempo** la retira. La [sección 12.8](#k12-8) explica cómo llegan las marcas de tiempo al archivo.
 
 ### 4.6 Tomas por zona de grabación (lista de tomas)
 
@@ -1280,7 +1280,7 @@ Para los podcasts abres la ventana Capítulos (Ventana \> Capítulos, Cmd+Shift+
 
 Al exportar, la mezcla recibe datos ID3 y capítulos. Además se crea un archivo de capítulos `<Nombre>-chapters.json` según el estándar Podcasting 2.0, junto con las imágenes de los capítulos. A partir de tres capítulos se crea además `<Nombre>-youtube-chapters.txt` con marcas de tiempo y títulos para pegar en la descripción del vídeo en YouTube. El primer capítulo aparece en 00:00. YouTube exige al menos tres capítulos de al menos 10 segundos cada uno. Si un capítulo es más corto, el archivo no se crea y el mensaje tras la exportación indica el motivo. Los capítulos, el archivo de capítulos y la lista de YouTube solo se crean si se exporta la **Mezcla de audio**.
 
-**Capítulos de un MP3:** si importas un MP3 con capítulos como primer material en un proyecto vacío, la aplicación incorpora los capítulos con título, imagen y enlace, además de título, autor y programa. Así puedes seguir trabajando en un episodio terminado. Si el proyecto ya contiene material, los capítulos se convierten en marcas.
+**Capítulos de un MP3:** si importas un MP3 con capítulos como primer material en un proyecto vacío, la aplicación incorpora los capítulos con título, imagen y enlace, además de título, autor y programa. Así puedes seguir trabajando en un episodio terminado. Si el proyecto ya contiene material, los capítulos se convierten en marcadores.
 
 ### 12.6 Subtítulos y transcripción
 
@@ -1313,7 +1313,7 @@ En el grupo **PARA OTROS PROGRAMAS** eliges los complementos de la entrega.
 | Lista de edición para otros DAW (AES31, .adl) | Lista de edición para abrir el proyecto en otra DAW | Proyecto guardado, sin rango |
 | Informe de música (CSV y PDF) | Lista de todos los pasajes musicales como tabla (CSV) y como PDF | Al menos un pasaje musical |
 | Sesión para otras DAW con medios (AAF, .aaf) | Archivo AAF con todas las pistas y clips, junto con una carpeta con copias de los archivos de audio | Proyecto guardado, sin rango |
-| Datos cart para la automatización de radio (en el WAV de la mezcla) | Datos cart en el archivo WAV de la mezcla | **Mezcla de audio** como WAV o MP2 (.wav) |
+| Datos cart para la automatización radiofónica (en el WAV de la mezcla) | Datos cart en el archivo WAV de la mezcla | **Mezcla de audio** como WAV o MP2 (.wav) |
 
 **Sesión con medios (AAF):** se crean el archivo `<Nombre>.aaf` y, al lado, la carpeta `<Nombre>_AAF_Media` con copias de los archivos de audio utilizados. El AAF remite a esas copias, así que la carpeta de entrega está completa.
 
@@ -1343,7 +1343,7 @@ La app lee los datos del archivo al importar un archivo de audio y al importar u
 
 Se crean `<Nombre>_music_report.csv` y `<Nombre>_music_report.pdf`. El archivo CSV usa punto y coma y se abre en las hojas de cálculo habituales con los acentos correctos. El PDF, en A4 apaisado, indica arriba el número de pasajes musicales y su duración total, por ejemplo "Pasajes musicales: 4, total 3:12". El informe de música no necesita un proyecto guardado. Con un rango ([sección 12.7](#k12-7)) solo contiene los pasajes del rango, recortados al rango. Si el proyecto no contiene música, no se escribe ningún archivo, y el mensaje tras la exportación lo indica.
 
-**Datos cart para la automatización de radio:** muchos sistemas de automatización de radio leen el título, el identificador y el periodo de emisión directamente del archivo WAV (cart chunk según AES46). Introduce los datos en **PROYECTO...** \> AUTOMATIZACIÓN DE RADIO (CART) ([sección 15.3](#k15-3)). Con la casilla activada se escriben en el archivo de la mezcla, no en los stems. Las marcas con un identificador cart ([sección 4.5](#k4-5)) se añaden como temporizadores, ocho como máximo. El mensaje tras la exportación los indica.
+**Datos cart para la automatización radiofónica:** muchos sistemas de automatización radiofónica leen el título, el identificador y el periodo de emisión directamente del archivo WAV (cart chunk según AES46). Introduce los datos en **PROYECTO...** \> AUTOMATIZACIÓN RADIOFÓNICA (CART) ([sección 15.3](#k15-3)). Con la casilla activada se escriben en el archivo de la mezcla, no en los stems. Los marcadores con un identificador cart ([sección 4.5](#k4-5)) se añaden como marcas de tiempo, ocho como máximo. El mensaje tras la exportación las indica.
 
 ### 12.9 Cola de exportación
 
@@ -1500,7 +1500,7 @@ Los cambios se aplican de inmediato.
 - **TIEMPO E IMAGEN:** frecuencia de imagen (23,976 a 60 fps, también drop frame), código de tiempo inicial (selección rápida 00:00:00:00 o 10:00:00:00) y **Tomar del vídeo**. Si la frecuencia de imagen del vídeo es distinta, se muestra en rojo.
 - **SONORIDAD:** perfil de sonoridad y estilo de mezcla ([sección 7.1](#k7-1)).
 - **EPISODIO:** datos para podcasts ([sección 12.5](#k12-5)).
-- **AUTOMATIZACIÓN DE RADIO (CART):** ID de corte, categoría, clasificación, ID de cliente, últimas palabras, dirección web y periodo de emisión. Sin fecha, la pieza es válida de inmediato y no caduca. El título, el autor y el comentario vienen del episodio. Los datos solo se escriben en el archivo si la casilla **Datos cart** está activada en la exportación ([sección 12.8](#k12-8)).
+- **AUTOMATIZACIÓN RADIOFÓNICA (CART):** ID de corte, categoría, clasificación, ID de cliente, últimas palabras, dirección web y periodo de emisión. Sin fecha, la pieza es válida de inmediato y no caduca. El título, el autor y el comentario vienen del episodio. Los datos solo se escriben en el archivo si la casilla **Datos cart** está activada en la exportación ([sección 12.8](#k12-8)).
 
 ### 15.4 Guardar, plantillas, recuperar
 

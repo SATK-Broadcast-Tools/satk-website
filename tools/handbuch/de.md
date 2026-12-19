@@ -1500,7 +1500,7 @@ Das Fenster ist in die Gruppen **AUDIOGERÄT**, **ROUTING**, **MONITORING UND AU
 - **ZEIT UND BILD:** Bildrate (23,976 bis 60 fps, auch Drop-Frame), Startzeitcode (Schnellwahl 00:00:00:00 oder 10:00:00:00) und **Vom Video übernehmen**. Weicht die Bildrate des Videos ab, wird sie rot angezeigt.
 - **LAUTHEIT:** Lautheitsprofil und Mischart ([Abschnitt 7.1](#k7-1)).
 - **FOLGE:** Angaben für Podcasts ([Abschnitt 12.5](#k12-5)).
-- **SENDEAUTOMATION (CART):** Cut-ID, Kategorie, Klassifikation, Kunden-ID, Schlussworte, Webadresse und Sendezeitraum. Ohne Datum gilt der Beitrag ab sofort und ohne Ablauf. Titel, Autor und Kommentar kommen aus der Folge. Die Angaben stehen nur mit dem Haken **Cart-Daten** im Export in der Datei ([Abschnitt 12.8](#k12-8)).
+- **SENDEAUTOMATION (CART):** Cut-ID, Kategorie, Klassifikation, Kunden-ID, letzte Worte, Webadresse und Sendezeitraum. Ohne Datum gilt der Beitrag ab sofort und ohne Ablauf. Titel, Autor und Kommentar kommen aus der Folge. Die Angaben stehen nur mit dem Haken **Cart-Daten** im Export in der Datei ([Abschnitt 12.8](#k12-8)).
 
 ### 15.4 Speichern, Vorlagen, Wiederherstellen
 

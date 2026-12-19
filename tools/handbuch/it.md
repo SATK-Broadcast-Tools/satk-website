@@ -123,7 +123,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 | voyzSESSION PRO | Mostra il registro nel Finder                                                                |                     |
 | voyzSESSION PRO | Esci da pegelWERK voyzSESSION PRO                                                                           | Cmd+Q               |
 | Archivio        | Importa AAF... ([sezione 3.5](#k3-5))                                                                       |                     |
-| Archivio | Importa progetto Hindenburg... ([sezione 3.5](#k3-5)) | |
+| File | Importa progetto Hindenburg... ([sezione 3.5](#k3-5)) | |
 | Archivio        | Reconform... ([sezione 6.13](#k6-13))                                                                       |                     |
 | Archivio        | Coda di esportazione... ([sezione 12.9](#k12-9))                                                            |                     |
 | Modifica        | Annulla, Ripeti                                                                                             | Cmd+Z, Cmd+Shift+Z  |
@@ -231,7 +231,7 @@ I media possono essere incorporati nell'AAF o collegati come file separati, anch
 
 Dopo l'importazione un resoconto riassume che cosa è stato ripreso e che cosa no. Tra l'altro non vengono ripresi gli effetti di clip e di traccia, le variazioni di velocità (le clip scorrono alla velocità originale), il pan su singole clip e le forme di fade particolari, che vengono sostituite dalla forma standard. Per le clip con più di due canali vengono ripresi i canali 1 e 2. L'importazione non è possibile durante una registrazione o un salvataggio.
 
-**Riprendere un progetto Hindenburg:** Archivio \> **Importa progetto Hindenburg...** aggiunge allo stesso modo un progetto Hindenburg (file `.nhsx`) al progetto aperto. Puoi anche trascinare il file nella finestra.
+**Riprendere un progetto Hindenburg:** File \> **Importa progetto Hindenburg...** aggiunge allo stesso modo un progetto Hindenburg (file `.nhsx`) al progetto aperto. Puoi anche trascinare il file nella finestra.
 
 - Vengono ripresi le tracce, le regioni con posizione, durata e nome, le dissolvenze, le regioni e tracce silenziate, il panorama, i gruppi di regioni, il testo esistente con i parlanti e il raccoglitore.
 - **Riprendi i livelli delle regioni e il volume delle tracce** è disattivato per impostazione predefinita, come per l'AAF. Se attivato, vengono ripresi i livelli delle regioni, le curve di livello e il volume delle tracce.

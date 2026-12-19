@@ -233,7 +233,7 @@ Depois da importação, um relatório resume o que foi importado e o que não fo
 
 **Importar um projeto Hindenburg:** Ficheiro \> **Importar projeto Hindenburg...** adiciona da mesma forma um projeto Hindenburg (ficheiro `.nhsx`) ao projeto aberto. Também pode arrastar o ficheiro para a janela.
 
-- São importadas as faixas, as regiões com posição, duração e nome, os fades, as regiões e faixas silenciadas, o panorama, os grupos de regiões, o texto existente com os oradores e a caixa.
+- São importadas as faixas, as regiões com posição, duração e nome, os fades, as regiões e faixas silenciadas, o panorama, os grupos de regiões, o texto existente com os oradores e o Bin.
 - **Aplicar os níveis das regiões e o volume das faixas** está desligado por predefinição, como no AAF. Quando ligado, são importados os níveis das regiões, as curvas de nível e o volume das faixas.
 - Num projeto vazio são também importados os capítulos, os marcadores e os dados do episódio. Se o projeto já contiver material, os capítulos passam a marcadores.
 - As faixas Speak, Interview, Ambience e Music recebem a função a partir do nome.
@@ -334,9 +334,9 @@ Requisitos: o projeto está guardado, o prompter está visível, o transporte es
 | Clique na legenda                | Dar nome ao marcador                           |
 | Duplo clique na bandeirinha      | Eliminar o marcador (pode ser anulado)         |
 
-**Marcadores de um ficheiro:** se um ficheiro WAV importado contiver marcadores, por exemplo de um gravador, a aplicação coloca-os no sítio certo e indica quantos são. Anular remove primeiro apenas os marcadores, a importação mantém-se.
+**Marcadores de um ficheiro:** se um ficheiro WAV importado contiver marcadores, por exemplo de um gravador, a aplicação coloca-os no sítio certo e indica quantos são. Desfazer remove primeiro apenas os marcadores, a importação mantém-se.
 
-**Temporizadores para a automação de rádio:** um clique direito na bandeira abre um menu. Em **Temporizador para a automação de rádio (cart)** escolhe o que acontece nesse ponto, por exemplo «Fim da intro, início da voz» ou «Iniciar o elemento seguinte». O marcador passa a ter o identificador como nome, por exemplo `INTe`. **Sem temporizador** retira-o. A [secção 12.8](#k12-8) explica como os temporizadores chegam ao ficheiro.
+**Marcas de tempo para a automação de rádio:** um clique direito na bandeira abre um menu. Em **Marca de tempo para a automação de rádio (cart)** escolhe o que acontece nesse ponto, por exemplo «Fim da intro, início da voz» ou «Iniciar o elemento seguinte». O marcador passa a ter o identificador como nome, por exemplo `INTe`. **Sem marca de tempo** retira-a. A [secção 12.8](#k12-8) explica como as marcas de tempo chegam ao ficheiro.
 
 ### 4.6 Takes por área de gravação (lista de takes)
 
@@ -1343,7 +1343,7 @@ A app lê os dados do ficheiro ao importar um ficheiro de áudio e na importaç�
 
 São criados `<Nome>_music_report.csv` e `<Nome>_music_report.pdf`. O ficheiro CSV usa ponto e vírgula e abre nos programas de folha de cálculo habituais com os acentos corretos. O PDF, em A4 horizontal, indica em cima o número de trechos musicais e a sua duração total, por exemplo «Trechos musicais: 4, total 3:12». O relatório de música não precisa de um projeto guardado. Com um intervalo ([secção 12.7](#k12-7)) contém apenas os trechos do intervalo, encurtados ao intervalo. Se o projeto não tiver música, não é escrito nenhum ficheiro, e o aviso após a exportação indica-o.
 
-**Dados cart para a automação de rádio:** muitos sistemas de automação de rádio leem o título, o identificador e o período de emissão diretamente do ficheiro WAV (cart chunk segundo a AES46). Introduza os dados em **PROJETO...** \> AUTOMAÇÃO DE RÁDIO (CART) ([secção 15.3](#k15-3)). Com a caixa ligada, são escritos no ficheiro da mistura, não nos stems. Os marcadores com um identificador cart ([secção 4.5](#k4-5)) seguem como temporizadores, no máximo oito. A mensagem após a exportação indica-os.
+**Dados cart para a automação de rádio:** muitos sistemas de automação de rádio leem o título, o identificador e o período de emissão diretamente do ficheiro WAV (cart chunk segundo a AES46). Introduza os dados em **PROJETO...** \> AUTOMAÇÃO DE RÁDIO (CART) ([secção 15.3](#k15-3)). Com a caixa ligada, são escritos no ficheiro da mistura, não nos stems. Os marcadores com um identificador cart ([secção 4.5](#k4-5)) seguem como marcas de tempo, no máximo oito. A mensagem após a exportação indica-os.
 
 ### 12.9 Fila de exportação
 
@@ -1500,7 +1500,7 @@ As alterações têm efeito imediato.
 - **TEMPO E IMAGEM:** taxa de fotogramas (23,976 a 60 fps, também drop-frame), timecode inicial (escolha rápida 00:00:00:00 ou 10:00:00:00) e **Copiar do vídeo**. Se a taxa de fotogramas do vídeo for diferente, é apresentada a vermelho.
 - **LOUDNESS:** perfil de loudness e estilo de mistura ([secção 7.1](#k7-1)).
 - **EPISÓDIO:** dados para podcasts ([secção 12.5](#k12-5)).
-- **AUTOMAÇÃO DE RÁDIO (CART):** ID do corte, categoria, classificação, ID do cliente, últimas palavras, endereço web e período de emissão. Sem data, a peça é válida de imediato e não expira. O título, o autor e o comentário vêm do episódio. Os dados só são escritos no ficheiro se a caixa **Dados cart** estiver ligada na exportação ([secção 12.8](#k12-8)).
+- **AUTOMAÇÃO DE RÁDIO (CART):** Cut ID, categoria, classificação, ID do cliente, deixa final, endereço web e período de emissão. Sem data, a peça é válida de imediato e não expira. O título, o autor e o comentário vêm do episódio. Os dados só são escritos no ficheiro se a caixa **Dados cart** estiver ligada na exportação ([secção 12.8](#k12-8)).
 
 ### 15.4 Guardar, modelos, recuperar
 

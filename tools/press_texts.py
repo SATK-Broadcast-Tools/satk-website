@@ -224,7 +224,7 @@ DE = {
   "bullets": [
    "<b>Sprechererkennung:</b> Die Anwendung erkennt, wer spricht, schreibt die Namen ins Transkript und legt auf Wunsch jede Person auf eine eigene Spur.",
    "<b>Textschnitt:</b> Ganze Sätze lassen sich im Transkript umstellen, der Ton wandert mit. Das neue Sprachmodell hält mehr Füllwörter fest, auch O-Töne erscheinen als Text.",
-   "<b>Podcast-Export:</b> Kapitelliste für YouTube neben den Kapiteln für MP3 und Podcasting 2.0, Mischung in Mono, Textexport mit Sprechernamen und Zeitmarken.",
+   "<b>Podcast:</b> Neue Podcasts starten mit vier Spuren und -16 LUFS, Kapitel stehen in der Zeitleiste. Export mit Kapiteln für MP3, Podcasting 2.0 und YouTube, Mischung in Mono, Text mit Sprechernamen und Zeitmarken.",
    "<b>Schnitt und Abhören:</b> Shuffle-Modus, Vorhören eines Schnitts, Gruppen von Regionen, Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe.",
    "<b>Import:</b> Hindenburg-Projekte (.nhsx) mit Schnitt, Text und Sprechern, Pegel auf Wunsch, ohne Effekte. Kapitel aus MP3 und Marken aus WAV bleiben erhalten.",
    "<b>Hörfunk:</b> Cart-Daten in der WAV der Mischung, mit Cut-ID, Sendezeitraum und Zeitmarken für die Sendeautomation (AES46).",
@@ -444,7 +444,7 @@ EN = {
   "bullets": [
    "<b>Speaker detection:</b> the application recognises who is speaking, writes the names into the transcript and, on request, puts each person on a separate track.",
    "<b>Text editing:</b> whole sentences can be rearranged in the transcript, and the audio moves along. The new speech model captures more filler words, and production sound appears as text too.",
-   "<b>Podcast export:</b> a chapter list for YouTube alongside the chapters for MP3 and Podcasting 2.0, a mono mix, and text export with speaker names and time marks.",
+   "<b>Podcast:</b> new podcasts start with four tracks and -16 LUFS, and chapters appear in the timeline. Export with chapters for MP3, Podcasting 2.0 and YouTube, a mono mix, and text with speaker names and time marks.",
    "<b>Editing and listening:</b> shuffle mode, cut preview, groups of regions, playback speed from 0.5x to 3x at the same pitch.",
    "<b>Import:</b> Hindenburg projects (.nhsx) with edits, text and speakers, levels on request, without effects. Chapters from MP3 and markers from WAV are kept.",
    "<b>Radio:</b> cart data in the WAV file of the mix, with cut ID, air dates and timers for radio automation (AES46).",

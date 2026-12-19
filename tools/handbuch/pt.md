@@ -123,6 +123,7 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 | voyzSESSION PRO | Mostrar o registo no Finder                                                                  |                     |
 | voyzSESSION PRO | Sair de pegelWERK voyzSESSION PRO                                                                                      | Cmd+Q               |
 | Ficheiro        | Importar AAF... ([secção 3.5](#k3-5))                                                                                  |                     |
+| Ficheiro | Importar projeto Hindenburg... ([secção 3.5](#k3-5)) | |
 | Ficheiro        | Reconform... ([secção 6.13](#k6-13))                                                                                   |                     |
 | Ficheiro        | Fila de exportação... ([secção 12.9](#k12-9))                                                                          |                     |
 | Editar          | Anular, Refazer                                                                                                        | Cmd+Z, Cmd+Shift+Z  |
@@ -230,6 +231,15 @@ Os ficheiros multimédia podem estar incorporados no AAF ou ligados como ficheir
 
 Depois da importação, um relatório resume o que foi importado e o que não foi. Não são importados, entre outros, os efeitos de clip e de faixa, as alterações de velocidade (os clips correm à velocidade original), o pan em clips individuais e as formas especiais de fade, que são substituídas pela forma padrão. Em clips com mais de dois canais, são importados os canais 1 e 2. A importação não é possível durante uma gravação nem enquanto o projeto é guardado.
 
+**Importar um projeto Hindenburg:** Ficheiro \> **Importar projeto Hindenburg...** adiciona da mesma forma um projeto Hindenburg (ficheiro `.nhsx`) ao projeto aberto. Também pode arrastar o ficheiro para a janela.
+
+- São importadas as faixas, as regiões com posição, duração e nome, os fades, as regiões e faixas silenciadas, o panorama, os grupos de regiões, o texto existente com os oradores e a caixa.
+- **Aplicar os níveis das regiões e o volume das faixas** está desligado por predefinição, como no AAF. Quando ligado, são importados os níveis das regiões, as curvas de nível e o volume das faixas.
+- Num projeto vazio são também importados os capítulos, os marcadores e os dados do episódio. Se o projeto já contiver material, os capítulos passam a marcadores.
+- As faixas Speak, Interview, Ambience e Music recebem a função a partir do nome.
+- Os efeitos e o solo não são importados. O relatório após a importação indica-os.
+- Os ficheiros de áudio do projeto têm de estar acessíveis. Caso contrário, a aplicação pede a pasta.
+
 ### 3.6 Primeira gravação
 
 1.  No cabeçalho da faixa de voz, clique em **R** para armar a faixa. O botão acende-se a vermelho.
@@ -323,6 +333,10 @@ Requisitos: o projeto está guardado, o prompter está visível, o transporte es
 | Arrastar a bandeirinha           | Deslocar o marcador                            |
 | Clique na legenda                | Dar nome ao marcador                           |
 | Duplo clique na bandeirinha      | Eliminar o marcador (pode ser anulado)         |
+
+**Marcadores de um ficheiro:** se um ficheiro WAV importado contiver marcadores, por exemplo de um gravador, a aplicação coloca-os no sítio certo e indica quantos são. Anular remove primeiro apenas os marcadores, a importação mantém-se.
+
+**Temporizadores para a automação de rádio:** um clique direito na bandeira abre um menu. Em **Temporizador para a automação de rádio (cart)** escolhe o que acontece nesse ponto, por exemplo «Fim da intro, início da voz» ou «Iniciar o elemento seguinte». O marcador passa a ter o identificador como nome, por exemplo `INTe`. **Sem temporizador** retira-o. A [secção 12.8](#k12-8) explica como os temporizadores chegam ao ficheiro.
 
 ### 4.6 Takes por área de gravação (lista de takes)
 
@@ -1266,6 +1280,8 @@ Para podcasts, abra a janela Capítulos (Janela \> Capítulos, Cmd+Shift+K):
 
 Na exportação, o mix recebe dados ID3 e capítulos. Além disso, é criado um ficheiro de capítulos `<Nome>-chapters.json` conforme a norma Podcasting 2.0, incluindo as imagens dos capítulos. A partir de três capítulos é criado também `<Nome>-youtube-chapters.txt` com marcas de tempo e títulos para colar na descrição do vídeo no YouTube. O primeiro capítulo aparece em 00:00. O YouTube exige pelo menos três capítulos de pelo menos 10 segundos cada. Se um capítulo for mais curto, o ficheiro não é criado e a mensagem após a exportação indica o motivo. Capítulos, ficheiro de capítulos e lista do YouTube só são criados quando o **Mix de áudio** é exportado.
 
+**Capítulos de um MP3:** se importar um MP3 com capítulos como primeiro material num projeto vazio, a aplicação importa os capítulos com título, imagem e ligação, além de título, autor e programa. Assim pode continuar a trabalhar num episódio concluído. Se o projeto já contiver material, os capítulos passam a marcadores.
+
 ### 12.6 Legendas e transcrição
 
 As legendas exportam-se no Script Editor (botão **GUIÃO**), com **TEXT EXPORT**. Estão disponíveis SubRip (.srt), WebVTT (.vtt), texto simples (.txt) e JSON (Podcast 2.0). No mesmo menu há duas opções. **Nomes dos oradores** (ligado de origem) escreve os nomes dos oradores no texto simples e nas legendas: em SubRip antes do texto sempre que começa outro orador, em WebVTT como etiqueta de orador em cada legenda. As legendas só indicam nomes se houver mais de um orador. **Marcas de tempo no texto** (desligado de origem) coloca a hora antes de cada parágrafo do texto simples, por exemplo `[00:01:35]`. Os parágrafos são os mesmos do Script Editor.
@@ -1297,6 +1313,7 @@ No grupo **PARA OUTROS PROGRAMAS** escolhe anexos para a entrega.
 | Lista de edição para outras DAWs (AES31, .adl)  | Lista de edição para abrir o projeto noutra DAW                                             | Projeto guardado, sem intervalo       |
 | Relatório de música (CSV e PDF)                 | Lista de todos os trechos musicais como tabela (CSV) e como PDF                             | Pelo menos um trecho musical          |
 | Sessão para outras DAW com média (AAF, .aaf)    | Ficheiro AAF com todas as faixas e clips, com uma pasta com cópias dos ficheiros de áudio   | Projeto guardado, sem intervalo       |
+| Dados cart para a automação de rádio (no WAV da mistura) | Dados cart no ficheiro WAV da mistura | **Mistura de áudio** como WAV ou MP2 (.wav) |
 
 **Sessão com média (AAF):** são criados o ficheiro `<Nome>.aaf` e, ao lado, a pasta `<Nome>_AAF_Media` com cópias dos ficheiros de áudio utilizados. O AAF aponta para estas cópias, pelo que a pasta de entrega fica completa.
 
@@ -1325,6 +1342,8 @@ O AAF não contém fader, pan, automação, plug-ins nem o processamento integra
 A app lê os dados do ficheiro ao importar um ficheiro de áudio e na importação AAF, por exemplo das etiquetas ID3 de um MP3 ou dos dados de um ficheiro M4A, AIFF ou WAV. Ficam associados ao clip, mesmo que o ficheiro tenha sido convertido noutro formato no projeto. Alterações posteriores ao ficheiro original não chegam ao projeto.
 
 São criados `<Nome>_music_report.csv` e `<Nome>_music_report.pdf`. O ficheiro CSV usa ponto e vírgula e abre nos programas de folha de cálculo habituais com os acentos corretos. O PDF, em A4 horizontal, indica em cima o número de trechos musicais e a sua duração total, por exemplo «Trechos musicais: 4, total 3:12». O relatório de música não precisa de um projeto guardado. Com um intervalo ([secção 12.7](#k12-7)) contém apenas os trechos do intervalo, encurtados ao intervalo. Se o projeto não tiver música, não é escrito nenhum ficheiro, e o aviso após a exportação indica-o.
+
+**Dados cart para a automação de rádio:** muitos sistemas de automação de rádio leem o título, o identificador e o período de emissão diretamente do ficheiro WAV (cart chunk segundo a AES46). Introduza os dados em **PROJETO...** \> AUTOMAÇÃO DE RÁDIO (CART) ([secção 15.3](#k15-3)). Com a caixa ligada, são escritos no ficheiro da mistura, não nos stems. Os marcadores com um identificador cart ([secção 4.5](#k4-5)) seguem como temporizadores, no máximo oito. A mensagem após a exportação indica-os.
 
 ### 12.9 Fila de exportação
 
@@ -1481,6 +1500,7 @@ As alterações têm efeito imediato.
 - **TEMPO E IMAGEM:** taxa de fotogramas (23,976 a 60 fps, também drop-frame), timecode inicial (escolha rápida 00:00:00:00 ou 10:00:00:00) e **Copiar do vídeo**. Se a taxa de fotogramas do vídeo for diferente, é apresentada a vermelho.
 - **LOUDNESS:** perfil de loudness e estilo de mistura ([secção 7.1](#k7-1)).
 - **EPISÓDIO:** dados para podcasts ([secção 12.5](#k12-5)).
+- **AUTOMAÇÃO DE RÁDIO (CART):** ID do corte, categoria, classificação, ID do cliente, últimas palavras, endereço web e período de emissão. Sem data, a peça é válida de imediato e não expira. O título, o autor e o comentário vêm do episódio. Os dados só são escritos no ficheiro se a caixa **Dados cart** estiver ligada na exportação ([secção 12.8](#k12-8)).
 
 ### 15.4 Guardar, modelos, recuperar
 

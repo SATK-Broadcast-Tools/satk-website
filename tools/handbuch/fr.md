@@ -123,6 +123,7 @@ Vous affichez et masquez la barre de navigation via Affichage \> Barre de naviga
 | voyzSESSION PRO | Afficher le journal dans le Finder                                                           |                     |
 | voyzSESSION PRO | Quitter pegelWERK voyzSESSION PRO                                                            | Cmd+Q               |
 | Fichier         | Importer un AAF... ([section 3.5](#k3-5))                                                    |                     |
+| Fichier | Importer un projet Hindenburg... ([section 3.5](#k3-5)) | |
 | Fichier         | Reconform... ([section 6.13](#k6-13))                                                        |                     |
 | Fichier         | File d'export... ([section 12.9](#k12-9))                                                    |                     |
 | Édition         | Annuler, Rétablir                                                                            | Cmd+Z, Cmd+Shift+Z  |
@@ -230,6 +231,15 @@ Les médias peuvent être intégrés à l'AAF ou liés sous forme de fichiers s�
 
 Après l'import, un rapport résume ce qui a été repris et ce qui ne l'a pas été. Ne sont notamment pas repris : les effets de clip et de piste, les déformations temporelles (les clips sont lus à leur vitesse d'origine), le pan sur des clips individuels et les formes de fondu particulières, remplacées par la forme standard. Pour les clips de plus de deux canaux, les canaux 1 et 2 sont repris. L'import n'est pas possible pendant un enregistrement ou une sauvegarde.
 
+**Reprendre un projet Hindenburg :** Fichier \> **Importer un projet Hindenburg...** ajoute de la même manière un projet Hindenburg (fichier `.nhsx`) au projet ouvert. Vous pouvez aussi faire glisser le fichier dans la fenêtre.
+
+- Sont repris : les pistes, les régions avec position, durée et nom, les fondus, les régions et pistes muettes, le panoramique, les groupes de régions, le texte existant avec les intervenants et le chutier.
+- **Reprendre les niveaux des régions et le volume des pistes** est désactivé par défaut, comme pour l'AAF. Activée, l'option reprend les niveaux des régions, les courbes de niveau et le volume des pistes.
+- Dans un projet vide, les chapitres, les marqueurs et les informations de l'épisode sont repris aussi. Si le projet contient déjà du matériel, les chapitres deviennent des marqueurs.
+- Les pistes Speak, Interview, Ambience et Music reçoivent leur rôle d'après leur nom.
+- Les effets et le solo ne sont pas repris. Le rapport affiché après l'importation les indique.
+- Les fichiers audio du projet doivent être accessibles. Sinon, l'application demande le dossier.
+
 ### 3.6 Premier enregistrement
 
 1.  Dans l'en-tête de la piste voix, cliquez sur **R** pour armer la piste. La touche s'allume en rouge.
@@ -323,6 +333,10 @@ Conditions : le projet est enregistré, le prompteur est affiché, le transport 
 | Faire glisser le fanion      | Déplacer le marqueur                           |
 | Clic sur le libellé          | Nommer le marqueur                             |
 | Double-clic sur le fanion    | Supprimer le marqueur (peut être annulé)       |
+
+**Marqueurs d'un fichier :** si un fichier WAV importé contient des marqueurs, par exemple d'un enregistreur, l'application les place au bon endroit et indique leur nombre. Annuler retire d'abord les marqueurs seulement, l'importation reste.
+
+**Repères pour l'automation radio :** un clic droit sur le fanion ouvre un menu. Sous **Repère pour l'automation radio (cart)**, vous choisissez ce qui se passe à cet endroit, par exemple « Fin de l'intro, début de la voix » ou « Lancer l'élément suivant ». Le marqueur porte alors l'identifiant comme nom, par exemple `INTe`. **Aucun repère** l'annule. La [section 12.8](#k12-8) explique comment les repères arrivent dans le fichier.
 
 ### 4.6 Takes par zone d'enregistrement (liste des takes)
 
@@ -1266,6 +1280,8 @@ Pour les podcasts, ouvrez la fenêtre Chapitres (Fenêtre \> Chapitres, Cmd+Shif
 
 Lors de l'export, le mix reçoit des informations ID3 et des chapitres. Un fichier de chapitres `<Nom>-chapters.json` selon la norme Podcasting 2.0 est en outre créé, avec les images de chapitre. À partir de trois chapitres, l'export crée aussi `<Nom>-youtube-chapters.txt` avec les horodatages et les titres à coller dans la description de la vidéo sur YouTube. Le premier chapitre y figure à 00:00. YouTube exige au moins trois chapitres d'au moins 10 secondes chacun. Si un chapitre est plus court, le fichier n'est pas créé et le message après l'export en donne la raison. Les chapitres, le fichier de chapitres et la liste YouTube ne sont créés que si le **Mix audio** est exporté.
 
+**Chapitres d'un MP3 :** si vous importez un MP3 avec chapitres comme premier matériel dans un projet vide, l'application reprend les chapitres avec titre, image et lien, ainsi que le titre, l'auteur et l'émission. Vous pouvez ainsi continuer à travailler sur un épisode terminé. Si le projet contient déjà du matériel, les chapitres deviennent des marqueurs.
+
 ### 12.6 Sous-titres et transcription
 
 Vous exportez les sous-titres dans le Script Editor (bouton **SCRIPT**) avec **TEXT EXPORT**. Les formats proposés sont SubRip (.srt), WebVTT (.vtt), texte brut (.txt) et JSON (Podcast 2.0). Le même menu contient deux options. **Noms des intervenants** (activé par défaut) écrit les noms des intervenants dans le texte brut et les sous-titres : en SubRip avant le texte dès qu'un autre intervenant commence, en WebVTT sous forme de balise d'intervenant pour chaque sous-titre. Les sous-titres ne nomment les intervenants que s'il y en a plus d'un. **Horodatage dans le texte** (désactivé par défaut) place l'heure devant chaque paragraphe du texte brut, par exemple `[00:01:35]`. Les paragraphes sont les mêmes que dans le Script Editor.
@@ -1297,6 +1313,7 @@ Dans le groupe **POUR D'AUTRES PROGRAMMES**, vous choisissez des pièces jointes
 | Liste de montage pour d'autres DAW (AES31, .adl)    | Liste de montage pour ouvrir le projet dans une autre DAW | Projet enregistré, pas de plage |
 | Relevé musical (CSV et PDF)                         | Liste de tous les passages musicaux sous forme de tableau (CSV) et de PDF | au moins un passage musical |
 | Session pour d'autres DAW avec médias (AAF, .aaf)   | Fichier AAF avec toutes les pistes et tous les clips, accompagné d'un dossier de copies des fichiers audio | Projet enregistré, pas de plage |
+| Données cart pour l'automation radio (dans le WAV du mix) | Données cart dans le fichier WAV du mix | **Mix audio** en WAV ou MP2 (.wav) |
 
 **Session avec médias (AAF) :** il en résulte le fichier `<Name>.aaf` et, à côté, le dossier `<Name>_AAF_Media` avec des copies des fichiers audio utilisés. L'AAF renvoie à ces copies, le dossier de livraison est donc complet.
 
@@ -1325,6 +1342,8 @@ Ne figurent pas dans l'AAF : les faders, le pan, l'automation, les plug-ins et l
 L'app lit ces informations dans le fichier lors de l'import d'un fichier audio et lors de l'import AAF, par exemple dans les balises ID3 d'un MP3 ou les informations d'un fichier M4A, AIFF ou WAV. Elles restent attachées au clip, même si le fichier a été converti dans un autre format dans le projet. Les modifications ultérieures du fichier original n'atteignent pas le projet.
 
 Il en résulte `<Name>_music_report.csv` et `<Name>_music_report.pdf`. Le fichier CSV utilise des points-virgules et s'ouvre dans les tableurs courants avec des caractères accentués corrects. Le PDF au format A4 paysage indique en haut le nombre de passages musicaux et leur durée totale, par exemple « Passages musicaux : 4, total 3:12 ». Le relevé musical ne nécessite pas de projet enregistré. Avec une plage ([section 12.7](#k12-7)), il ne contient que les passages de la plage, raccourcis à celle-ci. Si le projet ne contient pas de musique, aucun fichier n'est écrit, et le message après l'export le dit.
+
+**Données cart pour l'automation radio :** de nombreux systèmes d'automation radio lisent le titre, l'identifiant et la période de diffusion directement dans le fichier WAV (cart chunk selon AES46). Saisissez ces informations sous **PROJET...** \> AUTOMATION RADIO (CART) ([section 15.3](#k15-3)). Si la case est cochée, elles sont écrites dans le fichier du mix, pas dans les stems. Les marqueurs portant un identifiant cart ([section 4.5](#k4-5)) sont ajoutés comme repères, huit au maximum. Le message affiché après l'export les indique.
 
 ### 12.9 File d'export
 
@@ -1481,6 +1500,7 @@ Les modifications prennent effet immédiatement.
 - **TEMPS ET IMAGE :** fréquence d'images (23,976 à 60 fps, y compris drop frame), timecode de départ (choix rapide 00:00:00:00 ou 10:00:00:00) et **Depuis la vidéo**. Si la fréquence d'images de la vidéo diffère, elle s'affiche en rouge.
 - **LOUDNESS :** profil de sonie et style de mixage ([section 7.1](#k7-1)).
 - **ÉPISODE :** informations pour les podcasts ([section 12.5](#k12-5)).
+- **AUTOMATION RADIO (CART) :** ID de cut, catégorie, classification, ID client, derniers mots, adresse web et période de diffusion. Sans date, l'élément est valable immédiatement et sans expiration. Le titre, l'auteur et le commentaire viennent de l'épisode. Ces informations ne sont écrites dans le fichier que si la case **Données cart** est cochée dans l'export ([section 12.8](#k12-8)).
 
 ### 15.4 Sauvegarde, modèles, restauration
 

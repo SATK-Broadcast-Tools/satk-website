@@ -123,6 +123,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | voyzSESSION PRO | Protokoll im Finder zeigen                                                                   |                     |
 | voyzSESSION PRO | pegelWERK voyzSESSION PRO beenden                                                            | Cmd+Q               |
 | Ablage          | AAF importieren ... ([Abschnitt 3.5](#k3-5))                                                 |                     |
+| Ablage          | Hindenburg-Projekt importieren ... ([Abschnitt 3.5](#k3-5))                                  |                     |
 | Ablage          | Reconform... ([Abschnitt 6.13](#k6-13))                                                      |                     |
 | Ablage          | Export-Warteschlange... ([Abschnitt 12.9](#k12-9))                                           |                     |
 | Bearbeiten      | Widerrufen, Wiederholen                                                                      | Cmd+Z, Cmd+Shift+Z  |
@@ -230,6 +231,15 @@ Die Medien dürfen im AAF eingebettet oder als eigene Dateien verknüpft sein, a
 
 Nach dem Import fasst ein Bericht zusammen, was übernommen wurde und was nicht. Nicht übernommen werden unter anderem Clip- und Spureffekte, Zeitverzerrungen (die Clips laufen in Originalgeschwindigkeit), Pan an einzelnen Clips und besondere Blendenformen, die durch die Standardform ersetzt werden. Bei Clips mit mehr als zwei Kanälen werden Kanal 1 und 2 übernommen. Der Import ist während einer Aufnahme oder beim Speichern nicht möglich.
 
+**Hindenburg-Projekt übernehmen:** Mit Ablage \> **Hindenburg-Projekt importieren ...** kommt ein Projekt aus Hindenburg (Datei `.nhsx`) auf demselben Weg in das offene Projekt. Sie können die Datei auch in das Fenster ziehen.
+
+- Übernommen werden Spuren, Regionen mit Position, Länge und Namen, Blenden, stummgeschaltete Regionen und Spuren, Panorama, Regionsgruppen, der vorhandene Text mit Sprechern und die Ablage.
+- **Regionspegel und Spurlautstärke übernehmen** ist in der Grundeinstellung aus, wie beim AAF. Eingeschaltet kommen Regionspegel, Pegelverläufe und die Spurlautstärke mit.
+- In ein leeres Projekt kommen auch Kapitel, Marken und die Angaben zur Folge. Enthält das Projekt schon Material, werden die Kapitel zu Marken.
+- Die Spuren Speak, Interview, Ambience und Music bekommen ihre Rolle aus dem Namen.
+- Nicht übernommen werden Effekte und Solo. Der Bericht nach dem Import nennt sie.
+- Die Audiodateien des Projekts müssen erreichbar sein. Sonst fragt die App nach dem Ordner.
+
 ### 3.6 Erste Aufnahme
 
 1.  Klicken Sie im Spurkopf der Sprecherspur auf **R**, um die Spur scharf zu schalten. Die Taste leuchtet rot.
@@ -323,6 +333,10 @@ Voraussetzungen: Das Projekt ist gespeichert, der Prompter ist eingeblendet, der
 | Fähnchen ziehen              | Marke verschieben                            |
 | Klick auf die Beschriftung   | Marke benennen                               |
 | Doppelklick auf das Fähnchen | Marke löschen (lässt sich rückgängig machen) |
+
+**Marken aus einer Datei:** Enthält eine importierte WAV-Datei Marken, etwa aus einem Aufnahmegerät, setzt die App sie an die passende Stelle und nennt die Anzahl. Rückgängig entfernt zuerst nur die Marken, der Import bleibt.
+
+**Zeitmarken für die Sendeautomation:** Ein Rechtsklick auf das Fähnchen öffnet ein Menü. Unter **Zeitmarke für die Sendeautomation (Cart)** wählen Sie, was an dieser Stelle geschieht, zum Beispiel „Intro endet, Stimme beginnt“ oder „Nächstes Element starten“. Die Marke trägt dann die Kennung als Namen, etwa `INTe`. **Keine Zeitmarke** nimmt sie zurück. Wie die Zeitmarken in die Datei kommen, steht in [Abschnitt 12.8](#k12-8).
 
 ### 4.6 Takes je Aufnahmebereich (Take-Liste)
 
@@ -1266,6 +1280,8 @@ Für Podcasts öffnen Sie das Fenster Kapitel (Fenster \> Kapitel, Cmd+Shift+K):
 
 Beim Export erhält der Mix ID3-Angaben und Kapitel. Zusätzlich entsteht eine Kapiteldatei `<Name>-chapters.json` nach dem Standard Podcasting 2.0 samt Kapitelbildern. Ab drei Kapiteln entsteht außerdem `<Name>-youtube-chapters.txt` mit Zeitmarken und Titeln zum Einfügen in die Videobeschreibung bei YouTube. Das erste Kapitel steht dort auf 00:00. YouTube verlangt mindestens drei Kapitel von je mindestens 10 Sekunden. Ist ein Kapitel kürzer, entsteht die Datei nicht, und die Meldung nach dem Export nennt den Grund. Kapitel, Kapiteldatei und YouTube-Liste entstehen nur, wenn der **Audio-Mix** exportiert wird.
 
+**Kapitel aus einer MP3:** Importieren Sie eine MP3 mit Kapiteln als erstes Material in ein leeres Projekt, übernimmt die App die Kapitel mit Titel, Bild und Link, dazu Titel, Autor und Sendung. So lässt sich eine fertige Folge weiterbearbeiten. Enthält das Projekt schon Material, werden die Kapitel zu Marken.
+
 ### 12.6 Untertitel und Transkript
 
 Untertitel exportieren Sie im Script Editor (Taste **SKRIPT**) mit **TEXT EXPORT**. Zur Auswahl stehen SubRip (.srt), WebVTT (.vtt), Klartext (.txt) und JSON (Podcast 2.0). Im selben Menü stehen zwei Schalter. **Sprechernamen** (ab Werk an) schreibt die Namen der Sprecher in Klartext und Untertitel: in SubRip vor den Text, sobald ein anderer Sprecher beginnt, in WebVTT als Sprecher-Kennzeichnung je Untertitel. Untertitel nennen Namen nur, wenn mehr als ein Sprecher vorkommt. **Zeitmarken im Text** (ab Werk aus) setzt im Klartext vor jeden Absatz die Zeit, zum Beispiel `[00:01:35]`. Die Absätze sind dieselben wie im Script Editor.
@@ -1297,6 +1313,7 @@ In der Gruppe **FÜR ANDERE PROGRAMME** wählen Sie Beilagen zur Lieferung.
 | Schnittliste für andere DAWs (AES31, .adl)     | Schnittliste zum Öffnen des Projekts in einer anderen DAW                          | Projekt gespeichert, kein Bereich |
 | Musikmeldung (CSV und PDF)                     | Liste aller Musikstellen als Tabelle (CSV) und als PDF                             | mindestens eine Musikstelle       |
 | Session für andere DAWs mit Medien (AAF, .aaf) | AAF-Datei mit allen Spuren und Clips samt einem Ordner mit Kopien der Audiodateien | Projekt gespeichert, kein Bereich |
+| Cart-Daten für die Sendeautomation (in der WAV der Mischung) | Cart-Daten in der WAV-Datei des Mix | **Audio-Mix** als WAV oder MP2 (.wav) |
 
 **Session mit Medien (AAF):** Es entstehen die Datei `<Name>.aaf` und daneben der Ordner `<Name>_AAF_Media` mit Kopien der verwendeten Audiodateien. Das AAF verweist auf diese Kopien, der Lieferordner ist also vollständig.
 
@@ -1325,6 +1342,8 @@ Nicht im AAF sind Fader, Pan, Automation, Plugins und die eingebaute Bearbeitung
 Die Angaben liest die App beim Import einer Audiodatei und beim AAF-Import aus der Datei, zum Beispiel aus den ID3-Angaben einer MP3 oder den Angaben einer M4A-, AIFF- oder WAV-Datei. Sie bleiben am Clip, auch wenn die Datei im Projekt in ein anderes Format umgewandelt wurde. Spätere Änderungen an der Originaldatei erreichen das Projekt nicht.
 
 Es entstehen `<Name>_music_report.csv` und `<Name>_music_report.pdf`. Die CSV-Datei verwendet Semikolons und öffnet sich in gängigen Tabellenprogrammen mit korrekten Umlauten. Das PDF im Querformat A4 nennt oben die Zahl der Musikstellen und ihre Gesamtdauer, zum Beispiel „Musikstellen: 4, zusammen 3:12“. Die Musikmeldung braucht kein gespeichertes Projekt. Bei einem Bereich ([Abschnitt 12.7](#k12-7)) enthält sie nur die Stellen im Bereich, auf den Bereich gekürzt. Enthält das Projekt keine Musik, wird keine Datei geschrieben, und die Meldung nach dem Export sagt das.
+
+**Cart-Daten für die Sendeautomation:** Viele Sendeautomationen lesen Titel, Kennung und Sendezeitraum direkt aus der WAV-Datei (Cart Chunk nach AES46). Die Angaben tragen Sie unter **PROJEKT...** \> SENDEAUTOMATION (CART) ein ([Abschnitt 15.3](#k15-3)). Mit dem Haken stehen sie in der Datei des Mix, nicht in den Stems. Marken mit einer Cart-Kennung ([Abschnitt 4.5](#k4-5)) gehen als Zeitmarken mit, höchstens acht. Die Meldung nach dem Export nennt sie.
 
 ### 12.9 Export-Warteschlange
 
@@ -1481,6 +1500,7 @@ Das Fenster ist in die Gruppen **AUDIOGERÄT**, **ROUTING**, **MONITORING UND AU
 - **ZEIT UND BILD:** Bildrate (23,976 bis 60 fps, auch Drop-Frame), Startzeitcode (Schnellwahl 00:00:00:00 oder 10:00:00:00) und **Vom Video übernehmen**. Weicht die Bildrate des Videos ab, wird sie rot angezeigt.
 - **LAUTHEIT:** Lautheitsprofil und Mischart ([Abschnitt 7.1](#k7-1)).
 - **FOLGE:** Angaben für Podcasts ([Abschnitt 12.5](#k12-5)).
+- **SENDEAUTOMATION (CART):** Cut-ID, Kategorie, Klassifikation, Kunden-ID, Schlussworte, Webadresse und Sendezeitraum. Ohne Datum gilt der Beitrag ab sofort und ohne Ablauf. Titel, Autor und Kommentar kommen aus der Folge. Die Angaben stehen nur mit dem Haken **Cart-Daten** im Export in der Datei ([Abschnitt 12.8](#k12-8)).
 
 ### 15.4 Speichern, Vorlagen, Wiederherstellen
 

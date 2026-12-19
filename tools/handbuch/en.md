@@ -123,6 +123,7 @@ On the left you enter **START**, **END** and **LENGTH** of the range. On the rig
 | voyzSESSION PRO | Show log in Finder                                                                           |                     |
 | voyzSESSION PRO | Quit pegelWERK voyzSESSION PRO                                                               | Cmd+Q               |
 | File            | Import AAF... ([Section 3.5](#k3-5))                                                         |                     |
+| File | Import Hindenburg project... ([Section 3.5](#k3-5)) | |
 | File            | Reconform... ([Section 6.13](#k6-13))                                                        |                     |
 | File            | Export queue... ([Section 12.9](#k12-9))                                                     |                     |
 | Edit            | Undo, Redo                                                                                   | Cmd+Z, Cmd+Shift+Z  |
@@ -230,6 +231,15 @@ The media can be embedded in the AAF or linked as separate files, including MXF 
 
 After the import, a report summarizes what was taken over and what was not. Not taken over are, among other things, clip and track effects, time warps (the clips play at original speed), pan on individual clips and special fade shapes, which are replaced by the standard shape. For clips with more than two channels, channels 1 and 2 are taken over. The import is not possible during a recording or while saving.
 
+**Taking over a Hindenburg project:** File \> **Import Hindenburg project...** brings a project from Hindenburg (file `.nhsx`) into the open project in the same way. You can also drag the file into the window.
+
+- Tracks, regions with position, length and name, fades, muted regions and tracks, pan, region groups, the existing text with speakers and the bin are taken over.
+- **Take over region levels and track volume** is off by default, as with AAF. When it is on, region levels, level curves and the track volume come along.
+- In an empty project, chapters, markers and the episode details come along too. If the project already contains material, the chapters become markers.
+- The tracks Speak, Interview, Ambience and Music get their role from the name.
+- Effects and solo are not taken over. The report after the import lists them.
+- The audio files of the project must be available. Otherwise the app asks for the folder.
+
 ### 3.6 First recording
 
 1.  In the track header of the voice track, click **R** to arm the track. The button lights up red.
@@ -323,6 +333,10 @@ Requirements: the project is saved, the prompter is shown, the transport is stop
 | Drag the flag                | Move the marker                              |
 | Click the label              | Name the marker                              |
 | Double-click the flag        | Delete the marker (can be undone)            |
+
+**Markers from a file:** If an imported WAV file contains markers, for example from a recorder, the app places them at the right position and shows how many there are. Undo first removes only the markers, the import stays.
+
+**Timers for radio automation:** Right-clicking the flag opens a menu. Under **Timer for radio automation (cart)** you choose what happens at this point, for example "Intro ends, voice starts" or "Start the next item". The marker then carries the ID as its name, for example `INTe`. **No timer** takes it back. [Section 12.8](#k12-8) explains how the timers get into the file.
 
 ### 4.6 Takes per recording range (take list)
 
@@ -1266,6 +1280,8 @@ For podcasts, open the Chapters window (Window \> Chapters, Cmd+Shift+K):
 
 On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Name>-chapters.json` according to the Podcasting 2.0 standard is created, including chapter images. With three chapters or more, the export also writes `<Name>-youtube-chapters.txt` with timestamps and titles to paste into the video description on YouTube. The first chapter is listed at 00:00. YouTube requires at least three chapters of at least 10 seconds each. If a chapter is shorter, the file is not written, and the message after the export gives the reason. Chapters, the chapter file and the YouTube list are only created when the **Audio mix** is exported.
 
+**Chapters from an MP3:** If you import an MP3 with chapters as the first material into an empty project, the app takes over the chapters with title, image and link, plus title, author and show. This lets you continue working on a finished episode. If the project already contains material, the chapters become markers.
+
 ### 12.6 Subtitles and transcript
 
 You export subtitles in the Script Editor (**SCRIPT** button) with **TEXT EXPORT**. You can choose SubRip (.srt), WebVTT (.vtt), plain text (.txt) and JSON (Podcast 2.0). The same menu has two switches. **Speaker names** (on by default) writes the speakers' names into plain text and subtitles: in SubRip before the text whenever another speaker begins, in WebVTT as a speaker tag on each subtitle. Subtitles only name speakers when there is more than one. **Timestamps in the text** (off by default) puts the time in front of each paragraph of the plain text, for example `[00:01:35]`. The paragraphs are the same as in the Script Editor.
@@ -1297,6 +1313,7 @@ In the **FOR OTHER PROGRAMS** group you choose additions to the delivery.
 | Edit list for other DAWs (AES31, .adl)         | Edit list for opening the project in another DAW                                   | Project saved, no range           |
 | Music report (CSV and PDF)                     | List of all music cues as a table (CSV) and as a PDF                               | At least one music cue            |
 | Session for other DAWs with media (AAF, .aaf)  | AAF file with all tracks and clips plus a folder with copies of the audio files    | Project saved, no range           |
+| Cart data for radio automation (in the WAV of the mix) | Cart data in the WAV file of the mix | **Audio mix** as WAV or MP2 (.wav) |
 
 **Session with media (AAF):** The file `<Name>.aaf` is created, and next to it the folder `<Name>_AAF_Media` with copies of the audio files used. The AAF points to these copies, so the delivery folder is complete.
 
@@ -1325,6 +1342,8 @@ Not included in the AAF are faders, pan, automation, plugins and the built-in pr
 The app reads the information from the file when importing an audio file and when importing an AAF, for example from the ID3 tags of an MP3 or the tags of an M4A, AIFF or WAV file. It stays with the clip, even if the file was converted to a different format in the project. Later changes to the original file do not reach the project.
 
 The files `<Name>_music_report.csv` and `<Name>_music_report.pdf` are created. The CSV file uses semicolons and opens in common spreadsheet programs with correct special characters. At the top, the PDF in A4 landscape names the number of music cues and their total duration, for example "Music cues: 4, total 3:12". The music report does not need a saved project. With a range ([Section 12.7](#k12-7)) it only contains the cues in the range, shortened to the range. If the project contains no music, no file is written, and the message after the export says so.
+
+**Cart data for radio automation:** Many radio automation systems read title, ID and air dates directly from the WAV file (cart chunk according to AES46). Enter the details under **PROJECT...** \> RADIO AUTOMATION (CART) ([Section 15.3](#k15-3)). With the checkbox on, they are written into the file of the mix, not into the stems. Markers with a cart ID ([Section 4.5](#k4-5)) go along as timers, eight at most. The message after the export lists them.
 
 ### 12.9 Export queue
 
@@ -1481,6 +1500,7 @@ Changes take effect immediately.
 - **TIME AND PICTURE:** frame rate (23.976 to 60 fps, including drop frame), start timecode (quick selection 00:00:00:00 or 10:00:00:00) and **Take from video**. If the frame rate of the video differs, it is shown in red.
 - **LOUDNESS:** loudness profile and mix style ([Section 7.1](#k7-1)).
 - **EPISODE:** details for podcasts ([Section 12.5](#k12-5)).
+- **RADIO AUTOMATION (CART):** Cut ID, category, classification, client ID, out cue, web address and air dates. Without a date, the item is valid immediately and does not expire. Title, author and comment come from the episode. The details are only written into the file if the **Cart data** checkbox is on in the export ([Section 12.8](#k12-8)).
 
 ### 15.4 Saving, templates, recovery
 

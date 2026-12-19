@@ -915,7 +915,7 @@ As designações dos controlos, interruptores, separadores e grupos estão em in
 
 **No modo Assist**, clique com o botão direito no botão do channel strip \> **Ver...** abre o módulo bloqueado. Os controlos ficam escurecidos e mostram os valores com que a monitorização calcula. Por baixo do módulo aparece «Definido pelo **AUTO MIX**» e «Assist: só visualização». O botão **Editar no Manual** muda para o modo Manual e liberta o módulo. Para EQ e COMP em grupos e master, a indicação é «Grupos e master: atua só no modo Manual».
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR e REVERB): o botão mostra o nome do preset a que a definição corresponde. Depois de uma alteração aparece um asterisco a seguir. O menu contém os presets de fábrica por categorias, além de «Do utilizador», «Guardar preset...» e «Mostrar pasta de presets». Os presets próprios ficam em `~/Library/SATK/Presets/`. No modo Assist não é possível carregar presets. O compressor tem um menu de presets próprio (ver [9.6](#k9-6)); NR e DE-BREATH não têm presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR e REVERB): o botão mostra o nome do preset a que a definição corresponde. Depois de uma alteração aparece um asterisco a seguir. O menu contém os presets de fábrica por categorias, além de «Do utilizador», «Guardar preset...» e «Mostrar pasta de presets». Os presets próprios ficam em `~/Library/Application Support/voyzSESSION/Presets/`. No modo Assist não é possível carregar presets. O compressor tem um menu de presets próprio (ver [9.6](#k9-6)); NR e DE-BREATH não têm presets.
 
 ### 9.1 REPR: Reparação (de-click e de-plosive)
 

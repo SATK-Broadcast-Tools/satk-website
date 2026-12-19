@@ -112,7 +112,7 @@ Below the buttons is a hint line in which the app reports the current operation,
 
 You show and hide the navigation bar with View \> Navigation bar. It shows the entire project as a waveform. A click jumps to the chosen position. A frame marks the visible section of the timeline, which you can move with the mouse.
 
-On the left you enter **START**, **END** and **LENGTH** of the range. On the right are the marker buttons: **MK +** sets a marker, the **MK** buttons with an arrow jump to the previous or next marker, **MARKER** lists all markers and chapters to jump to and sets a chapter at the playhead ([section 12.5](#k12-5)). A project can contain up to 999 markers.
+On the left you enter the **START**, **END** and **LENGTH** of the range. On the right are the marker buttons: **MK +** sets a marker, the **MK** buttons with an arrow jump to the previous or next marker, and **MARKER** lists all markers and chapters to jump to and sets a chapter at the playhead ([Section 12.5](#k12-5)). A project can contain up to 999 markers.
 
 ### 2.5 Menu bar
 
@@ -378,17 +378,17 @@ While you speak, macOS speech recognition listens and keeps the current line in 
 
 The Script Editor shows the transcript of all voice and production sound tracks, each track in its color. Transcription runs on the Mac itself. It starts as soon as the Script Editor is shown and then also covers every new recording. While it is hidden, the app only transcribes when a function needs the text (Voice Punch, **FROM TAKE** in the prompter) or when "Transcribe recordings automatically" is switched on under Settings \> General. If an imported project already contains a transcript ([Section 3.5](#k3-5)), the Script Editor opens by itself.
 
-**Imported interviews:** An imported audio file starts with "No role", unless its name contains a marker such as "OT" or "DX". Without a role it gets no text. Choose **Production sound** with the role button in the track header, and the track is transcribed ([Section 7.1](#k7-1)). Tracks with other roles, such as music, effects or atmosphere, get no text.
+**Imported interviews:** An imported audio file initially has "No role", unless its name contains a marker such as "OT" or "DX". Without a role it gets no text. Choose **Production sound** with the role button in the track header, and the track is transcribed ([Section 7.1](#k7-1)). Tracks with other roles, such as music, effects or atmosphere, get no text.
 
 - **Transcribe** appears as long as there is no text yet. If text is missing only for individual takes, the button is called **Transcribe missing**.
 - A click on a word puts the playhead in the pause before it.
 - **Editing audio:** Select words by dragging and press Delete. The app cuts out the audio, places the cuts in the nearest pauses and closes the gap. The operation can be undone in one step. Only the speech tracks (Voice, Production sound) are cut, also with **Remove filler words**. Music, atmosphere and effects play on without a cut; their automation with the AUTO MIX ducks, the group and AUX curves, markers and chapters move with the speech. In a project with video the gap remains, so the sound stays with the picture.
 - **Moving sentences:** Select words and press Cmd+X (Cmd+C only copies). Then click the word they should come before and press Cmd+V. Text and sound move together, the speech tracks make room at that point, and music and atmosphere stay untouched. In a project with video, pasting in the text is not available; paste in the timeline instead.
 - **Correcting a word:** Double-click the word, change the text, press Return. This changes only the text, not the audio.
-- **Detecting speakers:** If several people can be heard on one track, click **Speakers** and choose **Detect speakers**, then the number from 2 to 6 or **Number unknown**. If several tracks have text, choose the track first. Detection runs on the Mac itself. After that, the text shows who is speaking, for example "Speaker 1". If two voices sound alike, choose the exact number.
+- **Detecting speakers:** If several people can be heard on one track, click **Speakers** and choose **Detect speakers**, then the number, from 2 to 6, or **Number unknown**. If several tracks have text, choose the track first. Detection runs on the Mac itself. After that, the text shows who is speaking, for example "Speaker 1". If two voices sound alike, choose the exact number.
 - **Changing a name:** Click the name, type the new name, press Return. The name changes throughout the project. Two speakers with the same name count as one person.
 - **Assigning a speaker:** Select words, right-click and choose **Assign speaker**, then a name or **New speaker**. This lets you correct passages where the detection was wrong.
-- **Put each speaker on its own track** (**Speakers** button) divides the track by person. The new tracks are named after the speakers and take over the settings of the track. Positions in the timeline do not change. **Remove speaker names** takes the names on this track away again.
+- **Put each speaker on its own track** (**Speakers** button) divides the track by person. The new tracks are named after the speakers and inherit the settings of the original track. Positions in the timeline do not change. **Remove speaker names** removes the names from this track.
 - When the Script Editor is narrow, the **Speakers** button is hidden. You then reach the menu by right-clicking in the text.
 - **Remove filler words** searches for filler words such as "uh", **Text search** finds passages in the transcript.
 - **TEXT EXPORT** saves the transcript or subtitles (SRT, VTT, TXT, JSON).
@@ -1279,13 +1279,13 @@ Next to the MXF, an allocation sheet (`<Name>_tracks.txt`) is created automatica
 
 ### 12.5 Podcast: chapters and episode details
 
-To start a new podcast, choose **FILE** \> **New from template** \> **Podcast (4 tracks, -16 LUFS)**. The project then has one track each for voice, production sound, atmosphere and music, the Podcast loudness profile and the Podcast / Talk mix style. The script editor is shown, video and prompter are hidden.
+To start a new podcast, choose **FILE** \> **New from template** \> **Podcast (4 tracks, -16 LUFS)**. The project then has one track each for voice, production sound, atmosphere and music, the Podcast loudness profile and the Podcast / Talk mix style. The Script Editor is shown, video and prompter are hidden.
 
 1.  Put the playhead at the start of the chapter and choose **Set chapter at playhead** in the **MARKER** menu below the timeline (Cmd+Shift+Return). This also works during playback.
-2.  Enter a title: the chapter appears as a violet bookmark in the ruler. A click on its label opens the title field, dragging the bookmark moves the chapter, a double-click on it deletes it. Chapters without a title are not exported. Add an image and a link in the Chapters window (**MARKER** \> **Edit chapters...**, Cmd+Shift+K).
+2.  Enter a title: the chapter appears as a violet bookmark in the ruler. Clicking its label opens the title field, dragging the bookmark moves the chapter, and double-clicking the bookmark deletes the chapter. Chapters without a title are not exported. Add an image and a link in the Chapters window (**MARKER** \> **Edit chapters...**, Cmd+Shift+K).
 3.  Under **PROJECT...** \> EPISODE, enter title, author, show, comment and cover. The cover must be square and 1400 to 3000 pixels in size, chapter images at least 600 pixels.
 
-Under EPISODE, the export window shows the title and the number of chapters and tells you where they are written. Only the MP3 format carries title, cover and chapters. As long as the project has not been saved yet, the window suggests the episode title as the file name. On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Name>-chapters.json` according to the Podcasting 2.0 standard is created, including chapter images. With three chapters or more, the export also writes `<Name>-youtube-chapters.txt` with timestamps and titles to paste into the video description on YouTube. The first chapter is listed at 00:00. YouTube requires at least three chapters of at least 10 seconds each. If a chapter is shorter, the file is not written, and the message after the export gives the reason. Chapters, the chapter file and the YouTube list are only created when the **Audio mix** is exported.
+Under EPISODE, the export window shows the title and the number of chapters and tells you where they are written. Only the MP3 format carries title, cover and chapters. Until the project has been saved, the window suggests the episode title as the file name. On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Name>-chapters.json` that follows the Podcasting 2.0 standard is created, along with the chapter images. With three chapters or more, the export also writes `<Name>-youtube-chapters.txt` with timestamps and titles to paste into the video description on YouTube. The first chapter is listed at 00:00. YouTube requires at least three chapters of at least 10 seconds each. If a chapter is shorter, the file is not written, and the message after the export gives the reason. Chapters, the chapter file and the YouTube list are only created when the **Audio mix** is exported.
 
 **Chapters from an MP3:** If you import an MP3 with chapters as the first material into an empty project, the app takes over the chapters with title, image and link, plus title, author and show. This lets you continue working on a finished episode. If the project already contains material, the chapters become markers.
 
@@ -1570,7 +1570,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | View       | Cmd+1, Cmd+2, Cmd+3               | Video, prompter, Script Editor on/off                        |
 | View       | Cmd+Alt+Up/Down Arrow             | Height of the waveform                                       |
 | Mix        | Cmd+M                             | AUTO MIX                                                     |
-| Project | Cmd+N, Cmd+O | New empty project, Open project |
+| Project | Cmd+N, Cmd+O | New empty project, open project |
 | Project    | Cmd+S, Cmd+Shift+S                | Save, Save as                                                |
 | Window     | Cmd+,                             | Settings \> General                                          |
 | Window     | Alt+K                             | Settings \> Key commands                                     |
@@ -1627,7 +1627,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | A plugin is missing from the list                       | Choose Rescan plugins... in the slot menu. Instruments are never offered.                                                                                                      |
 | A plugin makes the app crash                            | The plugin goes on the block list at the next start. After an update of the plugin, rescan.                                                                                    |
 | The prompter does not follow the voice                  | Allow speech recognition in macOS and switch on dictation. Set the language of the text with LANG.                                                                             |
-| The Script Editor stays empty                           | Check the role of the track: only voice and production sound tracks get text. An imported file often has "No role"; choose **Production sound** then. After that, press Transcribe if the button appears ([Section 5.2](#k5-2)).                                                                                                                          |
+| The Script Editor stays empty                           | Check the role of the track: only voice and production sound tracks get text. An imported file often has "No role"; in that case, choose **Production sound**. After that, press Transcribe if the button appears ([Section 5.2](#k5-2)).                                                                                                                          |
 | The virtual camera does not appear                      | The app must be in the Applications folder. Approve the extension in System Settings, restart the Mac if necessary and switch on the camera under A/V...                     |
 | voyzSESSION Send or Return is missing                   | Install the driver under A/V... and restart the app.                                                                                                                           |
 | The frame rate is shown in red                          | Video and project have different frame rates. Under PROJECT..., choose "Take from video".                                                                                      |

@@ -378,7 +378,7 @@ Mientras hablas, el reconocimiento de voz de macOS escucha y hace avanzar la lí
 
 El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **FROM TAKE** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Si un proyecto importado ya contiene una transcripción ([sección 3.5](#k3-5)), el editor de guion se abre solo.
 
-**Entrevistas importadas:** un archivo de audio importado empieza con "Sin rol", salvo que su nombre contenga una abreviatura como "OT" o "DX". Sin rol no recibe texto. Elige **Sonido directo** con el botón de rol de la cabecera de pista y la pista se transcribe ([sección 7.1](#k7-1)). Las pistas con otros roles, como música, efectos o ambiente, no reciben texto.
+**Entrevistas importadas:** un archivo de audio importado tiene al principio "Sin rol", salvo que su nombre contenga una abreviatura como "OT" o "DX". Sin rol no se transcribe. Elige **Sonido directo** con el botón de rol de la cabecera de pista y la pista se transcribe ([sección 7.1](#k7-1)). Las pistas con otros roles, como música, efectos o ambiente, no se transcriben.
 
 - **Transcribir** aparece mientras todavía no haya texto. Si solo falta el texto de algunas tomas, el botón se llama **Transcribir faltantes**.
 - Un clic en una palabra coloca el cursor de reproducción en la pausa anterior a ella.
@@ -388,7 +388,7 @@ El editor de guion muestra la transcripción de todas las pistas de voz y de son
 - **Detectar hablantes:** si en una pista se oye a varias personas, haz clic en **Hablantes** y elige **Detectar hablantes** y después el número, de 2 a 6, o **Número desconocido**. Si hay varias pistas con texto, elige primero la pista. La detección se realiza en el propio Mac. Después, el texto indica quién habla, por ejemplo "Hablante 1". Si dos voces se parecen, indica el número exacto.
 - **Cambiar un nombre:** haz clic en el nombre, escribe el nuevo y pulsa Return. El nombre cambia en todo el proyecto. Dos hablantes con el mismo nombre cuentan como una sola persona.
 - **Asignar hablante:** marca palabras, haz clic derecho y elige **Asignar hablante** y después un nombre o **Nuevo hablante**. Así corriges los pasajes en los que la detección se equivocó.
-- **Poner cada hablante en su propia pista** (botón **Hablantes**) reparte la pista por personas. Las pistas nuevas llevan el nombre de los hablantes y adoptan los ajustes de la pista. Las posiciones en la línea de tiempo no cambian. **Quitar los nombres de los hablantes** vuelve a retirar los nombres de esa pista.
+- **Poner cada hablante en su propia pista** (botón **Hablantes**) reparte la pista por personas. Las pistas nuevas llevan el nombre de los hablantes y adoptan los ajustes de la pista original. Las posiciones en la línea de tiempo no cambian. **Quitar los nombres de los hablantes** retira los nombres de esa pista.
 - Cuando el editor de guion es estrecho, el botón **Hablantes** está oculto. En ese caso, abre el menú con un clic derecho en el texto.
 - **Quitar muletillas** busca muletillas como "eh"; **Buscar texto** encuentra pasajes en la transcripción.
 - **TEXT EXPORT** guarda la transcripción o subtítulos (SRT, VTT, TXT, JSON).
@@ -1279,13 +1279,13 @@ Junto al MXF se crea automáticamente una hoja de asignación (`<Nombre>_tracks.
 
 ### 12.5 Podcast: capítulos y datos del episodio
 
-Para empezar un podcast, elige **ARCHIVO** \> **Nuevo desde plantilla** \> **Podcast (4 pistas, -16 LUFS)**. El proyecto tiene entonces una pista para voz, sonido directo, ambiente y música, el perfil de loudness Podcast y el estilo de mezcla Podcast / Talk. El editor de guion está visible; el vídeo y el prompter están ocultos.
+Para empezar un podcast nuevo, elige **ARCHIVO** \> **Nuevo desde plantilla** \> **Podcast (4 pistas, -16 LUFS)**. El proyecto tiene entonces cuatro pistas, una para voz, otra para sonido directo, otra para ambiente y otra para música, además del perfil de sonoridad Podcast y el estilo de mezcla Podcast / tertulia. El editor de guion está visible; el vídeo y el prompter están ocultos.
 
-1.  Coloca el cursor de reproducción al principio del capítulo y elige **Poner capítulo en el cursor de reproducción** en el menú **MARKER**, debajo de la línea de tiempo (Cmd+Shift+Retorno). También funciona durante la reproducción.
-2.  Escribe el título: el capítulo aparece como un punto de lectura violeta en la regla. Un clic en su texto abre el campo del título, arrastrar el punto de lectura mueve el capítulo y un doble clic en él lo elimina. Los capítulos sin título no se exportan. La imagen y el enlace se ponen en la ventana Capítulos (**MARKER** \> **Editar capítulos...**, Cmd+Shift+K).
+1.  Coloca el cursor de reproducción al principio del capítulo y elige **Poner capítulo en el cursor de reproducción** en el menú **MARKER**, debajo de la línea de tiempo (Cmd+Shift+Return). También funciona durante la reproducción.
+2.  Escribe el título: el capítulo aparece como un marcapáginas violeta en la regla. Un clic en su texto abre el campo del título, arrastrar el marcapáginas mueve el capítulo y un doble clic en él lo elimina. Los capítulos sin título no se exportan. La imagen y el enlace se ponen en la ventana Capítulos (**MARKER** \> **Editar capítulos...**, Cmd+Shift+K).
 3.  En **PROYECTO...** \> EPISODIO escribe el título, el autor, el programa, el comentario y la imagen de portada. La imagen de portada debe ser cuadrada y medir de 1400 a 3000 píxeles; las imágenes de capítulo, al menos 600 píxeles.
 
-En EPISODIO, la ventana de exportación muestra el título y el número de capítulos e indica dónde se escriben. Solo el formato MP3 lleva título, portada y capítulos. Mientras el proyecto no esté guardado, la ventana propone el título del episodio como nombre de archivo. Al exportar, la mezcla recibe datos ID3 y capítulos. Además se crea un archivo de capítulos `<Nombre>-chapters.json` según el estándar Podcasting 2.0, junto con las imágenes de los capítulos. A partir de tres capítulos se crea además `<Nombre>-youtube-chapters.txt` con marcas de tiempo y títulos para pegar en la descripción del vídeo en YouTube. El primer capítulo aparece en 00:00. YouTube exige al menos tres capítulos de al menos 10 segundos cada uno. Si un capítulo es más corto, el archivo no se crea y el mensaje tras la exportación indica el motivo. Los capítulos, el archivo de capítulos y la lista de YouTube solo se crean si se exporta la **Mezcla de audio**.
+En EPISODIO, la ventana de exportación muestra el título y el número de capítulos e indica dónde se escriben. Solo el formato MP3 lleva título, portada y capítulos. Mientras el proyecto no esté guardado, la ventana propone el título del episodio como nombre de archivo. Al exportar, la mezcla recibe etiquetas ID3 y capítulos. Además se crea un archivo de capítulos `<Nombre>-chapters.json` según el estándar Podcasting 2.0, junto con las imágenes de los capítulos. A partir de tres capítulos se crea además `<Nombre>-youtube-chapters.txt` con marcas de tiempo y títulos para pegar en la descripción del vídeo en YouTube. El primer capítulo aparece en 00:00. YouTube exige al menos tres capítulos de al menos 10 segundos cada uno. Si un capítulo es más corto, el archivo no se crea y el mensaje tras la exportación indica el motivo. Los capítulos, el archivo de capítulos y la lista de YouTube solo se crean si se exporta la **Mezcla de audio**.
 
 **Capítulos de un MP3:** si importas un MP3 con capítulos como primer material en un proyecto vacío, la aplicación incorpora los capítulos con título, imagen y enlace, además de título, autor y programa. Así puedes seguir trabajando en un episodio terminado. Si el proyecto ya contiene material, los capítulos se convierten en marcadores.
 
@@ -1546,7 +1546,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Transporte | Return, Fin, Inicio | Al principio, al final, a la posición 0 |
 | Transporte | Coma, punto | 1 segundo atrás o adelante |
 | Marcadores | Alt+M | Poner un marcador |
-| Marcadores | Cmd+Shift+Retorno | Poner un capítulo en el cursor de reproducción |
+| Marcadores | Cmd+Shift+Return  | Poner un capítulo en el cursor de reproducción |
 | Marcadores | 1 a 9, Shift+1 a 9 | Poner un marcador, saltar a un marcador |
 | Marcadores | Alt+coma, Alt+punto | Marcador anterior o siguiente |
 | Edición | Cmd+Z, Cmd+Shift+Z | Deshacer, rehacer |
@@ -1627,7 +1627,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Falta un plug-in en la lista | En el menú de la ranura, elige Volver a escanear plug-ins... Los instrumentos no se ofrecen nunca. |
 | Un plug-in hace que la app se cierre inesperadamente | El plug-in pasa a la lista de bloqueo en el siguiente inicio. Tras una actualización del plug-in, vuelve a escanear. |
 | El prompter no sigue la voz | Permite el reconocimiento de voz en macOS y activa el dictado. Con LANG ajusta el idioma del texto. |
-| El editor de guion se queda vacío | Comprueba el rol de la pista: solo las pistas de voz y de sonido directo reciben texto. Un archivo importado suele tener "Sin rol"; en ese caso, elige **Sonido directo**. Después pulsa Transcribir si aparece el botón ([sección 5.2](#k5-2)). |
+| El editor de guion se queda vacío | Comprueba el rol de la pista: solo se transcriben las pistas de voz y de sonido directo. Un archivo importado suele tener "Sin rol"; en ese caso, elige **Sonido directo**. Después pulsa Transcribir si aparece el botón ([sección 5.2](#k5-2)). |
 | La cámara virtual no aparece | La app debe estar en la carpeta Aplicaciones. Autoriza la extensión en Ajustes del Sistema, reinicia el Mac si es necesario y activa la cámara en A/V... |
 | Falta voyzSESSION Send o Return | Instala el controlador en A/V... y reinicia la app. |
 | La velocidad de fotogramas se muestra en rojo | El vídeo y el proyecto tienen velocidades de fotogramas distintas. En PROYECTO..., elige "Tomar del vídeo". |

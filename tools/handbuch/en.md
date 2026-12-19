@@ -68,7 +68,7 @@ The elements from left to right:
 | FILE                      | New project, Open, Recent, Save, Save as, Templates ([Chapter 15](#k15))                                                                  |
 | PROJECT...                | Project settings: sample rate, frame rate, start timecode, profile, mix style                                                            |
 | VIDEO, PROMPTER, SCRIPT   | Show or hide video, prompter and Script Editor above the timeline ([Section 2.2](#k2-2))                                                   |
-| MIXER                     | Lay the mixing console over the main window ([Section 2.2](#k2-2))                                                                         |
+| MIXER                     | Lay the mixer over the main window ([Section 2.2](#k2-2))                                                                         |
 | MEDIA                     | Show and hide the media bin                                                                                                               |
 | OPEN VIDEO                | Open a video. When a video is loaded, an x for removing it appears next to it. Removing can be undone.                                   |
 | LEVEL                     | Level Check for the microphone                                                                                                            |
@@ -94,7 +94,7 @@ Above the timeline there are up to three areas. You show or hide each one separa
 - Double-click a divider to restore the automatic layout.
 - The project saves which areas are shown and where the dividers are. A new project shows video and prompter.
 
-**MIXER** lays the mixing console over the main window. Clicking **MIXER** again or clicking **VIDEO**, **PROMPTER** or **SCRIPT** closes it.
+**MIXER** lays the mixer over the main window. Clicking **MIXER** again or clicking **VIDEO**, **PROMPTER** or **SCRIPT** closes it.
 
 ### 2.3 Transport bar
 
@@ -106,7 +106,7 @@ Above the timeline there are up to three areas. You show or hide each one separa
 
 Below the buttons is a hint line in which the app reports the current operation, for example "Mix rendering...". Success messages appear in green. If **AUTO MIX** lights up blue, the saved mix no longer matches the project and should be recalculated.
 
-**Playback speed:** The button to the right of **SHUFFLE** shows the playback speed, **1x** by default. A click opens the steps from **0.5x** to **3x**; the same steps are under View \> **Playback speed**. The pitch stays the same. This lets you listen through long interviews faster or check a passage more slowly. The speed only affects playback: export, bounce and recording always run at normal speed. While recording, with an armed track, while monitoring an input and when the computer cannot keep up (then until you stop, with a notice), playback runs at 1x; the button then turns grey. Noise reduction keeps running at the chosen speed. Counter, playhead and picture show the position you are hearing. The speed is saved with the project.
+**Playback speed:** The button to the right of **SHUFFLE** shows the playback speed, **1x** by default. A click opens the steps from **0.5x** to **3x**; the same steps are under View \> **Playback speed**. The pitch stays the same. This lets you listen through long interviews faster or check a passage more slowly. The speed only affects playback: export, bounce and recording always run at normal speed. While recording, with an armed track, while monitoring an input and when the computer cannot keep up (then until you stop, with a notice), playback runs at 1x; the button then turns gray. Noise reduction keeps running at the chosen speed. Counter, playhead and picture show the position you are hearing. The speed is saved with the project.
 
 ### 2.4 Navigation bar
 
@@ -202,12 +202,12 @@ If the video has more than two audio tracks, which is common with MXF, the "Whic
 
 - Check each track you need. By default, no track is selected.
 - With the bracket next to a pair (1+2, 3+4 and so on) you create two mono tracks as one stereo track.
-- **Choose the role for each row:** Auto, IT premix, Voice, Dialogue, Music, Atmo, Stadium or Effects. The role later controls the AUTO MIX ([Chapter 7](#k7)).
+- **Choose the role for each row:** No role, IT premix, Voice, Production sound, Music, Atmosphere, Stadium or Effects. The role later controls the AUTO MIX ([Chapter 7](#k7)).
 - **Import** applies the selection. If you close the window instead, the entire import is canceled.
 
-Videos with one or two audio tracks are taken over without asking, with the role Auto.
+Videos with one or two audio tracks are taken over without asking, with the role "No role".
 
-**With a session template:** If the project contains empty playout tracks from a template ([Section 15.4](#k15-4)), the sound of the video goes onto these tracks. The window is then preset, with checkboxes and roles as in the template. A note says how many tracks go onto the existing tracks of the template. You confirm with **Import**, so that you see a different track count in the new material before it takes effect. For videos with one or two audio tracks, the app assigns the tracks without asking. The window is only preset if track number and format (mono or stereo) match the template; otherwise new tracks are created as before.
+**With a template:** If the project contains empty playback tracks from a template ([Section 15.4](#k15-4)), the sound of the video goes onto these tracks. The window is then preset, with checkboxes and roles as in the template. A note says how many tracks go onto the existing tracks of the template. You confirm with **Import**, so that you see a different track count in the new material before it takes effect. For videos with one or two audio tracks, the app assigns the tracks without asking. The window is only preset if track number and format (mono or stereo) match the template; otherwise new tracks are created as before.
 
 You take over a sequence from the video edit with an AAF file ([Section 3.5](#k3-5)).
 
@@ -216,7 +216,7 @@ You take over a sequence from the video edit with an AAF file ([Section 3.5](#k3
 With File \> **Import AAF...** you bring the audio tracks of a sequence from the video edit into the open project, for example from Avid Media Composer, Adobe Premiere Pro or DaVinci Resolve. The tracks are added, and each clip lies at its timecode position.
 
 1.  Choose File \> **Import AAF...** and open the AAF file.
-2.  In the "Import AAF" window, decide whether **Take over clip levels from the edit** applies. By default the switch is off: clip volume and level keyframes from the edit are ignored, and the AUTO MIX works with the raw material. When it is on, they act in addition to the leveling of the AUTO MIX, as a clip gain line on the take.
+2.  In the "Import AAF" window, decide whether **Import clip levels from the edit** applies. By default the switch is off: clip volume and level keyframes from the edit are ignored, and the AUTO MIX works with the raw material. When it is on, they act in addition to the leveling of the AUTO MIX, as a clip gain line on the take.
 3.  Click **Import**. The app reads the sequence and decodes the media. A progress bar shows the operation.
 4.  If media files are not at the path stated in the AAF, "Media files not found" appears. With **Choose folder...** the app searches for them in a folder and its subfolders; with **Import without them** the affected clips are missing.
 5.  Check the roles (see below) and confirm.
@@ -229,7 +229,7 @@ The media can be embedded in the AAF or linked as separate files, including MXF 
 - **From the content:** For tracks without a role in their name, the app listens to the sound and suggests a role in the "Roles from the content" window: production sound, music, effects or atmosphere. Speech is always suggested as production sound, because the voice track for the narration is usually only created afterwards, during recording. Check the suggestions and change them if necessary. **Without content roles** imports these tracks without a role.
 - **Clips without speech on speech tracks:** If a production sound or voice track contains a clip without speech, such as a noise or room tone, the AUTO MIX would level it like speech. The app lists such clips. Checked clips go onto a separate track with a matching role. **Leave clips on their tracks** takes over everything unchanged.
 
-After the import, a report summarizes what was taken over and what was not. Not taken over are, among other things, clip and track effects, time warps (the clips play at original speed), pan on individual clips and special fade shapes, which are replaced by the standard shape. For clips with more than two channels, channels 1 and 2 are taken over. The import is not possible during a recording or while saving.
+After the import, a report summarizes what was imported and what was not. Not imported are, among other things, clip and track effects, time warps (the clips play at original speed), pan on individual clips and special fade shapes, which are replaced by the standard shape. For clips with more than two channels, channels 1 and 2 are imported. The import is not possible during a recording or while saving.
 
 **Importing a Hindenburg project:** File \> **Import Hindenburg project...** brings a project from Hindenburg (file `.nhsx`) into the open project in the same way. You can also drag the file into the window.
 
@@ -257,7 +257,7 @@ Recording takes place on every track that is armed. Several tracks can be armed 
 
 | Button  | Name                         | Function                                                                                                                                      |
 |---------|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| R       | Arm                          | REC records on this track. Alt+click affects all tracks.                                                                                      |
+| R       | Arm                          | REC records on this track. Alt-click affects all tracks.                                                                                      |
 | I       | Input monitoring (INPUT ONLY)| On: the input is always audible, also during playback and without R. Off (Auto Input): on an armed track, the input is only audible while stopped and during recording. Recording only happens with R. |
 | M       | Mute                         | Mute the track                                                                                                                                |
 | S       | Solo                         | Hear only this track                                                                                                                          |
@@ -268,7 +268,7 @@ Recording takes place on every track that is armed. Several tracks can be armed 
 
 The I button only appears on voice tracks and only when hardware monitoring is switched off.
 
-The MM button appears on voice and production sound tracks. All tracks with MM form one group, voice and production sound together. It works from two tracks, in the monitoring and in the export alike. MM2 and MM3 give a track priority over tracks with MM1. On a stereo track both channels count. The cue to the speaker gets the tracks without this reduction. If MM cannot be switched on, the track's sidechain would depend on its own group ([section 8.6](#k8-6)); the app tells you so.
+The MM button appears on voice and production sound tracks. All tracks with MM form one group, voice and production sound together. It works from two tracks, in the monitoring and in the export alike. MM2 and MM3 give a track priority over tracks with MM1. On a stereo track both channels count. The cue to the voice artist gets the tracks without this reduction. If MM cannot be switched on, the track's sidechain would depend on its own group ([section 8.6](#k8-6)); the app tells you so.
 
 You create new tracks with **+ Tracks** above the track headers. In the **New Tracks** window, choose **Number** (1 to 16), **Format** (mono or stereo), **Role** and **Output** and click **Create**. Voice tracks are always mono. By default the output is set to **Group of the role**: voice tracks feed the VOICE group, tracks with any other role feed the IT group. If that group does not exist, the new track feeds the master. You can choose a different output here only in Manual mode ([Section 8.4](#k8-4)). Each new track gets the next free input of the interface. A project has at most 32 tracks.
 
@@ -276,7 +276,7 @@ Right-clicking the track header or clicking the gear icon gives you further comm
 
 - **Rename ...**, **Output** ([Section 8.4](#k8-4)), **Move up**, **Move down**
 - **Voice match** (voice tracks only), combine into stereo or split, **View**
-- **Role:** changes the role of the track, including that of a voice track. If a voice track gets a different role, it becomes a playout track. This does not work for the audio track of a video. Only a mono track can become a voice track.
+- **Role:** changes the role of the track, including that of a voice track. If a voice track gets a different role, it becomes a playback track. This does not work for the audio track of a video. Only a mono track can become a voice track.
 - **Duplicate track**, **Make inactive** or **Make active**, **Hide track**, **Show all tracks**, **Track height** ([Section 6.9](#k6-9))
 - **Render in place...** (Manual mode only, [Section 12.11](#k12-11))
 - **Delete track**
@@ -288,7 +288,7 @@ You can also move tracks by dragging the track header. With Cmd-click or Shift-c
 - **PRE** (pre-roll) determines how long the video runs before the recording point. You can set 0 to 10 seconds; the default is 4 seconds. Double-click the number to enter a value.
 - **POST** (post-roll) determines how long playback continues after the end of a range recording.
 - During the pre-roll, the button counts down (for example "**PRE** 3.2s"), after that it shows **STOP REC**. Pressing it again cancels the recording.
-- **REC during playback** records immediately at the playback position, without a jump and without pre-roll (punch-in on the fly). The pre-roll only applies when starting from a stop.
+- **REC during playback** records immediately at the playhead, without a jump and without pre-roll (punch-in on the fly). The pre-roll only applies when starting from a stop.
 - If you record over an existing take, the new recording replaces the overlapped part. Whatever lies before and after it is kept. A take that the new recording covers completely is not discarded. It goes into the take list ([Section 4.6](#k4-6)).
 
 **Count-in and streamer:** Right-click **PRE** to choose how the entry is announced.
@@ -300,7 +300,7 @@ You can also move tracks by dragging the track header. With Cmd-click or Shift-c
 | No count-in         | No sound in the pre-roll                                                                                                                |
 | Streamer on picture | A white bar runs from left to right during the pre-roll and reaches the right edge exactly at the entry                                |
 
-The count-in can also be heard in the cue, that is in the booth and at the remote end of a remote session. The streamer is shown by the booth window and by the video window above the picture. In the main window it runs in the timecode strip below the video. The choice applies to all projects, like the length of the pre-roll.
+The count-in can also be heard in the cue, that is in the booth and at the remote end during remote recording. The streamer is shown by the booth window and by the video window above the picture. In the main window it runs in the timecode strip below the video. The choice applies to all projects, like the length of the pre-roll.
 
 ### 4.3 Range, loop and punch
 
@@ -308,7 +308,7 @@ At the top of the ruler is a strip for a range. This range applies to both the l
 
 - **Creating a range:** Drag in the empty strip. Dragging an edge changes the length, dragging in the middle moves the range, a double-click deletes it. Start, end and length can also be entered in the navigation bar.
 - **LOOP** or the L key repeats the range. If no range is set, the app uses the visible section.
-- **Recording only in the range (punch):** A right-click on **REC** switches between "Record until STOP" and "Record in range". In the second case the range is shown in orange, and the recording starts and ends exactly at its edges. If you press REC during playback before the range, the recording waits for its start. Until then the button shows the waiting time (for example "**PUNCH** 2.5s"). Inside the range the recording starts immediately. If the playback position is behind the range or just before its end, playback stops, and the recording starts as from a stop, with pre-roll.
+- **Recording only in the range (punch):** A right-click on **REC** switches between "Record until STOP" and "Record in range". In the second case the range is shown in orange, and the recording starts and ends exactly at its edges. If you press REC during playback before the range, the recording waits for its start. Until then the button shows the waiting time (for example "**PUNCH** 2.5s"). Inside the range the recording starts immediately. If the playhead is behind the range or just before its end, playback stops, and the recording starts as from a stop, with pre-roll.
 
 ### 4.4 Voice Punch
 
@@ -318,7 +318,7 @@ With **V-PUNCH** you set the entry point after a slip of the tongue by speech:
 2.  Speak the last error-free words before the slip.
 3.  The app searches for this spot, sets the entry point in the pause after it, plays the pre-roll and starts recording. From there you speak again.
 
-With Shift+click on **V-PUNCH** you additionally speak the first words after the mistake. Then only the faulty part is replaced, and the original continues after it.
+With Shift-click on **V-PUNCH** you additionally speak the first words after the mistake. Then only the faulty part is replaced, and the original continues after it.
 
 Requirements: the project is saved, the prompter is shown, the transport is stopped, a voice track is armed, macOS speech recognition is allowed and the take has already been transcribed.
 
@@ -326,7 +326,7 @@ Requirements: the project is saved, the prompter is shown, the transport is stop
 
 | Operation                    | Function                                     |
 |------------------------------|----------------------------------------------|
-| Alt+M or MK +                | Set a marker at the playback position        |
+| Alt+M or MK +                | Set a marker at the playhead        |
 | 1 to 9                       | Set a marker in slot 1 to 9                  |
 | Shift+1 to 9                 | Jump to marker 1 to 9                        |
 | Alt+comma, Alt+period        | To the previous or next marker               |
@@ -376,14 +376,14 @@ While you speak, macOS speech recognition listens and keeps the current line in 
 
 ### 5.2 Script Editor
 
-The Script Editor shows the transcript of all voice tracks, each track in its color. Transcription runs on the Mac itself. It starts as soon as the Script Editor is shown and then also covers every new recording. While it is hidden, the app only transcribes when a function needs the text (Voice Punch, **FROM TAKE** in the prompter) or when "Transcribe recordings automatically" is switched on under Settings \> General. Playout tracks are not transcribed.
+The Script Editor shows the transcript of all voice tracks, each track in its color. Transcription runs on the Mac itself. It starts as soon as the Script Editor is shown and then also covers every new recording. While it is hidden, the app only transcribes when a function needs the text (Voice Punch, **FROM TAKE** in the prompter) or when "Transcribe recordings automatically" is switched on under Settings \> General. Playback tracks are not transcribed.
 
 - **Transcribe** appears as long as there is no text yet. If text is missing only for individual takes, the button is called **Transcribe missing**.
 - A click on a word puts the playhead in the pause before it.
-- **Editing audio:** Select words by dragging and press Delete. The app cuts out the audio, places the cuts in the nearest pauses and closes the gap. The operation can be undone in one step. Only the speech tracks (Voice, Production sound) are cut, also with **Remove fillers**. Music, ambience and effects play on without a cut; their automation with the AUTO MIX ducks, the group and AUX curves, markers and chapters move with the speech. In a project with video the gap remains, so the sound stays with the picture.
-- **Moving sentences:** Select words and press Cmd+X (Cmd+C only copies). Then click the word they should come before and press Cmd+V. Text and sound move together, the speech tracks make room at that point, and music and ambience stay untouched. In a project with video, pasting in the text is not available; paste in the timeline instead.
+- **Editing audio:** Select words by dragging and press Delete. The app cuts out the audio, places the cuts in the nearest pauses and closes the gap. The operation can be undone in one step. Only the speech tracks (Voice, Production sound) are cut, also with **Remove filler words**. Music, atmosphere and effects play on without a cut; their automation with the AUTO MIX ducks, the group and AUX curves, markers and chapters move with the speech. In a project with video the gap remains, so the sound stays with the picture.
+- **Moving sentences:** Select words and press Cmd+X (Cmd+C only copies). Then click the word they should come before and press Cmd+V. Text and sound move together, the speech tracks make room at that point, and music and atmosphere stay untouched. In a project with video, pasting in the text is not available; paste in the timeline instead.
 - **Correcting a word:** Double-click the word, change the text, press Return. This changes only the text, not the audio.
-- **Remove fillers** searches for filler words such as "uh", **Text search** finds passages in the transcript.
+- **Remove filler words** searches for filler words such as "uh", **Text search** finds passages in the transcript.
 - **TEXT EXPORT** saves the transcript or subtitles (SRT, VTT, TXT, JSON).
 - **Beep over** and **Disguise voice:** mark words and choose the command with a right-click ([Section 6.14](#k6-14)).
 
@@ -409,7 +409,7 @@ The upper and lower halves of a take respond differently:
 | Fade handle at the corner | Sets a fade-in or fade-out                                  |
 | Empty area of a track     | Draws a time range across tracks ([Section 6.3](#k6-3))     |
 
-- Cmd+click adds takes to the selection, Cmd+A selects all takes.
+- Cmd-click adds takes to the selection, Cmd+A selects all takes.
 - With the Control or Shift key held, a dragged take changes only its track; the time position stays unchanged. The ruler then shows "TIME LOCKED".
 - When you drag, the take snaps to the grid ([Section 6.5](#k6-5)). With the Alt key held, it does not snap.
 - Cmd+Up Arrow or Down Arrow moves the take to the neighboring track; with Shift a copy is made.
@@ -425,7 +425,7 @@ The upper and lower halves of a take respond differently:
 | Copy, Paste                                               | Cmd+C, Cmd+V        |
 | Delete                                                    | Delete or Backspace |
 | Duplicate                                                 | Cmd+D               |
-| Mute take                                                 | M                   |
+| Mute region                                               | M                   |
 | AutoCut (cut out silence)                                 | S                   |
 | Trim start to playhead, Trim end to playhead | Q, W |
 | Store selection in bin 1 to 9 ([section 6.11](#k6-11)) | Cmd+Alt+1 to 9 |
@@ -433,18 +433,18 @@ The upper and lower halves of a take respond differently:
 
 - **Copy** and **Cut** act on a time range if one is selected, otherwise on all selected takes. From a time range only the piece inside the range is taken. Several takes keep their position relative to each other, also across several tracks.
 - **Cut** and **Delete** remove the piece in the time range. The gap remains, nothing moves up. If no time range is selected, Delete deletes the selected takes.
-- **Paste** inserts the content at the start of the selected time range, otherwise at the playback position. The target track is the top track of the time range, otherwise the selected track, otherwise the track of the selected take. Content from several tracks fills the visible tracks below in the same order. Pasted content overwrites what lies underneath. If there are not enough tracks, the app reports "Not enough tracks below the target track to paste".
+- **Paste** inserts the content at the start of the selected time range, otherwise at the playhead. The target track is the top track of the time range, otherwise the selected track, otherwise the track of the selected take. Content from several tracks fills the visible tracks below in the same order. Pasted content overwrites what lies underneath. If there are not enough tracks, the app reports "Not enough tracks below the target track to paste".
 - **Q** trims the take from its start to the playhead, **W** from the playhead to its end. Both act on selected takes under the playhead, otherwise on the take under the playhead in each selected track. Without Shuffle the gap remains, with Shuffle the track moves up ([Section 6.3](#k6-3)).
 
 Split pieces get consecutive names, for example "Take 3-01" and "Take 3-02".
 
-Right-clicking a take offers, among other things: **Rename ...**, **Replace audio...**, **Export clip as file...** ([Section 12.10](#k12-10)), **Mute**, **Strip silence (AutoCut)**, **Remove selection**, **Keep only selection**, **Fade / Crossfade (F)**, **Split here**, **Arm stretching - then drag the edge**, the clip gain commands ([Section 6.8](#k6-8)), **Beep over** and **Disguise voice** ([Section 6.14](#k6-14)), **Takes** ([Section 4.6](#k4-6)), **Spot...**, **Move to original time stamp**, **Find field recorder channels...**, **Lock position**, **Set sync point here**, the fade shapes, **Move take**, **Copy take** and **Delete**. Right-clicking an empty spot offers "Insert audio here...".
+Right-clicking a take offers, among other things: **Rename ...**, **Replace audio...**, **Export region as file...** ([Section 12.10](#k12-10)), **Mute**, **Strip silence (AutoCut)**, **Remove selection**, **Keep only selection**, **Fade / Crossfade (F)**, **Split here**, **Arm stretching - then drag the edge**, the clip gain commands ([Section 6.8](#k6-8)), **Beep over** and **Disguise voice** ([Section 6.14](#k6-14)), **Takes** ([Section 4.6](#k4-6)), **Spot...**, **Move to original time stamp**, **Find field recorder channels...**, **Lock position**, **Set sync point here**, the fade shapes, **Move take**, **Copy take** and **Delete**. Right-clicking an empty spot offers "Insert audio here...".
 
 ### 6.3 Time range across several tracks
 
 If you drag on an empty spot of a track, a time range is created. If you drag up or down across further tracks at the same time, the range applies to all these tracks. You can also drag the yellow selection in a take across other tracks. It then becomes a time range across tracks. The range appears yellow over the full track height.
 
-- A short click without dragging only sets the playback position.
+- A short click without dragging only sets the playhead.
 - Shift-click extends the range up to the clicked position and track.
 - Any other click clears the range.
 - Hidden tracks are not part of the range.
@@ -452,9 +452,9 @@ If you drag on an empty spot of a track, a time range is created. If you drag up
 
 Right-clicking inside the range opens a menu with **Cut**, **Copy**, **Delete**, **Delete and move** and **Insert time**. The same commands are in the Edit menu.
 
-**Delete and move** removes the time range from the whole session. Everything after it moves forward, on all tracks, even if the range was drawn over only some tracks. Takes, automation curves of tracks, groups, AUX buses, master and VCAs, plugin automation, markers and chapters move along. A marker inside the removed range moves to its start.
+**Delete and move** removes the time range from the whole project. Everything after it moves forward, on all tracks, even if the range was drawn over only some tracks. Takes, automation curves of tracks, groups, AUX buses, master and VCAs, plugin automation, markers and chapters move along. A marker inside the removed range moves to its start.
 
-**Insert time** is the counterpart. At the start edge of the range, silence the length of the range is inserted, also for the whole session. Takes that extend across the start edge are split there, the right part moves back. Automation, markers, chapters and the takes of the take list move along.
+**Insert time** is the counterpart. At the start edge of the range, silence the length of the range is inserted, also for the whole project. Takes that extend across the start edge are split there, the right part moves back. Automation, markers, chapters and the takes of the take list move along.
 
 Each of the two commands is one undo step. The video does not move along, and the app points this out. If takes with a locked position lie after the start edge, the app does not carry out the command and reports "... locked regions would move - unlock them first". If no range is selected, it reports "Select a time range first - drag over the tracks". A yellow selection inside a take also counts as a time range.
 
@@ -484,8 +484,8 @@ In the transport bar, after the zoom rocker switches, is the grid button. It sho
 |---------------------------------------------------|--------|
 | Snap                                              | Grid on or off |
 | 1 frame (25), 1 second, 10 seconds, 1 minute      | Grid value. Moving, trimming, time ranges, the playhead, markers, fades and curve points snap to this value. The number after "frame" is the frame rate of the project. Choosing a value also switches the grid on. |
-| Snap to regions and markers                       | The magnet: clip edges, markers, range borders and the playhead pull when they are close by, even with the grid switched off. |
-| Relative grid (keep the offset to the grid)       | When you move a clip, it jumps in grid steps and keeps its offset to the grid. |
+| Snap to regions and markers                       | The magnet: region edges, markers, range borders and the playhead pull when they are close by, even with the grid switched off. |
+| Relative grid (keep the offset to the grid)       | When you move a region, it jumps in grid steps and keeps its offset to the grid. |
 
 By default the grid is off and the magnet is on. Hold the Alt key to drag freely. When stretching it is the other way round: the edge moves freely and snaps with Alt. If a take has a sync point, the sync point snaps when you move the take, not the start of the take. The setting is saved with the project; projects from earlier versions behave as before.
 
@@ -493,7 +493,7 @@ By default the grid is off and the magnet is on. Hold the Alt key to drag freely
 
 **Spot:** Right-click the take and choose **Spot...**, or use Edit \> **Spot...**, to open the "Spot region" window. Under **Start**, enter the new position in the format of the position counter and confirm with **OK**. If the take has a sync point, there is also the **Sync point** field. If you change this field, the sync point then lies at the time you entered. The spotted take overwrites what lies underneath at the new position.
 
-**Original time (BWF time stamp):** An imported WAV or BWF file with a time stamp remembers the time of day at which its first sample was recorded. The file is placed at the playback position as before.
+**Original time (BWF time stamp):** An imported WAV or BWF file with a time stamp remembers the time of day at which its first sample was recorded. The file is placed at the playhead as before.
 
 - The "Spot region" window then shows "Original time stamp:" with the time. The **Original time** button places the take there.
 - **Move to original time stamp** appears in the take's right-click menu.
@@ -501,7 +501,7 @@ By default the grid is off and the magnet is on. Hold the Alt key to drag freely
 
 **Lock position:** **Lock position** in the right-click menu or in the Edit menu locks the take's position in time. A lock appears before the name. A locked take cannot be dragged, moved with the arrow keys, spotted or moved to its original time. Delete and move, Insert time and Reconform are not carried out as long as locked takes would have to move. Clicking **Lock position** again removes the lock. If several takes are selected and one of them is free, the command in the Edit menu locks all of them. If all are locked, it frees all of them.
 
-**Sync point:** The sync point marks a particular place in the take, for example the start of a word. Set it by right-clicking at the desired place and choosing **Set sync point here**, or via Edit \> **Set sync point at playhead**. In the second case the playback position must lie inside the take. The sync point appears as a vertical line with a triangle at the top edge. It stays at its place in the audio, even if you trim the take. You remove it by right-clicking and choosing **Remove sync point**.
+**Sync point:** The sync point marks a particular place in the take, for example the start of a word. Set it by right-clicking at the desired place and choosing **Set sync point here**, or via Edit \> **Set sync point at playhead**. In the second case the playhead must lie inside the take. The sync point appears as a vertical line with a triangle at the top edge. It stays at its place in the audio, even if you trim the take. You remove it by right-clicking and choosing **Remove sync point**.
 
 Spot, lock and sync point can be undone and are saved with the project.
 
@@ -518,7 +518,7 @@ At the bottom left of each take is a small control. Dragging up or down makes th
 
 On the clip gain line in the take you set points with a click, drag them to the desired level and delete them with a double-click. This lets you make individual words louder or quieter. The line from the AUTO MIX and your own correction lie on top of each other as two layers. Right-click the take: **Reset clip gain correction** resets your own correction, **Remove AUTO MIX clip gain** removes the AUTO MIX layer.
 
-**Normalize region gain:** Right-click and choose **Normalize region gain...** to bring a take to a target value.
+**Normalize clip gain:** Right-click and choose **Normalize clip gain...** to bring a take to a target value.
 
 1.  Choose the **Method**: **Peak (dBFS)** or **Loudness (LUFS)**.
 2.  Under **Target**, enter the value between -60 and 0. The suggestions are -1 dBFS and -23 LUFS. After that the window suggests the value you used last.
@@ -557,17 +557,17 @@ Below the tracks you can show the **Loudness lane**, which shows how loud the fi
 
 ### 6.11 Media bin
 
-**MEDIA** in the header bar opens the media bin (clip list). It contains all the material of the project in the groups IMPORTED, VIDEO SOUND, RECORDINGS and UNUSED.
+**MEDIA** in the header bar opens the media bin (media list). It contains all the material of the project in the groups IMPORTED, VIDEO SOUND, RECORDINGS and UNUSED.
 
 - **IMPORT** brings files into the bin, but not yet onto a track. Possible formats are WAV, BWF, AIFF, FLAC, OGG, MP3, M4A, AAC and CAF. Imported files keep their original name.
 - **Previewing:** Rest the mouse pointer on a row for a moment or use the arrow keys. The space bar starts and stops, Esc ends.
-- **Placing:** A double-click puts the file on the selected track at the playback position. Alternatively, drag the file into the timeline.
+- **Placing:** A double-click puts the file on the selected track at the playhead. Alternatively, drag the file into the timeline.
 - Regions are listed indented under their file. A click shows the region in the timeline; when dragging, only this region is placed.
-- **Right-click:** Import to the selected track, Show in Finder, Remove from clip list, Remove unused.
+- **Right-click:** Import to the selected track, Show in Finder, Remove from media list, Remove unused.
 
-**Bin 1 to 9 and favorites:** Cmd+Alt+1 to 9 (also Edit \> **Store selection in the bin**) stores the timeline selection as a copy in bin 1 to 9, exactly like copying: one clip, several clips or a time range across several tracks. The original stays, and so does the clipboard. The bins are at the top of the media pool. A double-click inserts the entry at the playhead from the selected track onwards and follows the **SHUFFLE** switch like pasting; undo takes it back in one step. Right-click: Insert at the playhead, Rename, Add to favorites, Remove from the bin. A right-click on the heading renames the group. Only the excerpt is stored, with name, level, fades, clip gain correction and text, inside the project. **FAVORITES** are available in every project; a removed favorite takes its files with it. Bin entries cannot be dragged onto the timeline.
+**Bin 1 to 9 and favorites:** Cmd+Alt+1 to 9 (also Edit \> **Store selection in the bin**) stores the timeline selection as a copy in bin 1 to 9, exactly like copying: one region, several regions or a time range across several tracks. The original stays, and so does the clipboard. The bins are at the top of the media bin. A double-click inserts the entry at the playhead from the selected track onwards and follows the **SHUFFLE** switch like pasting; undo takes it back in one step. Right-click: Insert at the playhead, Rename, Add to favorites, Remove from the bin. A right-click on the heading renames the group. Only the excerpt is stored, with name, level, fades, clip gain correction and text, inside the project. **FAVORITES** are available in every project; a removed favorite takes its files with it. Bin entries cannot be dragged onto the timeline.
 
-It also works without the bin: select a track and press the I key. The chosen file is inserted at the playback position.
+It also works without the bin: select a track and press the I key. The chosen file is inserted at the playhead.
 
 ### 6.12 Find field recorder channels
 
@@ -578,7 +578,7 @@ For reports and documentaries, a field recorder often records alongside the came
 3.  WAV and BWF files whose recording time covers at least half of the take are found. The "Field recorder channels" window shows the name of each file with tape, scene and take, and below it a check box for each channel with the channel name from the file. If a name is missing, it shows "File channel 1" and so on.
 4.  Check the channels you want and click **Create tracks**.
 
-Each chosen channel becomes a mono track directly below the take's track. Its clip covers exactly the time span of the take and lies on it with sample accuracy. The audio is saved with the project. The whole action is one undo step. Files with a sample rate different from the project are left out with a message. If the app finds no matching file, it reports "No field recorder file covers this region".
+Each chosen channel becomes a mono track directly below the take's track. Its region covers exactly the time span of the take and lies on it with sample accuracy. The audio is saved with the project. The whole action is one undo step. Files with a sample rate different from the project are left out with a message. If the app finds no matching file, it reports "No field recorder file covers this region".
 
 ### 6.13 Reconform: adapting the project to a changed edit
 
@@ -597,13 +597,13 @@ Matching is done via the source material: tape, clip name and source timecode. S
 - Every new place in the edit gets a marker "New in edit". New lines have to be recorded there.
 - Audio from the edit, that is the video sound and tracks from the video file, is not moved. Load the new version of the video afterwards, and its audio is fetched again.
 
-Afterwards the app reports how many clips were moved, split and removed and how many markers are new. Reconform is a single undo step.
+Afterwards the app reports how many regions were moved, split and removed and how many markers are new. Reconform is a single undo step.
 
 Requirements: the start timecode and frame rate of the project match the EDL (**PROJECT...** button). If the times do not match, the app reports "The EDL times do not fit the project start timecode - check it in the project window". If takes with a locked position are in the way, Reconform stops with a message. Reconform is not possible during a recording or while saving. An AAF file as input is not supported yet.
 
 ### 6.14 Beeping over passages and disguising a voice
 
-Single words or whole passages can be replaced with a beep or played back with a disguised voice. The app cuts the passage out and puts a new clip in its place. Length and position stay the same. Cmd+Z undoes the step.
+Single words or whole passages can be replaced with a beep or played back with a disguised voice. The app cuts the passage out and puts a new region in its place. Length and position stay the same. Cmd+Z undoes the step.
 
 1.  Select the passage: words in the Script Editor, a time range, or one or more takes in the timeline.
 2.  Right-click and choose **Beep over** or **Disguise voice**. For a selection in the timeline, the same commands are in the **Edit** menu.
@@ -623,7 +623,7 @@ Keep two points in mind if a passage must stay secret:
 
 **Preview cut:** Select what you want to cut out: a time range across the tracks, or one or more regions. Press **Alt+Space** or choose Edit \> **Preview cut**. Playback starts the PRE time before the range ([Section 4.2](#k4-2)), jumps over the range and plays on until you stop. All tracks jump. You hear how the cut sounds before you make it. Nothing in the project changes. If playback is already running, it starts again before the range.
 
-**Group regions:** Select at least two regions, also on different tracks (Cmd+click), and press **Cmd+G** or choose Edit \> **Group regions**. Two chain links appear before the name of every region in the group. Clicking one region of the group selects the whole group. These then act on all regions of the group:
+**Group regions:** Select at least two regions, also on different tracks (Cmd-click), and press **Cmd+G** or choose Edit \> **Group regions**. Two chain links appear before the name of every region in the group. Clicking one region of the group selects the whole group. These then act on all regions of the group:
 
 - Moving, copying, pasting, deleting, nudging and spotting
 - Trimming and extending at the edge, fades: all regions change by the same amount
@@ -663,12 +663,12 @@ Under **PROJECT...** \> Loudness profile you specify which standard you deliver 
 | Podcast / talk          | PODCAST    |
 | Audiobook / radio drama | AUDIOBOOK  |
 
-The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, the voice sits closer on top, and under the voice the music only gives way in the voice's frequency range. Bass and low mids stay in place. For this the AUTO MIX creates the AUX bus "Speaker key" and assigns dynamic EQ bands to the music and atmosphere tracks that listen to it ([Section 8.6](#k8-6)).
+The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, the voice sits closer on top, and under the voice the music only gives way in the voice's frequency range. Bass and low mids stay in place. For this the AUTO MIX creates the AUX bus "Voice key" and assigns dynamic EQ bands to the music and atmosphere tracks that listen to it ([Section 8.6](#k8-6)).
 
 **Own mix style:** If a mix style is basically right but you correct the same faders after every AUTO MIX, save that correction as an own mix style. It only keeps the level ratios between the roles, not the sound: EQ, compressor and the rest of the processing still come from the roles and from the mix style it builds on.
 
 1. Choose the mix style closest to what you want and click **AUTO MIX**.
-2. Move the faders until the balance is right, for example speaker and production sound +2.5 dB, effects −2 dB.
+2. Move the faders until the balance is right, for example voice and production sound +2.5 dB, effects -2 dB.
 3. Click the mix style button and choose **Save as own mix style...**. The window shows the average fader value per role; you can still change the values there. Enter a name and click **Save**.
 
 In Assist mode the faders then go back by that value, usually to 0: the share is now part of the mix style, and AUTO MIX applies it. In Manual mode the faders stay where they are; the own mix style takes effect at the next AUTO MIX in Assist mode.
@@ -681,8 +681,8 @@ Each track also needs a role. It tells the automatic mix what is on the track. Y
 
 | Role                     | Abbreviation | Level relative to the voice      | Processing by the automatic mix                                                    |
 |--------------------------|--------------|----------------------------------|------------------------------------------------------------------------------------|
-| Voice                    | SPKR         | Reference level                  | The voice is processed and leveled                                                 |
-| Production sound         | OT           | equally loud (0 LU)              | Leveled against the voice, own voice chain                                         |
+| Voice                    | VOICE        | Reference level                  | The voice is processed and leveled                                                 |
+| Production sound         | DIAL         | equally loud (0 LU)              | Leveled against the voice, own voice chain                                         |
 | Music                    | MUS          | 4 LU quieter                     | Lowered under voice and production sound                                           |
 | Effects                  | FX           | 4 LU quieter                     | Lowered                                                                            |
 | Atmosphere               | ATMO         | 14 LU quieter                    | Lowered                                                                            |
@@ -690,7 +690,7 @@ Each track also needs a role. It tells the automatic mix what is on the track. Y
 | IT premix                | IT           | unchanged                        | For a finished premix from the edit, behaves like "No role"                        |
 | No role                  | ROLE         | unchanged                        | No processing                                                                      |
 
-New tracks have the role Voice. A mono playout track becomes a voice track with the menu item "Voice - make this a voice track". Without a voice track, the production sound leads: music and atmosphere are then lowered under it. Where no music plays, the atmosphere sits slightly higher.
+New tracks have the role Voice. A mono playback track becomes a voice track with the menu item "Voice - make this a voice track". Without a voice track, the production sound leads: music and atmosphere are then lowered under it. Where no music plays, the atmosphere sits slightly higher.
 
 ### 7.2 Starting the AUTO MIX
 
@@ -699,7 +699,7 @@ New tracks have the role Voice. A mono playout track becomes a voice track with 
 3.  A progress window shows the individual steps: preparing, voice prep, compression & level, voice tone, bed & ducking, loudness. With **Cancel** you end the operation at any time.
 4.  Then play the finished mix with **PLAY**.
 
-Before the calculation, the app sets all faders of the mixing console to 0 dB in Assist mode. This can be undone. If your own automation points have already been set on playout tracks, the app asks: **Recalculate**, **Keep mine** or **Cancel**.
+Before the calculation, the app sets all faders of the mixer to 0 dB in Assist mode. This can be undone. If your own automation points have already been set on playback tracks, the app asks: **Recalculate**, **Keep mine** or **Cancel**.
 
 **AUTO MIX** does not start during a recording ("Not while recording."), with Solo active ("Turn **SOLO** off before AUTO MIX.") or in Manual mode. In Manual mode, the export normalizes instead.
 
@@ -746,9 +746,9 @@ The usual workflow: record in Assist mode and run **AUTO MIX**, then switch to M
 | Outputs, sends, groups, AUX   | view                         | edit                                                   |
 | Polarity (Ø) and BYP          | visible, not operable        | operable                                               |
 | Saturate and reverb           | not audible                  | audible                                                |
-| Normalization                 | always, by the AUTO MIX      | only with the "Normalise" checkbox in the export window|
+| Normalization                 | always, by the AUTO MIX      | only with the "Normalize" checkbox in the export window|
 
-If the mix clips in Manual mode, a limiter on the output protects your hearing. The app then reports that the export would clip. In that case, pull down the master fader or check "Normalise" when exporting.
+If the mix clips in Manual mode, a limiter on the output protects your hearing. The app then reports that the export would clip. In that case, pull down the master fader or check "Normalize" when exporting.
 
 ### 8.2 Mixer
 
@@ -795,7 +795,7 @@ Each channel strip has a grid of nine buttons. In reading order, it corresponds 
 
 |                    |                       |                |
 |--------------------|-----------------------|----------------|
-| REPR Repair        | NR Noise reduction    | EQ Equalizer   |
+| REPR Restoration   | NR Noise reduction    | EQ Equalizer   |
 | TAME Resonance     | DES De-esser          | CMP Compressor |
 | BRTH De-breath     | SAT Saturate          | REV Reverb     |
 
@@ -803,13 +803,13 @@ Each channel strip has a grid of nine buttons. In reading order, it corresponds 
 - **Changing the order:** EQ, TAME, DES, CMP, BRTH and SAT can be dragged to another position like inserts. A blue asterisk indicates that the order has been changed. Right-click \> Standard order restores it. REPR and NR are fixed at the start, REV fixed at the end. These buttons carry a small dot.
 - A gray button with the hint "Manual mode only" only takes effect in Manual mode.
 
-Playout tracks (music, atmosphere, production sound and so on) have the same grid. With the role "No role", REPR, EQ, TAME, DES, CMP and SAT are locked until a role is chosen. The hint reads "Set a role first - without a role the track has no channel chain". **NR** is available on every track, in both modes and also without a role. By default NR is off. BRTH is not yet available on playout tracks. The de-esser only acts on speech (roles production sound and voice). On playout tracks, REPR contains only De-Click, no De-Plosive.
+Playback tracks (music, atmosphere, production sound and so on) have the same grid. With the role "No role", REPR, EQ, TAME, DES, CMP and SAT are locked until a role is chosen. The hint reads "Set a role first - without a role the track has no channel strip". **NR** is available on every track, in both modes and also without a role. By default NR is off. BRTH is not yet available on playback tracks. The de-esser only acts on speech (roles production sound and voice). On playback tracks, REPR contains only De-Click, no De-Plosive.
 
 ### 8.4 Groups and outputs
 
 Every track, every group and every AUX bus has an output. A group collects the tracks whose output points to it. An AUX bus is fed via sends ([Section 8.5](#k8-5)). Groups and AUX buses have the same channel strip: fader, automation mode, **S** and **M**, five insert slots, sends, output, the **VCA** field and a grid with **EQ**, **TAME**, **CMP** and **REV** that is only active in Manual mode.
 
-**VOICE and IT:** A new project has two groups. The voice tracks feed VOICE, all other tracks feed IT, that is the international sound mix without the voice. In the mixer they appear as VOICE and IT/FX. Both are ordinary groups: you can reroute and delete them like any other. In Assist mode the VOICE fader is fixed (display **FIXED**).
+**VOICE and IT:** A new project has two groups. The voice tracks feed VOICE, all other tracks feed IT, that is the international sound mix without the voice. Both are ordinary groups: you can reroute and delete them like any other. In Assist mode the VOICE fader is fixed (display **FIXED**).
 
 **Choosing the output of a track:** In the channel strip, click the field below **OUTPUT**, or choose **Output** in the context menu of the track header. You can choose:
 
@@ -818,7 +818,7 @@ Every track, every group and every AUX bus has an output. A group collects the t
 - **New Group** and **New AUX:** creates the bus and routes the track to it
 - **No Output:** the track does not go into the mix.
 
-Destinations that would close a loop are locked and carry the addition "(would close a loop)". If the clicked track belongs to several selected tracks, the choice applies to all selected tracks. This way, **New Group** puts several tracks on a new group in one step. You change outputs only in Manual mode. In Assist mode the first item, **Edit in Manual**, switches to Manual mode. Every change can be undone.
+Destinations that would create a feedback loop are locked and carry the addition "(would create a feedback loop)". If the clicked track belongs to several selected tracks, the choice applies to all selected tracks. This way, **New Group** puts several tracks on a new group in one step. You change outputs only in Manual mode. In Assist mode the first item, **Edit in Manual**, switches to Manual mode. Every change can be undone.
 
 **Group in group:** Groups and AUX buses also have a field below **OUTPUT**. With it you route a group into another group or an AUX bus. A bus with **No Output** is not heard in the mix.
 
@@ -826,7 +826,7 @@ Destinations that would close a loop are locked and carry the addition "(would c
 
 **S and M on groups and AUX buses:** **M** mutes the output and the sends of the bus. **S** solos the bus. The tracks and buses that feed it stay audible.
 
-**Renaming and deleting:** Clicking the name of a group or AUX channel strip opens a menu with **Rename Group...** or **Rename AUX...** and **Delete Group** or **Delete AUX**. Deleting only works in Manual mode. VOICE and IT cannot be renamed. If the bus is still in use, a confirmation names the outputs, sends and sidechains that point to it. After deleting, these outputs are set to **No Output**. The tracks concerned are therefore silent until you choose a new output. Sends and sidechains to the bus are removed. Undo (Cmd+Z) brings everything back, including a deleted VOICE or IT group. New tracks of a role whose group is missing feed the master.
+**Renaming and deleting:** Clicking the name of a group or AUX channel strip opens a menu with **Rename Group...** or **Rename AUX...** and **Delete Group** or **Delete AUX**. Deleting only works in Manual mode. VOICE and IT can be renamed and deleted in the same way. If the bus is still in use, a confirmation names the outputs, sends and sidechains that point to it. After deleting, these outputs are set to **No Output**. The tracks concerned are therefore silent until you choose a new output. Sends and sidechains to the bus are removed. Undo (Cmd+Z) brings everything back, including a deleted VOICE or IT group. New tracks of a role whose group is missing feed the master.
 
 A project can have up to 32 groups and AUX buses of your own. VOICE and IT do not count.
 
@@ -860,13 +860,13 @@ With a sidechain, a plugin or an EQ band reacts to a signal other than its own. 
 2.  Set the output of the new AUX bus to **No Output**. It is then not heard in the mix and serves only as a source.
 3.  In the plugin or the EQ band of the music track, choose this AUX bus as the sidechain.
 
-**Plugins:** In the window of a plugin on a track, the **Sidechain** line is at the top. There you choose **No sidechain** or a bus. If the plugin has no sidechain input, the selection is locked. Buses that would close a loop are locked and carry the addition "(would close a loop)". The choice can be undone.
+**Plugins:** In the window of a plugin on a track, the **Sidechain** line is at the top. There you choose **No sidechain** or a bus. If the plugin has no sidechain input, the selection is locked. Buses that would create a feedback loop are locked and carry the addition "(would create a feedback loop)". The choice can be undone.
 
 **EQ bands:** Bells and shelves in the EQ module of a track have the **SC** button. It chooses what the band's detector listens to: **Own band signal** or a bus. The sidechain works together with **DYN** ([Section 9.3](#k9-3)). In the **ANALYZER** menu, the **SC** item shows the spectrum of the sidechain as a dashed line in the color of the band, on the same scale as the threshold. You set **SC** only in Manual mode. Groups, AUX buses and the master do not have this button.
 
 If a bus is deleted, all plugins and EQ bands that listen to it lose their sidechain. For EQ bands, **DYN** is switched off as well.
 
-**Trailer:** With the mix style **Trailer / promo**, the AUTO MIX creates the AUX bus "Speaker key" without an output. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX assigns four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. Effects tracks do not get such bands. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
+**Trailer:** With the mix style **Trailer / promo**, the AUTO MIX creates the AUX bus "Voice key" without an output. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX assigns four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. Effects tracks do not get such bands. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
 
 ### 8.7 VCA and links
 
@@ -916,7 +916,7 @@ The labels of the controls, switches, tabs and groups are in English in every la
 - "Values from AUTO MIX" (blue dot)
 - "Edited (differs from AUTO MIX)" (orange dot)
 - "No AUTO MIX yet - showing playback"
-- "Not analysed yet - record a take or run AUTO MIX"
+- "Not analyzed yet - record a take or run AUTO MIX"
 - "Assist: read only - edit in Manual"
 
 **Reset to AUTO MIX** restores the values of the automatic mix. EQ, COMP, DE-ESS, TAME and SATURATE have this button.
@@ -931,13 +931,13 @@ The labels of the controls, switches, tabs and groups are in English in every la
 
 **Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR and REVERB): The button shows the name of the preset that the setting corresponds to. After a change an asterisk follows it. The menu contains the factory presets by category, plus "User", "Save preset..." and "Show preset folder". User presets are stored in `~/Library/Application Support/voyzSESSION/Presets/`. Presets cannot be loaded in Assist mode. The compressor has its own preset menu (see [9.6](#k9-6)), NR and DE-BREATH have no presets.
 
-### 9.1 REPR: Repair (De-Click and De-Plosive)
+### 9.1 REPR: Restoration (De-Click and De-Plosive)
 
 De-Click removes clicks and lip smacks, De-Plosive lowers popping sounds on P and B below 240 Hz. The window is called REPAIR.
 
 [[IMG:repr.png|The REPAIR module with De-Click and De-Plosive]]
 
-At the top the graphic shows the whole track and below it a magnifier around the playback position. Detected clicks appear as dots above the waveform. The legend distinguishes "Recording" and "Removed by de-click" (cyan). The info line names the latency (0 ms) and the number of repaired clicks, also per minute.
+At the top the graphic shows the whole track and below it a magnifier around the playhead. Detected clicks appear as dots above the waveform. The legend distinguishes "Recording" and "Removed by de-click" (cyan). The info line names the latency (0 ms) and the number of repaired clicks, also per minute.
 
 The control bar has two groups, each with its own on/off button in the heading: **DE-CLICK** and **DE-PLOSIVE**.
 
@@ -963,7 +963,7 @@ During playback the graphic shows the spectrum: the input as a line, the output 
 
 The **REDUCTION** group has a single control, **AMOUNT** (0 to 100, default 100). A double-click sets it to 100, hold Shift to drag finely. The change takes effect immediately in monitoring.
 
-NR is available on all tracks, on voice tracks and on all playout tracks. It is switched off by default, and the AUTO MIX does not switch it on either. In Assist mode the NR button only switches NR on and off, in Manual mode it opens the module.
+NR is available on all tracks, on voice tracks and on all playback tracks. It is switched off by default, and the AUTO MIX does not switch it on either. In Assist mode the NR button only switches NR on and off, in Manual mode it opens the module.
 
 ### 9.3 EQ: Equalizer
 
@@ -981,11 +981,11 @@ The control bar applies to the selected band. **BAND** group:
 | GAIN (dB) | -18 to +18 dB                                             |
 | Q         | Bells 0.15 to 14, shelves 0.1 to 10, cuts 0.3 to 4        |
 
-In addition there are the band's on/off button and **SOLO**. SOLO (or Option-click on a band point, as long as you hold it) plays only the frequency range of this band. This also works in Assist mode and never affects the export.
+In addition there are the band's on/off button and **SOLO**. SOLO (or Alt-click on a band point, as long as you hold it) plays only the frequency range of this band. This also works in Assist mode and never affects the export.
 
 **DYNAMICS** group: Bells and shelves can be made dynamic with **DYN**. The band then reacts to the level and, for example, lowers a frequency only when it becomes too loud. Controls: **RANGE** (-24 to +24 dB), **THRESHOLD** (-80 to 0 dB), **ATTACK** (0.1 to 500 ms), **RELEASE** (5 ms to 5 s). With **AUTO** the release time adapts to the material, and the RELEASE control is then idle.
 
-**Sidechain:** With **SC** the dynamic band listens to an AUX bus instead of its own signal. The menu offers "Own band signal" and the existing AUX buses. A bus that would close a loop is locked and carries the addition "(would close a loop)". Without an AUX bus it says "No AUX bus". SC works together with DYN. The line next to the controls then reads, for example, "Detector listens to ... (sidechain)". In the analyzer the level of the sidechain appears as a dashed line in the color of the band, labeled SC. Sidechain is available on tracks, not on groups and the master. Chapter 8 describes how to create an AUX bus.
+**Sidechain:** With **SC** the dynamic band listens to an AUX bus instead of its own signal. The menu offers "Own band signal" and the existing AUX buses. A bus that would create a feedback loop is locked and carries the addition "(would create a feedback loop)". Without an AUX bus it says "No AUX bus". SC works together with DYN. The line next to the controls then reads, for example, "Detector listens to ... (sidechain)". In the analyzer the level of the sidechain appears as a dashed line in the color of the band, labeled SC. Sidechain is available on tracks, not on groups and the master. Chapter 8 describes how to create an AUX bus.
 
 **Analyzer:** It shows sixth-octave band levels. The **ANALYZER** menu offers:
 
@@ -1085,7 +1085,7 @@ At the top the graphic shows the whole track and below it a magnifier around the
 
 - Clicking a detected breath removes it from processing, another click adds it back.
 - Clicking an uncertain breath lowers it.
-- Hold the Option key and drag across a breath to mark it by hand.
+- Hold the Alt key and drag across a breath to mark it by hand.
 
 When the mouse moves over a breath, a hint names its state and what a click does.
 
@@ -1153,7 +1153,7 @@ Each track, each group, each AUX bus and the master have five slots each; the CU
 | Operation                       | Function                                                          |
 |---------------------------------|-------------------------------------------------------------------|
 | Click the name                  | Open the plugin window                                            |
-| On/off icon or Cmd+click        | Bypass (skip the plugin)                                          |
+| On/off icon or Cmd-click        | Bypass (skip the plugin)                                          |
 | x when hovering with the mouse  | Remove the plugin (Cmd+Z restores it)                             |
 | Right-click                     | Menu with Open editor, Bypass, Remove and Rescan plugins...       |
 
@@ -1196,7 +1196,7 @@ Mute automation: in **TOUCH** the mute button acts like a momentary button and m
 
 ### 11.3 Automation in the timeline
 
-In the track header you switch the view between Waveform and Volume. Alt+click switches all tracks. In the Volume view you see the curve and can set, move and delete points (select and press Delete). The AUTO MIX ducking is also visible here as a curve.
+In the track header you switch the view between Waveform and Volume. Alt-click switches all tracks. In the Volume view you see the curve and can set, move and delete points (select and press Delete). The AUTO MIX ducking is also visible here as a curve.
 
 In Manual mode the groups, the AUX buses and the master each have a lane of their own below the tracks. There you edit the volume curve or, via **Choose parameter ...**, a parameter of a plugin on the bus. The **BUS** button above the track headers opens the **Bus lanes** list, in which you show or hide each lane. An asterisk after the name shows that the bus carries automation. A hidden lane keeps working. **Show all bus lanes** shows all of them again.
 
@@ -1218,7 +1218,7 @@ Instead of exporting right away, you can collect several exports with **Add to q
 
 The export window is divided into groups: **NAME AND DESTINATION**, **RANGE**, **VIDEO**, **AUDIO**, **FOR OTHER PROGRAMS** and **LOUDNESS**. If a check box is locked, the reason is shown next to it, for example "No video in the project", "Range set - audio only" or "Only with an MXF source".
 
-**Destination:** In the **Destination** row of the export window you choose "Ask at every export", one of the recently used destinations or **Choose folder...**, for example a folder on a server. The destination is saved in the project and therefore also in session templates. If it cannot be reached at export time, for example because the server drive is not connected, or if write permissions are missing, the export stops with a message instead of putting the files somewhere else. The window then shows "Destination not reachable - is the server connected?".
+**Destination:** In the **Destination** row of the export window you choose "Ask at every export", one of the recently used destinations or **Choose folder...**, for example a folder on a server. The destination is saved in the project and therefore also in templates. If it cannot be reached at export time, for example because the server drive is not connected, or if write permissions are missing, the export stops with a message instead of putting the files somewhere else. The window then shows "Destination not reachable - is the server connected?".
 
 A subfolder with the delivery name is created in the destination folder. The files are named, for example, `Beitrag_2026-11-19_v1_mix.wav` and `Beitrag_2026-11-19_v1_voice.wav`. With each further export the version number increases (v2, v3 and so on).
 
@@ -1238,7 +1238,7 @@ Available formats: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC and 
 | Bit depth (WAV, AIFF, FLAC)   | 16-bit with dither, 24-bit, 32-bit float| FLAC at most 24-bit                             |
 | Bitrate (MP3, AAC, MP2, Opus) | 128, 192, 256 or 320 kbit/s             | 384 kbit/s with MP2 only                        |
 
-**Mono:** In the **Audio mix** row, choose **Stereo** or **Mono** to the right of the format. The mono file has one channel and contains the average of the left and right channel of the finished mix. Whatever sits in the centre, such as the voice, plays as loud on two speakers as in the stereo mix. A meter that measures the file on its own shows 3 LU less than the target. The message after the export says so. Wide stereo parts lose level in mono. From a difference of 1 LU, the app reports how much quieter the mono mix is than the stereo mix. Mono has lower bitrates: MP2 at most 192 kbit/s, AAC and Opus at most 256 kbit/s. According to its own requirements, Apple Podcasts accepts mono files only as MP3.
+**Mono:** In the **Audio mix** row, choose **Stereo** or **Mono** to the right of the format. The mono file has one channel and contains the average of the left and right channel of the finished mix. Whatever sits in the center, such as the voice, plays as loud on two speakers as in the stereo mix. A meter that measures the file on its own shows 3 LU less than the target. The message after the export says so. Wide stereo parts lose level in mono. From a difference of 1 LU, the app reports how much quieter the mono mix is than the stereo mix. Mono has lower bitrates: MP2 at most 192 kbit/s, AAC and Opus at most 256 kbit/s. According to its own requirements, Apple Podcasts accepts mono files only as MP3.
 
 WAV files get a timestamp according to the BWF standard, based on the start timecode of the project.
 
@@ -1248,7 +1248,7 @@ The edit list for other DAWs is in the **FOR OTHER PROGRAMS** group ([Section 12
 
 ### 12.3 Normalizing
 
-The "Normalise to -23 LUFS (...)" checkbox brings the file to the target loudness of the profile and limits the peaks with a true peak limiter. The value in the label depends on the profile. With the Studio 0 dB profile, the file is instead normalized to a peak level of 0 dBTP.
+The "Normalize to -23 LUFS (...)" checkbox brings the file to the target loudness of the profile and limits the peaks with a true peak limiter. The value in the label depends on the profile. With the Studio 0 dB profile, the file is instead normalized to a peak level of 0 dBTP.
 
 - In Assist mode, the AUTO MIX already normalizes. The export outputs the finished mix.
 - In Manual mode, normalization only takes place if the checkbox is checked. A line in the window states how far the file will then deviate from your monitoring.
@@ -1261,7 +1261,7 @@ In the **VIDEO** group you choose **Video (MOV/MP4)** or **MXF (broadcast)**. Th
 
 For MXF there are additional settings:
 
-- **Delivery profile:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. If normalization is switched on ([Section 12.3](#k12-3)), the loudness profile follows the delivery profile in the MXF export. The window then shows "Loudness profile follows the delivery profile: ...", and the normalization line already names the new target. The app switches the project's loudness profile accordingly during the export and names the change in the message after the export. You reverse the change with Undo. Take levels, AUTO MIX lines and clip levels stay unchanged.
+- **Delivery profile:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. If normalization is switched on ([Section 12.3](#k12-3)), the loudness profile follows the delivery profile in the MXF export. The window then shows "Loudness profile follows the delivery profile: ...", and the normalization line already names the new target. The app switches the project's loudness profile accordingly during the export and names the change in the message after the export. You reverse the change with Undo. Take levels, AUTO MIX lines and region levels stay unchanged.
 - **Track count:** 8 or 16 audio tracks. The delivery profiles JP ARIB - RDD9 and FR CST - AS-10 only allow 8 audio tracks. For them, the app switches to 8 and reports this.
 - Preset for the audio tracks, for example "Mix 1+2, voice 7+8". Under "My presets" are your saved allocations.
 - **TRACK ALLOCATION:** For each track (T1 to T8 or T16) you specify what is on it (mix L or R, voice, silent or a channel of the source). The label of a track is only a name and does not change its content.
@@ -1312,10 +1312,10 @@ In the **FOR OTHER PROGRAMS** group you choose additions to the delivery.
 |------------------------------------------------|------------------------------------------------------------------------------------|-----------------------------------|
 | Edit list for other DAWs (AES31, .adl)         | Edit list for opening the project in another DAW                                   | Project saved, no range           |
 | Music report (CSV and PDF)                     | List of all music cues as a table (CSV) and as a PDF                               | At least one music cue            |
-| Session for other DAWs with media (AAF, .aaf)  | AAF file with all tracks and clips plus a folder with copies of the audio files    | Project saved, no range           |
+| Project for other DAWs with media (AAF, .aaf)  | AAF file with all tracks and clips plus a folder with copies of the audio files    | Project saved, no range           |
 | Cart data for radio automation (in the WAV of the mix) | Cart data in the WAV file of the mix | **Audio mix** as WAV or MP2 (.wav) |
 
-**Session with media (AAF):** The file `<Name>.aaf` is created, and next to it the folder `<Name>_AAF_Media` with copies of the audio files used. The AAF points to these copies, so the delivery folder is complete.
+**Project with media (AAF):** The file `<Name>.aaf` is created, and next to it the folder `<Name>_AAF_Media` with copies of the audio files used. The AAF points to these copies, so the delivery folder is complete.
 
 The AAF contains:
 
@@ -1328,7 +1328,7 @@ Stereo tracks are written as two mono tracks (left and right). Fade shapes that 
 
 Not included in the AAF are faders, pan, automation, plugins and the built-in processing (sound modules). The mixing is done in the receiving program. Muted clips and clips with a sample rate different from the project are missing. The message after the export names what was left out or adjusted, for example "AAF written - 2 regions left out (muted, unsaved or at another sample rate)". If the project has not been saved yet, "Save the project first - the AAF points at its audio files." appears.
 
-**Music report:** It lists every music cue in chronological order, for example for reporting to a collecting society. Every clip on a track with the role Music counts. Muted or inactive tracks and muted clips are left out. Muting by automation, solo on other tracks and passages covered by other clips are not taken into account. In case of doubt the list may therefore contain one cue more than can be heard.
+**Music report:** It lists every music cue in chronological order, for example for reporting to a collecting society. Every region on a track with the role Music counts. Muted or inactive tracks and muted regions are left out. Muting by automation, solo on other tracks and passages covered by other regions are not taken into account. In case of doubt the list may therefore contain one cue more than can be heard.
 
 | Column                                                         | Content                                                                 |
 |----------------------------------------------------------------|-------------------------------------------------------------------------|
@@ -1339,7 +1339,7 @@ Not included in the AAF are faders, pan, automation, plugins and the built-in pr
 | In, Out                                                        | Timecode from the start timecode of the project                         |
 | Duration                                                       | Minutes:seconds                                                         |
 
-The app reads the information from the file when importing an audio file and when importing an AAF, for example from the ID3 tags of an MP3 or the tags of an M4A, AIFF or WAV file. It stays with the clip, even if the file was converted to a different format in the project. Later changes to the original file do not reach the project.
+The app reads the information from the file when importing an audio file and when importing an AAF, for example from the ID3 tags of an MP3 or the tags of an M4A, AIFF or WAV file. It stays with the region, even if the file was converted to a different format in the project. Later changes to the original file do not reach the project.
 
 The files `<Name>_music_report.csv` and `<Name>_music_report.pdf` are created. The CSV file uses semicolons and opens in common spreadsheet programs with correct special characters. At the top, the PDF in A4 landscape names the number of music cues and their total duration, for example "Music cues: 4, total 3:12". The music report does not need a saved project. With a range ([Section 12.7](#k12-7)) it only contains the cues in the range, shortened to the range. If the project contains no music, no file is written, and the message after the export says so.
 
@@ -1353,20 +1353,20 @@ With the queue you set up several exports with different settings and have them 
 2.  Change the settings for the next export and click **Add to queue** again.
 3.  In the **Export queue** window, click **Start queue**.
 
-You can open the window at any time via File \> **Export queue...**. Each job shows its name, outputs and destination folder as well as its state: waiting, running, done, done with notes, failed or cancelled. **Remove** deletes the selected job, **Remove finished** all that are no longer waiting. At the end the app reports "Export queue finished: ... done, ... not done."
+You can open the window at any time via File \> **Export queue...**. Each job shows its name, outputs and destination folder as well as its state: waiting, running, done, done with notes, failed or canceled. **Remove** deletes the selected job, **Remove finished** all that are no longer waiting. At the end the app reports "Export queue finished: ... done, ... not done."
 
 - The settings of the export window are saved: outputs and formats, name, destination, normalization, loudness range and a selected range. When the queue is processed, each job is calculated with the current state of the project. Each job delivers the same files as the same export via **EXPORT**.
 - If **Destination** is set to "Ask at every export", a job uses the export folder used last. There is no prompt.
 - If the destination folder of a job cannot be reached, the job is skipped with "failed: destination not reachable", and the others continue.
 
-### 12.10 Exporting a clip as a file
+### 12.10 Exporting a region as a file
 
-Right-clicking a clip and choosing **Export clip as file...** saves the audio of this clip as a file of its own. You choose the file name and the folder in the following dialog. The suggestions are the name of the clip and the export folder used last.
+Right-clicking a region and choosing **Export region as file...** saves the audio of this region as a file of its own. You choose the file name and the folder in the following dialog. The suggestions are the name of the region and the export folder used last.
 
-- The audio that can be heard in the clip is exported, that is within its boundaries in the timeline.
-- Format: WAV 24-bit at the sample rate of the clip. A mono clip stays mono.
+- The audio that can be heard in the region is exported, that is within its boundaries in the timeline.
+- Format: WAV 24-bit at the sample rate of the region. A mono region stays mono.
 - Clip gain, fades and the processing of the track are not included. If you need the processed sound, export with **Every track individually** and a range ([Section 12.7](#k12-7)) or use Render in place ([Section 12.11](#k12-11)).
-- The file carries a BWF time stamp with the position of the clip in the timeline, from the start timecode of the project.
+- The file carries a BWF time stamp with the position of the region in the timeline, from the start timecode of the project.
 
 ### 12.11 Render in place
 
@@ -1386,7 +1386,7 @@ The new track is created directly below the source track. It has no role, no ins
 | Channel strip and inserts       | Signal before the fader                          | Takes over fader, pan, automation, sends, output, VCA and link of the source track and therefore sounds like it    |
 | Track output with fader and pan | Output of the track with fader, pan and automation | Fader at 0 dB, pan in the center, no automation. Output and sends as on the source track                         |
 
-If you have selected a time range on the track ([Section 6.3](#k6-3)), only this range is rendered. The window names it, and the **Source track** line is then called **Clips in the range on the source track**: only the clips in the range are made inactive or muted.
+If you have selected a time range on the track ([Section 6.3](#k6-3)), only this range is rendered. The window names it, and the **Source track** line is then called **Regions in the range on the source track**: only the regions in the range are made inactive or muted.
 
 The track must be active and audible, so it must not be muted, and solo on other tracks must be off. If a mono track becomes stereo through its channel strip and its pan is not in the center, render the track output. The app points this out in that case.
 
@@ -1414,13 +1414,13 @@ In remote recording, the voice artist is at another location and connected via a
 
 1.  In the conferencing or browser service (for example SessionLink PRO, Zoom or Teams), set: microphone = voyzSESSION Send, speakers = voyzSESSION Return, camera = voyzSESSION.
 2.  In voyzSESSION PRO, assign the voice track to the input voyzSESSION Return L (or R).
-3.  In the mixer, on the **CUE** channel strip, measure the latency with **MESSEN**. The app sends a quiet test tone to the voice artist and looks for it in the return path. The result is shown in milliseconds.
+3.  In the mixer, on the **CUE** channel strip, measure the latency with **MEASURE**. The app sends a quiet test tone to the voice artist and looks for it in the return path. The result is shown in milliseconds.
 4.  Record as usual ([Chapter 4](#k4)).
-5.  **After recording:** Right-click the take \> **Align by link latency**. The take is moved forward by the measured delay and is then in sync with the picture again.
+5.  **After recording:** Right-click the take \> **Align by remote latency**. The take is moved forward by the measured delay and is then in sync with the picture again.
 
 ### 13.3 Cue: what the voice artist hears
 
-The cue path to the voice artist contains the sound of the video and playout tracks, the previous takes and the talkback. The artist's own live voice is not sent back, so that they do not hear themselves delayed.
+The cue path to the voice artist contains the sound of the video and playback tracks, the previous takes and the talkback. The artist's own live voice is not sent back, so that they do not hear themselves delayed.
 
 - **TALK** in the **CUE** channel strip switches on the talkback microphone, only while stopped. Talkback is never heard on your own speakers.
 - The cue fader controls the volume to the voice artist (-48 to +6 dB). Sending takes place at -23 LUFS.
@@ -1440,7 +1440,7 @@ voyzSESSION PRO can be controlled with an Elgato Stream Deck, a Mackie Control s
 2.  Under **Stream Deck: load layout**, choose the matching template: Stream Deck (15 keys), Stream Deck MK.2 (15 keys), Stream Deck Mini (6 keys), Stream Deck XL (32 keys) or Stream Deck + (dials).
 3.  In the A/V settings, switch on **OSC remote control**. The plugin communicates with the app via OSC.
 
-The keys show the state of the app, for example on/off or current values. The channel strip keys are in the same order as in the mixing console and also switch playout tracks.
+The keys show the state of the app, for example on/off or current values. The channel strip keys are in the same order as in the mixer and also switch playback tracks.
 
 ### 14.2 Mackie Control surface (MCU)
 
@@ -1508,7 +1508,7 @@ Changes take effect immediately.
 - **Project backups:** Each time you save, the app places the previously saved project file in the `Backups` subfolder of the project. This is only the project file, without audio. You set how many backups are kept under Settings \> **General...** (default 10). When that number is reached, the oldest backup is dropped.
 - **Going back to an earlier version:** In the **FILE** button, **Revert to saved** opens the project as it was last saved. All changes since the last save are lost, and this cannot be undone. Under **Revert to backup** are the backups with date and time, the newest first. The chosen backup is opened, and the saved project stays unchanged until you save. After that it becomes a backup itself. Both commands ask for confirmation first and are only available for a saved project.
 - Cmd+S during an **AUTO MIX** is queued and carried out afterwards.
-- **Templates:** **FILE** \> **Save current as template...** saves tracks, settings, inserts, profile and prompter text, but no recordings, no video, no chapters and no markers. You then create new projects with **FILE** \> **New from template**. In the template, playout tracks keep their role and their assignment to the audio tracks of the video. At the next video import, the app fills these tracks ([Section 3.4](#k3-4)). The export destination is also saved in the template.
+- **Templates:** **FILE** \> **Save current as template...** saves tracks, settings, inserts, profile and prompter text, but no recordings, no video, no chapters and no markers. You then create new projects with **FILE** \> **New from template**. In the template, playback tracks keep their role and their assignment to the audio tracks of the video. At the next video import, the app fills these tracks ([Section 3.4](#k3-4)). The export destination is also saved in the template.
 - **Automatic backup:** When there are changes, the app saves a recovery state every 30 seconds. After a crash, it offers this state at the next start. **Restore** opens it, **Discard** moves it to the Trash. **Later** or Esc leaves it in place, and the app asks again at the next start.
 - **Interrupted recording:** If a running recording was interrupted by a crash, the app reports "Interrupted recording found" the next time it opens. **Restore** creates a take from it, **Discard** moves the files to the Trash. **Later**, Esc or closing the window leave it unchanged, and the app asks again the next time it opens.
 - **Quitting:** If there are unsaved changes, the app asks whether to save, discard or cancel. The same question appears with New and Open.
@@ -1548,12 +1548,12 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Edit       | Cmd+C, Cmd+V, Cmd+D               | Copy, Paste, Duplicate                                       |
 | Edit       | Cmd+A                             | Select all takes                                             |
 | Edit       | Delete or Backspace               | Delete the selection (time range, takes or selected tracks)  |
-| Edit       | M                                 | Mute take                                                    |
+| Edit       | M                                 | Mute region                                                  |
 | Edit       | S                                 | AutoCut                                                      |
 | Edit | Q, W | Trim start to playhead, Trim end to playhead |
 | Edit | Cmd+Alt+1 to 9 | Store selection in bin 1 to 9 ([section 6.11](#k6-11)) |
 | Edit       | F                                 | Fade or crossfade                                            |
-| Edit       | I                                 | Import audio at the playback position                        |
+| Edit       | I                                 | Import audio at the playhead                        |
 | Edit       | Cmd+Up/Down Arrow                 | Move the take to the neighboring track, with Shift copy it   |
 | Edit       | Left/Right Arrow                  | Move the selection by 1 frame, with Shift by 1 second        |
 | View       | Cmd+=, Cmd+Minus                  | Zoom                                                         |
@@ -1614,11 +1614,11 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | You hear your own voice doubled or reverberant          | The voice comes through the interface and the software at the same time. Switch on Direct hardware monitoring (mute software monitor) under A/V... or switch off the direct monitor on the interface. |
 | AUTO MIX does not start                                 | Switch off Solo, end any running recording, switch to Assist mode. At least one take must exist.                                                                              |
 | AUTO MIX lights up blue                                 | The saved mix no longer matches the project. Run AUTO MIX again.                                                                                                               |
-| Message that the export would clip (Manual mode)        | Pull down the master fader or enable "Normalise" when exporting.                                                                                                               |
+| Message that the export would clip (Manual mode)        | Pull down the master fader or enable "Normalize" when exporting.                                                                                                               |
 | A plugin is missing from the list                       | Choose Rescan plugins... in the slot menu. Instruments are never offered.                                                                                                      |
 | A plugin makes the app crash                            | The plugin goes on the block list at the next start. After an update of the plugin, rescan.                                                                                    |
 | The prompter does not follow the voice                  | Allow speech recognition in macOS and switch on dictation. Set the language of the text with LANG.                                                                             |
-| The Script Editor stays empty                           | Press Transcribe. Playout tracks are not transcribed.                                                                                                                          |
+| The Script Editor stays empty                           | Press Transcribe. Playback tracks are not transcribed.                                                                                                                          |
 | The virtual camera does not appear                      | The app must be in the Applications folder. Approve the extension in System Settings, restart the Mac if necessary and switch on the camera under A/V...                     |
 | voyzSESSION Send or Return is missing                   | Install the driver under A/V... and restart the app.                                                                                                                           |
 | The frame rate is shown in red                          | Video and project have different frame rates. Under PROJECT..., choose "Take from video".                                                                                      |

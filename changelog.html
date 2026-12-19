@@ -235,6 +235,26 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
  <div class="release">
  <!-- Release-Datum am Tag pruefen. -->
+ <span class="release-version">2.3.0</span><span class="release-date">2026-12-19</span>
+ <div class="release-title" data-i18n="cl_od_230_t">Sprecher erkennen, Sätze im Text umstellen, Podcast-Export, Wiedergabetempo, Schnitt vorhören</div>
+ <ul class="release-list">
+ <li data-i18n="cl_od_230_1">Sprecher erkennen: Der Script Editor erkennt, wer spricht, schreibt die Namen neben den Text und legt auf Wunsch jeden Sprecher auf eine eigene Spur. Namen lassen sich ändern, Wörter von Hand zuordnen.</li>
+ <li data-i18n="cl_od_230_2">Transkription: Auch O-Ton-Spuren erscheinen als Text. Das neue Sprachmodell hält mehr Füllwörter fest, und die Wortgrenzen sitzen genauer.</li>
+ <li data-i18n="cl_od_230_3">Schnitt im Text: Sätze lassen sich ausschneiden und an anderer Stelle einfügen. Text-Schnitte wirken nur auf die Sprachspuren, Musik und Atmo laufen durch. In Projekten mit Bild bleibt der Ton am Bild.</li>
+ <li data-i18n="cl_od_230_4">Zeitleiste: Im Modus Shuffle schließt sich die Lücke nur auf den betroffenen Spuren, Q und W kürzen bis zum Abspielkopf, ein Schnitt lässt sich vorhören (Alt+Leertaste), Regionen lassen sich gruppieren (Cmd+G). Dehnen läuft frei, mit Alt rastet es ein.</li>
+ <li data-i18n="cl_od_230_5">Abhören und Sammeln: Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe. Neun Ablagen nehmen Ausschnitte aus der Zeitleiste auf, Favoriten stehen in jedem Projekt bereit.</li>
+ <li data-i18n="cl_od_230_6">Wörter überpiepen und Stimme verfremden, für eine Auswahl oder für alle Treffer eines Worts im Transkript. Die Originalaufnahme bleibt im Projektordner.</li>
+ <li data-i18n="cl_od_230_7">Export: Mischung in Mono, Kapitelliste für YouTube, Sprechernamen und Zeitmarken im Textexport, Cart-Daten für die Sendeautomation (AES46) in der WAV der Mischung.</li>
+ <li data-i18n="cl_od_230_8">MXF: Material in XAVC-L trägt jetzt die richtige Bildreihenfolge im Index, und am Ende gehen keine Bilder mehr verloren.</li>
+ <li data-i18n="cl_od_230_9">AUTO MIX: Ohne Sprecherspur führt der O-Ton, und die Musik weicht ihm. Die Atmo sitzt dort, wo keine Musik läuft, näher an der Sprache. Mehrere Sprecherspuren werden gleichzeitig gerechnet. Mic Mix arbeitet auch auf O-Ton-Spuren.</li>
+ <li data-i18n="cl_od_230_10">Der Wechsel zwischen Assist und Manual läuft während der Wiedergabe ohne Lücke.</li>
+ <li data-i18n="cl_od_230_11">Projekte und Dateien: Neue Projekte haben die Endung .voyz, ältere öffnen wie bisher. Das Protokoll ist über das App-Menü zu finden, und eine Wiederherstellungskopie lässt sich nicht mehr versehentlich löschen.</li>
+ <li data-i18n="cl_od_230_12">Lizenz: Das Lizenzfenster zeigt, welche Lizenz der Mac nutzt. Nach dem Ende des Abos ist nur der Export gesperrt, Speichern bleibt möglich.</li>
+ <li data-i18n="cl_od_230_13">Hinweis: Beim nächsten AUTO MIX klingt die Atmo meist lauter als in 2.2.0. Eine O-Ton-Spur, auf der noch eine Mic-Mix-Stufe eingestellt ist, nimmt jetzt am Mic Mix teil.</li>
+ </ul>
+ </div>
+
+ <div class="release">
  <span class="release-version">2.2.0</span><span class="release-date">2026-12-14</span>
  <div class="release-title" data-i18n="cl_od_220_t">Hauptfenster mit Bereichen, Anmeldung per E-Mail-Code, sichere Aufnahme über Stunden, Raster mit Magnet</div>
  <ul class="release-list">
@@ -649,6 +669,20 @@ const i18n = {
  cl_lc_100_2: 'Two-Pass mit automatischem Refine: Pass 1 misst, Pass 2 korrigiert, Pass 3 verifiziert. Bei Residualwerten über 0,1 LU läuft die Korrektur automatisch nochmal mit getrimmter Verstärkung.',
  cl_lc_100_3: '3-Band LRA-Processor (Linkwitz-Riley 4. Ordnung mit perfekter Rekonstruktion) bringt jede LRA in den Sendekorridor, ohne Pumpen, ohne Phasen-Artefakte.',
  cl_lc_100_4: 'Mono bis 9.1.6 mit BS.1770-konformem LFE-Gewicht. DSP-Engine byte-identisch zum pegelWERK loudness METER PRO, Messen und Korrigieren mit derselben Wahrheit.',
+cl_od_230_t: 'Sprecher erkennen, Sätze im Text umstellen, Podcast-Export, Wiedergabetempo, Schnitt vorhören',
+cl_od_230_1: 'Sprecher erkennen: Der Script Editor erkennt, wer spricht, schreibt die Namen neben den Text und legt auf Wunsch jeden Sprecher auf eine eigene Spur. Namen lassen sich ändern, Wörter von Hand zuordnen.',
+cl_od_230_2: 'Transkription: Auch O-Ton-Spuren erscheinen als Text. Das neue Sprachmodell hält mehr Füllwörter fest, und die Wortgrenzen sitzen genauer.',
+cl_od_230_3: 'Schnitt im Text: Sätze lassen sich ausschneiden und an anderer Stelle einfügen. Text-Schnitte wirken nur auf die Sprachspuren, Musik und Atmo laufen durch. In Projekten mit Bild bleibt der Ton am Bild.',
+cl_od_230_4: 'Zeitleiste: Im Modus Shuffle schließt sich die Lücke nur auf den betroffenen Spuren, Q und W kürzen bis zum Abspielkopf, ein Schnitt lässt sich vorhören (Alt+Leertaste), Regionen lassen sich gruppieren (Cmd+G). Dehnen läuft frei, mit Alt rastet es ein.',
+cl_od_230_5: 'Abhören und Sammeln: Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe. Neun Ablagen nehmen Ausschnitte aus der Zeitleiste auf, Favoriten stehen in jedem Projekt bereit.',
+cl_od_230_6: 'Wörter überpiepen und Stimme verfremden, für eine Auswahl oder für alle Treffer eines Worts im Transkript. Die Originalaufnahme bleibt im Projektordner.',
+cl_od_230_7: 'Export: Mischung in Mono, Kapitelliste für YouTube, Sprechernamen und Zeitmarken im Textexport, Cart-Daten für die Sendeautomation (AES46) in der WAV der Mischung.',
+cl_od_230_8: 'MXF: Material in XAVC-L trägt jetzt die richtige Bildreihenfolge im Index, und am Ende gehen keine Bilder mehr verloren.',
+cl_od_230_9: 'AUTO MIX: Ohne Sprecherspur führt der O-Ton, und die Musik weicht ihm. Die Atmo sitzt dort, wo keine Musik läuft, näher an der Sprache. Mehrere Sprecherspuren werden gleichzeitig gerechnet. Mic Mix arbeitet auch auf O-Ton-Spuren.',
+cl_od_230_10: 'Der Wechsel zwischen Assist und Manual läuft während der Wiedergabe ohne Lücke.',
+cl_od_230_11: 'Projekte und Dateien: Neue Projekte haben die Endung .voyz, ältere öffnen wie bisher. Das Protokoll ist über das App-Menü zu finden, und eine Wiederherstellungskopie lässt sich nicht mehr versehentlich löschen.',
+cl_od_230_12: 'Lizenz: Das Lizenzfenster zeigt, welche Lizenz der Mac nutzt. Nach dem Ende des Abos ist nur der Export gesperrt, Speichern bleibt möglich.',
+cl_od_230_13: 'Hinweis: Beim nächsten AUTO MIX klingt die Atmo meist lauter als in 2.2.0. Eine O-Ton-Spur, auf der noch eine Mic-Mix-Stufe eingestellt ist, nimmt jetzt am Mic Mix teil.',
 cl_od_220_t: 'Hauptfenster mit Bereichen, Anmeldung per E-Mail-Code, sichere Aufnahme über Stunden, Raster mit Magnet',
 cl_od_220_1: 'Hauptfenster: Video, Prompter und Script Editor sind Bereiche statt Seiten, einzeln ein- und ausblendbar (Kopfleiste, Cmd+1/2/3), mit ziehbaren Trennern; das Projekt merkt sich die Aufteilung. Das Videofenster liegt im Menü Fenster.',
 cl_od_220_2: 'Lizenz: Anmeldung mit E-Mail-Adresse und Code ohne Passwort, ein Gerätezertifikat je Mac mit Online-Abgleich, Testphase 7 Tage ohne E-Mail. Nach der Testphase oder ohne rechtzeitigen Abgleich sind Speichern und Export gesperrt, Projekte und Wiederherstellungskopie bleiben. Der Lizenzvertrag liegt in der App. Beim ersten Start zeigt das Lizenzfenster zwei Wege nebeneinander: testen oder mit dem Kauf anmelden.',
@@ -861,6 +895,20 @@ cl_od_161_2: 'Behoben: ein gescheiterter Transkriptionslauf wurde als leeres Erg
  cl_lc_100_2: 'Two-pass with automatic refine: pass 1 measures, pass 2 corrects, pass 3 verifies. If the residual is above 0.1 LU, correction runs again with trimmed gain.',
  cl_lc_100_3: '3-band LRA processor (Linkwitz-Riley 4th order with perfect reconstruction) pulls every LRA into the broadcast corridor, no pumping, no phase artefacts.',
  cl_lc_100_4: 'Mono to 9.1.6 with BS.1770-compliant LFE weighting. DSP engine byte-identical to pegelWERK loudness METER PRO, measure and correct with the same truth.',
+cl_od_230_t: 'Speaker detection, rearranging sentences in the text, podcast export, playback speed, cut preview',
+cl_od_230_1: 'Speaker detection: the Script Editor recognises who is speaking, writes the names next to the text and, on request, puts each speaker on a separate track. Names can be changed and words assigned by hand.',
+cl_od_230_2: 'Transcription: original-sound tracks appear as text too. The new speech model captures more filler words, and word boundaries are more accurate.',
+cl_od_230_3: 'Editing in the text: sentences can be cut and pasted elsewhere. Text edits only affect the speech tracks, while music and ambience keep running. In projects with picture, the sound stays with the picture.',
+cl_od_230_4: 'Timeline: in shuffle mode the gap closes only on the tracks concerned, Q and W trim to the playhead, a cut can be previewed (Alt+Space) and regions can be grouped (Cmd+G). Stretching is free, holding Alt snaps it.',
+cl_od_230_5: 'Listening and collecting: playback speed from 0.5x to 3x at the same pitch. Nine bins hold excerpts from the timeline, and favourites are available in every project.',
+cl_od_230_6: 'Beep out words and disguise a voice, for a selection or for every match of a word in the transcript. The original recording stays in the project folder.',
+cl_od_230_7: 'Export: mono mix, chapter list for YouTube, speaker names and time marks in text export, cart data for radio automation (AES46) in the WAV file of the mix.',
+cl_od_230_8: 'MXF: XAVC-L material now carries the correct picture order in the index, and no frames are lost at the end any more.',
+cl_od_230_9: 'AUTO MIX: without a narrator track, the original sound leads and the music gives way to it. Where no music plays, ambience sits closer to speech. Several narrator tracks are processed at the same time. Mic Mix also works on original-sound tracks.',
+cl_od_230_10: 'Switching between Assist and Manual during playback no longer leaves a gap.',
+cl_od_230_11: 'Projects and files: new projects use the extension .voyz, older ones open as before. The log can be found from the app menu, and a recovery copy can no longer be deleted by accident.',
+cl_od_230_12: 'Licence: the licence window shows which licence the Mac uses. After a subscription ends, only export is locked and saving remains possible.',
+cl_od_230_13: 'Note: with the next AUTO MIX, ambience usually sounds louder than in 2.2.0. An original-sound track that still has a Mic Mix level set now takes part in Mic Mix.',
 cl_od_220_t: 'Main window with panes, sign-in with an e-mail code, safe recording for hours, grid with magnet',
 cl_od_220_1: 'Main window: video, prompter and Script Editor are panes instead of pages, each shown or hidden on its own (header, Cmd+1/2/3), with draggable dividers; the project remembers the layout. The video window is in the Window menu.',
 cl_od_220_2: 'Licence: sign-in with e-mail address and code, no password, one device certificate per Mac with an online check, a 7-day trial without e-mail. After the trial or without a timely check, saving and export are locked; projects and the recovery copy stay. The licence agreement is in the app. On first launch the licence window shows two paths side by side: try it or sign in with your purchase.',

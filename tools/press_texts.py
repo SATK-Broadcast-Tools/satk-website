@@ -74,13 +74,13 @@ DE = {
    "Sendernorm. Ein Podcast bekommt Kapitel, Titelbild und Folgenangaben. Dazu auf Wunsch Stems, Untertitel oder ein AAF für andere Programme.",
   ],
   "highlights": [
-   "<b>Neun eigene Klangmodule:</b> Reparatur, Entrauschen, EQ mit dynamischen Bändern, Resonanz, De-Esser, "
-   "Kompressor, De-Breath, Saturate und Hall. Für eine fertige Sprachmischung sind keine weiteren Plugins nötig.",
+   "<b>Neun eigene Klangmodule:</b> Reparatur, Rauschunterdrückung, dynamischer EQ, Resonanz, De-Esser, "
+   "Kompressor, De-Breath, Saturate und Hall. Eine fertige Sprachmischung braucht keine weiteren Plugins.",
    "<b>Podcast:</b> Die Anwendung teilt ein Gespräch aus einer Datei auf eine Spur je Person auf, senkt bei mehreren "
    "Mikrofonen die gerade stummen ab und schreibt beim Export Kapitel für MP3, Podcasting 2.0 und YouTube.",
    "<b>Fernvertonung:</b> Eine virtuelle Kamera und ein virtuelles Audiogerät geben Bild und Ton an "
    "Videokonferenzen weiter. Der Sprecher sitzt woanders und wird trotzdem in die Spur aufgenommen.",
-   "<b>Lokale Verarbeitung:</b> Mischung, Entrauschen und Transkription rechnen auf dem eigenen Mac. Projekte "
+   "<b>Lokale Verarbeitung:</b> Mischung, Rauschunterdrückung und Transkription rechnen auf dem eigenen Mac. Projekte "
    "werden nicht hochgeladen.",
   ],
   "box_h": "Auf einen Blick",
@@ -109,7 +109,7 @@ DE = {
    ("Preis", "Abo 29,99 EUR im Monat oder 299 EUR im Jahr, jeweils inkl. MwSt."),
    ("Testversion", "Vollversion für 7 Tage, ohne Konto und ohne E-Mail-Adresse &middot; längere Testlizenz für "
                    "Redaktionen auf Anfrage"),
-   ("Datenschutz", "Mischung, Entrauschen und Transkription rechnen lokal, Projekte werden nicht hochgeladen. Online "
+   ("Datenschutz", "Mischung, Rauschunterdrückung und Transkription rechnen lokal, Projekte werden nicht hochgeladen. Online "
                    "gehen Lizenz- und Update-Abfrage. Der Prompter nutzt die Spracherkennung von macOS; ist sie auf "
                    "dem Mac nicht lokal verfügbar, läuft sie über Apple."),
    ("Sprachen", "Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch"),
@@ -128,7 +128,7 @@ DE = {
                    "Wörter überpiepen, Stimme verfremden &middot; Medienablage mit Favoriten &middot; Undo-Verlauf &middot; freie Tastaturbefehle &middot; Sitzungsvorlagen"),
    ("AUTO MIX", "Analyse von Klangfarbe, Dynamik, S-Lauten, Atmern und Klicks &middot; Pegelziel je Rolle &middot; Mischarten Beitrag, "
                 "Trailer, Doku, Sport, Podcast, Hörbuch und eigene &middot; Ergebnis als bearbeitbare Linien, Automation und Modulwerte"),
-   ("Klangmodule", "Reparatur (De-Click, De-Plosive), Entrauschen, EQ mit dynamischen Bändern, Resonanz, De-Esser, Kompressor, "
+   ("Klangmodule", "Reparatur (De-Click, De-Plosive), Rauschunterdrückung, EQ mit dynamischen Bändern, Resonanz, De-Esser, Kompressor, "
                    "De-Breath, Saturate, Hall &middot; Werks- und eigene Presets &middot; Signalfolge änderbar"),
    ("Mischpult", "Gruppen, AUX-Busse, Sends, VCA-Fader &middot; Ausgang jeder Spur frei wählbar &middot; Sidechain &middot; Laufzeitausgleich &middot; "
                  "Automation in Read, Touch, Latch, Write und Trim"),
@@ -153,7 +153,7 @@ DE = {
           "gemischten Datei. Bezeichnungen aus der Oberfläche sind fett gesetzt.",
   "prep_h": "Was Sie brauchen",
   "prep": [
-   "Einen Mac mit macOS 14 oder neuer, am besten mit Apple-Prozessor. Auf Intel-Macs dauern AUTO MIX, Entrauschen und Transkription deutlich länger.",
+   "Einen Mac mit macOS 14 oder neuer, am besten mit Apple-Prozessor. Auf Intel-Macs dauern AUTO MIX, Rauschunterdrückung und Transkription deutlich länger.",
    "Mikrofon und Kopfhörer. Über Lautsprecher gelangt der Ton des Videos in die Aufnahme.",
    "Ein kurzes Video (ein bis drei Minuten) mit Musik oder Atmo und einen passenden Sprechertext als Text- oder PDF-Datei.",
    "In macOS die Diktierfunktion einschalten (Systemeinstellungen &gt; Tastatur). Der Prompter nutzt sie zum Mitlaufen.",
@@ -190,7 +190,7 @@ DE = {
   "more_h": "Wenn mehr Zeit ist",
   "more": [
    "Eine Sequenz aus dem Videoschnitt über <b>Ablage &gt; AAF importieren...</b> holen. Die Anwendung schlägt für jede Spur eine Rolle vor.",
-   "Das Entrauschen (<b>NR</b>) an einer verrauschten Aufnahme ausprobieren. Es ist ab Werk aus und lässt sich während der Wiedergabe einstellen.",
+   "Die Rauschunterdrückung (<b>NR</b>) an einer verrauschten Aufnahme ausprobieren. Sie ist ab Werk aus und lässt sich während der Wiedergabe einstellen.",
    "Mehrere Sprecher auf eigenen Spuren aufnehmen. Jede Stimme bekommt ihre eigene Einstellung.",
   ],
   "limits_h": "Was voyzSESSION PRO nicht ist",
@@ -205,7 +205,7 @@ DE = {
    ("Verlässt Material den Rechner?", "Nein, Projekte und Aufnahmen werden nicht hochgeladen. Online gehen Lizenz- und "
     "Update-Abfrage. Eine Ausnahme kann das Mitlaufen des Prompters sein: Es nutzt die Spracherkennung von macOS, die "
     "über Apple läuft, wenn sie auf dem Mac nicht lokal verfügbar ist."),
-   ("Steckt künstliche Intelligenz darin?", "Entrauschen und Transkription arbeiten mit neuronalen Netzen, die lokal auf dem "
+   ("Steckt künstliche Intelligenz darin?", "Rauschunterdrückung und Transkription arbeiten mit neuronalen Netzen, die lokal auf dem "
     "Mac rechnen. Stimmen werden nicht künstlich erzeugt."),
    ("Was geschieht nach der Testphase?", "Projekte lassen sich weiter öffnen, abspielen und aufnehmen. Speichern und Export "
     "sind gesperrt, bis eine Lizenz vorliegt."),
@@ -281,8 +281,8 @@ EN = {
    ("What AUTO MIX does", [
     "It works with raw, unlevelled material. First it analyses each voice on its own: timbre, dynamics, sibilance, "
     "breaths, clicks. From that it sets EQ, compressor and de-esser separately for each narrator and each piece of "
-    "original sound and evens out fluctuating speech levels. It lowers music and ambience under speech.",
-    "How the tracks relate to each other is governed by <b>roles</b> (voice, original sound, music, ambience, effect, "
+    "production sound and evens out fluctuating speech levels. It lowers music and ambience under speech.",
+    "How the tracks relate to each other is governed by <b>roles</b> (voice, production sound, music, ambience, effect, "
     "stadium) and the <b>mix style</b>. In a report the voice leads; in a trailer the music stays strong and only gives "
     "way in the frequencies the voice needs. The result sits at the target loudness of the selected profile, for "
     "example -23 LUFS for EBU R128 or -16 LUFS for podcasts."]),
@@ -442,7 +442,7 @@ EN = {
           "detection, rearranging sentences in the text and an extended podcast export.",
   "bullets": [
    "<b>Speaker detection:</b> the application recognises who is speaking, writes the names into the transcript and, on request, puts each person on a separate track.",
-   "<b>Text editing:</b> whole sentences can be rearranged in the transcript, and the audio moves along. The new speech model captures more filler words, and original sound appears as text too.",
+   "<b>Text editing:</b> whole sentences can be rearranged in the transcript, and the audio moves along. The new speech model captures more filler words, and production sound appears as text too.",
    "<b>Podcast export:</b> a chapter list for YouTube alongside the chapters for MP3 and Podcasting 2.0, a mono mix, and text export with speaker names and time marks.",
    "<b>Editing and listening:</b> shuffle mode, cut preview, groups of regions, playback speed from 0.5x to 3x at the same pitch.",
    "<b>Radio:</b> cart data in the WAV file of the mix, with cut ID, air dates and timers for radio automation (AES46).",

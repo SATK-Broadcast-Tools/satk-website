@@ -47,12 +47,12 @@ SHOTS = [
   "The Script Editor shows the recording as text. Deleted words disappear from the audio too."),
  ("voyzsession-pro-zeitleiste-{l}.jpg",
   "Zeitleiste mit Sprecher, O-Ton, Atmo und Musik nach dem AUTO MIX. Unten der Lautheitsverlauf bei -23 LUFS.",
-  "Timeline with voice, original sound, ambience and music after AUTO MIX. The loudness curve at -23 LUFS is at the bottom."),
+  "Timeline with voice, production sound, ambience and music after AUTO MIX. The loudness curve at -23 LUFS is at the bottom."),
  ("voyzsession-pro-mixer-{l}.jpg",
   "Das Mischpult mit den Klangmodulen im Kanalzug, Gruppen, AUX-Bus und Master.",
   "The mixer with sound modules in the channel strip, groups, AUX bus and master."),
  ("voyzsession-pro-klangmodule.jpg",
-  "Die neun Klangmodule: Reparatur, Entrauschen, EQ, Resonanz, De-Esser, Kompressor, De-Breath, Saturate, Hall.",
+  "Die neun Klangmodule: Reparatur, Rauschunterdrückung, EQ, Resonanz, De-Esser, Kompressor, De-Breath, Saturate, Hall.",
   "The nine sound modules: repair, noise reduction, EQ, resonance, de-esser, compressor, de-breath, saturate, reverb."),
 ]
 TITLE_IMAGE = ("voyzsession-pro-titelbild-1920x1080.jpg", "Titelbild im Format 16:9 (Text englisch).", "Title image, 16:9.")

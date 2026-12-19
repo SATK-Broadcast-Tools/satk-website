@@ -376,13 +376,20 @@ Mientras hablas, el reconocimiento de voz de macOS escucha y hace avanzar la lí
 
 ### 5.2 Editor de guion
 
-El editor de guion muestra la transcripción de todas las pistas de voz, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **FROM TAKE** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Las pistas de reproducción no se transcriben.
+El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **FROM TAKE** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General.
+
+**Entrevistas importadas:** un archivo de audio importado empieza con "Sin rol", salvo que su nombre contenga una abreviatura como "OT" o "DX". Sin rol no recibe texto. Elige **Sonido directo** con el botón de rol de la cabecera de pista y la pista se transcribe ([sección 7.1](#k7-1)). Las pistas con otros roles, como música, efectos o ambiente, no reciben texto.
 
 - **Transcribir** aparece mientras todavía no haya texto. Si solo falta el texto de algunas tomas, el botón se llama **Transcribir faltantes**.
 - Un clic en una palabra coloca el cursor de reproducción en la pausa anterior a ella.
 - **Editar el audio:** marca palabras arrastrando y pulsa Supr. La app recorta el audio, coloca los cortes en las pausas más cercanas y cierra el hueco. La operación se puede deshacer en un solo paso. Solo se cortan las pistas de voz (Voz, Sonido directo), también con **Quitar muletillas**. La música, el ambiente y los efectos siguen sin corte; su automatización con los ducks del AUTO MIX, las curvas de grupo y AUX, los marcadores y los capítulos se desplazan con el habla. En un proyecto con vídeo el hueco se mantiene, para que el sonido siga con la imagen.
 - **Mover frases:** marca palabras y pulsa Cmd+X (Cmd+C solo copia). Luego haz clic en la palabra delante de la que deben ir y pulsa Cmd+V. El texto y el sonido se mueven juntos, las pistas de voz abren espacio en ese punto y la música y el ambiente no se tocan. En un proyecto con vídeo no se puede pegar en el texto; pega en la línea de tiempo.
 - **Corregir una palabra:** doble clic en la palabra, cambia el texto y pulsa Return. Solo cambia el texto, no el audio.
+- **Detectar hablantes:** si en una pista se oye a varias personas, haz clic en **Hablantes** y elige **Detectar hablantes** y después el número, de 2 a 6, o **Número desconocido**. Si hay varias pistas con texto, elige primero la pista. La detección se realiza en el propio Mac. Después, el texto indica quién habla, por ejemplo "Hablante 1". Si dos voces se parecen, indica el número exacto.
+- **Cambiar un nombre:** haz clic en el nombre, escribe el nuevo y pulsa Return. El nombre cambia en todo el proyecto. Dos hablantes con el mismo nombre cuentan como una sola persona.
+- **Asignar hablante:** marca palabras, haz clic derecho y elige **Asignar hablante** y después un nombre o **Nuevo hablante**. Así corriges los pasajes en los que la detección se equivocó.
+- **Poner cada hablante en su propia pista** (botón **Hablantes**) reparte la pista por personas. Las pistas nuevas llevan el nombre de los hablantes y adoptan los ajustes de la pista. Las posiciones en la línea de tiempo no cambian. **Quitar los nombres de los hablantes** vuelve a retirar los nombres de esa pista.
+- Cuando el editor de guion es estrecho, el botón **Hablantes** está oculto. En ese caso, abre el menú con un clic derecho en el texto.
 - **Quitar muletillas** busca muletillas como "eh"; **Buscar texto** encuentra pasajes en la transcripción.
 - **TEXT EXPORT** guarda la transcripción o subtítulos (SRT, VTT, TXT, JSON).
 - **Tapar con pitido** y **Distorsionar voz:** marca palabras y elige el comando con el clic derecho ([sección 6.14](#k6-14)).
@@ -1618,7 +1625,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Falta un plug-in en la lista | En el menú de la ranura, elige Volver a escanear plug-ins... Los instrumentos no se ofrecen nunca. |
 | Un plug-in hace que la app se cierre inesperadamente | El plug-in pasa a la lista de bloqueo en el siguiente inicio. Tras una actualización del plug-in, vuelve a escanear. |
 | El prompter no sigue la voz | Permite el reconocimiento de voz en macOS y activa el dictado. Con LANG ajusta el idioma del texto. |
-| El editor de guion se queda vacío | Pulsa Transcribir. Las pistas de reproducción no se transcriben. |
+| El editor de guion se queda vacío | Comprueba el rol de la pista: solo las pistas de voz y de sonido directo reciben texto. Un archivo importado suele tener "Sin rol"; en ese caso, elige **Sonido directo**. Después pulsa Transcribir si aparece el botón ([sección 5.2](#k5-2)). |
 | La cámara virtual no aparece | La app debe estar en la carpeta Aplicaciones. Autoriza la extensión en Ajustes del Sistema, reinicia el Mac si es necesario y activa la cámara en A/V... |
 | Falta voyzSESSION Send o Return | Instala el controlador en A/V... y reinicia la app. |
 | La velocidad de fotogramas se muestra en rojo | El vídeo y el proyecto tienen velocidades de fotogramas distintas. En PROYECTO..., elige "Tomar del vídeo". |

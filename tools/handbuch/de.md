@@ -670,7 +670,9 @@ Unter **PROJEKT...** \> Lautheitsprofil legen Sie fest, für welche Norm Sie lie
 | Podcast / Talk    | PODCAST      |
 | Hörbuch / Hörspiel| HÖRBUCH      |
 
-Die Grundeinstellung ist **Beitrag / Magazin**. Die Mischart setzt die Startwerte, etwa wie weit das Bett unter der Stimme liegt. Bei **Trailer / Promo** führen Musik und Effekte, der Sprecher sitzt dichter darüber, und die Musik gibt unter dem Sprecher nur in dessen Frequenzbereich nach. Bass und tiefe Mitten bleiben stehen. Dafür legt der AUTO MIX den AUX-Bus „Sprecher-Key“ an und belegt Musik- und Atmo-Spuren mit dynamischen EQ-Bändern, die auf ihn hören ([Abschnitt 8.6](#k8-6)).
+Die Grundeinstellung ist **Beitrag / Magazin**. Die Mischart setzt die Startwerte, etwa wie weit das Bett unter der Stimme liegt. Bei **Trailer / Promo** führen Musik und Effekte, und der Sprecher sitzt dichter darüber.
+
+Bei **Beitrag / Magazin** und **Trailer / Promo** senkt der AUTO MIX Musik und Atmo unter Sprecher und O-Ton auf zwei Wegen ab. Eine Volume-Kurve nimmt die Lautstärke zurück, und dynamische EQ-Bänder senken zusätzlich den Bereich der Stimme ab. Der Bass geht dadurch weniger zurück als die Mitten. Die Bänder hören auf den AUX-Bus „Sprecher-Key“, den der AUTO MIX dafür anlegt ([Abschnitt 8.6](#k8-6)). Bei den anderen Mischarten arbeitet nur die Volume-Kurve.
 
 **Eigene Mischart:** Passt eine Mischart im Grunde, korrigieren Sie aber nach jedem AUTO MIX dieselben Fader, speichern Sie diese Korrektur als eigene Mischart. Sie hält nur die Pegelverhältnisse zwischen den Rollen fest, nicht den Klang: EQ, Kompressor und die übrige Bearbeitung kommen weiter aus den Rollen und aus der Mischart, auf der sie aufbaut.
 
@@ -873,7 +875,7 @@ Auch ein Pre-Fader-Send verstummt, wenn die Spur stummgeschaltet ist. Im Assist-
 
 Wird ein Bus gelöscht, verlieren alle Plugins und EQ-Bänder, die auf ihn hören, ihre Sidechain. Bei EQ-Bändern schaltet sich dabei auch **DYN** aus.
 
-**Trailer:** Mit der Mischart **Trailer / Promo** legt der AUTO MIX den AUX-Bus „Sprecher-Key“ ohne Ausgang an. Alle Sprecher- und O-Ton-Spuren speisen ihn über einen Pre-Fader-Send mit 0 dB. Auf Musik- und Atmo-Spuren belegt der AUTO MIX im EQ-Modul vier dynamische Bell-Bänder bei 500 Hz, 1 kHz, 2 kHz und 4 kHz, die auf diesen Bus hören. Effekt-Spuren bekommen keine solchen Bänder. Im Assist-Modus sehen Sie die Bänder per Rechtsklick auf **EQ** \> **Ansehen...**, im Manual-Modus können Sie sie ändern. Mit einer anderen Mischart entfernt der nächste AUTO MIX die Bänder. Der AUX-Bus bleibt bestehen, bis Sie ihn löschen.
+**Sprecher-Key des AUTO MIX:** Mit den Mischarten **Beitrag / Magazin** und **Trailer / Promo** legt der AUTO MIX den AUX-Bus „Sprecher-Key“ ohne Ausgang an, wenn das Projekt Musik oder Atmo enthält. Alle Sprecher- und O-Ton-Spuren speisen ihn über einen Pre-Fader-Send mit 0 dB. Auf Musik- und Atmo-Spuren belegt der AUTO MIX im EQ-Modul vier dynamische Bell-Bänder bei 500 Hz, 1 kHz, 2 kHz und 4 kHz, die auf diesen Bus hören. Die Bänder ergänzen das Ducking in der Volume-Automation ([Abschnitt 7.1](#k7-1)). Effekt-Spuren bekommen keine solchen Bänder, ebenso wenig Spuren, deren Automation Sie mit **Eigene behalten** stehen lassen. Im Assist-Modus sehen Sie die Bänder per Rechtsklick auf **EQ** \> **Ansehen...**, im Manual-Modus können Sie sie ändern. Mit einer anderen Mischart entfernt der nächste AUTO MIX die Bänder. Der AUX-Bus bleibt bestehen, bis Sie ihn löschen.
 
 ### 8.7 VCA und Links
 

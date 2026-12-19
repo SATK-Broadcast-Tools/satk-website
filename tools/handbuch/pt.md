@@ -670,7 +670,9 @@ Em **PROJETO...** \> Perfil de loudness define para que norma entrega. O perfil 
 | Podcast / conversa       | PODCAST        |
 | Audiolivro / radioteatro | AUDIOLIVRO     |
 
-A predefinição é **Reportagem / magazine**. O estilo de mistura define os valores iniciais, por exemplo a que distância o fundo fica por baixo da voz. Em **Trailer / promo**, a música e os efeitos estão em primeiro plano, a voz fica mais próxima por cima, e por baixo dela a música só cede na gama de frequências da voz. Os graves e os médios graves mantêm-se. Para isso, o AUTO MIX cria o bus AUX «Key de voz» e coloca nas faixas de música e de ambiente bandas de EQ dinâmicas que reagem a ele ([secção 8.6](#k8-6)).
+A predefinição é **Reportagem / magazine**. O estilo de mistura define os valores iniciais, por exemplo a que distância o fundo fica por baixo da voz. Em **Trailer / promo**, a música e os efeitos estão em primeiro plano, e a voz fica mais próxima por cima.
+
+Em **Reportagem / magazine** e **Trailer / promo**, o AUTO MIX baixa a música e o ambiente por baixo da voz e do som direto de duas formas. Uma curva de volume reduz o nível, e bandas de EQ dinâmicas baixam ainda a gama da voz. Por isso, os graves descem menos do que os médios. As bandas ouvem o bus AUX «Key de voz», que o AUTO MIX cria para este fim ([secção 8.6](#k8-6)). Nos outros estilos de mistura atua apenas a curva de volume.
 
 **Estilo de mistura próprio:** se um estilo de mistura serve no essencial, mas corrige os mesmos faders depois de cada AUTO MIX, guarde essa correção como estilo de mistura próprio. São guardadas apenas as relações de nível entre as funções, não o som: o EQ, o compressor e o resto do processamento continuam a vir das funções e do estilo de mistura em que se baseia.
 
@@ -873,7 +875,7 @@ Através de um sidechain, um plug-in ou uma banda de EQ reage a um sinal diferen
 
 Se um bus for eliminado, todos os plug-ins e bandas de EQ que o ouvem perdem o sidechain. Nas bandas de EQ, o **DYN** também se desliga.
 
-**Trailer:** com o estilo de mistura **Trailer / promo**, o AUTO MIX cria o bus AUX «Key de voz» sem saída. Todas as faixas de voz e de som direto alimentam-no através de um envio pré-fader a 0 dB. Nas faixas de música e de ambiente, o AUTO MIX coloca no módulo EQ quatro bells dinâmicas a 500 Hz, 1 kHz, 2 kHz e 4 kHz, que ouvem este bus. As faixas de efeitos não recebem estas bandas. No modo Assist, vê as bandas com um clique com o botão direito em **EQ** \> **Ver...**; no modo Manual pode alterá-las. Com outro estilo de mistura, o AUTO MIX seguinte remove as bandas. O bus AUX mantém-se até o eliminar.
+**Key de voz do AUTO MIX:** com os estilos de mistura **Reportagem / magazine** e **Trailer / promo**, o AUTO MIX cria o bus AUX «Key de voz» sem saída se o projeto contiver música ou ambiente. Todas as faixas de voz e de som direto alimentam-no através de um envio pré-fader a 0 dB. Nas faixas de música e de ambiente, o AUTO MIX coloca no módulo EQ quatro bells dinâmicas a 500 Hz, 1 kHz, 2 kHz e 4 kHz, que ouvem este bus. As bandas complementam o ducking na automação de volume ([secção 7.1](#k7-1)). Não recebem estas bandas as faixas de efeitos nem as faixas cuja automação conserva com **Manter as minhas**. No modo Assist, vê as bandas com um clique com o botão direito em **EQ** \> **Ver...**; no modo Manual pode alterá-las. Com outro estilo de mistura, o AUTO MIX seguinte remove as bandas. O bus AUX mantém-se até o eliminar.
 
 ### 8.7 VCA e links
 

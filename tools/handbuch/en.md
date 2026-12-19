@@ -670,7 +670,9 @@ Under **PROJECT...** \> Loudness profile you specify which standard you deliver 
 | Podcast / talk          | PODCAST    |
 | Audiobook / radio drama | AUDIOBOOK  |
 
-The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, the voice sits closer on top, and under the voice the music only gives way in the voice's frequency range. Bass and low mids stay in place. For this the AUTO MIX creates the AUX bus "Voice key" and assigns dynamic EQ bands to the music and atmosphere tracks that listen to it ([Section 8.6](#k8-6)).
+The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, and the voice sits closer on top.
+
+With **Report / magazine** and **Trailer / promo**, the AUTO MIX lowers music and atmosphere under voice and production sound in two ways. A volume curve reduces the level, and dynamic EQ bands additionally lower the range of the voice. As a result, the bass drops less than the mids. The bands listen to the AUX bus "Voice key", which the AUTO MIX creates for this purpose ([Section 8.6](#k8-6)). With the other mix styles, only the volume curve is used.
 
 **Own mix style:** If a mix style is basically right but you correct the same faders after every AUTO MIX, save that correction as an own mix style. It only keeps the level ratios between the roles, not the sound: EQ, compressor and the rest of the processing still come from the roles and from the mix style it builds on.
 
@@ -873,7 +875,7 @@ With a sidechain, a plugin or an EQ band reacts to a signal other than its own. 
 
 If a bus is deleted, all plugins and EQ bands that listen to it lose their sidechain. For EQ bands, **DYN** is switched off as well.
 
-**Trailer:** With the mix style **Trailer / promo**, the AUTO MIX creates the AUX bus "Voice key" without an output. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX assigns four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. Effects tracks do not get such bands. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
+**Voice key of the AUTO MIX:** With the mix styles **Report / magazine** and **Trailer / promo**, the AUTO MIX creates the AUX bus "Voice key" without an output if the project contains music or atmosphere. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX assigns four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. The bands complement the ducking in the volume automation ([Section 7.1](#k7-1)). Effects tracks do not get such bands, nor do tracks whose automation you leave in place with **Keep mine**. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
 
 ### 8.7 VCA and links
 

@@ -670,7 +670,9 @@ Sous **PROJET...** \> Profil de loudness, vous définissez la norme pour laquell
 | Podcast / talk              | PODCAST            |
 | Livre audio / fiction radio | LIVRE AUDIO        |
 
-Le réglage par défaut est **Reportage / magazine**. Le style de mixage fixe les valeurs de départ, par exemple la distance entre le tapis et la voix. Avec **Bande-annonce / promo**, la musique et les effets mènent, la voix se place plus près au-dessus, et sous la voix, la musique ne cède que dans la plage de fréquences de la voix. Les basses et le bas-médium restent en place. Pour cela, l'AUTO MIX crée le bus AUX « Key voix » et dote les pistes de musique et d'ambiance de bandes d'EQ dynamiques qui l'écoutent ([section 8.6](#k8-6)).
+Le réglage par défaut est **Reportage / magazine**. Le style de mixage fixe les valeurs de départ, par exemple la distance entre le tapis et la voix. Avec **Bande-annonce / promo**, la musique et les effets mènent, et la voix se place plus près au-dessus.
+
+Avec **Reportage / magazine** et **Bande-annonce / promo**, l'AUTO MIX abaisse la musique et l'ambiance sous la voix et le son direct de deux façons. Une courbe de volume réduit le niveau, et des bandes d'EQ dynamiques abaissent en plus la plage de la voix. Les basses baissent donc moins que les médiums. Les bandes écoutent le bus AUX « Key voix », que l'AUTO MIX crée à cet effet ([section 8.6](#k8-6)). Avec les autres styles de mixage, seule la courbe de volume agit.
 
 **Style de mixage personnel :** si un style de mixage vous convient dans l'ensemble, mais que vous corrigez les mêmes faders après chaque AUTO MIX, enregistrez cette correction comme style de mixage personnel. Il ne retient que les rapports de niveau entre les rôles, pas le son : l'égaliseur, le compresseur et le reste du traitement viennent toujours des rôles et du style de mixage sur lequel il repose.
 
@@ -873,7 +875,7 @@ Grâce à un sidechain, un plug-in ou une bande d'EQ réagit à un autre signal 
 
 Si un bus est supprimé, tous les plug-ins et bandes d'EQ qui l'écoutent perdent leur sidechain. Pour les bandes d'EQ, **DYN** se désactive alors aussi.
 
-**Bande-annonce :** avec le style de mixage **Bande-annonce / promo**, l'AUTO MIX crée le bus AUX « Key voix » sans sortie. Toutes les pistes voix et son direct l'alimentent via un send pré-fader à 0 dB. Sur les pistes de musique et d'ambiance, l'AUTO MIX place dans le module EQ quatre cloches dynamiques à 500 Hz, 1 kHz, 2 kHz et 4 kHz qui écoutent ce bus. Les pistes d'effets ne reçoivent pas de telles bandes. En mode Assist, vous voyez les bandes par clic droit sur **EQ** \> **Afficher...**, en mode Manual vous pouvez les modifier. Avec un autre style de mixage, l'AUTO MIX suivant retire les bandes. Le bus AUX reste en place jusqu'à ce que vous le supprimiez.
+**Key voix de l'AUTO MIX :** avec les styles de mixage **Reportage / magazine** et **Bande-annonce / promo**, l'AUTO MIX crée le bus AUX « Key voix » sans sortie si le projet contient de la musique ou de l'ambiance. Toutes les pistes voix et son direct l'alimentent via un send pré-fader à 0 dB. Sur les pistes de musique et d'ambiance, l'AUTO MIX place dans le module EQ quatre cloches dynamiques à 500 Hz, 1 kHz, 2 kHz et 4 kHz qui écoutent ce bus. Les bandes complètent le ducking de l'automation de volume ([section 7.1](#k7-1)). Les pistes d'effets ne reçoivent pas de telles bandes, pas plus que les pistes dont vous conservez l'automation avec **Garder ma version**. En mode Assist, vous voyez les bandes par clic droit sur **EQ** \> **Afficher...**, en mode Manual vous pouvez les modifier. Avec un autre style de mixage, l'AUTO MIX suivant retire les bandes. Le bus AUX reste en place jusqu'à ce que vous le supprimiez.
 
 ### 8.7 VCA et Links
 

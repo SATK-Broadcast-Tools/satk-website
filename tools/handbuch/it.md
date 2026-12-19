@@ -670,7 +670,9 @@ In **PROGETTO...** \> Profilo di loudness stabilisci per quale norma consegni. I
 | Podcast / talk           | PODCAST           |
 | Audiolibro / radiodramma | AUDIOLIBRO        |
 
-L'impostazione predefinita è **Servizio / magazine**. Lo stile di mix imposta i valori di partenza, per esempio quanto il tappeto sta sotto la voce. Con **Trailer / promo** musica ed effetti guidano il mix, la voce sta sopra in modo più compatto e sotto la voce la musica cede solo nella gamma di frequenze della voce. Bassi e medio-bassi restano invariati. Per questo AUTO MIX crea il bus AUX “Key voce” e assegna alle tracce di musica e ambiente bande EQ dinamiche che ascoltano questo bus ([sezione 8.6](#k8-6)).
+L'impostazione predefinita è **Servizio / magazine**. Lo stile di mix imposta i valori di partenza, per esempio quanto il tappeto sta sotto la voce. Con **Trailer / promo** musica ed effetti guidano il mix e la voce sta sopra a distanza più ravvicinata.
+
+Con **Servizio / magazine** e **Trailer / promo** AUTO MIX abbassa musica e ambiente sotto la voce e la presa diretta in due modi. Una curva di volume riduce il livello e bande EQ dinamiche abbassano in più la gamma della voce. I bassi scendono quindi meno dei medi. Le bande ascoltano il bus AUX “Key voce”, che AUTO MIX crea a questo scopo ([sezione 8.6](#k8-6)). Con gli altri stili di mix agisce solo la curva di volume.
 
 **Stile di mix personale:** se uno stile di mix va bene nel complesso, ma dopo ogni AUTO MIX correggi sempre gli stessi fader, salva questa correzione come stile di mix personale. Conserva solo i rapporti di livello tra i ruoli, non il suono: EQ, compressore e il resto dell'elaborazione continuano a venire dai ruoli e dallo stile di mix su cui si basa.
 
@@ -873,7 +875,7 @@ Tramite un sidechain un plug-in o una banda EQ reagisce a un segnale diverso dal
 
 Se un bus viene eliminato, tutti i plug-in e le bande EQ che lo ascoltano perdono il loro sidechain. Nelle bande EQ si disattiva anche **DYN**.
 
-**Trailer:** con lo stile di mix **Trailer / promo** AUTO MIX crea il bus AUX “Key voce” senza uscita. Tutte le tracce voce e di presa diretta lo alimentano con un send pre-fader a 0 dB. Sulle tracce di musica e ambiente AUTO MIX assegna nel modulo EQ quattro campane dinamiche a 500 Hz, 1 kHz, 2 kHz e 4 kHz, che ascoltano questo bus. Le tracce di effetti non ricevono queste bande. In modalità Assist vedi le bande con clic destro su **EQ** \> **Visualizza...**, in modalità Manual puoi modificarle. Con un altro stile di mix il successivo AUTO MIX rimuove le bande. Il bus AUX resta finché non lo elimini.
+**Key voce di AUTO MIX:** con gli stili di mix **Servizio / magazine** e **Trailer / promo** AUTO MIX crea il bus AUX “Key voce” senza uscita se il progetto contiene musica o ambiente. Tutte le tracce voce e di presa diretta lo alimentano con un send pre-fader a 0 dB. Sulle tracce di musica e ambiente AUTO MIX assegna nel modulo EQ quattro campane dinamiche a 500 Hz, 1 kHz, 2 kHz e 4 kHz, che ascoltano questo bus. Le bande completano il ducking nell'automazione del volume ([sezione 7.1](#k7-1)). Non ricevono queste bande le tracce di effetti né le tracce di cui conservi l'automazione con **Mantieni i miei**. In modalità Assist vedi le bande con clic destro su **EQ** \> **Visualizza...**, in modalità Manual puoi modificarle. Con un altro stile di mix il successivo AUTO MIX rimuove le bande. Il bus AUX resta finché non lo elimini.
 
 ### 8.7 VCA e Link
 

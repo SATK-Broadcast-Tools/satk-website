@@ -372,11 +372,11 @@ Mientras hablas, el reconocimiento de voz de macOS escucha y hace avanzar la lí
 | Re Pág, Av Pág | 20 palabras adelante o atrás |
 | Inicio | Al principio del texto |
 | Clic en una palabra | La palabra pasa a ser la línea actual. Si el texto está vinculado a una grabación, la línea de tiempo también salta. |
-| FROM TAKE | Crea un texto de prompter a partir de la transcripción de una grabación |
+| DE LA TOMA | Crea un texto de prompter a partir de la transcripción de una grabación |
 
 ### 5.2 Editor de guion
 
-El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **FROM TAKE** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Si un proyecto importado ya contiene una transcripción ([sección 3.5](#k3-5)), el editor de guion se abre solo.
+El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **DE LA TOMA** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Si un proyecto importado ya contiene una transcripción ([sección 3.5](#k3-5)), el editor de guion se abre solo.
 
 **Entrevistas importadas:** un archivo de audio importado tiene al principio "Sin rol", salvo que su nombre contenga una abreviatura como "OT" o "DX". Sin rol no se transcribe. Elige **Sonido directo** con el botón de rol de la cabecera de pista y la pista se transcribe ([sección 7.1](#k7-1)). Las pistas con otros roles, como música, efectos o ambiente, no se transcriben.
 

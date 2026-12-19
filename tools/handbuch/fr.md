@@ -372,11 +372,11 @@ Pendant que vous parlez, la reconnaissance vocale de macOS écoute et fait suivr
 | Page haut, Page bas                   | 20 mots en avant ou en arrière                                                                            |
 | Début                                 | Au début du texte                                                                                         |
 | Clic sur un mot                       | Le mot devient la ligne en cours. Si le texte est lié à un enregistrement, la timeline saute aussi.      |
-| FROM TAKE                             | Crée un texte de prompteur à partir de la transcription d'un enregistrement                               |
+| DEPUIS TAKE                           | Crée un texte de prompteur à partir de la transcription d'un enregistrement                               |
 
 ### 5.2 Éditeur de script
 
-L'éditeur de script affiche la transcription de toutes les pistes voix et son direct, chaque piste dans sa couleur. La transcription s'effectue sur le Mac lui-même. Elle démarre dès que l'éditeur de script est affiché et couvre alors aussi chaque nouvel enregistrement. Lorsqu'il est masqué, l'app ne transcrit que si une fonction a besoin du texte (Voice Punch, **FROM TAKE** dans le prompteur) ou si « Transcrire automatiquement les enregistrements » est activé dans Réglages \> Général. Si un projet importé contient déjà une transcription ([section 3.5](#k3-5)), l'éditeur de script s'ouvre de lui-même.
+L'éditeur de script affiche la transcription de toutes les pistes voix et son direct, chaque piste dans sa couleur. La transcription s'effectue sur le Mac lui-même. Elle démarre dès que l'éditeur de script est affiché et couvre alors aussi chaque nouvel enregistrement. Lorsqu'il est masqué, l'app ne transcrit que si une fonction a besoin du texte (Voice Punch, **DEPUIS TAKE** dans le prompteur) ou si « Transcrire automatiquement les enregistrements » est activé dans Réglages \> Général. Si un projet importé contient déjà une transcription ([section 3.5](#k3-5)), l'éditeur de script s'ouvre de lui-même.
 
 **Interviews importées :** un fichier audio importé a d'abord « Aucun rôle », sauf si son nom contient une abréviation comme « OT » ou « DX ». Sans rôle, il n'est pas transcrit. Choisissez **Son direct** avec la touche de rôle dans l'en-tête de piste : la piste est alors transcrite ([section 7.1](#k7-1)). Les pistes ayant un autre rôle, comme musique, effets ou ambiance, ne sont pas transcrites.
 

@@ -372,11 +372,11 @@ Mentre parli, il riconoscimento vocale di macOS ascolta e fa avanzare la riga co
 | Pagina su, Pagina giù                 | 20 parole avanti o indietro                                                                                  |
 | Home                                  | All'inizio del testo                                                                                         |
 | Clic su una parola                    | La parola diventa la riga corrente. Se il testo è collegato a una registrazione, salta anche la timeline.    |
-| FROM TAKE                             | Crea un testo per il prompter dalla trascrizione di una registrazione                                        |
+| DAL TAKE                              | Crea un testo per il prompter dalla trascrizione di una registrazione                                        |
 
 ### 5.2 Editor dello script
 
-L'editor dello script mostra la trascrizione di tutte le tracce voce e di presa diretta, ogni traccia nel suo colore. La trascrizione avviene sul Mac stesso. Parte appena l'editor dello script è visibile e da lì comprende anche ogni nuova registrazione. Quando è nascosto, l'app trascrive solo se una funzione ha bisogno del testo (Voice Punch, **FROM TAKE** nel prompter) o se in Impostazioni \> Generale è attivo “Trascrivi automaticamente le registrazioni”. Se un progetto importato contiene già una trascrizione ([sezione 3.5](#k3-5)), l'editor dello script si apre da solo.
+L'editor dello script mostra la trascrizione di tutte le tracce voce e di presa diretta, ogni traccia nel suo colore. La trascrizione avviene sul Mac stesso. Parte appena l'editor dello script è visibile e da lì comprende anche ogni nuova registrazione. Quando è nascosto, l'app trascrive solo se una funzione ha bisogno del testo (Voice Punch, **DAL TAKE** nel prompter) o se in Impostazioni \> Generale è attivo “Trascrivi automaticamente le registrazioni”. Se un progetto importato contiene già una trascrizione ([sezione 3.5](#k3-5)), l'editor dello script si apre da solo.
 
 **Interviste importate:** un file audio importato ha inizialmente “Nessun ruolo”, a meno che il suo nome non contenga una sigla come “OT” o “DX”. Senza ruolo non viene trascritto. Scegli **Presa diretta** con il tasto del ruolo nell'intestazione della traccia e la traccia viene trascritta ([sezione 7.1](#k7-1)). Le tracce con altri ruoli, come musica, effetti o ambiente, non vengono trascritte.
 

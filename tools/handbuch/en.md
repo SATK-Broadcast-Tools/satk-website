@@ -112,7 +112,7 @@ Below the buttons is a hint line in which the app reports the current operation,
 
 You show and hide the navigation bar with View \> Navigation bar. It shows the entire project as a waveform. A click jumps to the chosen position. A frame marks the visible section of the timeline, which you can move with the mouse.
 
-On the left you enter **START**, **END** and **LENGTH** of the range. On the right are the marker buttons: **MK +** sets a marker, the **MK** buttons with an arrow jump to the previous or next marker, **MARKER** shows a list of all markers. A project can contain up to 999 markers.
+On the left you enter **START**, **END** and **LENGTH** of the range. On the right are the marker buttons: **MK +** sets a marker, the **MK** buttons with an arrow jump to the previous or next marker, **MARKER** lists all markers and chapters to jump to and sets a chapter at the playhead ([section 12.5](#k12-5)). A project can contain up to 999 markers.
 
 ### 2.5 Menu bar
 
@@ -160,7 +160,7 @@ This chapter takes you from an empty project to your first recording.
 
 ### 3.1 Creating and saving a project
 
-1.  Choose **FILE** \> **New empty project**. A new project already contains a voice track.
+1.  Choose **FILE** \> **New empty project** (Cmd+N). For a plain voice recording there is **New project with voice track**, for a podcast **New from template** \> **Podcast (4 tracks, -16 LUFS)**. Cmd+O opens an existing project.
 2.  Save the project right away with **FILE** \> **Save...** (Cmd+S), preferably on an SSD with enough space.
 
 The app writes recordings directly into the project folder. With a project that has not been saved yet, the first press of **REC** shows the message "Recording needs a project folder".
@@ -1272,13 +1272,13 @@ Next to the MXF, an allocation sheet (`<Name>_tracks.txt`) is created automatica
 
 ### 12.5 Podcast: chapters and episode details
 
-For podcasts, open the Chapters window (Window \> Chapters, Cmd+Shift+K):
+To start a new podcast, choose **FILE** \> **New from template** \> **Podcast (4 tracks, -16 LUFS)**. The project then has one track each for voice, production sound, atmosphere and music, the Podcast loudness profile and the Podcast / Talk mix style. The script editor is shown, video and prompter are hidden.
 
-1.  Put the playhead at the start of the chapter and click **Add at playhead**.
-2.  Enter a title, optionally an image and a link. Chapters without a title are not exported.
+1.  Put the playhead at the start of the chapter and choose **Set chapter at playhead** in the **MARKER** menu below the timeline (Cmd+Shift+Return). This also works during playback.
+2.  Enter a title: the chapter appears as a violet bookmark in the ruler. A click on its label opens the title field, dragging the bookmark moves the chapter, a double-click on it deletes it. Chapters without a title are not exported. Add an image and a link in the Chapters window (**MARKER** \> **Edit chapters...**, Cmd+Shift+K).
 3.  Under **PROJECT...** \> EPISODE, enter title, author, show, comment and cover. The cover must be square and 1400 to 3000 pixels in size, chapter images at least 600 pixels.
 
-On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Name>-chapters.json` according to the Podcasting 2.0 standard is created, including chapter images. With three chapters or more, the export also writes `<Name>-youtube-chapters.txt` with timestamps and titles to paste into the video description on YouTube. The first chapter is listed at 00:00. YouTube requires at least three chapters of at least 10 seconds each. If a chapter is shorter, the file is not written, and the message after the export gives the reason. Chapters, the chapter file and the YouTube list are only created when the **Audio mix** is exported.
+Under EPISODE, the export window shows the title and the number of chapters and tells you where they are written. Only the MP3 format carries title, cover and chapters. As long as the project has not been saved yet, the window suggests the episode title as the file name. On export, the mix gets ID3 tags and chapters. In addition, a chapter file `<Name>-chapters.json` according to the Podcasting 2.0 standard is created, including chapter images. With three chapters or more, the export also writes `<Name>-youtube-chapters.txt` with timestamps and titles to paste into the video description on YouTube. The first chapter is listed at 00:00. YouTube requires at least three chapters of at least 10 seconds each. If a chapter is shorter, the file is not written, and the message after the export gives the reason. Chapters, the chapter file and the YouTube list are only created when the **Audio mix** is exported.
 
 **Chapters from an MP3:** If you import an MP3 with chapters as the first material into an empty project, the app takes over the chapters with title, image and link, plus title, author and show. This lets you continue working on a finished episode. If the project already contains material, the chapters become markers.
 
@@ -1539,6 +1539,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | Transport  | Return, End, Home                 | To the start, to the end, to position 0                      |
 | Transport  | Comma, period                     | 1 second back or forward                                     |
 | Markers    | Alt+M                             | Set a marker                                                 |
+| Markers | Cmd+Shift+Return | Set a chapter at the playhead |
 | Markers    | 1 to 9, Shift+1 to 9              | Set a marker, jump to a marker                               |
 | Markers    | Alt+comma, Alt+period             | Previous or next marker                                      |
 | Edit       | Cmd+Z, Cmd+Shift+Z                | Undo, Redo                                                   |
@@ -1562,6 +1563,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | View       | Cmd+1, Cmd+2, Cmd+3               | Video, prompter, Script Editor on/off                        |
 | View       | Cmd+Alt+Up/Down Arrow             | Height of the waveform                                       |
 | Mix        | Cmd+M                             | AUTO MIX                                                     |
+| Project | Cmd+N, Cmd+O | New empty project, Open project |
 | Project    | Cmd+S, Cmd+Shift+S                | Save, Save as                                                |
 | Window     | Cmd+,                             | Settings \> General                                          |
 | Window     | Alt+K                             | Settings \> Key commands                                     |

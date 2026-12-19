@@ -138,7 +138,7 @@ DE = {
    ("Export", "MXF mit 8 oder 16 Tonspuren und freier Belegung, Bild unverändert &middot; Profile für ARD/ZDF HDF01a, ARIB RDD9 und "
               "CST AS-10 &middot; Video mit neuem Ton &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 und Opus &middot; Stems &middot; Mono &middot; Kapitel "
               "für MP3, Podcasting 2.0 und YouTube &middot; Titelbild und Folgenangaben &middot; Cart-Daten für die Sendeautomation (AES46) &middot; Warteschlange &middot; Musikmeldung (CSV, PDF)"),
-   ("Austausch", "AAF-Import und -Export mit Medien &middot; AES31-Schnittliste &middot; BWF-Zeitstempel &middot; Feldrekorder-Kanäle suchen "
+   ("Austausch", "AAF-Import und -Export mit Medien &middot; Import von Hindenburg-Projekten (.nhsx) &middot; Kapitel aus MP3 und Marken aus WAV &middot; AES31-Schnittliste &middot; BWF-Zeitstempel &middot; Feldrekorder-Kanäle suchen "
                  "&middot; Anpassung an einen geänderten Bildschnitt per EDL"),
    ("Fernvertonung", "Virtuelle Kamera und virtuelles Audiogerät für Videokonferenzen &middot; eigener Cue-Weg für den Sprecher"),
    ("Steuerung", "Mackie Control (MCU), Elgato Stream Deck, OSC"),
@@ -226,6 +226,7 @@ DE = {
    "<b>Textschnitt:</b> Ganze Sätze lassen sich im Transkript umstellen, der Ton wandert mit. Das neue Sprachmodell hält mehr Füllwörter fest, auch O-Töne erscheinen als Text.",
    "<b>Podcast-Export:</b> Kapitelliste für YouTube neben den Kapiteln für MP3 und Podcasting 2.0, Mischung in Mono, Textexport mit Sprechernamen und Zeitmarken.",
    "<b>Schnitt und Abhören:</b> Shuffle-Modus, Vorhören eines Schnitts, Gruppen von Regionen, Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe.",
+   "<b>Import:</b> Hindenburg-Projekte (.nhsx) mit Schnitt, Text und Sprechern, Pegel auf Wunsch, ohne Effekte. Kapitel aus MP3 und Marken aus WAV bleiben erhalten.",
    "<b>Hörfunk:</b> Cart-Daten in der WAV der Mischung, mit Cut-ID, Sendezeitraum und Zeitmarken für die Sendeautomation (AES46).",
    "<b>Überpiepen und Verfremden:</b> Bestimmte Wörter finden und überpiepen, eine Stimme verfremden. Die Originalaufnahme bleibt erhalten.",
   ],
@@ -361,7 +362,7 @@ EN = {
    ("Export", "MXF with 8 or 16 sound tracks and free allocation, picture unchanged &middot; profiles for ARD/ZDF HDF01a, ARIB RDD9 and "
               "CST AS-10 &middot; video with new sound &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 and Opus &middot; stems &middot; mono &middot; chapters for MP3, Podcasting 2.0 and YouTube &middot; cover art and episode details &middot; cart data for radio automation (AES46) &middot; "
               "queue &middot; music cue sheet (CSV, PDF)"),
-   ("Exchange", "AAF import and export with media &middot; AES31 edit list &middot; BWF time stamps &middot; find field recorder channels &middot; "
+   ("Exchange", "AAF import and export with media &middot; import of Hindenburg projects (.nhsx) &middot; chapters from MP3 and markers from WAV &middot; AES31 edit list &middot; BWF time stamps &middot; find field recorder channels &middot; "
                 "conform to a changed picture edit via EDL"),
    ("Remote", "Virtual camera and virtual audio device for video calls &middot; separate cue feed for the narrator"),
    ("Control", "Mackie Control (MCU), Elgato Stream Deck, OSC"),
@@ -445,6 +446,7 @@ EN = {
    "<b>Text editing:</b> whole sentences can be rearranged in the transcript, and the audio moves along. The new speech model captures more filler words, and production sound appears as text too.",
    "<b>Podcast export:</b> a chapter list for YouTube alongside the chapters for MP3 and Podcasting 2.0, a mono mix, and text export with speaker names and time marks.",
    "<b>Editing and listening:</b> shuffle mode, cut preview, groups of regions, playback speed from 0.5x to 3x at the same pitch.",
+   "<b>Import:</b> Hindenburg projects (.nhsx) with edits, text and speakers, levels on request, without effects. Chapters from MP3 and markers from WAV are kept.",
    "<b>Radio:</b> cart data in the WAV file of the mix, with cut ID, air dates and timers for radio automation (AES46).",
    "<b>Beep and disguise:</b> find and beep out specific words, disguise a voice. The original recording is kept.",
   ],

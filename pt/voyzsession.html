@@ -602,7 +602,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="band-row">
  <dt>Interchange</dt>
- <dd data-i18n="b_exchange">Importe AAF da montagem, devolva-o como AAF com média, faça o reconform a partir da EDL de imagem antiga e da nova</dd>
+ <dd data-i18n="b_exchange">Importe AAF da montagem, devolva-o como AAF com média, faça o reconform a partir da EDL de imagem antiga e da nova, importe projetos do Hindenburg (.nhsx)</dd>
  </div>
  <div class="band-row">
  <dt>Plugins</dt>
@@ -859,7 +859,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="band-row"><dt>Remote</dt><dd data-i18n="s_rem">Saída de cue e talkback em saídas próprias - sem precisar de dispositivo agregado</dd></div>
  <div class="band-row"><dt>Virtual Camera</dt><dd data-i18n="s_cam">Extensão de sistema própria dentro do pacote da app, regista-se sozinha no sistema se quiser; imagem com timecode e contagem decrescente (macOS)</dd></div>
  <div class="band-row"><dt>Video In</dt><dd>MP4 · MOV · M4V · MXF</dd></div>
- <div class="band-row"><dt>Interchange</dt><dd data-i18n="s_aaf">Importação AAF da montagem com papéis sugeridos · exportação AAF com média · reconform a partir da EDL de imagem antiga e da nova · carimbos de tempo BWF · procura de canais do gravador de campo</dd></div>
+ <div class="band-row"><dt>Interchange</dt><dd data-i18n="s_aaf">Importação AAF da montagem com papéis sugeridos · exportação AAF com média · reconform a partir da EDL de imagem antiga e da nova · carimbos de tempo BWF · procura de canais do gravador de campo · importação de projetos do Hindenburg (.nhsx) com texto e oradores · mantém os capítulos de MP3 e os marcadores de WAV</dd></div>
  <div class="band-row"><dt>MXF Delivery</dt><dd data-i18n="s_mxf">Até 16 faixas de áudio com atribuição livre (RDD 9 e AS-10: até 8), folha de atribuição, grupos e AUX como faixas de áudio próprias, o M&amp;E da fonte é preservado · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10</dd></div>
  <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits float · mistura, stems por grupo e AUX, cada faixa individualmente · exportação de um intervalo · fila de exportação · folha de música (CSV, PDF) · mono · capítulos para MP3, Podcasting 2.0 e YouTube · dados Cart para a automação de rádio (AES46)</dd></div>
  <div class="band-row"><dt>Subtitles</dt><dd>SubRip (.srt) · WebVTT (.vtt)</dd></div>
@@ -1044,7 +1044,7 @@ const i18n = {'pt-PT': {
 "m_m5": "Ligue uma consola de hardware, Mackie Control e Stream Deck",
 "m_m6": "Gravação remota sem dispositivo agregado",
 "b_delivery": "MXF com até 16 faixas de áudio com a sua própria atribuição, o M&E da fonte é preservado · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stems por grupo e AUX · WAV · SRT/VTT",
-"b_exchange": "Importe AAF da montagem, devolva-o como AAF com média, faça o reconform a partir da EDL de imagem antiga e da nova",
+"b_exchange": "Importe AAF da montagem, devolva-o como AAF com média, faça o reconform a partir da EDL de imagem antiga e da nova, importe projetos do Hindenburg (.nhsx)",
 "b_plugins": "AU, AUv3 e VST3, cinco slots de insert por faixa, grupo, AUX e master, sidechain a partir de qualquer AUX (macOS)",
 "b_camera": "Tudo o que uma sessão remota precisa, integrado: gravação através de qualquer ferramenta remota, retorno mix-minus, talkback e imagem com timecode e contagem decrescente para o locutor (macOS)",
 "b_controller": "MakePro X (MPX), Mackie MCU, Elgato Stream Deck, OSC",
@@ -1127,7 +1127,7 @@ const i18n = {'pt-PT': {
 "s_ctl": "Mackie MCU · Elgato Stream Deck · OSC · consola web para MakePro X (macOS)",
 "s_rem": "Saída de cue e talkback em saídas próprias - sem precisar de dispositivo agregado",
 "s_cam": "Extensão de sistema própria dentro do pacote da app, regista-se sozinha no sistema se quiser; imagem com timecode e contagem decrescente (macOS)",
-"s_aaf": "Importação AAF da montagem com papéis sugeridos · exportação AAF com média · reconform a partir da EDL de imagem antiga e da nova · carimbos de tempo BWF · procura de canais do gravador de campo",
+"s_aaf": "Importação AAF da montagem com papéis sugeridos · exportação AAF com média · reconform a partir da EDL de imagem antiga e da nova · carimbos de tempo BWF · procura de canais do gravador de campo · importação de projetos do Hindenburg (.nhsx) com texto e oradores · mantém os capítulos de MP3 e os marcadores de WAV",
 "s_mxf": "Até 16 faixas de áudio com atribuição livre (RDD 9 e AS-10: até 8), folha de atribuição, grupos e AUX como faixas de áudio próprias, o M&E da fonte é preservado · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10",
 "s_exp": "WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits float · mistura, stems por grupo e AUX, cada faixa individualmente · exportação de um intervalo · fila de exportação · folha de música (CSV, PDF) · mono · capítulos para MP3, Podcasting 2.0 e YouTube · dados Cart para a automação de rádio (AES46)",
 "s_proj": "Projetos do turno com estado de entrega · cópia de segurança a cada gravação · modelos de sessão · nove bins e favoritos para todos os projetos",

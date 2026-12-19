@@ -28,7 +28,7 @@ DE = {
  # ------------------------------------------------------------ Portraet
  "portrait": {
   "kicker": "PRODUKTPORTRÄT",
-  "title": "voyzSESSION PRO: die DAW für Sprachproduktion",
+  "title": "voyzSESSION PRO: die DAW für Broadcast und Podcast",
   "lead": "Aufnehmen, schneiden, mischen, ausliefern: voyzSESSION PRO bringt alle Werkzeuge für "
           "Off-Kommentar, Beitrag, Podcast und Hörbuch in einer Mac-Anwendung zusammen. Die Mischung "
           "übernimmt auf Wunsch ein AUTO MIX, der die Aufnahmen vorher analysiert.",
@@ -234,7 +234,7 @@ DE = {
           "Ausführlich beschreibt sie das Produktporträt.",
  },
 
- "card_h": "voyzSESSION PRO: die DAW für Sprachproduktion",
+ "card_h": "voyzSESSION PRO: die DAW für Broadcast und Podcast",
  "card_p": "Aufnehmen, schneiden, mischen und ausliefern in einer Mac-Anwendung. Das Produktporträt erklärt, für wen sie "
            f"gedacht ist und wie eine Produktion abläuft. Aktuell ist Version {VERSION} vom {DATE_DE}.",
 }
@@ -252,7 +252,7 @@ EN = {
 
  "portrait": {
   "kicker": "PRODUCT PORTRAIT",
-  "title": "voyzSESSION PRO: the DAW for voice production",
+  "title": "voyzSESSION PRO: the DAW for broadcast and podcast",
   "lead": "Record, edit, mix, deliver: voyzSESSION PRO brings all the tools for voice-over, reports, podcasts and "
           "audiobooks together in one Mac application. If you like, an AUTO MIX that analyses the recordings first "
           "takes care of the mix.",
@@ -449,7 +449,7 @@ EN = {
           "product portrait describes it in detail.",
  },
 
- "card_h": "voyzSESSION PRO: the DAW for voice production",
+ "card_h": "voyzSESSION PRO: the DAW for broadcast and podcast",
  "card_p": "Record, edit, mix and deliver in one Mac application. The product portrait explains who it is for and how a "
            f"production runs. The current version is {VERSION} of {DATE_EN}.",
 }

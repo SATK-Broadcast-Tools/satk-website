@@ -30,7 +30,7 @@ from press_texts import DE, EN, VERSION   # noqa: E402
 PRESS  = ROOT / "press"
 SHOTS_DIR = PRESS / "assets" / "voyzsession"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
-VTAG   = "222"                        # Cache-Buster in den Links: ?v=222
+VTAG   = "223"                        # Cache-Buster in den Links: ?v=223
 
 # Datei ({l} = Sprache der Oberflaeche), Bildunterschrift DE, Bildunterschrift EN.
 # Aufgenommen am 16.12.2026 an Version 2.2.0. Das Bild im Video ist ein eigenes Foto von

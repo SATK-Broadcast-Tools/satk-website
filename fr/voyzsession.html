@@ -24,12 +24,12 @@
 <script src="/lang-menu.js?v=4" defer></script>
 <!--/LANG-HEAD-->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>voyzSESSION PRO : la DAW de la production vocale sur Mac | pegelWERK</title>
+<title>voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac | pegelWERK</title>
 <meta name="description" content="voyzSESSION PRO : la DAW de la production vocale sur Mac. Record. Auto Mix. Deliver. Auto Mix selon EBU R128, ATSC A/85, ARIB TR-B32 et OP-59, débruitage DNN, éditeur de script, inserts AU/VST3, livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
 
 <!-- Open Graph / Social -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="voyzSESSION PRO : la DAW de la production vocale sur Mac | pegelWERK">
+<meta property="og:title" content="voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac | pegelWERK">
 <meta property="og:description" content="voyzSESSION PRO : la DAW de la production vocale sur Mac. Record. Auto Mix. Deliver. Auto Mix selon EBU R128, ATSC A/85, ARIB TR-B32 et OP-59, débruitage DNN, éditeur de script, inserts AU/VST3, livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
 <meta property="og:url" content="https://pegelwerk.com/fr/voyzsession">
 <meta property="og:image" content="https://pegelwerk.com/og-image.png">
@@ -43,7 +43,7 @@
 <meta property="og:locale:alternate" content="it_IT">
 <meta property="og:locale:alternate" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="voyzSESSION PRO : la DAW de la production vocale sur Mac | pegelWERK">
+<meta name="twitter:title" content="voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac | pegelWERK">
 <meta name="twitter:description" content="voyzSESSION PRO : la DAW de la production vocale sur Mac. Record. Auto Mix. Deliver. Auto Mix selon EBU R128, ATSC A/85, ARIB TR-B32 et OP-59, débruitage DNN, éditeur de script, inserts AU/VST3, livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
 <meta name="twitter:image" content="https://pegelwerk.com/og-image.png">
 <link href="/fonts.css" rel="stylesheet">
@@ -379,7 +379,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 .hero-mx img,.hero-mx canvas{display:block;width:100%;height:auto}
 .hero-mx canvas{position:absolute;inset:0;height:100%}
 .hero .hero-copy{position:relative;z-index:2;max-width:640px;margin:0;padding:0;text-align:left}
-.hero .eyebrow{text-align:left}
+.hero .eyebrow{text-align:left;white-space:nowrap}
 .hero .lockup{justify-content:flex-start;margin:18px 0 0}
 .claim{font-family:'Inter',sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1;text-align:left}
 .hero .claim{font-size:clamp(44px,6.2vw,88px);margin-top:30px}
@@ -473,11 +473,30 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="hero-stage">
  <div class="hero-bg" aria-hidden="true"><div class="hero-mx"><img src="/img-voyz-hero-bg-mixer-2022.webp?v=1" srcset="/img-voyz-hero-bg-mixer-1200.webp?v=1 1200w, /img-voyz-hero-bg-mixer-2022.webp?v=1 2022w" sizes="(max-width: 900px) 150vw, 64vw" width="2022" height="1296" alt="" decoding="async"><canvas id="hero-meters" width="2022" height="1296"></canvas></div></div>
  <div class="hero-copy">
- <p class="eyebrow" data-i18n="hero_label">La DAW pour la production vocale broadcast</p>
+ <p class="eyebrow" data-i18n="hero_label">La DAW pour le broadcast et le podcast</p>
  <h1 class="lockup"><span class="lk">
  <span class="wm"><span class="a">voyz</span><span class="b">SESSION</span></span>
  <span class="chip">PRO</span>
  </span></h1>
+<script>
+/* Dachzeile fuellt genau die Eckklammern (Nutzer 19.12.2026): die Laufweite wird aus der
+   echten Textbreite gerechnet, weil jede Sprache anders lang ist. Reicht die Klammer nicht
+   (Handy), geht die Zeile bis zum Ende des PRO-Schilds. Ohne JavaScript: linksbuendig. */
+(function(){
+ var e=document.querySelector('.hero .eyebrow'),w=document.querySelector('.hero .wm'),c=document.querySelector('.hero .chip');
+ function fit(){
+  e.style.fontSize='';e.style.letterSpacing='0';
+  var r=document.createRange();r.selectNodeContents(e);
+  var n=e.textContent.trim().length-1,t=r.getBoundingClientRect().width,
+      f=parseFloat(getComputedStyle(e).fontSize),b=w.getBoundingClientRect(),z=b.width;
+  if(z-t<n*f*.08)z=c.getBoundingClientRect().right-b.left;
+  if(z-t<n*f*.05){var k=z/(t+n*f*.05);e.style.fontSize=f*k+'px';f*=k;t*=k;}
+  e.style.letterSpacing=(z-t)/n+'px';
+ }
+ fit();addEventListener('resize',fit);addEventListener('load',fit);
+ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+})();
+</script>
  <p class="claim">Record. <em>Auto Mix.</em> Deliver.</p>
  <p class="subline" data-i18n="hero_sub">Pas de superflu. Juste le flux de travail.</p>
  <p class="tagline" data-i18n="hero_tag">Conçu pour la voix. Pensé pour la diffusion et la postproduction. Vous travaillez comme dans toute DAW professionnelle – et quand le délai presse, l’AUTO MIX mixe voix, son direct, musique et ambiance prêts pour la diffusion en un clic. Même à partir de matériel brut non mixé.</p>
@@ -987,7 +1006,7 @@ const i18n = {'fr': {
 "nav_videos": "Vidéos",
 "nav_mac": "Apps Mac",
 "nav_ios": "Apps iOS",
-"hero_label": "La DAW pour la production vocale broadcast",
+"hero_label": "La DAW pour le broadcast et le podcast",
 "hero_sub": "Pas de superflu. Juste le flux de travail.",
 "hero_tag": "Conçu pour la voix. Pensé pour la diffusion et la postproduction. Vous travaillez comme dans toute DAW professionnelle – et quand le délai presse, l’AUTO MIX mixe voix, son direct, musique et ambiance prêts pour la diffusion en un clic. Même à partir de matériel brut non mixé.",
 "hero_new": "Groupes, bus AUX, sidechain et livraison en stems",

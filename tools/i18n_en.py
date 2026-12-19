@@ -27,7 +27,7 @@ PAGES = {
    "pegelWERK loudness CORRECT - EBU R128 / ITU-R BS.1770-4 Loudness Correction",
    "Offline loudness correction to EBU R128, ATSC A/85, OTT, Spotify, YouTube. Two-pass with verify-and-refine to +/-0.1 LU. macOS standalone and iPad."),
  "voyzsession.html": ("voyzsession-en.html", "/voyzsession", "/voyzsession-en",
-   "voyzSESSION PRO - the DAW for voice production on the Mac | pegelWERK",
+   "voyzSESSION PRO - the DAW for broadcast and podcast on the Mac | pegelWERK",
    "voyzSESSION PRO: the DAW for voice production on the Mac. Record. Auto Mix. Deliver. Auto Mix to EBU R128, ATSC A/85 and ARIB."),
  "broadcast-meter-ios.html": ("broadcast-meter-ios-en.html", "/broadcast-meter-ios", "/broadcast-meter-ios-en",
    "pegelWERK loudness METER PRO &amp; loudness METER - EBU R128 on iPad and iPhone",

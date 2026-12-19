@@ -376,7 +376,7 @@ Während Sie sprechen, hört die Spracherkennung von macOS mit und führt die ak
 
 ### 5.2 Skript-Editor
 
-Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Spur in ihrer Farbe. Die Transkription läuft auf dem Mac selbst. Sie startet, sobald der Skript-Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **FROM TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist.
+Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Spur in ihrer Farbe. Die Transkription läuft auf dem Mac selbst. Sie startet, sobald der Skript-Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **FROM TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist. Bringt ein importiertes Projekt schon ein Transkript mit ([Abschnitt 3.5](#k3-5)), öffnet sich der Skript-Editor von selbst.
 
 **Importierte Interviews:** Eine importierte Audiodatei hat zunächst „Keine Rolle“, außer ihr Name enthält ein Kürzel wie „OT“. Ohne Rolle bekommt sie keinen Text. Wählen Sie an der Rollentaste im Spurkopf **O-Ton**, dann wird die Spur transkribiert ([Abschnitt 7.1](#k7-1)). Spuren mit anderen Rollen, etwa Musik, Effekte oder Atmo, bekommen keinen Text.
 

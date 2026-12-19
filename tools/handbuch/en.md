@@ -376,7 +376,7 @@ While you speak, macOS speech recognition listens and keeps the current line in 
 
 ### 5.2 Script Editor
 
-The Script Editor shows the transcript of all voice and production sound tracks, each track in its color. Transcription runs on the Mac itself. It starts as soon as the Script Editor is shown and then also covers every new recording. While it is hidden, the app only transcribes when a function needs the text (Voice Punch, **FROM TAKE** in the prompter) or when "Transcribe recordings automatically" is switched on under Settings \> General.
+The Script Editor shows the transcript of all voice and production sound tracks, each track in its color. Transcription runs on the Mac itself. It starts as soon as the Script Editor is shown and then also covers every new recording. While it is hidden, the app only transcribes when a function needs the text (Voice Punch, **FROM TAKE** in the prompter) or when "Transcribe recordings automatically" is switched on under Settings \> General. If an imported project already contains a transcript ([Section 3.5](#k3-5)), the Script Editor opens by itself.
 
 **Imported interviews:** An imported audio file starts with "No role", unless its name contains a marker such as "OT" or "DX". Without a role it gets no text. Choose **Production sound** with the role button in the track header, and the track is transcribed ([Section 7.1](#k7-1)). Tracks with other roles, such as music, effects or atmosphere, get no text.
 

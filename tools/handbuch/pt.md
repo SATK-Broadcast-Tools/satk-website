@@ -376,7 +376,7 @@ Enquanto fala, o reconhecimento de fala do macOS acompanha e faz avançar a linh
 
 ### 5.2 Editor de guião
 
-O editor de guião mostra a transcrição de todas as faixas de voz e de som direto, cada faixa na sua cor. A transcrição é feita no próprio Mac. Começa assim que o editor de guião está visível e passa então a abranger também cada nova gravação. Enquanto está oculto, a app só transcreve quando uma função precisa do texto (Voice Punch, **FROM TAKE** no prompter) ou quando «Transcrever gravações automaticamente» está ligado em Definições \> Geral.
+O editor de guião mostra a transcrição de todas as faixas de voz e de som direto, cada faixa na sua cor. A transcrição é feita no próprio Mac. Começa assim que o editor de guião está visível e passa então a abranger também cada nova gravação. Enquanto está oculto, a app só transcreve quando uma função precisa do texto (Voice Punch, **FROM TAKE** no prompter) ou quando «Transcrever gravações automaticamente» está ligado em Definições \> Geral. Se um projeto importado já contiver uma transcrição ([secção 3.5](#k3-5)), o editor de guião abre-se sozinho.
 
 **Entrevistas importadas:** um ficheiro de áudio importado começa com «Sem função», a não ser que o nome contenha uma abreviatura como «OT» ou «DX». Sem função, não recebe texto. Escolha **Som direto** no botão de função do cabeçalho da faixa e a faixa é transcrita ([secção 7.1](#k7-1)). As faixas com outras funções, como música, efeitos ou ambiente, não recebem texto.
 

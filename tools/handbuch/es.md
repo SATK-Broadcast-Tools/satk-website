@@ -376,7 +376,7 @@ Mientras hablas, el reconocimiento de voz de macOS escucha y hace avanzar la lí
 
 ### 5.2 Editor de guion
 
-El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **FROM TAKE** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General.
+El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **FROM TAKE** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Si un proyecto importado ya contiene una transcripción ([sección 3.5](#k3-5)), el editor de guion se abre solo.
 
 **Entrevistas importadas:** un archivo de audio importado empieza con "Sin rol", salvo que su nombre contenga una abreviatura como "OT" o "DX". Sin rol no recibe texto. Elige **Sonido directo** con el botón de rol de la cabecera de pista y la pista se transcribe ([sección 7.1](#k7-1)). Las pistas con otros roles, como música, efectos o ambiente, no reciben texto.
 

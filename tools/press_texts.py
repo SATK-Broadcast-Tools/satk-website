@@ -10,8 +10,8 @@ auf die komplette App. Die ist ja fuer Redakteure in Gaenze neu"):
 REGELN: keine fremden Produkte als Vergleich, keine Superlative, keine Aussage ohne
 Beleg im Code oder Handbuch (tools/handbuch/). Schnittstellen-Namen sind erlaubt.
 """
-VERSION  = "2.2"
-DATE_DE, DATE_EN   = "14. Dezember 2026", "14 December 2026"
+VERSION  = "2.3"
+DATE_DE, DATE_EN   = "19. Dezember 2026", "19 December 2026"
 MONTH_DE, MONTH_EN = "Dezember 2026", "December 2026"
 
 DE = {
@@ -34,7 +34,7 @@ DE = {
           "übernimmt auf Wunsch ein AUTO MIX, der die Aufnahmen vorher analysiert.",
   "sections": [
    ("Worum es geht", [
-    "Wer Sprache zum Bild oder für den Hörfunk produziert, braucht mehr als einen Mehrspur-Rekorder: "
+    "Wer Sprache zum Bild, für den Hörfunk oder als Podcast produziert, braucht mehr als einen Mehrspur-Rekorder: "
     "einen Prompter, eine Bildwiedergabe, Klangbearbeitung für Stimmen, eine Mischung, die unter der Sprache "
     "Platz schafft, die richtige Lautheit und am Ende das passende Dateiformat. Meist sind das mehrere "
     "Programme und Plugins. voyzSESSION PRO fasst sie zusammen und verzichtet dafür auf alles, was mit "
@@ -68,14 +68,16 @@ DE = {
    "<b>Einsprechen.</b> Der Prompter folgt der Stimme, das Bild läuft mit. Nach einem Versprecher genügt V-PUNCH: "
    "Man spricht die letzten richtigen Worte, die Anwendung findet die Stelle und steigt dort wieder in die Aufnahme ein.",
    "<b>Schneiden.</b> In der Zeitleiste oder im Text: Der Script Editor transkribiert die Aufnahme auf dem "
-   "eigenen Mac. Wer dort ein Wort löscht, löscht es im Ton.",
+   "eigenen Mac und erkennt, wer spricht. Wer dort ein Wort löscht, löscht es im Ton, und ganze Sätze lassen sich umstellen.",
    "<b>Mischen.</b> Mit AUTO MIX, von Hand oder erst automatisch und dann von Hand.",
    "<b>Ausliefern.</b> Als Audiodatei, als Video mit neuem Ton oder als MXF mit 8 oder 16 Tonspuren nach "
-   "Sendernorm. Dazu auf Wunsch Stems, Untertitel oder ein AAF für andere Programme.",
+   "Sendernorm. Ein Podcast bekommt Kapitel, Titelbild und Folgenangaben. Dazu auf Wunsch Stems, Untertitel oder ein AAF für andere Programme.",
   ],
   "highlights": [
    "<b>Neun eigene Klangmodule:</b> Reparatur, Entrauschen, EQ mit dynamischen Bändern, Resonanz, De-Esser, "
    "Kompressor, De-Breath, Saturate und Hall. Für eine fertige Sprachmischung sind keine weiteren Plugins nötig.",
+   "<b>Podcast:</b> Die Anwendung teilt ein Gespräch aus einer Datei auf eine Spur je Person auf, senkt bei mehreren "
+   "Mikrofonen die gerade stummen ab und schreibt beim Export Kapitel für MP3, Podcasting 2.0 und YouTube.",
    "<b>Fernvertonung:</b> Eine virtuelle Kamera und ein virtuelles Audiogerät geben Bild und Ton an "
    "Videokonferenzen weiter. Der Sprecher sitzt woanders und wird trotzdem in die Spur aufgenommen.",
    "<b>Lokale Verarbeitung:</b> Mischung, Entrauschen und Transkription rechnen auf dem eigenen Mac. Projekte "
@@ -93,14 +95,14 @@ DE = {
  "facts": {
   "kicker": "DATENBLATT",
   "title": "voyzSESSION PRO",
-  "lead": "DAW für Sprachproduktion: Off-Kommentar, Beitrag, Podcast, Hörbuch.",
+  "lead": "Die DAW für Broadcast und Podcast: Off-Kommentar, Beitrag, Interview, Podcast, Hörbuch.",
   "rows": [
    ("Was es ist", "Aufnahme-, Schnitt- und Mischsoftware für Sprache, mit und ohne Bild. Alle Werkzeuge von "
                   "Prompter bis Auslieferung in einer Anwendung."),
    ("Für wen", "Redakteure, Cutter, Sprecher, Podcaster und Toningenieure in Fernsehen, Hörfunk und Postproduktion"),
    ("Arbeitsweisen", "Assist mit AUTO MIX &middot; Manual als vollständige DAW &middot; jederzeit umschaltbar"),
    ("Kernfunktionen", "AUTO MIX mit Analyse jeder Stimme &middot; sprachgesteuerter Prompter &middot; V-PUNCH &middot; Schnitt im "
-                      "Transkript &middot; neun Klangmodule &middot; Lautheitsprofile &middot; MXF-Export nach Sendernorm &middot; Fernvertonung"),
+                      "Transkript &middot; Sprechererkennung &middot; Podcast-Export mit Kapiteln &middot; neun Klangmodule &middot; Lautheitsprofile &middot; MXF-Export nach Sendernorm &middot; Fernvertonung"),
    ("Umfang", "Bis zu 32 Spuren, dazu Gruppen und AUX-Busse &middot; AU- und VST3-Plugins"),
    ("System", "macOS 14 Sonoma oder neuer &middot; empfohlen: Apple-Prozessor (M1 oder neuer), 16 GB, für lange "
               "4K-Projekte 32 GB &middot; Intel-Macs mit AVX2 und FMA: lauffähig, rechnen aber deutlich länger"),
@@ -122,19 +124,20 @@ DE = {
                 "&middot; Software- und Hardware-Monitoring &middot; Platzprüfung und Wiederherstellung unterbrochener Aufnahmen"),
    ("Bearbeitung", "Schnitt in der Zeitleiste und im Transkript &middot; Füllwörter suchen und entfernen &middot; Bereiche über mehrere Spuren "
                    "&middot; Raster und Magnet &middot; Blenden und Crossfades &middot; Takes je Einsatz &middot; Take auf eine Bildlücke dehnen &middot; "
-                   "Medienablage &middot; Undo-Verlauf &middot; freie Tastaturbefehle &middot; Sitzungsvorlagen"),
+                   "Sätze im Text umstellen &middot; Shuffle &middot; Schnitt vorhören &middot; Regionen gruppieren &middot; Wiedergabetempo 0,5- bis 3-fach &middot; "
+                   "Wörter überpiepen, Stimme verfremden &middot; Medienablage mit Favoriten &middot; Undo-Verlauf &middot; freie Tastaturbefehle &middot; Sitzungsvorlagen"),
    ("AUTO MIX", "Analyse von Klangfarbe, Dynamik, S-Lauten, Atmern und Klicks &middot; Pegelziel je Rolle &middot; Mischarten Beitrag, "
                 "Trailer, Doku, Sport, Podcast, Hörbuch und eigene &middot; Ergebnis als bearbeitbare Linien, Automation und Modulwerte"),
    ("Klangmodule", "Reparatur (De-Click, De-Plosive), Entrauschen, EQ mit dynamischen Bändern, Resonanz, De-Esser, Kompressor, "
                    "De-Breath, Saturate, Hall &middot; Werks- und eigene Presets &middot; Signalfolge änderbar"),
    ("Mischpult", "Gruppen, AUX-Busse, Sends, VCA-Fader &middot; Ausgang jeder Spur frei wählbar &middot; Sidechain &middot; Laufzeitausgleich &middot; "
                  "Automation in Read, Touch, Latch, Write und Trim"),
-   ("Transkription", "Lokal, Sprachmodell im Programm enthalten &middot; korrigierbares Transkript &middot; Untertitel als SRT und VTT"),
+   ("Transkription", "Lokal, Sprachmodell im Programm enthalten &middot; Sprechererkennung &middot; korrigierbares Transkript &middot; Export als SRT, VTT, TXT und JSON (Podcasting 2.0)"),
    ("Lautheit", "EBU R128, ATSC A/85, ARIB TR-B32, OP-59, CST-RT-040 &middot; Podcast (-16 LUFS), YouTube (-14 LUFS), Hörbuch (-18 LUFS) "
                 "&middot; Studio 0 dB ohne Lautheitsziel"),
    ("Export", "MXF mit 8 oder 16 Tonspuren und freier Belegung, Bild unverändert &middot; Profile für ARD/ZDF HDF01a, ARIB RDD9 und "
-              "CST AS-10 &middot; Video mit neuem Ton &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 und Opus &middot; Stems &middot; Kapitel für "
-              "Podcasts &middot; Warteschlange &middot; Musikmeldung (CSV, PDF)"),
+              "CST AS-10 &middot; Video mit neuem Ton &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 und Opus &middot; Stems &middot; Mono &middot; Kapitel "
+              "für MP3, Podcasting 2.0 und YouTube &middot; Titelbild und Folgenangaben &middot; Warteschlange &middot; Musikmeldung (CSV, PDF)"),
    ("Austausch", "AAF-Import und -Export mit Medien &middot; AES31-Schnittliste &middot; BWF-Zeitstempel &middot; Feldrekorder-Kanäle suchen "
                  "&middot; Anpassung an einen geänderten Bildschnitt per EDL"),
    ("Fernvertonung", "Virtuelle Kamera und virtuelles Audiogerät für Videokonferenzen &middot; eigener Cue-Weg für den Sprecher"),
@@ -212,24 +215,24 @@ DE = {
   ],
  },
 
- # ------------------------------------------------------------ Neu in 2.2
+ # ------------------------------------------------------------ Neu in 2.3
  "news": {
   "kicker": "NEUE VERSION",
   "title": f"Neu in voyzSESSION PRO {VERSION}",
-  "lead": f"Siegburg, {DATE_DE}. Version {VERSION} ordnet die Arbeitsfläche neu, macht lange Mehrspur-Aufnahmen "
-          "sicherer und stellt die Lizenz auf eine Anmeldung per E-Mail-Code um.",
+  "lead": f"Siegburg, {DATE_DE}. Version {VERSION} richtet sich an alle, die Gespräche schneiden: mit "
+          "Sprechererkennung, Umstellen von Sätzen im Text und einem erweiterten Podcast-Export.",
   "bullets": [
-   "<b>Ein Hauptfenster:</b> Video, Prompter und Script Editor sind Bereiche, die sich einzeln ein- und ausblenden lassen. Die Zeitleiste bleibt immer sichtbar.",
-   "<b>Lange Aufnahmen:</b> Prüfung des Speicherplatzes vor dem Start, Warnung, wenn er knapp wird, und Takes, die auch nach Stunden auf vielen Spuren beim Stopp sofort bereitstehen.",
-   "<b>Schnitt:</b> Raster mit festem Rasterwert und eigener Magnet-Schalter. In Projekten mit Bild bleibt der Ton beim Löschen von Wörtern an seinem Platz.",
-   "<b>Transkription bei Bedarf:</b> Sie läuft nur noch, wenn man sie braucht, und die Sprache lässt sich festlegen.",
-   "<b>Anmeldung per E-Mail-Code:</b> ohne Passwort, dazu eine Testphase ohne E-Mail-Adresse.",
+   "<b>Sprechererkennung:</b> Die Anwendung erkennt, wer spricht, schreibt die Namen ins Transkript und legt auf Wunsch jede Person auf eine eigene Spur.",
+   "<b>Textschnitt:</b> Ganze Sätze lassen sich im Transkript umstellen, der Ton wandert mit. Das neue Sprachmodell hält mehr Füllwörter fest, auch O-Töne erscheinen als Text.",
+   "<b>Podcast-Export:</b> Kapitelliste für YouTube neben den Kapiteln für MP3 und Podcasting 2.0, Mischung in Mono, Textexport mit Sprechernamen und Zeitmarken.",
+   "<b>Schnitt und Abhören:</b> Shuffle-Modus, Vorhören eines Schnitts, Gruppen von Regionen, Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe.",
+   "<b>Überpiepen und Verfremden:</b> Bestimmte Wörter finden und überpiepen, eine Stimme verfremden. Die Originalaufnahme bleibt erhalten.",
   ],
   "avail_h": "Verfügbarkeit",
   "avail": "Ab sofort auf pegelwerk.com, für Bestandskunden kostenlos. Das Abo kostet 29,99 EUR im Monat oder 299 EUR im "
            "Jahr, jeweils inklusive Mehrwertsteuer.",
   "what_h": "Was ist voyzSESSION PRO?",
-  "what": "Eine DAW für Sprachproduktion auf dem Mac. Sie vereint Aufnahme gegen Bild und Skript, Schnitt in Zeitleiste "
+  "what": "Eine DAW für Broadcast und Podcast auf dem Mac. Sie vereint Aufnahme gegen Bild und Skript, Schnitt in Zeitleiste "
           "und Transkript, Klangbearbeitung, einen AUTO MIX mit Analyse jeder Stimme und den Export bis zum sendefertigen MXF. "
           "Ausführlich beschreibt sie das Produktporträt.",
  },
@@ -258,7 +261,7 @@ EN = {
           "takes care of the mix.",
   "sections": [
    ("What it is about", [
-    "Producing speech for picture or radio takes more than a multitrack recorder: a prompter, video playback, sound "
+    "Producing speech for picture, radio or podcast takes more than a multitrack recorder: a prompter, video playback, sound "
     "processing for voices, a mix that makes room for speech, the right loudness and, at the end, the right file "
     "format. Usually that means several programs and plugins. voyzSESSION PRO combines them and leaves out "
     "everything that has nothing to do with voice production: there is no MIDI, no notation and there are no virtual "
@@ -289,15 +292,17 @@ EN = {
    "productions work without picture.",
    "<b>Record the voice.</b> The prompter follows the voice while the picture runs along. After a slip, V-PUNCH is enough: "
    "speak the last correct words, and the application finds the spot and drops back into recording there.",
-   "<b>Edit.</b> In the timeline or in the text: the Script Editor transcribes the recording on your own Mac. Delete a "
-   "word there and it is gone from the audio.",
+   "<b>Edit.</b> In the timeline or in the text: the Script Editor transcribes the recording on your own Mac and "
+   "recognises who is speaking. Delete a word there and it is gone from the audio; whole sentences can be rearranged.",
    "<b>Mix.</b> With AUTO MIX, by hand, or automatically first and then by hand.",
    "<b>Deliver.</b> As an audio file, as video with new sound or as MXF with 8 or 16 sound tracks to broadcast "
-   "standards. Stems, subtitles or an AAF for other programs are available too.",
+   "standards. A podcast gets chapters, cover art and episode details. Stems, subtitles or an AAF for other programs are available too.",
   ],
   "highlights": [
    "<b>Nine built-in sound modules:</b> repair, noise reduction, EQ with dynamic bands, resonance, de-esser, compressor, "
    "de-breath, saturate and reverb. A finished voice mix needs no further plugins.",
+   "<b>Podcast:</b> the application splits a conversation from a single file into one track per person, lowers the "
+   "microphones nobody is speaking into, and writes chapters for MP3, Podcasting 2.0 and YouTube on export.",
    "<b>Remote recording:</b> a virtual camera and a virtual audio device pass picture and sound to video calls. The "
    "narrator is somewhere else and is still recorded onto the track.",
    "<b>Local processing:</b> mixing, noise reduction and transcription run on your own Mac. Projects are not uploaded.",
@@ -313,13 +318,13 @@ EN = {
  "facts": {
   "kicker": "FACT SHEET",
   "title": "voyzSESSION PRO",
-  "lead": "DAW for voice production: voice-over, reports, podcasts, audiobooks.",
+  "lead": "The DAW for broadcast and podcast: voice-over, reports, interviews, podcasts, audiobooks.",
   "rows": [
    ("What it is", "Recording, editing and mixing software for speech, with or without picture. All tools from prompter to "
                   "delivery in one application."),
    ("Who it is for", "Journalists, video editors, narrators, podcasters and sound engineers in television, radio and post production"),
    ("Ways of working", "Assist with AUTO MIX &middot; Manual as a complete DAW &middot; switch at any time"),
-   ("Key features", "AUTO MIX that analyses every voice &middot; voice-following prompter &middot; V-PUNCH &middot; editing in the transcript &middot; "
+   ("Key features", "AUTO MIX that analyses every voice &middot; voice-following prompter &middot; V-PUNCH &middot; editing in the transcript &middot; speaker detection &middot; podcast export with chapters &middot; "
                     "nine sound modules &middot; loudness profiles &middot; MXF export to broadcast standards &middot; remote recording"),
    ("Scale", "Up to 32 tracks, plus groups and AUX buses &middot; AU and VST3 plugins"),
    ("System", "macOS 14 Sonoma or later &middot; recommended: Apple silicon (M1 or newer), 16 GB, 32 GB for long 4K projects &middot; "
@@ -340,7 +345,8 @@ EN = {
                  "voice &middot; prompter for TXT, RTF and PDF &middot; booth window for the narrator's monitor &middot; software and hardware "
                  "monitoring &middot; disk space check and recovery of interrupted recordings"),
    ("Editing", "In the timeline and in the transcript &middot; find and remove filler words &middot; ranges across several tracks &middot; grid and magnet "
-               "&middot; fades and crossfades &middot; takes per cue &middot; fit a take to a picture gap &middot; media bin &middot; undo history &middot; free "
+               "&middot; fades and crossfades &middot; takes per cue &middot; fit a take to a picture gap &middot; rearrange sentences in the text &middot; shuffle &middot; cut preview &middot; region groups &middot; playback speed 0.5x to 3x "
+               "&middot; beep words, disguise a voice &middot; media bin with favourites &middot; undo history &middot; free "
                "keyboard shortcuts &middot; session templates"),
    ("AUTO MIX", "Analysis of timbre, dynamics, sibilance, breaths and clicks &middot; level target per role &middot; mix styles report, trailer, "
                 "documentary, sports, podcast, audiobook and your own &middot; result as editable lines, automation and module values"),
@@ -348,11 +354,11 @@ EN = {
                      "de-breath, saturate, reverb &middot; factory and user presets &middot; signal order can be changed"),
    ("Mixer", "Groups, AUX buses, sends, VCA faders &middot; output of every track freely selectable &middot; sidechain &middot; delay compensation &middot; "
              "automation in read, touch, latch, write and trim"),
-   ("Transcription", "Local, speech model included &middot; correctable transcript &middot; subtitles as SRT and VTT"),
+   ("Transcription", "Local, speech model included &middot; speaker detection &middot; correctable transcript &middot; export as SRT, VTT, TXT and JSON (Podcasting 2.0)"),
    ("Loudness", "EBU R128, ATSC A/85, ARIB TR-B32, OP-59, CST-RT-040 &middot; podcast (-16 LUFS), YouTube (-14 LUFS), audiobook (-18 LUFS) "
                 "&middot; studio 0 dB without a loudness target"),
    ("Export", "MXF with 8 or 16 sound tracks and free allocation, picture unchanged &middot; profiles for ARD/ZDF HDF01a, ARIB RDD9 and "
-              "CST AS-10 &middot; video with new sound &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 and Opus &middot; stems &middot; podcast chapters &middot; "
+              "CST AS-10 &middot; video with new sound &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 and Opus &middot; stems &middot; mono &middot; chapters for MP3, Podcasting 2.0 and YouTube &middot; cover art and episode details &middot; "
               "queue &middot; music cue sheet (CSV, PDF)"),
    ("Exchange", "AAF import and export with media &middot; AES31 edit list &middot; BWF time stamps &middot; find field recorder channels &middot; "
                 "conform to a changed picture edit via EDL"),
@@ -431,20 +437,20 @@ EN = {
  "news": {
   "kicker": "NEW VERSION",
   "title": f"New in voyzSESSION PRO {VERSION}",
-  "lead": f"Siegburg, {DATE_EN}. Version {VERSION} rearranges the workspace, makes long multitrack recordings safer and "
-          "moves the licence to sign-in with an e-mail code.",
+  "lead": f"Siegburg, {DATE_EN}. Version {VERSION} is for everyone who edits conversations: with speaker "
+          "detection, rearranging sentences in the text and an extended podcast export.",
   "bullets": [
-   "<b>One main window:</b> video, prompter and Script Editor are panes that can be shown and hidden individually. The timeline always stays visible.",
-   "<b>Long recordings:</b> a disk space check before the start, a warning when space runs low, and takes that are ready at once on stop, even after hours on many tracks.",
-   "<b>Editing:</b> a grid with a fixed grid value and a separate magnet switch. In projects with picture, the audio stays in place when words are deleted.",
-   "<b>Transcription on demand:</b> it only runs when you need it, and the language can be set.",
-   "<b>Sign-in with an e-mail code:</b> no password, plus a trial without an e-mail address.",
+   "<b>Speaker detection:</b> the application recognises who is speaking, writes the names into the transcript and, on request, puts each person on a separate track.",
+   "<b>Text editing:</b> whole sentences can be rearranged in the transcript, and the audio moves along. The new speech model captures more filler words, and original sound appears as text too.",
+   "<b>Podcast export:</b> a chapter list for YouTube alongside the chapters for MP3 and Podcasting 2.0, a mono mix, and text export with speaker names and time marks.",
+   "<b>Editing and listening:</b> shuffle mode, cut preview, groups of regions, playback speed from 0.5x to 3x at the same pitch.",
+   "<b>Beep and disguise:</b> find and beep out specific words, disguise a voice. The original recording is kept.",
   ],
   "avail_h": "Availability",
   "avail": "Available now at pegelwerk.com, free for existing customers. The subscription costs EUR 29.99 per month or EUR 299 "
            "per year, VAT included.",
   "what_h": "What is voyzSESSION PRO?",
-  "what": "A DAW for voice production on the Mac. It combines recording against picture and script, editing in timeline and "
+  "what": "A DAW for broadcast and podcast on the Mac. It combines recording against picture and script, editing in timeline and "
           "transcript, sound processing, an AUTO MIX that analyses every voice, and export up to broadcast-ready MXF. The "
           "product portrait describes it in detail.",
  },

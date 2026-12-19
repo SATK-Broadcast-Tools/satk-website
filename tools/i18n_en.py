@@ -28,7 +28,7 @@ PAGES = {
    "Offline loudness correction to EBU R128, ATSC A/85, OTT, Spotify, YouTube. Two-pass with verify-and-refine to +/-0.1 LU. macOS standalone and iPad."),
  "voyzsession.html": ("voyzsession-en.html", "/voyzsession", "/voyzsession-en",
    "voyzSESSION PRO - the DAW for broadcast and podcast on the Mac | pegelWERK",
-   "voyzSESSION PRO: the DAW for voice production on the Mac. Record. Auto Mix. Deliver. Auto Mix to EBU R128, ATSC A/85 and ARIB."),
+   "voyzSESSION PRO: the DAW for broadcast and podcast on the Mac. Voice production with Auto Mix to EBU R128, ATSC A/85 and podcast loudness, transcript editing, speaker detection, chapters and MXF delivery."),
  "broadcast-meter-ios.html": ("broadcast-meter-ios-en.html", "/broadcast-meter-ios", "/broadcast-meter-ios-en",
    "pegelWERK loudness METER PRO &amp; loudness METER - EBU R128 on iPad and iPhone",
    "EBU R128 / ITU-R BS.1770-4 loudness metering on iOS: loudness METER PRO for iPad with Silero VAD, forecast and MIDI learn."),
@@ -182,6 +182,6 @@ JSONLD_DESC_EN = {
    "Offline loudness correction to EBU R128, ATSC A/85, OTT, Spotify, YouTube. Two-pass with verify-and-refine to +/-0.1 LU. macOS standalone and iPad.",
  "Voice-Over gegen Bewegtbild auf dem iPad. Prompter mit Auto-Scroll, AutoEdit, AutoMix nach EBU R128, SmartDucker.":
    "Voice-over to picture on the iPad. Prompter with auto-scroll, AutoEdit, AutoMix to EBU R128, SmartDucker.",
- "Die DAW f\u00fcr Sprachproduktion - Voice-over, Beitrag, Podcast, H\u00f6rspiel. Assist mischt automatisch normgerecht (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), Manual bietet den vollen DAW-Umfang: AU/VST3-Inserts, Einzelspur-Stems, Hardware-Konsolen, MXF-Delivery. Prompter und Script-Editor an Bord. F\u00fcr macOS; die iPad-App hei\u00dft voyzSESSION.":
-   "The DAW for voice production - voice-over, news pieces, podcast, radio drama. Assist mixes automatically to standard (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), Manual offers the full DAW scope: AU/VST3 inserts, single-track stems, hardware consoles, MXF delivery. Prompter and script editor on board. For macOS; the iPad app is called voyzSESSION.",
+ "Die DAW f\u00fcr Broadcast und Podcast - Voice-over, Beitrag, Podcast, H\u00f6rspiel. Assist mischt automatisch normgerecht (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), Manual bietet den vollen DAW-Umfang: AU/VST3-Inserts, Einzelspur-Stems, Hardware-Konsolen, MXF-Delivery. Prompter und Script-Editor an Bord. F\u00fcr macOS; die iPad-App hei\u00dft voyzSESSION.":
+   "The DAW for broadcast and podcast - voice-over, news pieces, podcast, radio drama. Assist mixes automatically to standard (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), Manual offers the full DAW scope: AU/VST3 inserts, single-track stems, hardware consoles, MXF delivery. Prompter and script editor on board. For macOS; the iPad app is called voyzSESSION.",
 }

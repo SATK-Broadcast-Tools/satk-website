@@ -915,7 +915,7 @@ Les libellés des réglages, commutateurs, onglets et groupes sont en anglais da
 
 **En mode Assist**, clic droit sur la touche de la tranche \> **Afficher...** ouvre le module verrouillé. Les réglages sont assombris et affichent les valeurs avec lesquelles l'écoute calcule. Sous le module figurent « Réglé par l'**AUTO MIX** » et « Assist : affichage seul ». Le bouton **Modifier en Manual** passe en mode Manual et déverrouille le module. Pour EQ et COMP sur les groupes et le master, l'indication est « Groupes et master : uniquement en mode Manual ».
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR et REVERB) : le bouton affiche le nom du preset auquel le réglage correspond. Après une modification, un astérisque le suit. Le menu contient les presets d'usine classés par catégories, ainsi que « Utilisateur », « Enregistrer le preset... » et « Afficher le dossier des presets ». Les presets personnels se trouvent sous `~/Library/SATK/Presets/`. En mode Assist, les presets ne peuvent pas être chargés. Le compresseur a son propre menu de presets (voir [9.6](#k9-6)), NR et DE-BREATH n'ont pas de presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR et REVERB) : le bouton affiche le nom du preset auquel le réglage correspond. Après une modification, un astérisque le suit. Le menu contient les presets d'usine classés par catégories, ainsi que « Utilisateur », « Enregistrer le preset... » et « Afficher le dossier des presets ». Les presets personnels se trouvent sous `~/Library/Application Support/voyzSESSION/Presets/`. En mode Assist, les presets ne peuvent pas être chargés. Le compresseur a son propre menu de presets (voir [9.6](#k9-6)), NR et DE-BREATH n'ont pas de presets.
 
 ### 9.1 REPR : Réparation (De-Click et De-Plosive)
 

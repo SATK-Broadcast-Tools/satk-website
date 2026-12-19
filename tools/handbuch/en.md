@@ -915,7 +915,7 @@ The labels of the controls, switches, tabs and groups are in English in every la
 
 **In Assist mode**, right-clicking the button in the channel strip \> **View...** opens the module locked. The controls are dimmed and show the values that monitoring uses. Below the module it says "Set by **AUTO MIX**" and "Assist: view only". The **Edit in Manual** button switches to Manual mode and unlocks the module. For EQ and COMP on groups and the master, the hint reads "Groups and master: works in Manual mode only".
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR and REVERB): The button shows the name of the preset that the setting corresponds to. After a change an asterisk follows it. The menu contains the factory presets by category, plus "User", "Save preset..." and "Show preset folder". User presets are stored in `~/Library/SATK/Presets/`. Presets cannot be loaded in Assist mode. The compressor has its own preset menu (see [9.6](#k9-6)), NR and DE-BREATH have no presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR and REVERB): The button shows the name of the preset that the setting corresponds to. After a change an asterisk follows it. The menu contains the factory presets by category, plus "User", "Save preset..." and "Show preset folder". User presets are stored in `~/Library/Application Support/voyzSESSION/Presets/`. Presets cannot be loaded in Assist mode. The compressor has its own preset menu (see [9.6](#k9-6)), NR and DE-BREATH have no presets.
 
 ### 9.1 REPR: Repair (De-Click and De-Plosive)
 

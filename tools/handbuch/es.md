@@ -123,7 +123,7 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 | voyzSESSION PRO | Mostrar el registro en el Finder                                                             |                     |
 | voyzSESSION PRO | Salir de pegelWERK voyzSESSION PRO | Cmd+Q |
 | Archivo | Importar AAF... ([sección 3.5](#k3-5)) | |
-| Archivo | Importar proyecto de Hindenburg... ([sección 3.5](#k3-5)) | |
+| Archivo | Importar proyecto Hindenburg... ([sección 3.5](#k3-5)) | |
 | Archivo | Reconform... ([sección 6.13](#k6-13)) | |
 | Archivo | Cola de exportación... ([sección 12.9](#k12-9)) | |
 | Edición | Deshacer, Rehacer | Cmd+Z, Cmd+Shift+Z |
@@ -231,10 +231,10 @@ Los medios pueden estar incrustados en el AAF o vinculados como archivos aparte,
 
 Tras la importación, un informe resume lo que se ha adoptado y lo que no. No se adoptan, entre otras cosas, los efectos de clip y de pista, las alteraciones de tiempo (los clips se reproducen a velocidad original), el pan en clips sueltos ni las formas de fundido especiales, que se sustituyen por la forma estándar. En los clips con más de dos canales se adoptan los canales 1 y 2. La importación no es posible durante una grabación ni mientras se guarda.
 
-**Incorporar un proyecto de Hindenburg:** Archivo \> **Importar proyecto de Hindenburg...** añade del mismo modo un proyecto de Hindenburg (archivo `.nhsx`) al proyecto abierto. También puedes arrastrar el archivo a la ventana.
+**Importar un proyecto Hindenburg:** Archivo \> **Importar proyecto Hindenburg...** añade del mismo modo un proyecto Hindenburg (archivo `.nhsx`) al proyecto abierto. También puedes arrastrar el archivo a la ventana.
 
 - Se incorporan las pistas, las regiones con posición, duración y nombre, los fundidos, las regiones y pistas silenciadas, el panorama, los grupos de regiones, el texto existente con los hablantes y la bandeja.
-- **Incorporar los niveles de las regiones y el volumen de las pistas** está desactivado de forma predeterminada, como con AAF. Si se activa, se incorporan los niveles de las regiones, las curvas de nivel y el volumen de las pistas.
+- **Adoptar los niveles de las regiones y el volumen de las pistas** está desactivado de forma predeterminada, como con AAF. Si se activa, se incorporan los niveles de las regiones, las curvas de nivel y el volumen de las pistas.
 - En un proyecto vacío se incorporan también los capítulos, los marcadores y los datos del episodio. Si el proyecto ya contiene material, los capítulos se convierten en marcadores.
 - Las pistas Speak, Interview, Ambience y Music reciben su rol a partir del nombre.
 - Los efectos y el solo no se incorporan. El informe tras la importación los indica.

@@ -234,7 +234,7 @@ Depois da importação, um relatório resume o que foi importado e o que não fo
 **Importar um projeto Hindenburg:** Ficheiro \> **Importar projeto Hindenburg...** adiciona da mesma forma um projeto Hindenburg (ficheiro `.nhsx`) ao projeto aberto. Também pode arrastar o ficheiro para a janela.
 
 - São importadas as faixas, as regiões com posição, duração e nome, os fades, as regiões e faixas silenciadas, o panorama, os grupos de regiões, o texto existente com os oradores e o Bin.
-- **Aplicar os níveis das regiões e o volume das faixas** está desligado por predefinição, como no AAF. Quando ligado, são importados os níveis das regiões, as curvas de nível e o volume das faixas.
+- **Adotar os níveis das regiões e o volume das faixas** está desligado por predefinição, como no AAF. Quando ligado, são importados os níveis das regiões, as curvas de nível e o volume das faixas.
 - Num projeto vazio são também importados os capítulos, os marcadores e os dados do episódio. Se o projeto já contiver material, os capítulos passam a marcadores.
 - As faixas Speak, Interview, Ambience e Music recebem a função a partir do nome.
 - Os efeitos e o solo não são importados. O relatório após a importação indica-os.

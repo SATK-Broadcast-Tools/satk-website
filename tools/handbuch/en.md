@@ -231,13 +231,13 @@ The media can be embedded in the AAF or linked as separate files, including MXF 
 
 After the import, a report summarizes what was taken over and what was not. Not taken over are, among other things, clip and track effects, time warps (the clips play at original speed), pan on individual clips and special fade shapes, which are replaced by the standard shape. For clips with more than two channels, channels 1 and 2 are taken over. The import is not possible during a recording or while saving.
 
-**Taking over a Hindenburg project:** File \> **Import Hindenburg project...** brings a project from Hindenburg (file `.nhsx`) into the open project in the same way. You can also drag the file into the window.
+**Importing a Hindenburg project:** File \> **Import Hindenburg project...** brings a project from Hindenburg (file `.nhsx`) into the open project in the same way. You can also drag the file into the window.
 
-- Tracks, regions with position, length and name, fades, muted regions and tracks, pan, region groups, the existing text with speakers and the bin are taken over.
-- **Take over region levels and track volume** is off by default, as with AAF. When it is on, region levels, level curves and the track volume come along.
+- Tracks, regions with position, length and name, fades, muted regions and tracks, pan, region groups, the existing transcript with speakers and the bin are imported.
+- **Import region levels and track volume** is off by default, as with AAF. When it is on, region levels, level curves and the track volume come along.
 - In an empty project, chapters, markers and the episode details come along too. If the project already contains material, the chapters become markers.
 - The tracks Speak, Interview, Ambience and Music get their role from the name.
-- Effects and solo are not taken over. The report after the import lists them.
+- Effects and solo are not imported. The report after the import lists them.
 - The audio files of the project must be available. Otherwise the app asks for the folder.
 
 ### 3.6 First recording

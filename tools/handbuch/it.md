@@ -234,7 +234,7 @@ Dopo l'importazione un resoconto riassume che cosa è stato ripreso e che cosa n
 **Riprendere un progetto Hindenburg:** File \> **Importa progetto Hindenburg...** aggiunge allo stesso modo un progetto Hindenburg (file `.nhsx`) al progetto aperto. Puoi anche trascinare il file nella finestra.
 
 - Vengono ripresi le tracce, le regioni con posizione, durata e nome, le dissolvenze, le regioni e tracce silenziate, il panorama, i gruppi di regioni, il testo esistente con i parlanti e il raccoglitore.
-- **Riprendi i livelli delle regioni e il volume delle tracce** è disattivato per impostazione predefinita, come per l'AAF. Se attivato, vengono ripresi i livelli delle regioni, le curve di livello e il volume delle tracce.
+- **Importa i livelli delle regioni e il volume delle tracce** è disattivato per impostazione predefinita, come per l'AAF. Se attivato, vengono ripresi i livelli delle regioni, le curve di livello e il volume delle tracce.
 - In un progetto vuoto vengono ripresi anche i capitoli, i marcatori e i dati dell'episodio. Se il progetto contiene già materiale, i capitoli diventano marcatori.
 - Le tracce Speak, Interview, Ambience e Music ricevono il ruolo dal nome.
 - Gli effetti e il solo non vengono ripresi. Il rapporto dopo l'importazione li indica.

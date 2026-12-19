@@ -137,7 +137,7 @@ DE = {
                 "&middot; Studio 0 dB ohne Lautheitsziel"),
    ("Export", "MXF mit 8 oder 16 Tonspuren und freier Belegung, Bild unverändert &middot; Profile für ARD/ZDF HDF01a, ARIB RDD9 und "
               "CST AS-10 &middot; Video mit neuem Ton &middot; WAV, AIFF, FLAC, AAC, MP3, MP2 und Opus &middot; Stems &middot; Mono &middot; Kapitel "
-              "für MP3, Podcasting 2.0 und YouTube &middot; Titelbild und Folgenangaben &middot; Cart-Daten für die Funkautomation (AES46) &middot; Warteschlange &middot; Musikmeldung (CSV, PDF)"),
+              "für MP3, Podcasting 2.0 und YouTube &middot; Titelbild und Folgenangaben &middot; Cart-Daten für die Sendeautomation (AES46) &middot; Warteschlange &middot; Musikmeldung (CSV, PDF)"),
    ("Austausch", "AAF-Import und -Export mit Medien &middot; AES31-Schnittliste &middot; BWF-Zeitstempel &middot; Feldrekorder-Kanäle suchen "
                  "&middot; Anpassung an einen geänderten Bildschnitt per EDL"),
    ("Fernvertonung", "Virtuelle Kamera und virtuelles Audiogerät für Videokonferenzen &middot; eigener Cue-Weg für den Sprecher"),
@@ -226,7 +226,7 @@ DE = {
    "<b>Textschnitt:</b> Ganze Sätze lassen sich im Transkript umstellen, der Ton wandert mit. Das neue Sprachmodell hält mehr Füllwörter fest, auch O-Töne erscheinen als Text.",
    "<b>Podcast-Export:</b> Kapitelliste für YouTube neben den Kapiteln für MP3 und Podcasting 2.0, Mischung in Mono, Textexport mit Sprechernamen und Zeitmarken.",
    "<b>Schnitt und Abhören:</b> Shuffle-Modus, Vorhören eines Schnitts, Gruppen von Regionen, Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe.",
-   "<b>Hörfunk:</b> Cart-Daten in der WAV der Mischung, mit Cut-ID, Sendezeitraum und Zeitmarken für die Funkautomation (AES46).",
+   "<b>Hörfunk:</b> Cart-Daten in der WAV der Mischung, mit Cut-ID, Sendezeitraum und Zeitmarken für die Sendeautomation (AES46).",
    "<b>Überpiepen und Verfremden:</b> Bestimmte Wörter finden und überpiepen, eine Stimme verfremden. Die Originalaufnahme bleibt erhalten.",
   ],
   "avail_h": "Verfügbarkeit",

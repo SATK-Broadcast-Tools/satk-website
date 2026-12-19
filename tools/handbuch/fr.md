@@ -112,7 +112,7 @@ Sous les boutons se trouve une ligne d'information dans laquelle l'app indique l
 
 Vous affichez et masquez la barre de navigation via Affichage \> Barre de navigation. Elle représente tout le projet par sa forme d'onde. Un clic saute à l'endroit choisi. Un cadre marque la partie visible de la timeline, que vous pouvez déplacer avec la souris.
 
-À gauche, vous saisissez **START**, **FIN** et **DURÉE** de la plage. À droite se trouvent les boutons des marqueurs : **MK +** pose un marqueur, les boutons **MK** avec flèche sautent au marqueur précédent ou suivant, **MARKER** affiche la liste de tous les marqueurs. Un projet peut contenir jusqu'à 999 marqueurs.
+À gauche, vous saisissez **START**, **FIN** et **DURÉE** de la plage. À droite se trouvent les boutons des marqueurs : **MK +** pose un marqueur, les boutons **MK** avec flèche sautent au marqueur précédent ou suivant, **MARKER** affiche tous les marqueurs et chapitres à atteindre et place un chapitre à la tête de lecture ([section 12.5](#k12-5)). Un projet peut contenir jusqu'à 999 marqueurs.
 
 ### 2.5 Barre des menus
 
@@ -160,7 +160,7 @@ Ce chapitre vous mène du projet vide au premier enregistrement.
 
 ### 3.1 Créer et enregistrer un projet
 
-1.  Choisissez **FICHIER** \> **Nouveau projet vide**. Un nouveau projet contient déjà une piste voix.
+1.  Choisissez **FICHIER** \> **Nouveau projet vide** (Cmd+N). Pour un simple enregistrement de voix, il y a **Nouveau projet avec piste voix**, pour un podcast **Nouveau depuis un modèle** \> **Podcast (4 pistes, -16 LUFS)**. Cmd+O ouvre un projet existant.
 2.  Enregistrez aussitôt le projet avec **FICHIER** \> **Enregistrer...** (Cmd+S), de préférence sur un SSD disposant d'assez d'espace.
 
 L'app écrit les enregistrements directement dans le dossier du projet. Pour un projet pas encore enregistré, la première pression sur **REC** affiche le message « L'enregistrement nécessite un dossier de projet ».
@@ -376,7 +376,7 @@ Pendant que vous parlez, la reconnaissance vocale de macOS écoute et fait suivr
 
 ### 5.2 Éditeur de script
 
-L'éditeur de script affiche la transcription de toutes les pistes voix et son direct, chaque piste dans sa couleur. La transcription s'effectue sur le Mac lui-même. Elle démarre dès que l'éditeur de script est affiché et couvre alors aussi chaque nouvel enregistrement. Lorsqu'il est masqué, l'application ne transcrit que si une fonction a besoin du texte (Voice Punch, **FROM TAKE** dans le prompteur) ou si « Transcrire automatiquement les enregistrements » est activé dans Réglages \> Général.
+L'éditeur de script affiche la transcription de toutes les pistes voix et son direct, chaque piste dans sa couleur. La transcription s'effectue sur le Mac lui-même. Elle démarre dès que l'éditeur de script est affiché et couvre alors aussi chaque nouvel enregistrement. Lorsqu'il est masqué, l'application ne transcrit que si une fonction a besoin du texte (Voice Punch, **FROM TAKE** dans le prompteur) ou si « Transcrire automatiquement les enregistrements » est activé dans Réglages \> Général. Si un projet importé contient déjà une transcription ([section 3.5](#k3-5)), l'éditeur de script s'ouvre de lui-même.
 
 **Interviews importées :** un fichier audio importé a d'abord « Aucun rôle », sauf si son nom contient une abréviation comme « OT » ou « DX ». Sans rôle, il ne reçoit pas de texte. Choisissez **Son direct** avec la touche de rôle dans l'en-tête de piste : la piste est alors transcrite ([section 7.1](#k7-1)). Les pistes ayant un autre rôle, comme musique, effets ou ambiance, ne reçoivent pas de texte.
 
@@ -1279,13 +1279,13 @@ Avec **Enregistrer l'affectation comme preset...** dans la liste des presets, vo
 
 ### 12.5 Podcast : chapitres et informations d'épisode
 
-Pour les podcasts, ouvrez la fenêtre Chapitres (Fenêtre \> Chapitres, Cmd+Shift+K) :
+Pour commencer un podcast, choisissez **FICHIER** \> **Nouveau depuis un modèle** \> **Podcast (4 pistes, -16 LUFS)**. Le projet comporte alors une piste pour la voix, le son direct, l'ambiance et la musique, le profil de loudness Podcast et le style de mix Podcast / Talk. L'éditeur de script est affiché, la vidéo et le prompteur sont masqués.
 
-1.  Placer la tête de lecture au début du chapitre et cliquer sur **À la tête de lecture**.
-2.  Saisir le titre, et en option une image et un lien. Les chapitres sans titre ne sont pas exportés.
+1.  Placer la tête de lecture au début du chapitre et choisir **Placer un chapitre à la tête de lecture** dans le menu **MARKER** sous la timeline (Cmd+Shift+Retour). C'est aussi possible pendant la lecture.
+2.  Saisir le titre : le chapitre apparaît comme un signet violet dans la règle. Un clic sur son libellé ouvre le champ du titre, faire glisser le signet déplace le chapitre, un double-clic dessus le supprime. Les chapitres sans titre ne sont pas exportés. L'image et le lien se saisissent dans la fenêtre Chapitres (**MARKER** \> **Modifier les chapitres...**, Cmd+Shift+K).
 3.  Sous **PROJET...** \> ÉPISODE, saisir le titre, l'auteur, l'émission, le commentaire et l'image de couverture. L'image de couverture doit être carrée et mesurer de 1400 à 3000 pixels, les images de chapitre au moins 600 pixels.
 
-Lors de l'export, le mix reçoit des informations ID3 et des chapitres. Un fichier de chapitres `<Nom>-chapters.json` selon la norme Podcasting 2.0 est en outre créé, avec les images de chapitre. À partir de trois chapitres, l'export crée aussi `<Nom>-youtube-chapters.txt` avec les horodatages et les titres à coller dans la description de la vidéo sur YouTube. Le premier chapitre y figure à 00:00. YouTube exige au moins trois chapitres d'au moins 10 secondes chacun. Si un chapitre est plus court, le fichier n'est pas créé et le message après l'export en donne la raison. Les chapitres, le fichier de chapitres et la liste YouTube ne sont créés que si le **Mix audio** est exporté.
+Sous ÉPISODE, la fenêtre d'export affiche le titre et le nombre de chapitres et indique où ils sont écrits. Seul le format MP3 contient le titre, la pochette et les chapitres. Tant que le projet n'est pas enregistré, la fenêtre propose le titre de l'épisode comme nom de fichier. Lors de l'export, le mix reçoit des informations ID3 et des chapitres. Un fichier de chapitres `<Nom>-chapters.json` selon la norme Podcasting 2.0 est en outre créé, avec les images de chapitre. À partir de trois chapitres, l'export crée aussi `<Nom>-youtube-chapters.txt` avec les horodatages et les titres à coller dans la description de la vidéo sur YouTube. Le premier chapitre y figure à 00:00. YouTube exige au moins trois chapitres d'au moins 10 secondes chacun. Si un chapitre est plus court, le fichier n'est pas créé et le message après l'export en donne la raison. Les chapitres, le fichier de chapitres et la liste YouTube ne sont créés que si le **Mix audio** est exporté.
 
 **Chapitres d'un MP3 :** si vous importez un MP3 avec chapitres comme premier matériel dans un projet vide, l'application reprend les chapitres avec titre, image et lien, ainsi que le titre, l'auteur et l'émission. Vous pouvez ainsi continuer à travailler sur un épisode terminé. Si le projet contient déjà du matériel, les chapitres deviennent des marqueurs.
 
@@ -1546,6 +1546,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Transport  | Retour, Fin, Début                 | Au début, à la fin, à la position 0                          |
 | Transport  | Virgule, point                     | 1 seconde en arrière ou en avant                             |
 | Marqueurs  | Alt+M                              | Poser un marqueur                                            |
+| Marqueurs | Cmd+Shift+Retour | Placer un chapitre à la tête de lecture |
 | Marqueurs  | 1 à 9, Shift+1 à 9                 | Poser un marqueur, aller à un marqueur                       |
 | Marqueurs  | Alt+virgule, Alt+point             | Marqueur précédent ou suivant                                |
 | Édition    | Cmd+Z, Cmd+Shift+Z                 | Annuler, rétablir                                            |
@@ -1569,6 +1570,7 @@ Le tableau montre les réglages d'usine. Sous Réglages \> **Raccourcis clavier.
 | Affichage  | Cmd+1, Cmd+2, Cmd+3                | Vidéo, prompteur, éditeur de script activés/désactivés           |
 | Affichage  | Cmd+Alt+flèche haut/bas            | Hauteur de la forme d'onde                                   |
 | Mixage     | Cmd+M                              | AUTO MIX                                                     |
+| Projet | Cmd+N, Cmd+O | Nouveau projet vide, ouvrir un projet |
 | Projet     | Cmd+S, Cmd+Shift+S                 | Enregistrer, enregistrer sous                                |
 | Fenêtre    | Cmd+,                              | Réglages \> Général                                          |
 | Fenêtre    | Alt+K                              | Réglages \> Raccourcis clavier                               |

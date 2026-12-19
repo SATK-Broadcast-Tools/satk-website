@@ -112,7 +112,7 @@ Unter den Knöpfen liegt eine Hinweiszeile, in der die App den aktuellen Vorgang
 
 Die Navigationszeile blenden Sie über Ansicht \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Ein Rahmen markiert den sichtbaren Ausschnitt der Zeitleiste, den Sie mit der Maus verschieben können.
 
-Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts liegen die Knöpfe für Marken: **MK +** setzt eine Marke, die Knöpfe **MK** mit Pfeil springen zur vorigen oder nächsten Marke, **MARKER** zeigt eine Liste aller Marken. Ein Projekt kann bis zu 999 Marken enthalten.
+Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts liegen die Knöpfe für Marken: **MK +** setzt eine Marke, die Knöpfe **MK** mit Pfeil springen zur vorigen oder nächsten Marke, **MARKER** zeigt alle Marken und Kapitel zum Anspringen und setzt am Abspielkopf ein Kapitel ([Abschnitt 12.5](#k12-5)). Ein Projekt kann bis zu 999 Marken enthalten.
 
 ### 2.5 Menüleiste
 
@@ -160,7 +160,7 @@ Dieses Kapitel führt vom leeren Projekt bis zur ersten Aufnahme.
 
 ### 3.1 Projekt anlegen und speichern
 
-1.  Wählen Sie **DATEI** \> **Neues leeres Projekt**. Ein neues Projekt enthält bereits eine Sprecherspur.
+1.  Wählen Sie **DATEI** \> **Neues leeres Projekt** (Cmd+N). Für eine reine Sprecheraufnahme gibt es **Neues Projekt mit Sprecherspur**, für einen Podcast **Neu aus Vorlage** \> **Podcast (4 Spuren, -16 LUFS)**. Ein vorhandenes Projekt öffnen Sie mit Cmd+O.
 2.  Speichern Sie das Projekt sofort mit **DATEI** \> **Speichern...** (Cmd+S), am besten auf einer SSD mit ausreichend Platz.
 
 Die App schreibt Aufnahmen direkt in den Projektordner. Bei einem noch nicht gespeicherten Projekt erscheint beim ersten Druck auf **REC** die Meldung „Aufnahme braucht einen Projektordner“.
@@ -376,7 +376,7 @@ Während Sie sprechen, hört die Spracherkennung von macOS mit und führt die ak
 
 ### 5.2 Skript-Editor
 
-Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Spur in ihrer Farbe. Die Transkription läuft auf dem Mac selbst. Sie startet, sobald der Skript-Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **FROM TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist.
+Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Spur in ihrer Farbe. Die Transkription läuft auf dem Mac selbst. Sie startet, sobald der Skript-Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **FROM TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist. Bringt ein importiertes Projekt schon ein Transkript mit ([Abschnitt 3.5](#k3-5)), öffnet sich der Skript-Editor von selbst.
 
 **Importierte Interviews:** Eine importierte Audiodatei hat zunächst „Keine Rolle“, außer ihr Name enthält ein Kürzel wie „OT“. Ohne Rolle bekommt sie keinen Text. Wählen Sie an der Rollentaste im Spurkopf **O-Ton**, dann wird die Spur transkribiert ([Abschnitt 7.1](#k7-1)). Spuren mit anderen Rollen, etwa Musik, Effekte oder Atmo, bekommen keinen Text.
 
@@ -1279,13 +1279,13 @@ Neben dem MXF entsteht automatisch ein Belegungsblatt (`<Name>_tracks.txt`), das
 
 ### 12.5 Podcast: Kapitel und Folgen-Angaben
 
-Für Podcasts öffnen Sie das Fenster Kapitel (Fenster \> Kapitel, Cmd+Shift+K):
+Einen neuen Podcast beginnen Sie mit **DATEI** \> **Neu aus Vorlage** \> **Podcast (4 Spuren, -16 LUFS)**. Das Projekt hat dann je eine Spur für Sprecher, O-Ton, Atmo und Musik, das Lautheitsprofil Podcast und die Mischart Podcast / Talk. Der Skript-Editor ist eingeblendet, Video und Prompter sind ausgeblendet.
 
-1.  Abspielkopf an den Anfang des Kapitels setzen und **Am Abspielkopf anlegen** klicken.
-2.  Titel eintragen, optional ein Bild und einen Link. Kapitel ohne Titel werden nicht exportiert.
+1.  Abspielkopf an den Anfang des Kapitels setzen und im Menü **MARKER** unter der Zeitleiste **Kapitel am Abspielkopf setzen** wählen (Cmd+Shift+Return). Das geht auch während der Wiedergabe.
+2.  Titel eintragen: Das Kapitel erscheint als violettes Lesezeichen im Lineal. Ein Klick auf die Beschriftung öffnet das Titelfeld, Ziehen am Lesezeichen verschiebt das Kapitel, ein Doppelklick darauf löscht es. Kapitel ohne Titel werden nicht exportiert. Bild und Link tragen Sie im Fenster Kapitel ein (**MARKER** \> **Kapitel bearbeiten...**, Cmd+Shift+K).
 3.  Unter **PROJEKT...** \> FOLGE Titel, Autor, Sendung, Kommentar und Titelbild eintragen. Das Titelbild muss quadratisch sein und 1400 bis 3000 Pixel groß, Kapitelbilder mindestens 600 Pixel.
 
-Beim Export erhält die Mischung ID3-Angaben und Kapitel. Zusätzlich entsteht eine Kapiteldatei `<Name>-chapters.json` nach dem Standard Podcasting 2.0 samt Kapitelbildern. Ab drei Kapiteln entsteht außerdem `<Name>-youtube-chapters.txt` mit Zeitmarken und Titeln zum Einfügen in die Videobeschreibung bei YouTube. Das erste Kapitel steht dort auf 00:00. YouTube verlangt mindestens drei Kapitel von je mindestens 10 Sekunden. Ist ein Kapitel kürzer, entsteht die Datei nicht, und die Meldung nach dem Export nennt den Grund. Kapitel, Kapiteldatei und YouTube-Liste entstehen nur, wenn der **Audio-Mix** exportiert wird.
+Das Export-Fenster zeigt unter FOLGE den Titel und die Zahl der Kapitel und sagt, wohin sie geschrieben werden. Titel, Titelbild und Kapitel trägt nur das Format MP3. Solange das Projekt noch nicht gespeichert ist, schlägt das Fenster den Titel der Folge als Dateinamen vor. Beim Export erhält die Mischung ID3-Angaben und Kapitel. Zusätzlich entsteht eine Kapiteldatei `<Name>-chapters.json` nach dem Standard Podcasting 2.0 samt Kapitelbildern. Ab drei Kapiteln entsteht außerdem `<Name>-youtube-chapters.txt` mit Zeitmarken und Titeln zum Einfügen in die Videobeschreibung bei YouTube. Das erste Kapitel steht dort auf 00:00. YouTube verlangt mindestens drei Kapitel von je mindestens 10 Sekunden. Ist ein Kapitel kürzer, entsteht die Datei nicht, und die Meldung nach dem Export nennt den Grund. Kapitel, Kapiteldatei und YouTube-Liste entstehen nur, wenn der **Audio-Mix** exportiert wird.
 
 **Kapitel aus einer MP3:** Importieren Sie eine MP3 mit Kapiteln als erstes Material in ein leeres Projekt, übernimmt die App die Kapitel mit Titel, Bild und Link, dazu Titel, Autor und Sendung. So lässt sich eine fertige Folge weiterbearbeiten. Enthält das Projekt schon Material, werden die Kapitel zu Marken.
 
@@ -1546,6 +1546,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Transport  | Return, Ende, Pos1                | Zum Anfang, zum Ende, auf Position 0                         |
 | Transport  | Komma, Punkt                      | 1 Sekunde zurück oder vor                                    |
 | Marken     | Alt+M                             | Marke setzen                                                 |
+| Marken | Cmd+Shift+Return | Kapitel am Abspielkopf setzen |
 | Marken     | 1 bis 9, Shift+1 bis 9            | Marke setzen, Marke anspringen                               |
 | Marken     | Alt+Komma, Alt+Punkt              | Vorige oder nächste Marke                                    |
 | Bearbeiten | Cmd+Z, Cmd+Shift+Z                | Widerrufen, Wiederholen                                      |
@@ -1569,6 +1570,7 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Ansicht    | Cmd+1, Cmd+2, Cmd+3               | Video, Prompter, Skript-Editor ein/aus                       |
 | Ansicht    | Cmd+Alt+Pfeil nach oben/unten     | Höhe der Wellenform                                          |
 | Mischen    | Cmd+M                             | AUTO MIX                                                     |
+| Projekt | Cmd+N, Cmd+O | Neues leeres Projekt, Projekt öffnen |
 | Projekt    | Cmd+S, Cmd+Shift+S                | Speichern, Speichern unter                                   |
 | Fenster    | Cmd+,                             | Einstellungen \> Allgemein                                   |
 | Fenster    | Alt+K                             | Einstellungen \> Tastaturbefehle                             |

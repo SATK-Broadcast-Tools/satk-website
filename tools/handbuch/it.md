@@ -112,7 +112,7 @@ Sotto i pulsanti c'è una riga di avviso in cui l'app segnala l'operazione in co
 
 Mostri e nascondi la barra di navigazione da Vista \> Barra di navigazione. Mostra l'intero progetto come forma d'onda. Un clic salta al punto scelto. Una cornice indica la porzione visibile della timeline, che puoi spostare con il mouse.
 
-A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A destra ci sono i pulsanti per i marker: **MK +** imposta un marker, i pulsanti **MK** con la freccia saltano al marker precedente o successivo, **MARKER** mostra un elenco di tutti i marker. Un progetto può contenere fino a 999 marker.
+A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A destra ci sono i pulsanti per i marker: **MK +** imposta un marker, i pulsanti **MK** con la freccia saltano al marker precedente o successivo, **MARKER** mostra tutti i marker e i capitoli da raggiungere e imposta un capitolo alla testina ([sezione 12.5](#k12-5)). Un progetto può contenere fino a 999 marker.
 
 ### 2.5 Barra dei menu
 
@@ -160,7 +160,7 @@ Questo capitolo ti accompagna dal progetto vuoto alla prima registrazione.
 
 ### 3.1 Creare e salvare un progetto
 
-1.  Scegli **FILE** \> **Nuovo progetto vuoto**. Un nuovo progetto contiene già una traccia voce.
+1.  Scegli **FILE** \> **Nuovo progetto vuoto** (Cmd+N). Per registrare solo una voce c'è **Nuovo progetto con traccia voce**, per un podcast **Nuovo da modello** \> **Podcast (4 tracce, -16 LUFS)**. Cmd+O apre un progetto esistente.
 2.  Salva subito il progetto con **FILE** \> **Salva...** (Cmd+S), preferibilmente su un SSD con spazio sufficiente.
 
 L'app scrive le registrazioni direttamente nella cartella del progetto. In un progetto non ancora salvato, alla prima pressione di **REC** compare il messaggio “La registrazione richiede una cartella di progetto”.
@@ -376,7 +376,7 @@ Mentre parli, il riconoscimento vocale di macOS ascolta e fa avanzare la riga co
 
 ### 5.2 Editor dello script
 
-L'editor dello script mostra la trascrizione di tutte le tracce voce e di presa diretta, ogni traccia nel suo colore. La trascrizione avviene sul Mac stesso. Parte appena l'editor dello script è visibile e da lì comprende anche ogni nuova registrazione. Quando è nascosto, l'app trascrive solo se una funzione ha bisogno del testo (Voice Punch, **FROM TAKE** nel prompter) o se in Impostazioni \> Generale è attivo “Trascrivi automaticamente le registrazioni”.
+L'editor dello script mostra la trascrizione di tutte le tracce voce e di presa diretta, ogni traccia nel suo colore. La trascrizione avviene sul Mac stesso. Parte appena l'editor dello script è visibile e da lì comprende anche ogni nuova registrazione. Quando è nascosto, l'app trascrive solo se una funzione ha bisogno del testo (Voice Punch, **FROM TAKE** nel prompter) o se in Impostazioni \> Generale è attivo “Trascrivi automaticamente le registrazioni”. Se un progetto importato contiene già una trascrizione ([sezione 3.5](#k3-5)), l'editor dello script si apre da solo.
 
 **Interviste importate:** un file audio importato ha all'inizio “Nessun ruolo”, a meno che il suo nome non contenga una sigla come “OT” o “DX”. Senza ruolo non riceve testo. Scegli **Presa diretta** con il tasto del ruolo nell'intestazione della traccia e la traccia viene trascritta ([sezione 7.1](#k7-1)). Le tracce con altri ruoli, come musica, effetti o ambiente, non ricevono testo.
 
@@ -1279,13 +1279,13 @@ Accanto all'MXF viene creato automaticamente un foglio di assegnazione (`<Nome>_
 
 ### 12.5 Podcast: capitoli e dati dell'episodio
 
-Per i podcast apri la finestra Capitoli (Finestra \> Capitoli, Cmd+Shift+K):
+Per iniziare un podcast scegli **FILE** \> **Nuovo da modello** \> **Podcast (4 tracce, -16 LUFS)**. Il progetto ha allora una traccia per voce, presa diretta, atmosfera e musica, il profilo di loudness Podcast e lo stile di mix Podcast / Talk. L'editor dello script è visibile, video e prompter sono nascosti.
 
-1.  Porta la testina all'inizio del capitolo e fai clic su **Aggiungi alla testina**.
-2.  Inserisci il titolo, facoltativamente un'immagine e un link. I capitoli senza titolo non vengono esportati.
+1.  Porta la testina all'inizio del capitolo e scegli **Imposta capitolo alla testina** nel menu **MARKER** sotto la timeline (Cmd+Shift+Invio). Funziona anche durante la riproduzione.
+2.  Inserisci il titolo: il capitolo appare come un segnalibro viola nel righello. Un clic sulla scritta apre il campo del titolo, trascinando il segnalibro sposti il capitolo, un doppio clic lo elimina. I capitoli senza titolo non vengono esportati. Immagine e link si inseriscono nella finestra Capitoli (**MARKER** \> **Modifica capitoli...**, Cmd+Shift+K).
 3.  In **PROGETTO...** \> EPISODIO inserisci titolo, autore, programma, commento e immagine di copertina. L'immagine di copertina deve essere quadrata e misurare da 1400 a 3000 pixel, le immagini dei capitoli almeno 600 pixel.
 
-All'esportazione il mix riceve i tag ID3 e i capitoli. Inoltre viene creato un file dei capitoli `<Nome>-chapters.json` secondo lo standard Podcasting 2.0, insieme alle immagini dei capitoli. Con almeno tre capitoli viene creato anche `<Nome>-youtube-chapters.txt` con indicazioni temporali e titoli da incollare nella descrizione del video su YouTube. Il primo capitolo vi compare a 00:00. YouTube richiede almeno tre capitoli di almeno 10 secondi ciascuno. Se un capitolo è più corto, il file non viene creato e il messaggio dopo l'esportazione ne indica il motivo. Capitoli, file dei capitoli e lista per YouTube vengono creati solo se esporti il **Mix audio**.
+Sotto EPISODIO la finestra di esportazione mostra il titolo e il numero dei capitoli e indica dove vengono scritti. Solo il formato MP3 contiene titolo, copertina e capitoli. Finché il progetto non è stato salvato, la finestra propone il titolo dell'episodio come nome del file. All'esportazione il mix riceve i tag ID3 e i capitoli. Inoltre viene creato un file dei capitoli `<Nome>-chapters.json` secondo lo standard Podcasting 2.0, insieme alle immagini dei capitoli. Con almeno tre capitoli viene creato anche `<Nome>-youtube-chapters.txt` con indicazioni temporali e titoli da incollare nella descrizione del video su YouTube. Il primo capitolo vi compare a 00:00. YouTube richiede almeno tre capitoli di almeno 10 secondi ciascuno. Se un capitolo è più corto, il file non viene creato e il messaggio dopo l'esportazione ne indica il motivo. Capitoli, file dei capitoli e lista per YouTube vengono creati solo se esporti il **Mix audio**.
 
 **Capitoli da un MP3:** se importi un MP3 con capitoli come primo materiale in un progetto vuoto, l'app importa i capitoli con titolo, immagine e link, oltre a titolo, autore e trasmissione. Così puoi continuare a lavorare su un episodio finito. Se il progetto contiene già materiale, i capitoli diventano marker.
 
@@ -1546,6 +1546,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Trasporto  | Return, Fine, Home                  | All'inizio, alla fine, alla posizione 0                                   |
 | Trasporto  | Virgola, punto                      | 1 secondo indietro o avanti                                               |
 | Marker     | Alt+M                               | Imposta un marker                                                         |
+| Marker | Cmd+Shift+Invio | Imposta un capitolo alla testina |
 | Marker     | da 1 a 9, da Shift+1 a Shift+9      | Imposta un marker, salta al marker                                        |
 | Marker     | Alt+virgola, Alt+punto              | Marker precedente o successivo                                            |
 | Modifica   | Cmd+Z, Cmd+Shift+Z                  | Annulla, ripristina                                                       |
@@ -1569,6 +1570,7 @@ La tabella mostra l'impostazione di fabbrica. In Impostazioni \> **Comandi da ta
 | Vista      | Cmd+1, Cmd+2, Cmd+3                 | Video, prompter, editor dello script on/off                               |
 | Vista      | Cmd+Alt+freccia su/giù              | Altezza della forma d'onda                                                |
 | Mix        | Cmd+M                               | AUTO MIX                                                                  |
+| Progetto | Cmd+N, Cmd+O | Nuovo progetto vuoto, apri progetto |
 | Progetto   | Cmd+S, Cmd+Shift+S                  | Salva, Salva con nome                                                     |
 | Finestra   | Cmd+,                               | Impostazioni \> Generale                                                  |
 | Finestra   | Alt+K                               | Impostazioni \> Comandi da tastiera                                       |

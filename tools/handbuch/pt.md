@@ -112,7 +112,7 @@ Por baixo dos botões fica uma linha de mensagens em que a app indica o processo
 
 A barra de navegação é mostrada e ocultada através de Visualização \> Barra de navegação. Mostra o projeto inteiro como forma de onda. Um clique salta para o ponto escolhido. Uma moldura assinala o excerto visível da timeline, que pode deslocar com o rato.
 
-À esquerda, introduz o **START**, o **FIM** e a **DURAÇÃO** do intervalo. À direita ficam os botões para marcadores: **MK +** define um marcador, os botões **MK** com seta saltam para o marcador anterior ou seguinte, **MARKER** mostra uma lista de todos os marcadores. Um projeto pode conter até 999 marcadores.
+À esquerda, introduz o **START**, o **FIM** e a **DURAÇÃO** do intervalo. À direita ficam os botões para marcadores: **MK +** define um marcador, os botões **MK** com seta saltam para o marcador anterior ou seguinte, **MARKER** mostra todos os marcadores e capítulos para saltar até eles e define um capítulo no cursor de reprodução ([secção 12.5](#k12-5)). Um projeto pode conter até 999 marcadores.
 
 ### 2.5 Barra de menus
 
@@ -160,7 +160,7 @@ Este capítulo conduz do projeto vazio até à primeira gravação.
 
 ### 3.1 Criar e guardar um projeto
 
-1.  Escolha **FICHEIRO** \> **Novo projeto vazio**. Um projeto novo já contém uma faixa de voz.
+1.  Escolha **FICHEIRO** \> **Novo projeto vazio** (Cmd+N). Para uma simples gravação de voz existe **Novo projeto com faixa de voz**, para um podcast **Novo a partir de modelo** \> **Podcast (4 faixas, -16 LUFS)**. Cmd+O abre um projeto existente.
 2.  Guarde o projeto de imediato com **FICHEIRO** \> **Guardar...** (Cmd+S), de preferência num SSD com espaço suficiente.
 
 A app grava as gravações diretamente na pasta do projeto. Num projeto ainda não guardado, ao premir **REC** pela primeira vez aparece a mensagem «A gravação precisa de uma pasta de projeto».
@@ -376,7 +376,7 @@ Enquanto fala, o reconhecimento de fala do macOS acompanha e faz avançar a linh
 
 ### 5.2 Editor de guião
 
-O editor de guião mostra a transcrição de todas as faixas de voz e de som direto, cada faixa na sua cor. A transcrição é feita no próprio Mac. Começa assim que o editor de guião está visível e passa então a abranger também cada nova gravação. Enquanto está oculto, a app só transcreve quando uma função precisa do texto (Voice Punch, **FROM TAKE** no prompter) ou quando «Transcrever gravações automaticamente» está ligado em Definições \> Geral.
+O editor de guião mostra a transcrição de todas as faixas de voz e de som direto, cada faixa na sua cor. A transcrição é feita no próprio Mac. Começa assim que o editor de guião está visível e passa então a abranger também cada nova gravação. Enquanto está oculto, a app só transcreve quando uma função precisa do texto (Voice Punch, **FROM TAKE** no prompter) ou quando «Transcrever gravações automaticamente» está ligado em Definições \> Geral. Se um projeto importado já contiver uma transcrição ([secção 3.5](#k3-5)), o editor de guião abre-se sozinho.
 
 **Entrevistas importadas:** um ficheiro de áudio importado começa com «Sem função», a não ser que o nome contenha uma abreviatura como «OT» ou «DX». Sem função, não recebe texto. Escolha **Som direto** no botão de função do cabeçalho da faixa e a faixa é transcrita ([secção 7.1](#k7-1)). As faixas com outras funções, como música, efeitos ou ambiente, não recebem texto.
 
@@ -1279,13 +1279,13 @@ Ao lado do MXF é criada automaticamente uma folha de atribuição (`<Nome>_trac
 
 ### 12.5 Podcast: capítulos e dados do episódio
 
-Para podcasts, abra a janela Capítulos (Janela \> Capítulos, Cmd+Shift+K):
+Para começar um podcast, escolha **FICHEIRO** \> **Novo a partir de modelo** \> **Podcast (4 faixas, -16 LUFS)**. O projeto fica com uma faixa para voz, som direto, ambiente e música, o perfil de loudness Podcast e o estilo de mistura Podcast / Talk. O editor de guião está visível; o vídeo e o prompter estão ocultos.
 
-1.  Colocar o cursor de reprodução no início do capítulo e clicar em **Adicionar no cursor**.
-2.  Introduzir o título e, opcionalmente, uma imagem e uma ligação. Os capítulos sem título não são exportados.
+1.  Colocar o cursor de reprodução no início do capítulo e escolher **Definir capítulo no cursor de reprodução** no menu **MARKER**, por baixo da timeline (Cmd+Shift+Return). Também funciona durante a reprodução.
+2.  Introduzir o título: o capítulo aparece como um marcador de livro violeta na régua. Um clique no texto abre o campo do título, arrastar o marcador de livro desloca o capítulo e um duplo clique nele elimina-o. Os capítulos sem título não são exportados. A imagem e a ligação introduzem-se na janela Capítulos (**MARKER** \> **Editar capítulos...**, Cmd+Shift+K).
 3.  Em **PROJETO...** \> EPISÓDIO, introduzir o título, o autor, o programa, um comentário e a imagem de capa. A imagem de capa tem de ser quadrada e ter 1400 a 3000 píxeis; as imagens dos capítulos, pelo menos 600 píxeis.
 
-Na exportação, a mistura recebe dados ID3 e capítulos. Além disso, é criado um ficheiro de capítulos `<Nome>-chapters.json` conforme a norma Podcasting 2.0, incluindo as imagens dos capítulos. A partir de três capítulos é criado também `<Nome>-youtube-chapters.txt` com marcas de tempo e títulos para colar na descrição do vídeo no YouTube. O primeiro capítulo aparece em 00:00. O YouTube exige pelo menos três capítulos de pelo menos 10 segundos cada. Se um capítulo for mais curto, o ficheiro não é criado e a mensagem após a exportação indica o motivo. Capítulos, ficheiro de capítulos e lista do YouTube só são criados quando a **Mistura de áudio** é exportada.
+Em EPISÓDIO, a janela de exportação mostra o título e o número de capítulos e indica onde são escritos. Só o formato MP3 leva título, capa e capítulos. Enquanto o projeto não estiver guardado, a janela propõe o título do episódio como nome do ficheiro. Na exportação, a mistura recebe dados ID3 e capítulos. Além disso, é criado um ficheiro de capítulos `<Nome>-chapters.json` conforme a norma Podcasting 2.0, incluindo as imagens dos capítulos. A partir de três capítulos é criado também `<Nome>-youtube-chapters.txt` com marcas de tempo e títulos para colar na descrição do vídeo no YouTube. O primeiro capítulo aparece em 00:00. O YouTube exige pelo menos três capítulos de pelo menos 10 segundos cada. Se um capítulo for mais curto, o ficheiro não é criado e a mensagem após a exportação indica o motivo. Capítulos, ficheiro de capítulos e lista do YouTube só são criados quando a **Mistura de áudio** é exportada.
 
 **Capítulos de um MP3:** se importar um MP3 com capítulos como primeiro material num projeto vazio, a aplicação importa os capítulos com título, imagem e ligação, além de título, autor e programa. Assim pode continuar a trabalhar num episódio concluído. Se o projeto já contiver material, os capítulos passam a marcadores.
 
@@ -1546,6 +1546,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Transporte | Return, End, Home                     | Para o início, para o fim, para a posição 0                                |
 | Transporte | Vírgula, ponto                        | 1 segundo para trás ou para a frente                                       |
 | Marcadores | Alt+M                                 | Definir marcador                                                           |
+| Marcadores | Cmd+Shift+Return | Definir um capítulo no cursor de reprodução |
 | Marcadores | 1 a 9, Shift+1 a 9                    | Definir marcador, saltar para o marcador                                     |
 | Marcadores | Alt+vírgula, Alt+ponto                | Marcador anterior ou seguinte                                              |
 | Edição     | Cmd+Z, Cmd+Shift+Z                    | Desfazer, refazer                                                          |
@@ -1569,6 +1570,7 @@ A tabela mostra os valores de fábrica. Em Definições \> **Comandos de teclado
 | Visualização      | Cmd+1, Cmd+2, Cmd+3                   | Vídeo, prompter, editor de guião lig./desl.                                  |
 | Visualização      | Cmd+Alt+seta para cima/baixo          | Altura da forma de onda                                                    |
 | Mistura    | Cmd+M                                 | AUTO MIX                                                                   |
+| Projeto | Cmd+N, Cmd+O | Novo projeto vazio, abrir projeto |
 | Projeto    | Cmd+S, Cmd+Shift+S                    | Guardar, Guardar como                                                      |
 | Janela     | Cmd+,                                 | Definições \> Geral                                                        |
 | Janela     | Alt+K                                 | Definições \> Comandos de teclado                                          |

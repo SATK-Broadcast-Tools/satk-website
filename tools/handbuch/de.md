@@ -134,7 +134,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Bearbeiten      | Alles auswählen                                                                              | Cmd+A               |
 | Bearbeiten      | Spot..., Position sperren, Sync-Punkt am Abspielkopf setzen                               |                     |
 | Bearbeiten      | Am Raster einrasten (ein/aus)                                                                |                     |
-| Bearbeiten      | Beep, Stimme verfremden, Wörter überpiepen ... ([Abschnitt 6.14](#k6-14))              |                     |
+| Bearbeiten      | Beep, Stimme verfremden, Wörter durch Beep ersetzen ... ([Abschnitt 6.14](#k6-14))              |                     |
 | Ansicht         | Video, Prompter, Skript-Editor (je ein/aus) ([Abschnitt 2.2](#k2-2))                         | Cmd+1, Cmd+2, Cmd+3 |
 | Ansicht         | Navigationszeile (ein/aus) ([Abschnitt 2.4](#k2-4))                                          |                     |
 | Ansicht         | Lautheitsverlauf (ein/aus) ([Abschnitt 12.12](#k12-12))                                      |                     |
@@ -478,7 +478,7 @@ Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die T
 - **Alles auswählen** wählt alle Takes.
 - **Spot...**, **Position sperren** und **Sync-Punkt am Abspielkopf setzen** wirken auf den ausgewählten Take ([Abschnitt 6.6](#k6-6)).
 - **Am Raster einrasten** schaltet das Raster ein und aus ([Abschnitt 6.5](#k6-5)).
-- **Beep**, **Stimme verfremden** und **Wörter überpiepen ...** ersetzen Stellen durch einen Piepton oder eine verfremdete Stimme ([Abschnitt 6.14](#k6-14)).
+- **Beep**, **Stimme verfremden** und **Wörter durch Beep ersetzen ...** ersetzen Stellen durch einen Piepton oder eine verfremdete Stimme ([Abschnitt 6.14](#k6-14)).
 - **Shuffle** schaltet den Bearbeitungsmodus Shuffle ein und aus ([Abschnitt 6.3](#k6-3)).
 - **Schnitt vorhören** spielt bis zum gewählten Bereich, überspringt ihn und spielt weiter ([Abschnitt 6.15](#k6-15)).
 - **Regionen gruppieren** und **Gruppe auflösen** fassen die ausgewählten Regionen zusammen bzw. trennen sie wieder ([Abschnitt 6.15](#k6-15)).
@@ -608,7 +608,7 @@ Danach meldet die App, wie viele Regionen verschoben, geteilt und entfernt wurde
 
 Voraussetzungen: Startzeitcode und Bildrate des Projekts passen zur EDL (Knopf **PROJEKT...**). Passen die Zeiten nicht, meldet die App „Die Zeiten der EDL passen nicht zum Startzeitcode des Projekts - bitte im Projektfenster prüfen“. Liegen Takes mit gesperrter Position im Weg, bricht Reconform mit einer Meldung ab. Während einer Aufnahme oder beim Speichern ist Reconform nicht möglich. Eine AAF-Datei als Eingang wird noch nicht unterstützt.
 
-### 6.14 Stellen überpiepen und Stimme verfremden
+### 6.14 Beep setzen und Stimme verfremden
 
 Einzelne Wörter oder ganze Abschnitte lassen sich durch einen Piepton ersetzen oder mit verfremdeter Stimme wiedergeben. Die App schneidet die Stelle aus und setzt eine neue Region an ihren Platz. Länge und Zeitlage bleiben gleich. Cmd+Z macht den Schritt rückgängig.
 
@@ -617,9 +617,9 @@ Einzelne Wörter oder ganze Abschnitte lassen sich durch einen Piepton ersetzen 
 
 **Stimme verfremden** bietet sechs Klangfarben: **Tiefer**, **Höher**, **Stark**, **Zwei Stimmen**, **Roboter** und **Flüstern**.
 
-**Wörter überpiepen ...** sucht Wörter im Transkript. Geben Sie eines oder mehrere ein, durch Kommas getrennt. Die Liste zeigt alle Fundstellen mit Zeit und Umgebung, ein Klick auf eine Zeile springt dorthin. Ganze Wörter sind angehakt, Wortteile nicht. Erst der Knopf unten rechts ersetzt die angehakten Stellen. Der Befehl braucht ein Transkript ([Abschnitt 5.2](#k5-2)).
+**Wörter durch Beep ersetzen ...** sucht Wörter im Transkript. Geben Sie eines oder mehrere ein, durch Kommas getrennt. Die Liste zeigt alle Fundstellen mit Zeit und Umgebung, ein Klick auf eine Zeile springt dorthin. Ganze Wörter sind angehakt, Wortteile nicht. Erst der Knopf unten rechts ersetzt die angehakten Stellen. Der Befehl braucht ein Transkript ([Abschnitt 5.2](#k5-2)).
 
-Im Transkript steht an einer überpiepten Stelle `[Beep]`, auch in exportierten Untertiteln und Texten. In AAF und AES31 ist die ersetzte Stelle in der mitgelieferten Tondatei still.
+Im Transkript steht an der ersetzten Stelle `[Beep]`, auch in exportierten Untertiteln und Texten. In AAF und AES31 ist die ersetzte Stelle in der mitgelieferten Tondatei still.
 
 Beachten Sie zwei Punkte, wenn eine Stelle geheim bleiben soll:
 

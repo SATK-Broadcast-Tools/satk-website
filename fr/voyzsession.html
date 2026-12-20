@@ -25,12 +25,12 @@
 <!--/LANG-HEAD-->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac | pegelWERK</title>
-<meta name="description" content="voyzSESSION PRO : la DAW de la production vocale sur Mac. Record. Auto Mix. Deliver. Auto Mix selon EBU R128, ATSC A/85, ARIB TR-B32 et OP-59, débruitage DNN, éditeur de script, inserts AU/VST3, livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
+<meta name="description" content="voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac. Production vocale avec Auto Mix selon EBU R128, ATSC A/85 et niveau podcast, montage dans la transcription, détection des intervenants, chapitres, débruitage DNN, inserts AU/VST3 et livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
 
 <!-- Open Graph / Social -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac | pegelWERK">
-<meta property="og:description" content="voyzSESSION PRO : la DAW de la production vocale sur Mac. Record. Auto Mix. Deliver. Auto Mix selon EBU R128, ATSC A/85, ARIB TR-B32 et OP-59, débruitage DNN, éditeur de script, inserts AU/VST3, livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
+<meta property="og:description" content="voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac. Production vocale avec Auto Mix selon EBU R128, ATSC A/85 et niveau podcast, montage dans la transcription, détection des intervenants, chapitres, débruitage DNN, inserts AU/VST3 et livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
 <meta property="og:url" content="https://pegelwerk.com/fr/voyzsession">
 <meta property="og:image" content="https://pegelwerk.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -44,7 +44,7 @@
 <meta property="og:locale:alternate" content="pt_PT">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac | pegelWERK">
-<meta name="twitter:description" content="voyzSESSION PRO : la DAW de la production vocale sur Mac. Record. Auto Mix. Deliver. Auto Mix selon EBU R128, ATSC A/85, ARIB TR-B32 et OP-59, débruitage DNN, éditeur de script, inserts AU/VST3, livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
+<meta name="twitter:description" content="voyzSESSION PRO : la DAW pour le broadcast et le podcast sur Mac. Production vocale avec Auto Mix selon EBU R128, ATSC A/85 et niveau podcast, montage dans la transcription, détection des intervenants, chapitres, débruitage DNN, inserts AU/VST3 et livraison MXF. Pour macOS ; sur iPad, voyzSESSION est disponible sur l’App Store.">
 <meta name="twitter:image" content="https://pegelwerk.com/og-image.png">
 <link href="/fonts.css" rel="stylesheet">
 <script type="application/ld+json">
@@ -52,11 +52,11 @@
  "@context": "https://schema.org",
  "@type": "SoftwareApplication",
  "name": "pegelWERK voyzSESSION PRO",
- "description": "La DAW de la production vocale : voix off, sujet, podcast, fiction radio. Assist mixe automatiquement aux normes (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), Manual offre toutes les fonctions d’une DAW : inserts AU/VST3, stems piste par piste, surfaces de contrôle, livraison MXF. Prompteur et éditeur de script intégrés. Pour macOS ; l’app iPad s’appelle voyzSESSION.",
+ "description": "La DAW pour le broadcast et le podcast : voix off, sujet, podcast, fiction radio. Assist mixe automatiquement aux normes (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), Manual offre toutes les fonctions d’une DAW : inserts AU/VST3, stems piste par piste, surfaces de contrôle, livraison MXF. Prompteur et éditeur de script intégrés. Pour macOS ; l’app iPad s’appelle voyzSESSION.",
  "applicationCategory": "MultimediaApplication",
  "applicationSubCategory": "Voice Recording & Broadcast Mixing",
  "operatingSystem": "macOS 14+",
- "softwareVersion": "2.2.0",
+ "softwareVersion": "2.3.0",
  "url": "https://pegelwerk.com/fr/voyzsession",
  "image": "https://pegelwerk.com/img-voyz22-arbeitsflaeche-en-1920.webp",
  "screenshot": [
@@ -256,7 +256,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media(max-width:520px){.tour-tab{padding:9px 12px;font-size:11px;letter-spacing:.08em}}
 
-/* ── Karten (Neu in 2.2 / Highlights) ────────────────────────────────── */
+/* ── Karten (Neu in 2.3 / Highlights) ────────────────────────────────── */
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .feature{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:32px 28px;transition:transform .3s ease,border-color .3s ease}
 .feature:hover{transform:translateY(-3px);border-color:rgba(18,208,255,.22)}
@@ -499,9 +499,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </script>
  <p class="claim">Record. <em>Auto Mix.</em> Deliver.</p>
  <p class="subline" data-i18n="hero_sub">Pas de superflu. Juste le flux de travail.</p>
- <p class="tagline" data-i18n="hero_tag">Conçu pour la voix. Pensé pour la diffusion et la postproduction. Vous travaillez comme dans toute DAW professionnelle – et quand le délai presse, l’AUTO MIX mixe voix, son direct, musique et ambiance prêts pour la diffusion en un clic. Même à partir de matériel brut non mixé.</p>
+ <p class="tagline" data-i18n="hero_tag">Conçu pour la voix. Pensé pour la diffusion, le podcast et la postproduction. Vous travaillez comme dans toute DAW professionnelle – et quand le délai presse, l’AUTO MIX mixe voix, son direct, musique et ambiance en un clic, prêts pour l’antenne ou le flux. Même à partir de matériel brut non mixé.</p>
  <div class="cta-row">
- <a class="btn-primary" href="/fr/mac" data-dmg="https://download.pegelwerk.com/voyzsession-2.2.0.dmg" data-i18n="cta_trial">Télécharger – essai gratuit de 7 jours</a>
+ <a class="btn-primary" href="/fr/mac" data-dmg="https://download.pegelwerk.com/voyzsession-2.3.0.dmg" data-i18n="cta_trial">Télécharger – essai gratuit de 7 jours</a>
  <a class="btn-ghost" href="#modes" data-i18n="cta_more">Ce qu’il contient</a>
  </div>
  </div>
@@ -586,7 +586,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <p class="mode-sub" data-i18n="m_assist_sub">Façonner le son, livrer aux normes</p>
  <ul>
  <li data-i18n="m_a1">AUTO MIX intelligent à partir de 32 pistes maximum, même à partir de matériel brut non mixé</li>
- <li data-i18n="m_a2">Six styles de mixage, du reportage au livre audio, plus vos propres styles réglés à l’oreille</li>
+ <li data-i18n="m_a2">Six styles de mixage, dont reportage, podcast et livre audio, plus vos propres styles réglés à l’oreille</li>
  <li data-i18n="m_a3">Prêt pour la diffusion selon R128 · A/85 · TR-B32 · OP-59</li>
  <li data-i18n="m_a4">Prompteur intelligent qui suit la voix</li>
  <li data-i18n="m_a5">V-PUNCH : réenregistrer un lapsus à la voix</li>
@@ -602,7 +602,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="band-row">
  <dt>Interchange</dt>
- <dd data-i18n="b_exchange">Importer l’AAF depuis le montage, le renvoyer en AAF avec médias, reconformer à partir de l’ancienne et de la nouvelle EDL image</dd>
+ <dd data-i18n="b_exchange">Importer l’AAF depuis le montage, le renvoyer en AAF avec médias, reconformer à partir de l’ancienne et de la nouvelle EDL image, importer des projets Hindenburg (.nhsx)</dd>
  </div>
  <div class="band-row">
  <dt>Plugins</dt>
@@ -622,42 +622,42 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </div>
 
 
-<!-- ╔══ Neu in 2.2 ═════════════════════════════════════════════════════╗ -->
+<!-- ╔══ Neu in 2.3 ═════════════════════════════════════════════════════╗ -->
 <section class="section" id="new">
- <p class="eyebrow" data-i18n="n_label">Nouveau dans la version 2.2</p>
- <h2 class="section-h2" data-i18n="n_title">Espace de travail, enregistrement et licence</h2>
- <p class="section-intro" data-i18n="n_intro">La version 2.2 affiche la vidéo, le prompteur et le Script Editor comme zones d’une fenêtre principale, enregistre de nombreuses pistes pendant des heures sans perdre de son en silence et se connecte par code envoyé par e-mail.</p>
+ <p class="eyebrow" data-i18n="n_label">Nouveau dans la version 2.3</p>
+ <h2 class="section-h2" data-i18n="n_title">Podcast, interview et montage dans le texte</h2>
+ <p class="section-intro" data-i18n="n_intro">La version 2.3 accélère surtout les entretiens : l’app reconnaît qui parle, monte des phrases entières dans le texte et écrit à l’export tout ce dont un podcast a besoin.</p>
 
  <div class="features new">
  <div class="feature">
- <div class="feature-icon">Workspace</div>
- <h3 data-i18n="n1_h">Une fenêtre principale</h3>
- <p data-i18n="n1_p">Vidéo, prompteur et Script Editor sont des zones au lieu de pages et s’affichent ou se masquent séparément, depuis la barre d’en-tête ou avec Cmd+1, 2 et 3. La timeline reste toujours visible, les séparateurs se déplacent et le projet mémorise la disposition.</p>
+ <div class="feature-icon">Speakers</div>
+ <h3 data-i18n="n1_h">Détection des intervenants</h3>
+ <p data-i18n="n1_p">Le Script Editor reconnaît qui parle et place le nom à côté du paragraphe. Sur demande, il répartit chaque voix d’un enregistrement commun sur sa propre piste : invité et présentateur se traitent alors séparément.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Recording</div>
- <h3 data-i18n="n2_h">Enregistrement sûr pendant des heures</h3>
- <p data-i18n="n2_p">Avant le départ, l’app vérifie l’espace disque, avertit à temps et termine proprement l’enregistrement quand le disque est plein. À la limite d’un take, l’enregistrement continue sans coupure dans le take suivant, et un enregistrement interrompu revient entièrement après un plantage.</p>
+ <div class="feature-icon">Text</div>
+ <h3 data-i18n="n2_h">Déplacer des phrases dans le texte</h3>
+ <p data-i18n="n2_p">Les phrases se coupent dans la transcription et se collent ailleurs ; le son suit, musique et ambiance continuent. Un nouveau modèle vocal relève davantage d’hésitations, les limites des mots sont plus précises, et les sons directs apparaissent eux aussi sous forme de texte.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Grid</div>
- <h3 data-i18n="n3_h">Grille et aimant</h3>
- <p data-i18n="n3_p">La grille s’aimante sur 1 image, 1 s, 10 s ou 1 min, l’aimant attire vers les clips, les marqueurs et la tête de lecture. Dans les projets avec image, supprimer des mots de remplissage ou des mots ne décale plus la suite : le son reste calé sur l’image.</p>
+ <div class="feature-icon">Podcast</div>
+ <h3 data-i18n="n3_h">Export podcast</h3>
+ <p data-i18n="n3_p">Aux chapitres dans le fichier MP3 et au fichier de chapitres Podcasting 2.0 s’ajoute une liste de chapitres prête pour YouTube. Le mix existe aussi en mono, et l’export texte peut contenir noms des intervenants et repères temporels.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">AUTO MIX</div>
- <h3 data-i18n="n4_h">AUTO MIX et son direct</h3>
- <p data-i18n="n4_p">Les pistes de son direct restent sous la pleine échelle derrière leur tranche et suivent la cible du narrateur. Après un import, l’app signale les pistes en double ou presque vides. AUTO MIX s’annule immédiatement.</p>
+ <div class="feature-icon">Editing</div>
+ <h3 data-i18n="n4_h">Monter plus vite</h3>
+ <p data-i18n="n4_p">En mode Shuffle, l’espace se referme tout seul à la suppression, uniquement sur les pistes concernées. Q et W coupent jusqu’à la tête de lecture. Une coupe se préécoute avant d’être exécutée, et les régions restent groupées.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">License</div>
- <h3 data-i18n="n5_h">Connexion par code e-mail</h3>
- <p data-i18n="n5_p">La licence est liée à un compte sans mot de passe : saisissez votre adresse e-mail, puis le code reçu. L’essai dure sept jours et démarre sans adresse e-mail. Le contrat de licence est inclus dans l’app.</p>
+ <div class="feature-icon">Listening</div>
+ <h3 data-i18n="n5_h">Écouter plus vite, garder les bons passages</h3>
+ <p data-i18n="n5_p">La lecture va de 0,5x à 3x sans changer la hauteur du son. Les bons passages rejoignent l’un des neuf chutiers d’un raccourci clavier. Les favoris comme l’intro, l’outro et le jingle sont disponibles dans chaque projet.</p>
  </div>
  <div class="feature">
- <div class="feature-icon">Playback</div>
- <h3 data-i18n="n6_h">Lecture et transcription</h3>
- <p data-i18n="n6_p">Les bords des clips sont brièvement fondus sur chaque piste, boucle et saut fonctionnent sans redémarrer les tranches, et lors du passage entre Assist et Manual, les tranches se stabilisent l’une après l’autre. La transcription ne calcule qu’à la demande, dans une langue au choix.</p>
+ <div class="feature-icon">Privacy</div>
+ <h3 data-i18n="n6_h">Biper et déguiser</h3>
+ <p data-i18n="n6_p">L’app recherche des mots précis dans la transcription et les bipe, tous à la fois si vous le souhaitez. Une voix sélectionnée peut être déguisée. L’enregistrement original reste dans le dossier du projet.</p>
  </div>
  </div>
 </section>
@@ -766,12 +766,12 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="feature">
  <div class="feature-icon">Script-Editor</div>
  <h3 data-i18n="f4_h">Montage dans la transcription</h3>
- <p data-i18n="f4_p">L’enregistrement est transcrit hors ligne, au mot près, avec Whisper. Un clic sur un mot y conduit, supprimer un mot le coupe de l’enregistrement. Les sous-titres s’exportent en .srt ou .vtt.</p>
+ <p data-i18n="f4_p">L’enregistrement est transcrit avec Whisper sur votre Mac, sans envoi en ligne. Un clic sur un mot y conduit, le supprimer le coupe, et des phrases entières se déplacent. L’app trouve et retire les hésitations d’un clic. Export en .srt, .vtt, .txt ou JSON.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Mic Mix</div>
  <h3 data-i18n="f8_h">Mixage automatique des micros</h3>
- <p data-i18n="f8_p">Avec plusieurs micros, la personne qui parle reçoit le niveau complet, les autres micros sont atténués. Trois niveaux de priorité gardent la voix principale en avant, par exemple en interview, en dialogue et en fiction radio.</p>
+ <p data-i18n="f8_p">Avec plusieurs micros, la personne qui parle reçoit le niveau complet et les autres micros sont atténués, sur les pistes de voix comme de son direct. Trois niveaux de priorité gardent la voix principale en avant, par exemple en podcast, en interview et en fiction radio.</p>
  </div>
  <div class="feature">
  <div class="feature-icon">Inserts</div>
@@ -788,19 +788,34 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <h3 data-i18n="f6_h">Livraison internationale</h3>
  <p data-i18n="f6_p">voyzSESSION écrit du MXF jusqu’à 16 pistes son selon une affectation libre, le M&amp;E de la source est conservé. Des profils pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 sont prêts à l’emploi. L’app exporte aussi la vidéo avec le nouveau son ainsi que WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.</p>
  </div>
+ <div class="feature">
+ <div class="feature-icon">Podcast</div>
+ <h3 data-i18n="f10_h">Prêt pour le flux podcast</h3>
+ <p data-i18n="f10_p">Pochette, informations de l’épisode et chapitres figurent dans le fichier MP3, images et liens de chapitre dans le fichier Podcasting 2.0. S’y ajoutent la transcription en JSON et une liste de chapitres pour YouTube. Le profil Podcast vise -16 LUFS, et l’app signale aussitôt une pochette de mauvaise taille.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Speakers</div>
+ <h3 data-i18n="f11_h">Qui parle ?</h3>
+ <p data-i18n="f11_p">L’app attribue chaque mot à une voix et inscrit les noms dans la transcription et les sous-titres. Sur demande, elle répartit un entretien issu d’un seul fichier sur une piste par personne. La détection s’effectue sur votre Mac.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Workflow</div>
+ <h3 data-i18n="f12_h">Dominer la matière brute</h3>
+ <p data-i18n="f12_p">Écoutez de longs entretiens jusqu’à trois fois plus vite, à hauteur de son égale. Rassemblez les bons passages dans neuf chutiers et les éléments récurrents comme l’intro et le jingle dans les favoris. Un nouveau podcast démarre avec quatre pistes et -16 LUFS ; vos modèles de session apportent pistes, profil et plugins.</p>
+ </div>
  </div>
 </section>
 
 <!-- ╔══ Workflow ═══════════════════════════════════════════════════════╗ -->
 <section class="section">
  <p class="eyebrow" data-i18n="w_label">Fonctionnement</p>
- <h2 class="section-h2" data-i18n="w_title">Un sujet terminé en 4 étapes</h2>
+ <h2 class="section-h2" data-i18n="w_title">Une production terminée en 4 étapes</h2>
 
  <div class="workflow">
  <div class="workflow-step">
  <div class="workflow-num">01</div>
- <h3 data-i18n="w1_h">Charger la vidéo</h3>
- <p data-i18n="w1_p">Faites glisser une vidéo MP4, MOV, M4V ou MXF dans la fenêtre, ou importez la séquence du montage en AAF. Les pistes audio apparaissent aussitôt dans la timeline.</p>
+ <h3 data-i18n="w1_h">Charger le matériel</h3>
+ <p data-i18n="w1_p">Faites glisser une vidéo MP4, MOV, M4V ou MXF dans la fenêtre, importez la séquence du montage en AAF, ou placez l’entretien et la musique de votre podcast directement dans la timeline. Les productions audio se passent d’image.</p>
  </div>
  <div class="workflow-step">
  <div class="workflow-num">02</div>
@@ -815,7 +830,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="workflow-step">
  <div class="workflow-num">04</div>
  <h3 data-i18n="w4_h">Mixer et livrer</h3>
- <p data-i18n="w4_p">Un clic sur AUTO MIX crée le mix. Dans l’export, vous choisissez mix, stems et formats ; tout est écrit en une seule passe.</p>
+ <p data-i18n="w4_p">Un clic sur AUTO MIX crée le mix. Dans l’export, vous choisissez mix, stems et formats ; tout est écrit en une seule passe, chapitres du podcast compris.</p>
  </div>
  </div>
 </section>
@@ -827,7 +842,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <p class="section-intro" data-i18n="s_intro">Natif en C++. Tout s’exécute en local sur votre ordinateur : pas de synchronisation cloud, pas d’envoi, pas de streaming.</p>
 
  <dl class="band" style="margin-top:0">
- <div class="band-row"><dt>Version</dt><dd>2.2.0</dd></div>
+ <div class="band-row"><dt>Version</dt><dd>2.3.0</dd></div>
  <div class="band-row"><dt>Loudness</dt><dd>ITU-R BS.1770-4 · EBU R128 · ATSC A/85 · ARIB TR-B32 · OP-59</dd></div>
  <div class="band-row"><dt>Targets</dt><dd>-23 LUFS / -1 dBTP (R128) · -24 LKFS (A/85, TR-B32, OP-59) · -16 LUFS Podcast · -14 LUFS YouTube</dd></div>
  <div class="band-row"><dt>True Peak</dt><dd data-i18n="s_tp">Limiteur FIR à suréchantillonnage 4x</dd></div>
@@ -835,20 +850,20 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="band-row"><dt>Channel Strip</dt><dd>Polarity · Repair (De-Click, De-Plosive) · Denoise · EQ (8 bands, dynamic, sidechain) · Resonance · De-Esser · Compressor · De-Breath · Saturate · Reverb · SmartLeveler · order adjustable</dd></div>
  <div class="band-row"><dt>Routing</dt><dd data-i18n="s_route">Groupes et bus AUX avec sortie librement choisie, groupes dans des groupes, départs sur pistes et bus, sidechain depuis n’importe quel AUX, compensation de latence sur tous les chemins · faders VCA et liens · MONO et DIM sur le master</dd></div>
  <div class="band-row"><dt>Ducker</dt><dd data-i18n="s_duck">Atténuation sous la voix et le son direct en automation modifiable, pour la bande-annonce et le reportage en plus des bandes d’EQ dynamiques avec sidechain</dd></div>
- <div class="band-row"><dt>Editing</dt><dd data-i18n="s_edit">Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables</dd></div>
+ <div class="band-row"><dt>Editing</dt><dd data-i18n="s_edit">Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables · Shuffle · préécoute de la coupe · groupes de régions · vitesse de lecture de 0,5x à 3x</dd></div>
  <div class="band-row"><dt>Inserts</dt><dd data-i18n="s_ins">5 × AU/AUv3/VST3 par piste, groupe, AUX et master, entrée sidechain depuis n’importe quel AUX (macOS)</dd></div>
- <div class="band-row"><dt>Transcription</dt><dd data-i18n="s_tr">Whisper sur l’appareil, horodatage au mot près, hors ligne</dd></div>
+ <div class="band-row"><dt>Transcription</dt><dd data-i18n="s_tr">Whisper sur l’appareil, horodatage au mot près, détection des intervenants, hors ligne · SRT, VTT, TXT et JSON (Podcasting 2.0)</dd></div>
  <div class="band-row"><dt>Prompter</dt><dd data-i18n="s_pr">Reconnaissance vocale d’Apple, langue au choix et indépendante de la langue de l’app</dd></div>
  <div class="band-row"><dt>Post / ADR</dt><dd data-i18n="s_adr">Décompte avec trois bips et streamer à l’image · prises par cue avec notation · V-PUNCH</dd></div>
  <div class="band-row"><dt>Controller</dt><dd data-i18n="s_ctl">Mackie MCU · Elgato Stream Deck · OSC · console web pour MakePro X (macOS)</dd></div>
  <div class="band-row"><dt>Remote</dt><dd data-i18n="s_rem">Sortie cue et talkback sur des sorties dédiées, aucun périphérique agrégé nécessaire</dd></div>
  <div class="band-row"><dt>Virtual Camera</dt><dd data-i18n="s_cam">Extension système dédiée, intégrée au bundle de l’app, qui s’enregistre elle-même auprès du système si vous le souhaitez ; image avec timecode et décompte (macOS)</dd></div>
  <div class="band-row"><dt>Video In</dt><dd>MP4 · MOV · M4V · MXF</dd></div>
- <div class="band-row"><dt>Interchange</dt><dd data-i18n="s_aaf">Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain</dd></div>
+ <div class="band-row"><dt>Interchange</dt><dd data-i18n="s_aaf">Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain · import de projets Hindenburg (.nhsx) avec texte et intervenants · reprise des chapitres MP3 et des repères WAV</dd></div>
  <div class="band-row"><dt>MXF Delivery</dt><dd data-i18n="s_mxf">Jusqu’à 16 pistes son en affectation libre (RDD 9 et AS-10 : jusqu’à 8), feuille d’affectation, groupes et AUX comme pistes son à part, le M&amp;E de la source est conservé · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10</dd></div>
- <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF)</dd></div>
+ <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF) · mono · chapitres pour MP3, Podcasting 2.0 et YouTube · données Cart pour l’automation radio (AES46)</dd></div>
  <div class="band-row"><dt>Subtitles</dt><dd>SubRip (.srt) · WebVTT (.vtt)</dd></div>
- <div class="band-row"><dt>Projects</dt><dd data-i18n="s_proj">Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session</dd></div>
+ <div class="band-row"><dt>Projects</dt><dd data-i18n="s_proj">Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session · neuf chutiers, et des favoris pour tous les projets</dd></div>
  <div class="band-row"><dt>Licence</dt><dd data-i18n-html="s_lic">Abonnement via Paddle · essai sans e-mail · activation avec l’adresse e-mail de l’achat (lien ou code) · une licence par Mac · vérification en ligne au moins tous les 90 jours ; après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués, après la fin de l’abonnement l’export · <a href="/lizenzvertrag-en">Contrat de licence</a></dd></div>
  <div class="band-row"><dt>macOS</dt><dd data-i18n="s_mac">14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)</dd></div>
  <div class="band-row"><dt>iPad</dt><dd data-i18n-html="s_ipad">Produit distinct : <a href="/fr/voyzsession-ios">voyzSESSION pour iPad</a>, iPadOS 16 ou ultérieur, également avec prompteur</dd></div>
@@ -859,9 +874,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section cta-final">
  <p class="eyebrow" data-i18n="c_label">Ce qu’il n’est pas</p>
  <h2 class="section-h2" data-i18n-html="c_title">Pas une boîte à outils.<br>Un outil.</h2>
- <p class="section-intro" data-i18n="c_p">Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle au quotidien de la rédaction - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.</p>
+ <p class="section-intro" data-i18n="c_p">Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle, à la rédaction comme pour le podcast - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.</p>
  <div class="cta-row">
- <a class="btn-primary" href="/fr/mac" data-dmg="https://download.pegelwerk.com/voyzsession-2.2.0.dmg" data-i18n="cta_trial">Télécharger – essai gratuit de 7 jours</a>
+ <a class="btn-primary" href="/fr/mac" data-dmg="https://download.pegelwerk.com/voyzsession-2.3.0.dmg" data-i18n="cta_trial">Télécharger – essai gratuit de 7 jours</a>
  <a class="btn-ghost" href="/fr/voyzsession-handbuch/" data-i18n="cta_manual">Manuel</a>
  </div>
 </section>
@@ -1008,7 +1023,7 @@ const i18n = {'fr': {
 "nav_ios": "Apps iOS",
 "hero_label": "La DAW pour le broadcast et le podcast",
 "hero_sub": "Pas de superflu. Juste le flux de travail.",
-"hero_tag": "Conçu pour la voix. Pensé pour la diffusion et la postproduction. Vous travaillez comme dans toute DAW professionnelle – et quand le délai presse, l’AUTO MIX mixe voix, son direct, musique et ambiance prêts pour la diffusion en un clic. Même à partir de matériel brut non mixé.",
+"hero_tag": "Conçu pour la voix. Pensé pour la diffusion, le podcast et la postproduction. Vous travaillez comme dans toute DAW professionnelle – et quand le délai presse, l’AUTO MIX mixe voix, son direct, musique et ambiance en un clic, prêts pour l’antenne ou le flux. Même à partir de matériel brut non mixé.",
 "hero_new": "Groupes, bus AUX, sidechain et livraison en stems",
 "cta_trial": "Télécharger – essai gratuit de 7 jours",
 "cta_more": "Ce qu’il contient",
@@ -1016,7 +1031,7 @@ const i18n = {'fr': {
 "m_label": "Une session, deux façons de travailler",
 "m_assist_sub": "Façonner le son, livrer aux normes",
 "m_a1": "AUTO MIX intelligent à partir de 32 pistes maximum, même à partir de matériel brut non mixé",
-"m_a2": "Six styles de mixage, du reportage au livre audio, plus vos propres styles réglés à l’oreille",
+"m_a2": "Six styles de mixage, dont reportage, podcast et livre audio, plus vos propres styles réglés à l’oreille",
 "m_a3": "Prêt pour la diffusion selon R128 · A/85 · TR-B32 · OP-59",
 "m_a4": "Prompteur intelligent qui suit la voix",
 "m_a5": "V-PUNCH : réenregistrer un lapsus à la voix",
@@ -1029,7 +1044,7 @@ const i18n = {'fr': {
 "m_m5": "Connecter une console matérielle, Mackie Control et Stream Deck",
 "m_m6": "Enregistrement à distance sans périphérique agrégé",
 "b_delivery": "MXF jusqu’à 16 pistes son selon votre propre affectation, le M&E de la source est conservé · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10 · stems par groupe et AUX · WAV · SRT/VTT",
-"b_exchange": "Importer l’AAF depuis le montage, le renvoyer en AAF avec médias, reconformer à partir de l’ancienne et de la nouvelle EDL image",
+"b_exchange": "Importer l’AAF depuis le montage, le renvoyer en AAF avec médias, reconformer à partir de l’ancienne et de la nouvelle EDL image, importer des projets Hindenburg (.nhsx)",
 "b_plugins": "AU, AUv3 et VST3, cinq emplacements d’insert par piste, groupe, AUX et master, sidechain depuis n’importe quel AUX (macOS)",
 "b_camera": "Tout ce qu’il faut pour une session à distance, intégré : enregistrement via n’importe quel outil de liaison à distance, retour mix-minus, talkback et image avec timecode et compte à rebours pour le comédien (macOS)",
 "b_controller": "MakePro X (MPX), Mackie MCU, Elgato Stream Deck, OSC",
@@ -1041,21 +1056,21 @@ const i18n = {'fr': {
 "t_audio": "Le Script Editor : l’enregistrement apparaît sous forme de transcription. Un clic sur un mot y positionne la lecture, l’effacer le coupe du son.",
 "t_edit": "La timeline : chaque piste affiche son rôle ; en dessous, la courbe de loudness du mixage avec valeur cible et tolérance.",
 "t_mixer": "Le mixer : tranches avec modules sonores, inserts et départs, ainsi que groupes, bus AUX et master avec mesure de loudness.",
-"n_label": "Nouveau dans la version 2.2",
-"n_title": "Espace de travail, enregistrement et licence",
-"n_intro": "La version 2.2 affiche la vidéo, le prompteur et le Script Editor comme zones d’une fenêtre principale, enregistre de nombreuses pistes pendant des heures sans perdre de son en silence et se connecte par code envoyé par e-mail.",
-"n1_h": "Une fenêtre principale",
-"n1_p": "Vidéo, prompteur et Script Editor sont des zones au lieu de pages et s’affichent ou se masquent séparément, depuis la barre d’en-tête ou avec Cmd+1, 2 et 3. La timeline reste toujours visible, les séparateurs se déplacent et le projet mémorise la disposition.",
-"n2_h": "Enregistrement sûr pendant des heures",
-"n2_p": "Avant le départ, l’app vérifie l’espace disque, avertit à temps et termine proprement l’enregistrement quand le disque est plein. À la limite d’un take, l’enregistrement continue sans coupure dans le take suivant, et un enregistrement interrompu revient entièrement après un plantage.",
-"n3_h": "Grille et aimant",
-"n3_p": "La grille s’aimante sur 1 image, 1 s, 10 s ou 1 min, l’aimant attire vers les clips, les marqueurs et la tête de lecture. Dans les projets avec image, supprimer des mots de remplissage ou des mots ne décale plus la suite : le son reste calé sur l’image.",
-"n4_h": "AUTO MIX et son direct",
-"n4_p": "Les pistes de son direct restent sous la pleine échelle derrière leur tranche et suivent la cible du narrateur. Après un import, l’app signale les pistes en double ou presque vides. AUTO MIX s’annule immédiatement.",
-"n5_h": "Connexion par code e-mail",
-"n5_p": "La licence est liée à un compte sans mot de passe : saisissez votre adresse e-mail, puis le code reçu. L’essai dure sept jours et démarre sans adresse e-mail. Le contrat de licence est inclus dans l’app.",
-"n6_h": "Lecture et transcription",
-"n6_p": "Les bords des clips sont brièvement fondus sur chaque piste, boucle et saut fonctionnent sans redémarrer les tranches, et lors du passage entre Assist et Manual, les tranches se stabilisent l’une après l’autre. La transcription ne calcule qu’à la demande, dans une langue au choix.",
+"n_label": "Nouveau dans la version 2.3",
+"n_title": "Podcast, interview et montage dans le texte",
+"n_intro": "La version 2.3 accélère surtout les entretiens : l’app reconnaît qui parle, monte des phrases entières dans le texte et écrit à l’export tout ce dont un podcast a besoin.",
+"n1_h": "Détection des intervenants",
+"n1_p": "Le Script Editor reconnaît qui parle et place le nom à côté du paragraphe. Sur demande, il répartit chaque voix d’un enregistrement commun sur sa propre piste : invité et présentateur se traitent alors séparément.",
+"n2_h": "Déplacer des phrases dans le texte",
+"n2_p": "Les phrases se coupent dans la transcription et se collent ailleurs ; le son suit, musique et ambiance continuent. Un nouveau modèle vocal relève davantage d’hésitations, les limites des mots sont plus précises, et les sons directs apparaissent eux aussi sous forme de texte.",
+"n3_h": "Export podcast",
+"n3_p": "Aux chapitres dans le fichier MP3 et au fichier de chapitres Podcasting 2.0 s’ajoute une liste de chapitres prête pour YouTube. Le mix existe aussi en mono, et l’export texte peut contenir noms des intervenants et repères temporels.",
+"n4_h": "Monter plus vite",
+"n4_p": "En mode Shuffle, l’espace se referme tout seul à la suppression, uniquement sur les pistes concernées. Q et W coupent jusqu’à la tête de lecture. Une coupe se préécoute avant d’être exécutée, et les régions restent groupées.",
+"n5_h": "Écouter plus vite, garder les bons passages",
+"n5_p": "La lecture va de 0,5x à 3x sans changer la hauteur du son. Les bons passages rejoignent l’un des neuf chutiers d’un raccourci clavier. Les favoris comme l’intro, l’outro et le jingle sont disponibles dans chaque projet.",
+"n6_h": "Biper et déguiser",
+"n6_p": "L’app recherche des mots précis dans la transcription et les bipe, tous à la fois si vous le souhaitez. Une voix sélectionnée peut être déguisée. L’enregistrement original reste dans le dossier du projet.",
 "mod_label": "Modules sonores",
 "mod_title": "Neuf modules sur chaque piste",
 "mod_intro": "Chaque piste dispose de neuf modules sonores dans un ordre standard. En Assist, l’AUTO MIX règle les paramètres ; en Manual, chaque module affiche les valeurs réellement utilisées par l’écoute et l’export. Un clic agrandit la fenêtre du module.",
@@ -1082,21 +1097,21 @@ const i18n = {'fr': {
 "f3_h": "Corriger les erreurs à la voix",
 "f3_p": "Après une erreur, on répète le passage qui la précède. V-PUNCH reconnaît l’endroit et y raccorde la nouvelle prise sans transition ; avec Maj, seule la partie fautive est remplacée.",
 "f4_h": "Montage dans la transcription",
-"f4_p": "L’enregistrement est transcrit hors ligne, au mot près, avec Whisper. Un clic sur un mot y conduit, supprimer un mot le coupe de l’enregistrement. Les sous-titres s’exportent en .srt ou .vtt.",
+"f4_p": "L’enregistrement est transcrit avec Whisper sur votre Mac, sans envoi en ligne. Un clic sur un mot y conduit, le supprimer le coupe, et des phrases entières se déplacent. L’app trouve et retire les hésitations d’un clic. Export en .srt, .vtt, .txt ou JSON.",
 "f5_h": "Plug-ins",
 "f5_p": "AU, AUv3 et VST3 se chargent dans cinq emplacements d’insert par piste, groupe, bus AUX et master, avec sidechain depuis n’importe quel AUX. L’écoute et l’export utilisent la même chaîne de traitement. macOS uniquement.",
 "f6_h": "Livraison internationale",
 "f6_p": "voyzSESSION écrit du MXF jusqu’à 16 pistes son selon une affectation libre, le M&E de la source est conservé. Des profils pour ARD/ZDF HDF01a, ARIB RDD9 et CST AS-10 sont prêts à l’emploi. L’app exporte aussi la vidéo avec le nouveau son ainsi que WAV, AIFF, FLAC, AAC, MP3, MP2, Opus, AES31 et AAF.",
 "w_label": "Fonctionnement",
-"w_title": "Un sujet terminé en 4 étapes",
-"w1_h": "Charger la vidéo",
-"w1_p": "Faites glisser une vidéo MP4, MOV, M4V ou MXF dans la fenêtre, ou importez la séquence du montage en AAF. Les pistes audio apparaissent aussitôt dans la timeline.",
+"w_title": "Une production terminée en 4 étapes",
+"w1_h": "Charger le matériel",
+"w1_p": "Faites glisser une vidéo MP4, MOV, M4V ou MXF dans la fenêtre, importez la séquence du montage en AAF, ou placez l’entretien et la musique de votre podcast directement dans la timeline. Les productions audio se passent d’image.",
 "w2_h": "Charger le texte",
 "w2_p": "Collez le script ou ouvrez-le comme fichier. Il s’affiche dans le prompteur, juste à côté de l’image.",
 "w3_h": "Enregistrer",
 "w3_p": "Parlez directement à l’image, le prompteur suit votre voix. Après une erreur, répétez simplement la phrase précédente – V-PUNCH reprend au bon endroit.",
 "w4_h": "Mixer et livrer",
-"w4_p": "Un clic sur AUTO MIX crée le mix. Dans l’export, vous choisissez mix, stems et formats ; tout est écrit en une seule passe.",
+"w4_p": "Un clic sur AUTO MIX crée le mix. Dans l’export, vous choisissez mix, stems et formats ; tout est écrit en une seule passe, chapitres du podcast compris.",
 "s_label": "Détails techniques",
 "s_title": "Conçu pour la production",
 "s_intro": "Natif en C++. Tout s’exécute en local sur votre ordinateur : pas de synchronisation cloud, pas d’envoi, pas de streaming.",
@@ -1104,30 +1119,36 @@ const i18n = {'fr': {
 "s_nr": "DeepFilterNet 3 (ONNX Runtime) · SmartDenoiser (FFT) comme étage classique",
 "s_route": "Groupes et bus AUX avec sortie librement choisie, groupes dans des groupes, départs sur pistes et bus, sidechain depuis n’importe quel AUX, compensation de latence sur tous les chemins · faders VCA et liens · MONO et DIM sur le master",
 "s_duck": "Atténuation sous la voix et le son direct en automation modifiable, pour la bande-annonce et le reportage en plus des bandes d’EQ dynamiques avec sidechain",
-"s_edit": "Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables",
+"s_edit": "Historique d’annulation · couper, copier, coller · plage sur plusieurs pistes · insérer et supprimer du temps avec décalage · grille en secondes ou en images · fondus et fondus enchaînés en cinq formes · positionner, verrouiller la position, point de synchro · normaliser le gain de clip · render in place · raccourcis clavier librement attribuables · Shuffle · préécoute de la coupe · groupes de régions · vitesse de lecture de 0,5x à 3x",
 "s_ins": "5 × AU/AUv3/VST3 par piste, groupe, AUX et master, entrée sidechain depuis n’importe quel AUX (macOS)",
-"s_tr": "Whisper sur l’appareil, horodatage au mot près, hors ligne",
+"s_tr": "Whisper sur l’appareil, horodatage au mot près, détection des intervenants, hors ligne · SRT, VTT, TXT et JSON (Podcasting 2.0)",
 "s_pr": "Reconnaissance vocale d’Apple, langue au choix et indépendante de la langue de l’app",
 "s_adr": "Décompte avec trois bips et streamer à l’image · prises par cue avec notation · V-PUNCH",
 "s_ctl": "Mackie MCU · Elgato Stream Deck · OSC · console web pour MakePro X (macOS)",
 "s_rem": "Sortie cue et talkback sur des sorties dédiées, aucun périphérique agrégé nécessaire",
 "s_cam": "Extension système dédiée, intégrée au bundle de l’app, qui s’enregistre elle-même auprès du système si vous le souhaitez ; image avec timecode et décompte (macOS)",
-"s_aaf": "Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain",
+"s_aaf": "Import AAF depuis le montage avec rôles proposés · export AAF avec médias · reconformation à partir de l’ancienne et de la nouvelle EDL image · timecode BWF · recherche des canaux d’enregistreur de terrain · import de projets Hindenburg (.nhsx) avec texte et intervenants · reprise des chapitres MP3 et des repères WAV",
 "s_mxf": "Jusqu’à 16 pistes son en affectation libre (RDD 9 et AS-10 : jusqu’à 8), feuille d’affectation, groupes et AUX comme pistes son à part, le M&E de la source est conservé · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10",
-"s_exp": "WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF)",
-"s_proj": "Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session",
+"s_exp": "WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF) · mono · chapitres pour MP3, Podcasting 2.0 et YouTube · données Cart pour l’automation radio (AES46)",
+"s_proj": "Projets de la vacation avec état de livraison · sauvegarde à chaque enregistrement · modèles de session · neuf chutiers, et des favoris pour tous les projets",
 "s_lic": "Abonnement via Paddle · essai sans e-mail · activation avec l’adresse e-mail de l’achat (lien ou code) · une licence par Mac · vérification en ligne au moins tous les 90 jours ; après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués, après la fin de l’abonnement l’export · <a href=\"/lizenzvertrag\">Contrat de licence</a>",
 "s_mac": "14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)",
 "s_ipad": "Produit distinct : <a href=\"/voyzsession-ios\">voyzSESSION pour iPad</a>, iPadOS 16 ou ultérieur, également avec prompteur",
 "c_label": "Ce qu’il n’est pas",
 "c_title": "Pas une boîte à outils.<br>Un outil.",
-"c_p": "Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle au quotidien de la rédaction - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.",
+"c_p": "Pas un kit de construction, mais un outil : pour une production vocale rapide et professionnelle, à la rédaction comme pour le podcast - et pour les jours où vous voulez mixer vous-même. Installer, commencer. Pas de cloud, tout reste sur votre machine.",
 "f7_h": "Prompteur piloté par la voix",
 "f7_p": "Script, image et timeline se trouvent sur une seule page. Le prompteur suit la voix grâce à la reconnaissance vocale de macOS, dans chaque langue qu’elle prend en charge, et attend lorsqu’une ligne est répétée.",
 "f8_h": "Mixage automatique des micros",
-"f8_p": "Avec plusieurs micros, la personne qui parle reçoit le niveau complet, les autres micros sont atténués. Trois niveaux de priorité gardent la voix principale en avant, par exemple en interview, en dialogue et en fiction radio.",
+"f8_p": "Avec plusieurs micros, la personne qui parle reçoit le niveau complet et les autres micros sont atténués, sur les pistes de voix comme de son direct. Trois niveaux de priorité gardent la voix principale en avant, par exemple en podcast, en interview et en fiction radio.",
 "f9_h": "Enregistrement à distance",
 "f9_p": "Le comédien se connecte via n’importe quel outil de liaison à distance et est enregistré directement dans la session. Il entend le mix sans sa propre voix, voit l’image avec timecode et décompte et reçoit le talkback. Aucun périphérique agrégé n’est nécessaire. macOS uniquement.",
+"f12_p": "Écoutez de longs entretiens jusqu’à trois fois plus vite, à hauteur de son égale. Rassemblez les bons passages dans neuf chutiers et les éléments récurrents comme l’intro et le jingle dans les favoris. Un nouveau podcast démarre avec quatre pistes et -16 LUFS ; vos modèles de session apportent pistes, profil et plugins.",
+"f12_h": "Dominer la matière brute",
+"f11_p": "L’app attribue chaque mot à une voix et inscrit les noms dans la transcription et les sous-titres. Sur demande, elle répartit un entretien issu d’un seul fichier sur une piste par personne. La détection s’effectue sur votre Mac.",
+"f11_h": "Qui parle ?",
+"f10_p": "Pochette, informations de l’épisode et chapitres figurent dans le fichier MP3, images et liens de chapitre dans le fichier Podcasting 2.0. S’y ajoutent la transcription en JSON et une liste de chapitres pour YouTube. Le profil Podcast vise -16 LUFS, et l’app signale aussitôt une pochette de mauvaise taille.",
+"f10_h": "Prêt pour le flux podcast",
 "f_manage": "Gérer la licence",
 "f_changelog": "Historique des versions",
 "f_press": "Presse",

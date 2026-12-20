@@ -134,7 +134,7 @@ On the left you enter the **START**, **END** and **LENGTH** of the range. On the
 | Edit            | Select All                                                                                   | Cmd+A               |
 | Edit            | Spot..., Lock position, Set sync point at playhead                                           |                     |
 | Edit            | Snap to grid (on/off)                                                                        |                     |
-| Edit            | Beep over, Disguise voice, Beep words... ([Section 6.14](#k6-14))                            |                     |
+| Edit            | Bleep, Disguise voice, Bleep words... ([Section 6.14](#k6-14))                            |                     |
 | View            | Video, Prompter, Script Editor (each on/off) ([Section 2.2](#k2-2))                          | Cmd+1, Cmd+2, Cmd+3 |
 | View            | Navigation bar (on/off) ([Section 2.4](#k2-4))                                               |                     |
 | View            | Loudness lane (on/off) ([Section 12.12](#k12-12))                                            |                     |
@@ -392,7 +392,7 @@ The Script Editor shows the transcript of all voice and production sound tracks,
 - When the Script Editor is narrow, the **Speakers** button is hidden. You then reach the menu by right-clicking in the text.
 - **Remove filler words** searches for filler words such as "uh", **Text search** finds passages in the transcript.
 - **TEXT EXPORT** saves the transcript or subtitles (SRT, VTT, TXT, JSON).
-- **Beep over** and **Disguise voice:** mark words and choose the command with a right-click ([Section 6.14](#k6-14)).
+- **Bleep** and **Disguise voice:** mark words and choose the command with a right-click ([Section 6.14](#k6-14)).
 
 The word timings are suitable for orientation. For very precise edits, you should listen to the result.
 
@@ -445,7 +445,7 @@ The upper and lower halves of a take respond differently:
 
 Split pieces get consecutive names, for example "Take 3-01" and "Take 3-02".
 
-Right-clicking a take offers, among other things: **Rename ...**, **Replace audio...**, **Export region as file...** ([Section 12.10](#k12-10)), **Mute**, **Strip silence (AutoCut)**, **Remove selection**, **Keep only selection**, **Fade / Crossfade (F)**, **Split here**, **Arm stretching - then drag the edge**, the clip gain commands ([Section 6.8](#k6-8)), **Beep over** and **Disguise voice** ([Section 6.14](#k6-14)), **Takes** ([Section 4.6](#k4-6)), **Spot...**, **Move to original time stamp**, **Find field recorder channels...**, **Lock position**, **Set sync point here**, the fade shapes, **Move take**, **Copy take** and **Delete**. Right-clicking an empty spot offers "Insert audio here...".
+Right-clicking a take offers, among other things: **Rename ...**, **Replace audio...**, **Export region as file...** ([Section 12.10](#k12-10)), **Mute**, **Strip silence (AutoCut)**, **Remove selection**, **Keep only selection**, **Fade / Crossfade (F)**, **Split here**, **Arm stretching - then drag the edge**, the clip gain commands ([Section 6.8](#k6-8)), **Bleep** and **Disguise voice** ([Section 6.14](#k6-14)), **Takes** ([Section 4.6](#k4-6)), **Spot...**, **Move to original time stamp**, **Find field recorder channels...**, **Lock position**, **Set sync point here**, the fade shapes, **Move take**, **Copy take** and **Delete**. Right-clicking an empty spot offers "Insert audio here...".
 
 ### 6.3 Time range across several tracks
 
@@ -478,7 +478,7 @@ The **Edit** menu in the menu bar contains the same commands as the keys. Menu a
 - **Select All** selects all takes.
 - **Spot...**, **Lock position** and **Set sync point at playhead** act on the selected take ([Section 6.6](#k6-6)).
 - **Snap to grid** switches the grid on and off ([Section 6.5](#k6-5)).
-- **Beep over**, **Disguise voice** and **Beep words...** replace passages with a beep or a disguised voice ([Section 6.14](#k6-14)).
+- **Bleep**, **Disguise voice** and **Bleep words...** replace passages with a beep or a disguised voice ([Section 6.14](#k6-14)).
 - **Shuffle** switches the Shuffle edit mode on and off ([Section 6.3](#k6-3)).
 - **Preview cut** plays up to the selected range, skips it and plays on ([Section 6.15](#k6-15)).
 - **Group regions** and **Ungroup regions** join the selected regions or separate them again ([Section 6.15](#k6-15)).
@@ -608,18 +608,18 @@ Afterwards the app reports how many regions were moved, split and removed and ho
 
 Requirements: the start timecode and frame rate of the project match the EDL (**PROJECT...** button). If the times do not match, the app reports "The EDL times do not fit the project start timecode - check it in the project window". If takes with a locked position are in the way, Reconform stops with a message. Reconform is not possible during a recording or while saving. An AAF file as input is not supported yet.
 
-### 6.14 Beeping over passages and disguising a voice
+### 6.14 Bleeping passages and disguising a voice
 
 Single words or whole passages can be replaced with a beep or played back with a disguised voice. The app cuts the passage out and puts a new region in its place. Length and position stay the same. Cmd+Z undoes the step.
 
 1.  Select the passage: words in the Script Editor, a time range, or one or more takes in the timeline.
-2.  Right-click and choose **Beep over** or **Disguise voice**. For a selection in the timeline, the same commands are in the **Edit** menu.
+2.  Right-click and choose **Bleep** or **Disguise voice**. For a selection in the timeline, the same commands are in the **Edit** menu.
 
 **Disguise voice** offers six sounds: **Deeper**, **Higher**, **Strongly**, **Two voices**, **Robot** and **Whisper**.
 
-**Beep words...** searches for words in the transcript. Enter one or more, separated by commas. The list shows every match with its time and surrounding text; clicking a line jumps there. Whole words are ticked, parts of words are not. Only the button at the bottom right replaces the ticked passages. The command needs a transcript ([Section 5.2](#k5-2)).
+**Bleep words...** searches for words in the transcript. Enter one or more, separated by commas. The list shows every match with its time and surrounding text; clicking a line jumps there. Whole words are ticked, parts of words are not. Only the button at the bottom right replaces the ticked passages. The command needs a transcript ([Section 5.2](#k5-2)).
 
-In the transcript, a beeped passage reads `[Beep]`, also in exported subtitles and texts. In AAF and AES31, the replaced passage is silent in the audio file that is included.
+In the transcript, a bleeped passage reads `[Beep]`, also in exported subtitles and texts. In AAF and AES31, the replaced passage is silent in the audio file that is included.
 
 Keep two points in mind if a passage must stay secret:
 

@@ -708,7 +708,7 @@ New tracks have the role Voice. A mono playback track becomes a voice track with
 3.  A progress window shows the individual steps: preparing, voice prep, compression & level, voice tone, bed & ducking, loudness. With **Cancel** you end the operation at any time.
 4.  Then play the finished mix with **PLAY**.
 
-Before the calculation, the app sets all faders of the mixer to 0 dB in Assist mode. This can be undone. If your own automation points have already been set on playback tracks, the app asks: **Recalculate**, **Keep mine** or **Cancel**.
+Before the calculation, the app sets the faders of all tracks, groups and VCAs to 0 dB in Assist mode. This can be undone. If your own automation points have already been set on playback tracks, the app asks: **Recalculate**, **Keep mine** or **Cancel**.
 
 **AUTO MIX** does not start during a recording ("Not while recording."), with Solo active ("Turn **SOLO** off before AUTO MIX.") or in Manual mode. In Manual mode, the export normalizes instead.
 

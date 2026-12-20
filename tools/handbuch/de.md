@@ -708,7 +708,7 @@ Neue Spuren haben die Rolle Sprecher. Eine Mono-Zuspielspur wird über den Menü
 3.  Ein Fortschrittsfenster zeigt die einzelnen Schritte: vorbereiten, Stimme aufbereiten, Kompression und Pegel, Klang, Bett und Ducking, Lautheit. Mit **Abbrechen** beenden Sie den Vorgang jederzeit.
 4.  Danach spielen Sie mit **PLAY** die fertige Mischung ab.
 
-Vor der Berechnung stellt die App im Assist-Modus alle Fader des Mixers auf 0 dB. Das lässt sich rückgängig machen. Wurden auf Zuspielspuren bereits eigene Automationspunkte gesetzt, fragt die App: **Neu berechnen**, **Eigene behalten** oder **Abbrechen**.
+Vor der Berechnung stellt die App im Assist-Modus die Fader aller Spuren, Gruppen und VCAs auf 0 dB. Das lässt sich rückgängig machen. Wurden auf Zuspielspuren bereits eigene Automationspunkte gesetzt, fragt die App: **Neu berechnen**, **Eigene behalten** oder **Abbrechen**.
 
 **AUTO MIX** startet nicht während einer Aufnahme („Nicht während der Aufnahme.“), bei aktivem Solo („**SOLO** ausschalten, bevor der AUTO MIX läuft.“) und im Manual-Modus. Im Manual-Modus normalisiert stattdessen der Export.
 

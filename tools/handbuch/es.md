@@ -708,7 +708,7 @@ Las pistas nuevas tienen el rol Voz. Una pista de reproducción mono se conviert
 3.  Una ventana de progreso muestra los distintos pasos: preparar, preparar la voz, compresión y nivel, timbre, cama y ducking, sonoridad. Con **Cancelar** detienes el proceso en cualquier momento.
 4.  Después reproduces la mezcla terminada con **PLAY**.
 
-Antes del cálculo, en el modo Assist la app pone todos los faders del mezclador a 0 dB. Esto se puede deshacer. Si ya se han puesto puntos de automatización propios en pistas de reproducción, la app pregunta: **Recalcular**, **Mantener las mías** o **Cancelar**.
+Antes del cálculo, en el modo Assist la app pone a 0 dB los faders de todas las pistas, grupos y VCA. Esto se puede deshacer. Si ya se han puesto puntos de automatización propios en pistas de reproducción, la app pregunta: **Recalcular**, **Mantener las mías** o **Cancelar**.
 
 **AUTO MIX** no se inicia durante una grabación ("No durante la grabación."), con el solo activo ("Desactiva **SOLO** antes de AUTO MIX.") ni en el modo Manual. En el modo Manual, en su lugar, normaliza la exportación.
 

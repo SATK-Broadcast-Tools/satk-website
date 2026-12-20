@@ -708,7 +708,7 @@ Les nouvelles pistes ont le rôle Voix. Une piste hors voix mono devient une pis
 3.  Une fenêtre de progression affiche les différentes étapes : préparation, traitement de la voix, compression et niveau, son, tapis et ducking, loudness. Avec **Annuler**, vous interrompez l'opération à tout moment.
 4.  Lisez ensuite le mix final avec **PLAY**.
 
-Avant le calcul, l'app règle en mode Assist tous les faders de la table de mixage sur 0 dB. Cette opération peut être annulée. Si des points d'automation propres ont déjà été posés sur des pistes hors voix, l'app demande : **Recalculer**, **Garder ma version** ou **Annuler**.
+Avant le calcul, l'app règle en mode Assist les faders de toutes les pistes, de tous les groupes et de tous les VCA sur 0 dB. Cette opération peut être annulée. Si des points d'automation propres ont déjà été posés sur des pistes hors voix, l'app demande : **Recalculer**, **Garder ma version** ou **Annuler**.
 
 **AUTO MIX** ne démarre pas pendant un enregistrement (« Pas pendant l'enregistrement. »), avec un solo actif (« Désactivez **SOLO** avant l'AUTO MIX. ») ni en mode Manual. En mode Manual, c'est l'export qui normalise à la place.
 

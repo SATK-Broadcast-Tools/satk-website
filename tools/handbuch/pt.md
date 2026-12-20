@@ -708,7 +708,7 @@ As faixas novas têm a função Voz. Uma faixa de reprodução mono passa a faix
 3.  Uma janela de progresso mostra os vários passos: a preparar, preparação da voz, compressão e nível, timbre da voz, fundo e ducking, loudness. Com **Cancelar** termina o processo a qualquer momento.
 4.  Depois disso, reproduz com **PLAY** a mistura final.
 
-Antes do cálculo, no modo Assist, a app coloca todos os faders do mixer em 0 dB. Isso pode ser desfeito. Se já tiverem sido definidos pontos de automação próprios em faixas de reprodução, a app pergunta: **Recalcular**, **Manter as minhas** ou **Cancelar**.
+Antes do cálculo, no modo Assist, a app coloca em 0 dB os faders de todas as faixas, grupos e VCA. Isso pode ser desfeito. Se já tiverem sido definidos pontos de automação próprios em faixas de reprodução, a app pergunta: **Recalcular**, **Manter as minhas** ou **Cancelar**.
 
 O **AUTO MIX** não arranca durante uma gravação («Não durante a gravação.»), com o Solo ativo («Desligue o **SOLO** antes do AUTO MIX.») nem no modo Manual. No modo Manual, quem normaliza é a exportação.
 

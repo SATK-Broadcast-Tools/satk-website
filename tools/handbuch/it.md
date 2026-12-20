@@ -708,7 +708,7 @@ Le nuove tracce hanno il ruolo Voce. Una traccia contributi mono diventa traccia
 3.  Una finestra di avanzamento mostra i singoli passaggi: preparazione, preparazione voce, compressione e livello, timbro voce, tappeto e ducking, loudness. Con **Annulla** interrompi l'operazione in qualsiasi momento.
 4.  Poi riproduci il mix finito con **PLAY**.
 
-Prima del calcolo, in modalità Assist l'app porta tutti i fader del mixer a 0 dB. Si può annullare. Se sulle tracce contributi hai già impostato punti di automazione propri, l'app chiede: **Ricalcola**, **Mantieni i miei** o **Annulla**.
+Prima del calcolo, in modalità Assist l'app porta a 0 dB i fader di tutte le tracce, dei gruppi e dei VCA. Si può annullare. Se sulle tracce contributi hai già impostato punti di automazione propri, l'app chiede: **Ricalcola**, **Mantieni i miei** o **Annulla**.
 
 **AUTO MIX** non parte durante una registrazione (“Non durante la registrazione.”), con il Solo attivo (“Disattiva **SOLO** prima dell'AUTO MIX.”) e in modalità Manual. In modalità Manual normalizza invece l'esportazione.
 

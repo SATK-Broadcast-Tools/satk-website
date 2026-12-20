@@ -2,7 +2,7 @@
 
 voyzSESSION PRO es un software de grabación y mezcla (DAW) para producciones de voz: locución y comentario en off sobre imagen, doblaje, reportajes de radio, podcasts y audiolibros.
 
-En las producciones sobre imagen cargas un vídeo, grabas el texto sincronizado con él y exportas la mezcla terminada como archivo de audio o directamente en el vídeo o en el MXF. Las producciones solo de audio, como un podcast, un audiolibro o un reportaje de radio, no necesitan vídeo. Para ellas están el Script Editor, perfiles de sonoridad para radio, podcast y audiolibro, y formatos de exportación como MP2, MP3, FLAC y Opus.
+En las producciones sobre imagen cargas un vídeo, grabas el texto sincronizado con él y exportas la mezcla terminada como archivo de audio o directamente en el vídeo o en el MXF. Las producciones solo de audio, como un podcast, un audiolibro o un reportaje de radio, no necesitan vídeo. Para ellas están el editor de guion, perfiles de sonoridad para radio, podcast y audiolibro, y formatos de exportación como MP2, MP3, FLAC y Opus.
 
 ### 1.1 Modo Assist y modo Manual
 
@@ -25,7 +25,7 @@ Lo que AUTO MIX calcula en el modo Assist, el modo Manual lo adopta como punto d
 | Almacenamiento | SSD | 5 GB libres, más espacio para el material del proyecto |
 | Audio | Interfaz de audio con micrófono y auriculares | Micrófono integrado o micrófono USB |
 
-En los Mac con Intel y con menos de 16 GB de memoria, la app muestra una sola vez, en el primer inicio, un aviso sobre el hardware. El controlador de audio para la locución remota necesita macOS 13, y la cámara virtual, macOS 12.3. Con macOS 14 se cumplen ambos requisitos. En los Mac con Intel, la app necesita un procesador con AVX2 y FMA. Todos los Mac con Intel para los que Apple ofrece macOS 14 los tienen; con otros procesadores la app muestra un aviso y no se inicia.
+En los Mac con Intel y con menos de 16 GB de memoria, la app muestra una sola vez, en el primer inicio, un aviso sobre el hardware. El controlador de audio para la grabación remota necesita macOS 13, y la cámara virtual, macOS 12.3. Con macOS 14 se cumplen ambos requisitos. En los Mac con Intel, la app necesita un procesador con AVX2 y FMA. Todos los Mac con Intel para los que Apple ofrece macOS 14 los tienen; con otros procesadores la app muestra un aviso y no se inicia.
 
 ### 1.3 Instalación
 
@@ -38,9 +38,9 @@ La app avisa de las nuevas versiones con la etiqueta UPDATE en la barra superior
 
 ### 1.4 Licencia y periodo de prueba
 
-En el primer inicio se abre la ventana "voyzSESSION PRO - Licencia". Muestra dos caminos uno al lado del otro: a la izquierda **Prueba gratis 7 días**, a la derecha **¿Ya lo has comprado?** para iniciar sesión. Debajo está la casilla del contrato de licencia. La vuelves a abrir en cualquier momento con **Licencia...** en el menú de la app o con la etiqueta de licencia de la barra superior.
+En el primer inicio se abre la ventana "voyzSESSION PRO - Licencia". Muestra dos caminos uno al lado del otro: a la izquierda **Prueba gratis 7 días**, a la derecha **¿Ya tienes una licencia?** para iniciar sesión. Debajo está la casilla del contrato de licencia. La vuelves a abrir en cualquier momento con **Licencia...** en el menú de la app o con la etiqueta de licencia de la barra superior.
 
-Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se inician ni la prueba ni el inicio de sesión; la app resalta entonces la línea de la casilla. **Leer el contrato de licencia** muestra el contrato en la app; más tarde lo encuentras en **Contrato de licencia...** en el menú de la app.
+Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se inician ni la prueba ni el inicio de sesión; la app resalta entonces la línea de la casilla. **Leer el contrato de licencia** muestra el contrato en la app; más tarde lo encuentras en **Contrato de licencia...** en el menú de la app. Una vez aceptado, la casilla desaparece y la ventana indica la versión del contrato que has aceptado.
 
 **Prueba:** **Iniciar prueba** desbloquea todas las funciones durante 7 días, sin dirección de correo y una vez por Mac. Una dirección para novedades es opcional y necesita su propia casilla. Una etiqueta en la barra superior muestra los días restantes.
 
@@ -49,15 +49,15 @@ Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se inician 
 1.  Escribe la dirección de correo de tu compra y haz clic en **Enviar código**.
 2.  Escribe el código de 6 dígitos del correo y haz clic en **Iniciar sesión**. También puedes hacer clic en el enlace del correo.
 
-Si tienes una clave de licencia, en el primer inicio haz clic en **O pega la clave de licencia del correo de compra...** bajo **¿Ya lo has comprado?** (el enlace del correo de compra abre el campo solo), pégala en **Clave de licencia** o arrastra el archivo `license.lic` a la ventana y haz clic en **Activar**.
+Si tienes una clave de licencia, en el primer inicio haz clic en **O pega la clave de licencia del correo de compra...** bajo **¿Ya tienes una licencia?** (el enlace del correo de compra abre el campo solo), pégala en **Clave de licencia** o arrastra el archivo `license.lic` a la ventana y haz clic en **Activar**.
 
 El Mac comprueba la licencia automáticamente en línea y para ello necesita una conexión a Internet al menos una vez cada 90 días. **Comprobar en línea** lanza la comprobación al momento. **Cerrar sesión en este Mac** libera la licencia para otro Mac. **Comprar licencia** lleva a la tienda; con una suscripción, el botón se llama **Gestionar suscripción**.
 
-Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que inicies sesión o actives una licencia. Lo mismo ocurre si una suscripción ha caducado o si el Mac no pudo comprobar la licencia en línea a tiempo. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
+Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que inicies sesión o actives una licencia. Lo mismo ocurre si el Mac no pudo comprobar la licencia en línea a tiempo. Si una suscripción ha caducado, solo se bloquea la exportación; guardar sigue siendo posible. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
 
 ## 2 La interfaz
 
-La ventana principal consta de tres zonas fijas: arriba, la barra superior; en el centro, el área de trabajo; y abajo, la barra de transporte con los botones de reproducción y grabación. El área de trabajo muestra siempre la línea de tiempo; encima muestras el vídeo, el prompter y el Script Editor según lo necesites. Entre el área de trabajo y la barra de transporte puede mostrarse la barra de navegación.
+La ventana principal consta de tres zonas fijas: arriba, la barra superior; en el centro, el área de trabajo; y abajo, la barra de transporte con los botones de reproducción y grabación. El área de trabajo muestra siempre la línea de tiempo; encima muestras el vídeo, el prompter y el editor de guion según lo necesites. Entre el área de trabajo y la barra de transporte puede mostrarse la barra de navegación.
 
 ### 2.1 Barra superior
 
@@ -66,19 +66,19 @@ Los elementos, de izquierda a derecha:
 | Elemento | Función |
 |---|---|
 | ARCHIVO | Proyecto nuevo, abrir, usados recientemente, guardar, guardar como, plantillas ([capítulo 15](#k15)) |
-| PROYECTO... | Ajustes del proyecto: frecuencia de muestreo, frecuencia de imagen, código de tiempo inicial, perfil, estilo de mezcla |
-| VÍDEO, PROMPTER, GUION | Mostrar u ocultar el vídeo, el prompter y el Script Editor sobre la línea de tiempo ([sección 2.2](#k2-2)) |
+| PROYECTO... | Ajustes del proyecto: frecuencia de muestreo, velocidad de fotogramas, código de tiempo inicial, perfil, estilo de mezcla |
+| VÍDEO, PROMPTER, GUION | Mostrar u ocultar el vídeo, el prompter y el editor de guion sobre la línea de tiempo ([sección 2.2](#k2-2)) |
 | MIXER | Superponer el mezclador a la ventana principal ([sección 2.2](#k2-2)) |
-| MEDIA | Mostrar y ocultar la bandeja de medios |
+| MEDIOS | Mostrar y ocultar la bandeja de medios |
 | ABRIR VÍDEO | Abrir un vídeo. Con un vídeo cargado aparece al lado una x para quitarlo. Quitarlo se puede deshacer. |
-| LEVEL | Control de nivel del micrófono |
+| NIVEL | Control de nivel del micrófono |
 | A/V... | Ajustes de audio y vídeo (interfaz, entrada y salida) |
 
 El manual de usuario lo abres desde el menú de la app: voyzSESSION PRO \> Manual (Cmd+Shift+/). Viene incluido en la app y funciona sin conexión a internet.
 
 Durante el periodo de prueba, una etiqueta con el rótulo PRUEBA muestra los días restantes. Si hay una versión nueva, aparece una etiqueta UPDATE que lleva a la página de descarga.
 
-### 2.2 Vídeo, prompter y Script Editor
+### 2.2 Vídeo, prompter y editor de guion
 
 Sobre la línea de tiempo hay hasta tres áreas. Muestras u ocultas cada una por separado: con **VÍDEO**, **PROMPTER** y **GUION** en la barra superior o en el menú Vista (Cmd+1, Cmd+2, Cmd+3). Un botón azul indica que el área está visible. La línea de tiempo siempre está visible.
 
@@ -86,8 +86,8 @@ Sobre la línea de tiempo hay hasta tres áreas. Muestras u ocultas cada una por
 |---|---|
 | Nada | Solo la línea de tiempo, a toda la altura |
 | Un área | A todo el ancho |
-| Prompter o Script Editor y vídeo | Texto a la izquierda, vídeo a la derecha |
-| Prompter y Script Editor | Uno sobre otro, el prompter arriba. Con vídeo, ambos a la izquierda |
+| Prompter o editor de guion y vídeo | Texto a la izquierda, vídeo a la derecha |
+| Prompter y editor de guion | Uno sobre otro, el prompter arriba. Con vídeo, ambos a la izquierda |
 
 - Arrastra el separador sobre la línea de tiempo hacia arriba para tener más línea de tiempo y hacia abajo para tener más espacio encima.
 - Arrastra el separador entre el texto y el vídeo hacia la derecha para tener más texto y hacia la izquierda para un vídeo más grande. El vídeo nunca es más ancho que la imagen a esa altura; para una imagen más grande, dale más altura.
@@ -100,19 +100,19 @@ Sobre la línea de tiempo hay hasta tres áreas. Muestras u ocultas cada una por
 
 - **Izquierda:** deshacer y rehacer, un conmutador basculante para el zoom del eje de tiempo y otro para la altura de las pistas.
 - **Centro:** \|\<\< (al principio), retroceso, **PLAY/STOP**, **REC**, **LOOP**, avance, \>\>\| (al final). Una pulsación breve de una tecla de bobinado salta 1 segundo; si la mantienes pulsada, bobina a velocidad creciente hasta 32 veces la normal.
-- **Contador de posición:** muestra la posición actual, en rojo al grabar y en verde al reproducir. Tras un clic puedes introducir un tiempo. Con un clic derecho eliges la visualización en código de tiempo, minutos:segundos o samples.
+- **Contador de posición:** muestra la posición actual, en rojo al grabar y en verde al reproducir. Tras un clic puedes introducir un tiempo. Con un clic derecho eliges la visualización en código de tiempo, minutos:segundos o muestras.
 - **Grupo de grabación:** **V-PUNCH** (punch mediante reconocimiento de voz), **PRE** (pre-roll antes de la grabación, 0 a 10 segundos) y **POST** (post-roll tras el punch-out).
 - **Derecha:** el conmutador **ASSIST \| MANUAL**, el botón del estilo de mezcla (muestra el activo, por ejemplo **REPORTAJE** o **TRÁILER**, [sección 7.1](#k7-1)), el botón **AUTO MIX** (solo en el modo Assist) y **EXPORT**.
 
 Debajo de los botones hay una línea de avisos en la que la app informa del proceso en curso, por ejemplo "Renderizando mezcla...". Los mensajes de éxito aparecen en verde. Si **AUTO MIX** se ilumina en azul, la mezcla guardada ya no corresponde al proyecto y conviene volver a calcularla.
 
-**Velocidad de reproducción:** el botón a la derecha de **SHUFFLE** muestra la velocidad de reproducción, **1x** de fábrica. Un clic abre los pasos de **0.5x** a **3x**; los mismos están en Vista \> **Velocidad de reproducción**. El tono no cambia. Así escuchas entrevistas largas más rápido o revisas un pasaje más despacio. La velocidad solo afecta a la reproducción: la exportación, el bounce y la grabación van siempre a velocidad normal. Durante una grabación, con una pista armada, al monitorizar una entrada y cuando el ordenador no puede seguir (entonces hasta que la detengas, con un aviso), la reproducción va a 1x; el botón se pone gris. La reducción de ruido sigue la velocidad elegida. El contador, el cabezal y la imagen muestran el punto que estás oyendo. La velocidad se guarda con el proyecto.
+**Velocidad de reproducción:** el botón a la derecha de **SHUFFLE** muestra la velocidad de reproducción, **1x** de fábrica. Un clic abre los pasos de **0.5x** a **3x**; los mismos están en Vista \> **Velocidad de reproducción**. El tono no cambia. Así escuchas entrevistas largas más rápido o revisas un pasaje más despacio. La velocidad solo afecta a la reproducción: la exportación, el bounce y la grabación van siempre a velocidad normal. Durante una grabación, con una pista armada, al monitorizar una entrada y cuando el ordenador no puede seguir (entonces hasta que la detengas, con un aviso), la reproducción va a 1x; el botón se pone gris. La reducción de ruido sigue la velocidad elegida. El contador, el cursor de reproducción y la imagen muestran el punto que estás oyendo. La velocidad se guarda con el proyecto.
 
 ### 2.4 Barra de navegación
 
 La barra de navegación se muestra y se oculta con Vista \> Barra de navegación. Muestra todo el proyecto como forma de onda. Un clic salta a la posición elegida. Un marco señala la sección visible de la línea de tiempo, que puedes desplazar con el ratón.
 
-A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la derecha están los botones de marcadores: **MK +** pone un marcador, los botones **MK** con flecha saltan al marcador anterior o siguiente y **MARKER** muestra una lista de todos los marcadores. Un proyecto puede contener hasta 999 marcadores.
+A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la derecha están los botones de marcadores: **MK +** pone un marcador, los botones **MK** con flecha saltan al marcador anterior o siguiente y **MARKER** muestra todos los marcadores y capítulos para saltar a ellos y pone un capítulo en el cursor de reproducción ([sección 12.5](#k12-5)). Un proyecto puede contener hasta 999 marcadores.
 
 ### 2.5 Barra de menús
 
@@ -120,8 +120,10 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 |---|---|---|
 | voyzSESSION PRO | Acerca de pegelWERK voyzSESSION PRO..., Stream Deck: instalar plug-in..., Stream Deck: cargar disposición | |
 | voyzSESSION PRO | Manual | Cmd+Shift+/ |
+| voyzSESSION PRO | Mostrar el registro en el Finder                                                             |                     |
 | voyzSESSION PRO | Salir de pegelWERK voyzSESSION PRO | Cmd+Q |
 | Archivo | Importar AAF... ([sección 3.5](#k3-5)) | |
+| Archivo | Importar proyecto Hindenburg... ([sección 3.5](#k3-5)) | |
 | Archivo | Reconform... ([sección 6.13](#k6-13)) | |
 | Archivo | Cola de exportación... ([sección 12.9](#k12-9)) | |
 | Edición | Deshacer, Rehacer | Cmd+Z, Cmd+Shift+Z |
@@ -132,6 +134,7 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 | Edición | Seleccionar todo | Cmd+A |
 | Edición | Posicionar..., Bloquear posición, Poner el punto de sincronía en el cursor de reproducción | |
 | Edición | Ajustar a la cuadrícula (activar/desactivar) | |
+| Edición         | Tapar con pitido, Distorsionar voz, Tapar palabras con pitido... ([sección 6.14](#k6-14))                   |                     |
 | Vista   | Vídeo, Prompter, Editor de guion (activar/desactivar) ([sección 2.2](#k2-2)) | Cmd+1, Cmd+2, Cmd+3 |
 | Vista   | Barra de navegación (activar/desactivar) ([sección 2.4](#k2-4))| |
 | Vista   | Curva de sonoridad (activar/desactivar) ([sección 12.12](#k12-12)) | |
@@ -157,10 +160,10 @@ Este capítulo te lleva del proyecto vacío a la primera grabación.
 
 ### 3.1 Crear y guardar un proyecto
 
-1.  Elige **ARCHIVO** \> **Nuevo proyecto vacío**. Un proyecto nuevo ya contiene una pista de voz.
+1.  Elige **ARCHIVO** \> **Nuevo proyecto vacío** (Cmd+N). Para grabar solo una voz está **Nuevo proyecto con pista de voz**; para un podcast, **Nuevo desde plantilla** \> **Podcast (4 pistas, -16 LUFS)**. Cmd+O abre un proyecto existente.
 2.  Guarda el proyecto enseguida con **ARCHIVO** \> **Guardar...** (Cmd+S), preferiblemente en un SSD con espacio suficiente.
 
-La app escribe las grabaciones directamente en la carpeta del proyecto. Si el proyecto aún no se ha guardado, la primera vez que pulses **REC** aparece el mensaje "Recording needs a project folder".
+La app escribe las grabaciones directamente en la carpeta del proyecto. Si el proyecto aún no se ha guardado, la primera vez que pulses **REC** aparece el mensaje "La grabación necesita una carpeta de proyecto".
 
 Si trabajas a menudo con la misma distribución de pistas, crea los proyectos nuevos con **ARCHIVO** \> **Nuevo desde plantilla** ([capítulo 15](#k15)).
 
@@ -174,7 +177,7 @@ Graba siempre con auriculares. Si reproduces por altavoces, el sonido del vídeo
 
 ### 3.3 Ajustar el nivel del micrófono (control de nivel)
 
-El control de nivel lo abres con **LEVEL** en la barra superior. Con el ajuste por defecto no aparece por sí solo al iniciar.
+El control de nivel lo abres con **NIVEL** en la barra superior. Con el ajuste por defecto no aparece por sí solo al iniciar.
 
 1.  Elige el micrófono arriba.
 2.  Di algunas frases con el volumen con el que vas a grabar después.
@@ -199,12 +202,12 @@ Si el vídeo tiene más de dos pistas de audio, algo frecuente en MXF, aparece l
 
 - Marca cada pista que necesites. Por defecto no hay ninguna pista seleccionada.
 - Con el corchete junto a una pareja (1+2, 3+4, etc.) creas dos pistas mono como una pista estéreo.
-- **Elige el rol de cada fila:** Auto, Premezcla IT, Voz, Diálogo, Música, Atmo, Estadio o Efectos. El rol controla después AUTO MIX ([capítulo 7](#k7)).
+- **Elige el rol de cada fila:** Premezcla IT, Voz, Sonido directo, Música, Ambiente, Estadio o Efectos. El rol controla después AUTO MIX ([capítulo 7](#k7)).
 - **Importar** adopta la selección. Si en cambio cierras la ventana, se cancela toda la importación.
 
-Los vídeos con una o dos pistas de audio se adoptan sin preguntar, con el rol Auto.
+Los vídeos con una o dos pistas de audio se adoptan sin preguntar y sin rol.
 
-**Con una plantilla de sesión:** si el proyecto contiene pistas de playout vacías procedentes de una plantilla ([sección 15.4](#k15-4)), el sonido del vídeo va a esas pistas. La ventana aparece entonces ya rellenada, con las casillas y los roles como en la plantilla. Un aviso indica cuántas pistas van a las pistas existentes de la plantilla. Confirmas con **Importar**; así ves un número de pistas distinto en el material nuevo antes de que se aplique. Con vídeos de una o dos pistas de audio, la app asigna sin preguntar. Solo se rellena de antemano si el número de pista y el formato (mono o estéreo) coinciden con la plantilla; si no, se crean pistas nuevas como hasta ahora.
+**Con una plantilla:** si el proyecto contiene pistas de reproducción vacías procedentes de una plantilla ([sección 15.4](#k15-4)), el sonido del vídeo va a esas pistas. La ventana aparece entonces ya rellenada, con las casillas y los roles como en la plantilla. Un aviso indica cuántas pistas van a las pistas existentes de la plantilla. Confirmas con **Importar**; así ves un número de pistas distinto en el material nuevo antes de que se aplique. Con vídeos de una o dos pistas de audio, la app asigna sin preguntar. Solo se rellena de antemano si el número de pista y el formato (mono o estéreo) coinciden con la plantilla; si no, se crean pistas nuevas como hasta ahora.
 
 Una secuencia del montaje de vídeo la adoptas mediante un archivo AAF ([sección 3.5](#k3-5)).
 
@@ -224,15 +227,24 @@ Los medios pueden estar incrustados en el AAF o vinculados como archivos aparte,
 
 - **Según los nombres de pista:** si una pista mono se llama, por ejemplo, "Voice", "Voiceover", "Narrator", "Sprecher" o "Kommentar", se convierte en pista de voz. Nombres como "Music", "Musik", "Atmo" o "FX" dan el rol correspondiente.
 - **Según el contenido:** para las pistas sin rol en el nombre, la app escucha el audio y propone un rol en la ventana "Roles según el contenido": sonido directo, música, efectos o ambiente. El habla se propone siempre como sonido directo, porque la pista de voz para el texto en off suele crearse después, al grabar. Revisa las propuestas y cámbialas si es necesario. **Sin roles del contenido** importa estas pistas sin rol.
-- **Clips sin habla en pistas de habla:** si en una pista de sonido directo o de voz hay un clip sin habla, por ejemplo un ruido o un tono de sala, AUTO MIX lo nivelaría como si fuera habla. La app enumera esos clips. Los clips marcados van a una pista propia con el rol adecuado. **Dejar los clips en sus pistas** lo adopta todo sin cambios.
+- **Clips sin voz en pistas de voz:** si en una pista de sonido directo o de voz hay un clip sin voz, por ejemplo un ruido o un tono de sala, AUTO MIX lo nivelaría como si fuera voz. La app enumera esos clips. Los clips marcados van a una pista propia con el rol adecuado. **Dejar los clips en sus pistas** lo adopta todo sin cambios.
 
 Tras la importación, un informe resume lo que se ha adoptado y lo que no. No se adoptan, entre otras cosas, los efectos de clip y de pista, las alteraciones de tiempo (los clips se reproducen a velocidad original), el pan en clips sueltos ni las formas de fundido especiales, que se sustituyen por la forma estándar. En los clips con más de dos canales se adoptan los canales 1 y 2. La importación no es posible durante una grabación ni mientras se guarda.
+
+**Importar un proyecto Hindenburg:** Archivo \> **Importar proyecto Hindenburg...** añade del mismo modo un proyecto Hindenburg (archivo `.nhsx`) al proyecto abierto. También puedes arrastrar el archivo a la ventana.
+
+- Se incorporan las pistas, las regiones con posición, duración y nombre, los fundidos, las regiones y pistas silenciadas, el panorama, los grupos de regiones, el texto existente con los hablantes y la bandeja.
+- **Adoptar los niveles de las regiones y el volumen de las pistas** está desactivado de forma predeterminada, como con AAF. Si se activa, se incorporan los niveles de las regiones, las curvas de nivel y el volumen de las pistas.
+- En un proyecto vacío se incorporan también los capítulos, los marcadores y los datos del episodio. Si el proyecto ya contiene material, los capítulos se convierten en marcadores.
+- Las pistas Speak, Interview, Ambience y Music reciben su rol a partir del nombre.
+- Los efectos y el solo no se incorporan. El informe tras la importación los indica.
+- Los archivos de audio del proyecto deben estar disponibles. Si no, la aplicación pregunta por la carpeta.
 
 ### 3.6 Primera grabación
 
 1.  En la cabecera de la pista de voz, haz clic en **R** para armar la pista. La tecla se ilumina en rojo.
 2.  Pulsa **REC** o la tecla R. Tras el pre-roll (**PRE**, por defecto 4 segundos) empieza la grabación.
-3.  Termina la grabación con **STOP REC** o pulsando de nuevo la tecla R.
+3.  Detén la grabación y la reproducción con la barra espaciadora. **STOP REC** o la tecla R termina solo la grabación; la reproducción continúa.
 4.  Con la barra espaciadora reproduces la grabación.
 
 El [capítulo 4](#k4) describe la grabación en detalle, el [capítulo 7](#k7) la mezcla automática y el [capítulo 12](#k12) la exportación.
@@ -264,19 +276,19 @@ Con un clic derecho en la cabecera de pista o con la rueda dentada accedes a má
 
 - **Renombrar ...**, **Salida** ([sección 8.4](#k8-4)), **Subir**, **Bajar**
 - **Voz de referencia** (solo pistas de voz), combinar o separar en estéreo, **Vista**
-- **Rol:** cambia el rol de la pista, también el de una pista de voz. Si una pista de voz recibe otro rol, se convierte en pista de playout. Esto no es posible con la pista de audio de un vídeo. Solo una pista mono puede convertirse en pista de voz.
+- **Rol:** cambia el rol de la pista, también el de una pista de voz. Si una pista de voz recibe otro rol, se convierte en pista de reproducción. Esto no es posible con la pista de audio de un vídeo. Solo una pista mono puede convertirse en pista de voz.
 - **Duplicar pista**, **Desactivar** o **Activar**, **Ocultar pista**, **Mostrar todas las pistas**, **Altura de pista** ([sección 6.9](#k6-9))
 - **Renderizar en el sitio...** (solo en el modo Manual, [sección 12.11](#k12-11))
-- **Borrar pista**
+- **Eliminar pista**
 
-Las pistas también se pueden mover arrastrando la cabecera de pista. Con Cmd+clic o Shift+clic seleccionas varias pistas. La última pista de voz no se puede borrar. El color de una pista se cambia en el mezclador con un doble clic en el nombre de la pista.
+Las pistas también se pueden mover arrastrando la cabecera de pista. Con Cmd+clic o Shift+clic seleccionas varias pistas. La última pista de voz no se puede eliminar. El color de una pista se cambia en el mezclador con un doble clic en el nombre de la pista.
 
 ### 4.2 Pre-roll, cuenta atrás y post-roll
 
 - **PRE** (pre-roll) determina cuánto tiempo arranca el vídeo antes del punto de grabación. Se puede ajustar de 0 a 10 segundos; el valor por defecto es 4 segundos. Con un doble clic en el número introduces un valor.
 - **POST** (post-roll) determina cuánto tiempo sigue la reproducción tras el final de una grabación en rango.
-- Durante el pre-roll el botón hace una cuenta atrás (por ejemplo "**PRE** 3.2s") y después muestra **STOP REC**. Una nueva pulsación cancela la grabación.
-- **REC durante la reproducción** graba de inmediato en la posición de reproducción, sin salto y sin pre-roll (punch-in en marcha). El pre-roll solo se aplica al arrancar desde parado.
+- Durante el pre-roll el botón hace una cuenta atrás (por ejemplo "**PRE** 3.2s") y después muestra **STOP REC**. Si lo pulsas durante el pre-roll, se cancela. Durante la grabación termina solo la grabación y la reproducción continúa: así puedes entrar y salir varias veces en una misma pasada. La barra espaciadora detiene ambas.
+- **REC durante la reproducción** graba de inmediato en el cursor de reproducción, sin salto y sin pre-roll (punch-in en marcha). El pre-roll solo se aplica al arrancar desde parado.
 - Si se graba sobre una toma existente, la nueva grabación sustituye la parte solapada. Lo que queda antes y después se conserva. Una toma que la nueva grabación cubre por completo no se descarta. Pasa a la lista de tomas ([sección 4.6](#k4-6)).
 
 **Cuenta atrás y streamer:** con un clic derecho en **PRE** eliges cómo se anuncia la entrada.
@@ -294,9 +306,9 @@ La cuenta atrás también se oye en el cue, es decir, en la cabina y en el otro 
 
 Arriba, en la regla, hay una franja para un rango. Este rango sirve tanto para el loop como para la grabación en rango.
 
-- **Crear un rango:** arrastra en la franja vacía. Arrastrar un borde cambia la longitud, arrastrar en el centro desplaza el rango y un doble clic lo borra. El inicio, el final y la duración también se pueden introducir en la barra de navegación.
+- **Crear un rango:** arrastra en la franja vacía. Arrastrar un borde cambia la longitud, arrastrar en el centro desplaza el rango y un doble clic lo elimina. El inicio, el final y la duración también se pueden introducir en la barra de navegación.
 - **LOOP** o la tecla L repite el rango. Si no hay ningún rango, la app usa la sección visible.
-- **Grabar solo en el rango (punch):** un clic derecho en **REC** alterna entre "grabar hasta STOP" y "Grabar en rango". En el segundo caso el rango se muestra en naranja, y la grabación empieza y termina exactamente en sus bordes. Si pulsas REC durante la reproducción antes del rango, la grabación espera a su inicio. Hasta entonces el botón muestra el tiempo de espera (por ejemplo "**PUNCH** 2.5s"). Dentro del rango la grabación empieza de inmediato. Si la posición de reproducción está detrás del rango o justo antes de su final, la reproducción se detiene y la grabación arranca como desde parado, con pre-roll.
+- **Grabar solo en el rango (punch):** un clic derecho en **REC** alterna entre "Grabar hasta STOP" y "Grabar en rango". En el segundo caso el rango se muestra en naranja, y la grabación empieza y termina exactamente en sus bordes. Si pulsas REC durante la reproducción antes del rango, la grabación espera a su inicio. Hasta entonces el botón muestra el tiempo de espera (por ejemplo "**PUNCH** 2.5s"). Dentro del rango la grabación empieza de inmediato. Si el cursor de reproducción está detrás del rango o justo antes de su final, la reproducción se detiene y la grabación arranca como desde parado, con pre-roll.
 
 ### 4.4 Voice Punch
 
@@ -314,13 +326,17 @@ Requisitos: el proyecto está guardado, el prompter está visible, el transporte
 
 | Manejo | Función |
 |---|---|
-| Alt+M o MK + | Poner un marcador en la posición de reproducción |
+| Alt+M o MK + | Poner un marcador en el cursor de reproducción |
 | 1 a 9 | Poner un marcador en el puesto 1 a 9 |
 | Shift+1 a 9 | Saltar al marcador 1 a 9 |
 | Alt+coma, Alt+punto | Al marcador anterior o siguiente |
 | Arrastrar la banderita | Mover el marcador |
 | Clic en el rótulo | Nombrar el marcador |
-| Doble clic en la banderita | Borrar el marcador (se puede deshacer) |
+| Doble clic en la banderita | Eliminar el marcador (se puede deshacer) |
+
+**Marcadores de un archivo:** si un archivo WAV importado contiene marcadores, por ejemplo de una grabadora, la aplicación los coloca en su sitio e indica cuántos son. Deshacer quita primero solo los marcadores, la importación se mantiene.
+
+**Marcas de tiempo para la automatización radiofónica:** un clic derecho en la banderita abre un menú. En **Marca de tiempo para la automatización radiofónica (cart)** eliges qué ocurre en ese punto, por ejemplo «Termina la intro, empieza la voz» o «Iniciar el siguiente elemento». El marcador lleva entonces el identificador como nombre, por ejemplo `INTe`. **Sin marca de tiempo** la retira. La [sección 12.8](#k12-8) explica cómo llegan las marcas de tiempo al archivo.
 
 ### 4.6 Tomas por zona de grabación (lista de tomas)
 
@@ -331,15 +347,15 @@ Con un clic derecho en la toma abres el submenú **Tomas**. Detrás del nombre a
 - Arriba del todo, con una marca, está la toma que suena en ese momento. Debajo siguen las demás tomas de esa zona de grabación.
 - Un clic en otra toma la intercambia por la que suena. La toma elegida pasa a su posición de grabación y la anterior va a la lista. Siempre se intercambia una toma entera.
 - **Valoración** da a la toma que suena de 1 a 5 puntos o **Sin valoración**. Los puntos aparecen en la lista como estrellas detrás del nombre.
-- **Eliminar las demás tomas** borra de la lista las demás tomas de esa zona de grabación. Sus archivos pasan a considerarse sin usar (bandeja de medios, grupo SIN USAR).
+- **Eliminar las demás tomas** elimina de la lista las demás tomas de esa zona de grabación. Sus archivos pasan a considerarse sin usar (bandeja de medios, grupo SIN USAR).
 
 Todas estas acciones se pueden deshacer. La lista de tomas se guarda con el proyecto. Insertar tiempo y Eliminar y desplazar arrastran también las tomas de la lista. Duplicar pista solo copia la toma que suena. Mientras una pista tenga una lista de tomas, no se puede combinar en una pista estéreo ni separar. Para ello, elimina antes las demás tomas.
 
 Si una toma más corta se intercambió por otra más larga, puede quedar un hueco detrás de ella, porque la toma más larga ya había recortado allí la grabación anterior.
 
-## 5 Prompter, Script Editor y ventana de cabina
+## 5 Prompter, editor de guion y ventana de cabina
 
-El prompter muestra el texto durante la grabación y sigue la voz. El Script Editor muestra lo dicho como texto. Allí puedes editar el audio marcando palabras y borrándolas.
+El prompter muestra el texto durante la grabación y sigue la voz. El editor de guion muestra lo dicho como texto. Allí puedes editar el audio marcando palabras y eliminándolas.
 
 ### 5.1 Prompter
 
@@ -350,25 +366,33 @@ Mientras hablas, el reconocimiento de voz de macOS escucha y hace avanzar la lí
 | Manejo | Función |
 |---|---|
 | LANG | Idioma del reconocimiento de voz, independiente del idioma de la app |
-| EDIT / DONE | Editar el texto directamente. Mientras tanto, el reconocimiento de voz se pausa. |
+| EDIT / LISTO | Editar el texto directamente. Mientras tanto, el reconocimiento de voz se pausa. |
 | A- / A+, Cmd+Menos / Cmd+Más / Cmd+0 | Tamaño de letra |
 | Teclas de flecha | Una palabra adelante o atrás |
 | Re Pág, Av Pág | 20 palabras adelante o atrás |
 | Inicio | Al principio del texto |
 | Clic en una palabra | La palabra pasa a ser la línea actual. Si el texto está vinculado a una grabación, la línea de tiempo también salta. |
-| FROM TAKE | Crea un texto de prompter a partir de la transcripción de una grabación |
+| DE LA TOMA | Crea un texto de prompter a partir de la transcripción de una grabación |
 
-### 5.2 Script Editor
+### 5.2 Editor de guion
 
-El Script Editor muestra la transcripción de todas las pistas de voz, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el Script Editor está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **FROM TAKE** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Las pistas de playout no se transcriben.
+El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza en el propio Mac. Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **DE LA TOMA** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Si un proyecto importado ya contiene una transcripción ([sección 3.5](#k3-5)), el editor de guion se abre solo.
+
+**Entrevistas importadas:** un archivo de audio importado tiene al principio "Sin rol", salvo que su nombre contenga una abreviatura como "OT" o "DX". Sin rol no se transcribe. Elige **Sonido directo** con el botón de rol de la cabecera de pista y la pista se transcribe ([sección 7.1](#k7-1)). Las pistas con otros roles, como música, efectos o ambiente, no se transcriben.
 
 - **Transcribir** aparece mientras todavía no haya texto. Si solo falta el texto de algunas tomas, el botón se llama **Transcribir faltantes**.
-- Un clic en una palabra coloca el cursor en la pausa anterior a ella.
+- Un clic en una palabra coloca el cursor de reproducción en la pausa anterior a ella.
 - **Editar el audio:** marca palabras arrastrando y pulsa Supr. La app recorta el audio, coloca los cortes en las pausas más cercanas y cierra el hueco. La operación se puede deshacer en un solo paso. Solo se cortan las pistas de voz (Voz, Sonido directo), también con **Quitar muletillas**. La música, el ambiente y los efectos siguen sin corte; su automatización con los ducks del AUTO MIX, las curvas de grupo y AUX, los marcadores y los capítulos se desplazan con el habla. En un proyecto con vídeo el hueco se mantiene, para que el sonido siga con la imagen.
 - **Mover frases:** marca palabras y pulsa Cmd+X (Cmd+C solo copia). Luego haz clic en la palabra delante de la que deben ir y pulsa Cmd+V. El texto y el sonido se mueven juntos, las pistas de voz abren espacio en ese punto y la música y el ambiente no se tocan. En un proyecto con vídeo no se puede pegar en el texto; pega en la línea de tiempo.
 - **Corregir una palabra:** doble clic en la palabra, cambia el texto y pulsa Return. Solo cambia el texto, no el audio.
+- **Detectar hablantes:** si en una pista se oye a varias personas, haz clic en **Hablantes** y elige **Detectar hablantes** y después el número, de 2 a 6, o **Número desconocido**. Si hay varias pistas con texto, elige primero la pista. La detección se realiza en el propio Mac. Después, el texto indica quién habla, por ejemplo "Hablante 1". Si dos voces se parecen, indica el número exacto.
+- **Cambiar un nombre:** haz clic en el nombre, escribe el nuevo y pulsa Return. El nombre cambia en todo el proyecto. Dos hablantes con el mismo nombre cuentan como una sola persona.
+- **Asignar hablante:** marca palabras, haz clic derecho y elige **Asignar hablante** y después un nombre o **Nuevo hablante**. Así corriges los pasajes en los que la detección se equivocó.
+- **Poner cada hablante en su propia pista** (botón **Hablantes**) reparte la pista por personas. Las pistas nuevas llevan el nombre de los hablantes y adoptan los ajustes de la pista original. Las posiciones en la línea de tiempo no cambian. **Quitar los nombres de los hablantes** retira los nombres de esa pista.
+- Cuando el editor de guion es estrecho, el botón **Hablantes** está oculto. En ese caso, abre el menú con un clic derecho en el texto.
 - **Quitar muletillas** busca muletillas como "eh"; **Buscar texto** encuentra pasajes en la transcripción.
 - **TEXT EXPORT** guarda la transcripción o subtítulos (SRT, VTT, TXT, JSON).
+- **Tapar con pitido** y **Distorsionar voz:** marca palabras y elige el comando con el clic derecho ([sección 6.14](#k6-14)).
 
 Los tiempos de las palabras sirven como orientación. Para cortes muy precisos conviene escuchar el resultado.
 
@@ -399,35 +423,35 @@ La mitad superior y la mitad inferior de una toma reaccionan de forma distinta:
 - Flecha izquierda o derecha desplaza la selección un fotograma; con Shift, un segundo.
 - Una toma con la posición bloqueada no se puede mover ([sección 6.6](#k6-6)).
 
-### 6.2 Cortar, borrar, copiar
+### 6.2 Cortar, eliminar, copiar
 
 | Comando | Atajo de teclado |
 |---|---|
-| Dividir en el cursor o recortar el rango de selección | Cmd+E |
+| Dividir en el cursor de reproducción o recortar el rango de selección | Cmd+E |
 | Cortar | Cmd+X |
 | Copiar, pegar | Cmd+C, Cmd+V |
-| Borrar | Supr o Retroceso |
+| Eliminar | Supr o Retroceso |
 | Duplicar | Cmd+D |
 | Silenciar la toma | M |
 | AutoCut (quitar silencios) | S |
-| Recortar el inicio hasta el cursor, Recortar el final desde el cursor | Q, W |
+| Recortar el inicio hasta el cursor de reproducción, Recortar el final desde el cursor de reproducción | Q, W |
 | Guardar la selección en la bandeja 1 a 9 ([sección 6.11](#k6-11)) | Cmd+Alt+1 a 9 |
 | Deshacer, rehacer | Cmd+Z, Cmd+Shift+Z |
 
 - **Copiar** y **Cortar** actúan sobre un rango de tiempo, si hay uno elegido; si no, sobre todas las tomas seleccionadas. De un rango de tiempo solo se toma el fragmento que está dentro del rango. Varias tomas conservan su posición relativa, también entre varias pistas.
-- **Cortar** y **Eliminar** quitan el fragmento del rango de tiempo. El hueco se queda, nada se desplaza. Si no hay ningún rango de tiempo elegido, Supr borra las tomas seleccionadas.
-- **Pegar** inserta el contenido al principio del rango de tiempo elegido; si no hay ninguno, en la posición de reproducción. La pista de destino es la pista superior del rango de tiempo; si no, la pista seleccionada; si no, la pista de la toma seleccionada. Los contenidos de varias pistas ocupan las pistas visibles de debajo en el mismo orden. Lo pegado sobrescribe lo que hay debajo. Si no hay pistas suficientes, la app avisa "No hay suficientes pistas bajo la pista de destino para pegar".
-- **Q** recorta la toma desde su inicio hasta el cursor, **W** desde el cursor hasta su final. Ambas actúan sobre las tomas seleccionadas bajo el cursor; si no, sobre la toma bajo el cursor en cada pista seleccionada. Sin Shuffle el hueco se mantiene, con Shuffle la pista se desplaza ([sección 6.3](#k6-3)).
+- **Cortar** y **Eliminar** quitan el fragmento del rango de tiempo. El hueco se queda, nada se desplaza. Si no hay ningún rango de tiempo elegido, Supr elimina las tomas seleccionadas.
+- **Pegar** inserta el contenido al principio del rango de tiempo elegido; si no hay ninguno, en el cursor de reproducción. La pista de destino es la pista superior del rango de tiempo; si no, la pista seleccionada; si no, la pista de la toma seleccionada. Los contenidos de varias pistas ocupan las pistas visibles de debajo en el mismo orden. Lo pegado sobrescribe lo que hay debajo. Si no hay pistas suficientes, la app avisa "No hay suficientes pistas bajo la pista de destino para pegar".
+- **Q** recorta la toma desde su inicio hasta el cursor de reproducción, **W** desde el cursor de reproducción hasta su final. Ambas actúan sobre las tomas seleccionadas bajo el cursor de reproducción; si no, sobre la toma bajo el cursor de reproducción en cada pista seleccionada. Sin Shuffle el hueco se mantiene, con Shuffle la pista se desplaza ([sección 6.3](#k6-3)).
 
 Los fragmentos divididos reciben nombres consecutivos, por ejemplo "Take 3-01" y "Take 3-02".
 
-El clic derecho en una toma ofrece, entre otras cosas: **Renombrar ...**, **Reemplazar audio...**, **Exportar clip como archivo...** ([sección 12.10](#k12-10)), **Silenciar**, **Eliminar silencios (AutoCut)**, **Quitar selección**, **Conservar solo la selección**, **Fade / Crossfade (F)**, **Dividir aquí**, **Activar estiramiento - luego arrastra el borde**, los comandos de clip gain ([sección 6.8](#k6-8)), **Tomas** ([sección 4.6](#k4-6)), **Posicionar...**, **Mover a la marca de tiempo original**, **Buscar canales de la grabadora de campo...**, **Bloquear posición**, **Poner el punto de sincronía aquí**, las formas de fundido, **Mover toma**, **Copiar toma** y **Eliminar**. Un clic derecho en un lugar vacío ofrece "Insertar audio aquí...".
+El clic derecho en una toma ofrece, entre otras cosas: **Renombrar ...**, **Reemplazar audio...**, **Exportar región como archivo...** ([sección 12.10](#k12-10)), **Silenciar**, **Eliminar silencios (AutoCut)**, **Quitar selección**, **Conservar solo la selección**, **Fundido / Fundido cruzado (F)**, **Dividir aquí**, **Activar estiramiento - luego arrastra el borde**, los comandos de clip gain ([sección 6.8](#k6-8)), **Tapar con pitido** y **Distorsionar voz** ([sección 6.14](#k6-14)), **Tomas** ([sección 4.6](#k4-6)), **Posicionar...**, **Mover a la marca de tiempo original**, **Buscar canales de la grabadora de campo...**, **Bloquear posición**, **Poner el punto de sincronía aquí**, las formas de fundido, **Mover toma**, **Copiar toma** y **Eliminar**. Un clic derecho en un lugar vacío ofrece "Insertar audio aquí...".
 
 ### 6.3 Rango de tiempo sobre varias pistas
 
 Si arrastras en un lugar libre de una pista, se crea un rango de tiempo. Si al hacerlo arrastras hacia arriba o hacia abajo sobre otras pistas, el rango vale para todas esas pistas. El rango de selección amarillo dentro de una toma también se puede arrastrar sobre otras pistas. Entonces se convierte en un rango de tiempo sobre varias pistas. El rango aparece en amarillo en toda la altura de la pista.
 
-- Un clic corto sin arrastrar solo fija la posición de reproducción.
+- Un clic corto sin arrastrar solo fija el cursor de reproducción.
 - Shift+clic amplía el rango hasta el punto y la pista en que haces clic.
 - Cualquier otro clic anula el rango.
 - Las pistas ocultas no forman parte del rango.
@@ -435,9 +459,9 @@ Si arrastras en un lugar libre de una pista, se crea un rango de tiempo. Si al h
 
 Un clic derecho dentro del rango abre un menú con **Cortar**, **Copiar**, **Eliminar**, **Eliminar y desplazar** e **Insertar tiempo**. Los mismos comandos están en el menú Edición.
 
-**Eliminar y desplazar** quita el rango de tiempo de toda la sesión. Todo lo que hay detrás se desplaza hacia delante, en todas las pistas, aunque el rango solo se haya arrastrado sobre algunas pistas. Se desplazan también las tomas, las curvas de automatización de pistas, grupos, buses AUX, master y VCA, la automatización de plug-ins, los marcadores y los capítulos. Un marcador dentro del rango eliminado pasa a su inicio.
+**Eliminar y desplazar** quita el rango de tiempo de todo el proyecto. Todo lo que hay detrás se desplaza hacia delante, en todas las pistas, aunque el rango solo se haya arrastrado sobre algunas pistas. Se desplazan también las tomas, las curvas de automatización de pistas, grupos, buses AUX, máster y VCA, la automatización de plug-ins, los marcadores y los capítulos. Un marcador dentro del rango eliminado pasa a su inicio.
 
-**Insertar tiempo** es lo contrario. En el borde inicial del rango se inserta silencio con la duración del rango, también para toda la sesión. Las tomas que pasan por el borde inicial se dividen allí y la parte derecha se desplaza hacia atrás. La automatización, los marcadores, los capítulos y las tomas de la lista de tomas se desplazan con ellas.
+**Insertar tiempo** es lo contrario. En el borde inicial del rango se inserta silencio con la duración del rango, también para todo el proyecto. Las tomas que pasan por el borde inicial se dividen allí y la parte derecha se desplaza hacia atrás. La automatización, los marcadores, los capítulos y las tomas de la lista de tomas se desplazan con ellas.
 
 Cada uno de los dos comandos es un solo paso de deshacer. El vídeo no se desplaza; la app lo indica. Si detrás del borde inicial hay tomas con la posición bloqueada, la app no ejecuta el comando y avisa "... regiones bloqueadas se moverían - desbloquéalas primero". Si no hay ningún rango elegido, avisa "Selecciona primero un rango - arrastra sobre las pistas". Un rango de selección amarillo dentro de una toma también cuenta como rango de tiempo.
 
@@ -454,9 +478,10 @@ El menú **Edición** de la barra de menús contiene los mismos comandos que las
 - **Seleccionar todo** selecciona todas las tomas.
 - **Posicionar...**, **Bloquear posición** y **Poner el punto de sincronía en el cursor de reproducción** actúan sobre la toma seleccionada ([sección 6.6](#k6-6)).
 - **Ajustar a la cuadrícula** activa y desactiva la cuadrícula ([sección 6.5](#k6-5)).
+- **Tapar con pitido**, **Distorsionar voz** y **Tapar palabras con pitido...** sustituyen pasajes por un pitido o por una voz distorsionada ([sección 6.14](#k6-14)).
 - **Shuffle** activa y desactiva el modo de edición Shuffle ([sección 6.3](#k6-3)).
-- **Preescuchar el corte** reproduce hasta el rango seleccionado, lo salta y sigue ([sección 6.14](#k6-14)).
-- **Agrupar regiones** y **Desagrupar** unen las regiones seleccionadas o las vuelven a separar ([sección 6.14](#k6-14)).
+- **Preescuchar el corte** reproduce hasta el rango seleccionado, lo salta y sigue ([sección 6.15](#k6-15)).
+- **Agrupar regiones** y **Desagrupar** unen las regiones seleccionadas o las vuelven a separar ([sección 6.15](#k6-15)).
 
 ### 6.5 Cuadrícula y ajuste
 
@@ -465,25 +490,25 @@ En la barra de transporte, detrás de los conmutadores basculantes del zoom, est
 | Entrada                                           | Efecto |
 |---------------------------------------------------|--------|
 | Ajustar                                           | Cuadrícula activada o desactivada |
-| 1 fotograma (25), 1 segundo, 10 segundos, 1 minuto | Valor de cuadrícula. Mover, recortar, rangos de tiempo, cursor de reproducción, marcadores, fundidos y puntos de curva se ajustan a este valor. El número tras "fotograma" es la frecuencia de fotogramas del proyecto. Elegir un valor activa a la vez la cuadrícula. |
-| Ajustar a regiones y marcadores                   | El imán: los bordes de clips, los marcadores, los límites de rango y el cursor de reproducción atraen cuando están cerca, también con la cuadrícula desactivada. |
-| Rejilla relativa (mantener el desfase respecto a la rejilla) | Al mover un clip, salta en pasos de cuadrícula y mantiene su desfase respecto a la cuadrícula. |
+| 1 fotograma (25), 1 segundo, 10 segundos, 1 minuto | Valor de cuadrícula. Mover, recortar, rangos de tiempo, cursor de reproducción, marcadores, fundidos y puntos de curva se ajustan a este valor. El número tras "fotograma" es la velocidad de fotogramas del proyecto. Elegir un valor activa a la vez la cuadrícula. |
+| Ajustar a regiones y marcadores                   | El imán: los bordes de región, los marcadores, los límites de rango y el cursor de reproducción atraen cuando están cerca, también con la cuadrícula desactivada. |
+| Cuadrícula relativa (mantener el desfase respecto a la cuadrícula) | Al mover una región, esta salta en pasos de cuadrícula y mantiene su desfase respecto a la cuadrícula. |
 
-De fábrica, la cuadrícula está desactivada y el imán activado. Con la tecla Alt pulsada arrastras libremente. Si una toma tiene un punto de sincronía, al moverla se ajusta el punto de sincronía y no el inicio de la toma. El ajuste se guarda con el proyecto; los proyectos de versiones anteriores se comportan como antes.
+De fábrica, la cuadrícula está desactivada y el imán activado. Con la tecla Alt pulsada arrastras libremente. Al estirar es al revés: el borde se mueve libremente y con Alt se ajusta. Si una toma tiene un punto de sincronía, al moverla se ajusta el punto de sincronía y no el inicio de la toma. El ajuste se guarda con el proyecto; los proyectos de versiones anteriores se comportan como antes.
 
 ### 6.6 Posicionar, bloquear posición, punto de sincronía y hora original
 
 **Posicionar:** con un clic derecho en la toma y **Posicionar...**, o con Edición \> **Posicionar...**, abres la ventana "Posicionar región". En **Inicio** introduce la nueva posición en el formato del contador de posición y confirma con **Aceptar**. Si la toma tiene un punto de sincronía, aparece además el campo **Punto de sincronía**. Si cambias este campo, el punto de sincronía queda después en el tiempo introducido. La toma posicionada sobrescribe lo que hay debajo en el nuevo lugar.
 
-**Hora original (marca de tiempo BWF):** un archivo WAV o BWF importado con marca de tiempo recuerda la hora del día en que se grabó su primera muestra. El archivo se coloca como hasta ahora en la posición de reproducción.
+**Hora original (marca de tiempo BWF):** un archivo WAV o BWF importado con marca de tiempo recuerda la hora del día en que se grabó su primera muestra. El archivo se coloca como hasta ahora en el cursor de reproducción.
 
 - La ventana "Posicionar región" muestra entonces "Marca de tiempo original:" con la hora. El botón **Hora original** lleva la toma allí.
 - En el menú del clic derecho de la toma aparece **Mover a la marca de tiempo original**.
-- La posición se calcula a partir del timecode inicial del proyecto (botón **PROYECTO...**, [sección 15.3](#k15-3)). Si la marca de tiempo está antes del inicio del proyecto, la app avisa "La marca de tiempo original está antes del inicio del proyecto." y la opción aparece en gris.
+- La posición se calcula a partir del código de tiempo inicial del proyecto (botón **PROYECTO...**, [sección 15.3](#k15-3)). Si la marca de tiempo está antes del inicio del proyecto, la app avisa "La marca de tiempo original está antes del inicio del proyecto." y la opción aparece en gris.
 
 **Bloquear posición:** **Bloquear posición** en el menú del clic derecho o en el menú Edición bloquea la posición temporal de la toma. Delante del nombre aparece un candado. Una toma bloqueada no se puede arrastrar, ni mover con las flechas, ni posicionar, ni mover a la hora original. Eliminar y desplazar, Insertar tiempo y Reconform no se ejecutan mientras haya tomas bloqueadas que tendrían que moverse. Otro clic en **Bloquear posición** quita el bloqueo. Si hay varias tomas seleccionadas y una de ellas está libre, el comando del menú Edición las bloquea todas. Si todas están bloqueadas, las libera todas.
 
-**Punto de sincronía:** el punto de sincronía marca un punto concreto de la toma, por ejemplo el arranque de una palabra. Ponlo con un clic derecho en el lugar deseado y **Poner el punto de sincronía aquí** o con Edición \> **Poner el punto de sincronía en el cursor de reproducción**. En el segundo caso, la posición de reproducción tiene que estar dentro de la toma. El punto de sincronía aparece como una línea vertical con un triángulo en el borde superior. Se queda en su lugar del audio aunque recortes la toma. Puedes quitarlo con un clic derecho y **Quitar el punto de sincronía**.
+**Punto de sincronía:** el punto de sincronía marca un punto concreto de la toma, por ejemplo el arranque de una palabra. Ponlo con un clic derecho en el lugar deseado y **Poner el punto de sincronía aquí** o con Edición \> **Poner el punto de sincronía en el cursor de reproducción**. En el segundo caso, el cursor de reproducción tiene que estar dentro de la toma. El punto de sincronía aparece como una línea vertical con un triángulo en el borde superior. Se queda en su lugar del audio aunque recortes la toma. Puedes quitarlo con un clic derecho y **Quitar el punto de sincronía**.
 
 Posicionar, bloquear y el punto de sincronía se pueden deshacer y se guardan con el proyecto.
 
@@ -498,25 +523,25 @@ Posicionar, bloquear y el punto de sincronía se pueden deshacer y se guardan co
 
 Abajo a la izquierda de cada toma hay un pequeño control. Arrastrarlo hacia arriba o hacia abajo sube o baja el volumen de toda la toma; con Shift, en pasos finos. Un doble clic restablece la corrección.
 
-En la línea de clip gain de la toma pones puntos con un clic, los arrastras al nivel deseado y los borras con un doble clic. Así se pueden subir o bajar palabras sueltas. La línea de AUTO MIX y tu propia corrección se superponen como dos capas. Con un clic derecho en la toma, **Restablecer corrección de clip gain** restablece tu propia corrección y **Quitar clip gain de AUTO MIX** quita la capa de AUTO MIX.
+En la línea de clip gain de la toma pones puntos con un clic, los arrastras al nivel deseado y los eliminas con un doble clic. Así se pueden subir o bajar palabras sueltas. La línea de AUTO MIX y tu propia corrección se superponen como dos capas. Con un clic derecho en la toma, **Restablecer corrección de clip gain** restablece tu propia corrección y **Quitar clip gain de AUTO MIX** quita la capa de AUTO MIX.
 
-**Normalizar ganancia de clip:** con un clic derecho y **Normalizar ganancia de clip...** llevas una toma a un valor objetivo.
+**Normalizar clip gain:** con un clic derecho y **Normalizar clip gain...** llevas una toma a un valor objetivo.
 
 1.  Elige el **Método**: **Pico (dBFS)** o **Sonoridad (LUFS)**.
 2.  En **Objetivo**, introduce el valor entre -60 y 0. Se proponen -1 dBFS o -23 LUFS. Después, la ventana propone el último valor usado.
 3.  Si la toma en la que has hecho clic forma parte de una selección de varias tomas, el comando actúa sobre todas. En **Modo** eliges entonces **Cada región por separado** o **Todas las regiones juntas**. Juntas cambia todas las tomas en la misma cantidad y se conserva su relación de volumen.
 4.  Confirma con **Aceptar**.
 
-La toma se mide tal como suena antes del channel strip y del fader, es decir, con la línea de clip gain. Los fundidos no cuentan. El resultado se escribe como corrección propia, aparece después en el control y se puede deshacer o quitar con **Restablecer corrección de clip gain**. El AUTO MIX la respeta. Las tomas en silencio o demasiado cortas para una medición de sonoridad se omiten. Si el margen de la línea de clip gain no alcanza, la app avisa "limitado por el rango de ganancia de clip".
+La toma se mide tal como suena antes del channel strip y del fader, es decir, con la línea de clip gain. Los fundidos no cuentan. El resultado se escribe como corrección propia, aparece después en el control y se puede deshacer o quitar con **Restablecer corrección de clip gain**. El AUTO MIX la respeta. Las tomas en silencio o demasiado cortas para una medición de sonoridad se omiten. Si el margen de la línea de clip gain no alcanza, la app avisa "limitado por el rango de clip gain".
 
-El menú solo aparece en la vista de forma de onda de la pista. En la vista Volume, el clic derecho solo ofrece restablecer la automatización.
+El menú solo aparece en la vista de forma de onda de la pista. En la vista Volumen, el clic derecho solo ofrece restablecer la automatización.
 
 ### 6.9 Duplicar, ocultar y desactivar pistas, altura de pista
 
 Los siguientes comandos están en el menú del clic derecho de la cabecera de pista.
 
 - **Duplicar pista** crea justo debajo de la pista una copia con todos los ajustes y todas las tomas. La copia se llama como el original con ".dup" al final. La lista de tomas no se copia.
-- **Desactivar** silencia la pista en la reproducción, en la exportación y en el AUTO MIX. La pista se oscurece y lleva el rótulo "DESACTIVADA". Una pista desactivada no se puede preparar para grabar. **Activar** lo deshace. Ambos se pueden deshacer también con Cmd+Z.
+- **Desactivar** silencia la pista en la reproducción, en la exportación y en el AUTO MIX. La pista se oscurece y lleva el rótulo "DESACTIVADA". Una pista desactivada no se puede armar. **Activar** lo deshace. Ambos se pueden deshacer también con Cmd+Z.
 - **Ocultar pista** quita la pista de la línea de tiempo. Sigue sonando. Bajo la pista anterior, una línea azul indica que allí hay una pista oculta. **Mostrar todas las pistas** las vuelve a mostrar. Entre paréntesis aparece cuántas pistas están ocultas.
 - **Altura de pista** ajusta la altura de esa pista: **Pequeña**, **Medio**, **Grande** o **Muy grande**. **Altura común** vuelve a seguir la altura de todas las pistas ([sección 6.10](#k6-10)).
 
@@ -539,17 +564,17 @@ Bajo las pistas se puede mostrar el carril **Curva de sonoridad**, que muestra l
 
 ### 6.11 Bandeja de medios
 
-**MEDIA** en la barra superior abre la bandeja de medios (lista de clips). Contiene todo el material del proyecto en los grupos IMPORTADO, SONIDO DEL VÍDEO, GRABACIONES y SIN USAR.
+**MEDIOS** en la barra superior abre la bandeja de medios (lista de medios). Contiene todo el material del proyecto en los grupos IMPORTADO, SONIDO DEL VÍDEO, GRABACIONES y SIN USAR.
 
 - **IMPORT** trae archivos a la bandeja, pero todavía no a una pista. Los formatos posibles son WAV, BWF, AIFF, FLAC, OGG, MP3, M4A, AAC y CAF. Los archivos importados conservan su nombre original.
 - **Preescucha:** deja el puntero del ratón un momento sobre una fila o usa las teclas de flecha. La barra espaciadora inicia y detiene; Esc termina.
-- **Colocar:** un doble clic coloca el archivo en la posición de reproducción de la pista seleccionada. También puedes arrastrar el archivo a la línea de tiempo.
+- **Colocar:** un doble clic coloca el archivo en el cursor de reproducción de la pista seleccionada. También puedes arrastrar el archivo a la línea de tiempo.
 - Las regiones aparecen sangradas debajo de su archivo. Un clic muestra la región en la línea de tiempo; al arrastrar se coloca solo esa región.
-- **Con clic derecho:** Importar a la pista seleccionada, Mostrar en el Finder, Quitar de la lista de clips, Quitar material sin usar.
+- **Con clic derecho:** Importar a la pista seleccionada, Mostrar en el Finder, Quitar de la lista de medios, Quitar material sin usar.
 
-**Bandeja 1 a 9 y favoritos:** Cmd+Alt+1 a 9 (también Edición \> **Guardar la selección en la bandeja**) guarda la selección de la línea de tiempo como copia en la bandeja 1 a 9, igual que copiar: un clip, varios clips o un rango en varias pistas. El original se mantiene, y el portapapeles también. Las bandejas están arriba en la mediateca. Un doble clic inserta la entrada en el cabezal a partir de la pista seleccionada y sigue el botón **SHUFFLE** como pegar; deshacer la retira en un paso. Clic derecho: Insertar en el cabezal, Cambiar nombre, Añadir a favoritos, Quitar de la bandeja. Un clic derecho en el encabezado cambia el nombre del grupo. Solo se guarda el fragmento, con nombre, nivel, fundidos, corrección de ganancia de clip y texto, dentro del proyecto. Los **FAVORITOS** están disponibles en todos los proyectos; un favorito eliminado se lleva sus archivos. Las entradas de la bandeja no se pueden arrastrar a la línea de tiempo.
+**Bandeja 1 a 9 y favoritos:** Cmd+Alt+1 a 9 (también Edición \> **Guardar la selección en la bandeja**) guarda la selección de la línea de tiempo como copia en la bandeja 1 a 9, igual que copiar: una región, varias regiones o un rango en varias pistas. El original se mantiene, y el portapapeles también. Las bandejas están arriba en la bandeja de medios. Un doble clic inserta la entrada en el cursor de reproducción a partir de la pista seleccionada y sigue el botón **SHUFFLE** como pegar; deshacer la retira en un paso. Clic derecho: Insertar en el cursor de reproducción, Renombrar, Añadir a favoritos, Quitar de la bandeja. Un clic derecho en el encabezado cambia el nombre del grupo. Solo se guarda el fragmento, con nombre, nivel, fundidos, corrección de clip gain y texto, dentro del proyecto. Los **FAVORITOS** están disponibles en todos los proyectos; un favorito eliminado se lleva sus archivos. Las entradas de la bandeja no se pueden arrastrar a la línea de tiempo.
 
-Sin la bandeja también es posible: selecciona una pista y pulsa la tecla I. El archivo elegido se inserta en la posición de reproducción.
+Sin la bandeja también es posible: selecciona una pista y pulsa la tecla I. El archivo elegido se inserta en el cursor de reproducción.
 
 ### 6.12 Buscar canales de la grabadora de campo
 
@@ -560,7 +585,7 @@ En reportajes y documentales, a menudo una grabadora de campo graba junto a la c
 3.  Se encuentran los archivos WAV y BWF cuyo tiempo de grabación cubre al menos la mitad de la toma. La ventana "Canales de la grabadora de campo" muestra por archivo el nombre con cinta, escena y toma y, debajo, una casilla por canal con el nombre del canal tomado del archivo. Si falta un nombre, aparece "archivo canal 1", etc.
 4.  Marca los canales que quieras y haz clic en **Crear pistas**.
 
-Cada canal elegido se convierte en una pista mono justo debajo de la pista de la toma. Su clip cubre exactamente el periodo de la toma y queda alineado con ella con precisión de muestra. El audio se guarda con el proyecto. Todo ello es un solo paso de deshacer. Los archivos con una frecuencia de muestreo distinta de la del proyecto se omiten con un aviso. Si la app no encuentra ningún archivo adecuado, avisa "Ningún archivo de la grabadora cubre esta región".
+Cada canal elegido se convierte en una pista mono justo debajo de la pista de la toma. Su región cubre exactamente el periodo de la toma y queda alineada con ella con precisión de muestra. El audio se guarda con el proyecto. Todo ello es un solo paso de deshacer. Los archivos con una frecuencia de muestreo distinta de la del proyecto se omiten con un aviso. Si la app no encuentra ningún archivo adecuado, avisa "Ningún archivo de la grabadora cubre esta región".
 
 ### 6.13 Reconform: adaptar el proyecto a un montaje modificado
 
@@ -571,7 +596,7 @@ Si el montaje de imagen cambia después de haber grabado, Reconform adapta el pr
 3.  La ventana "Reconform" resume los cambios: cuántos eventos de imagen tienen ambas versiones, cuántos tramos se mueven y cuántos de ellos cambian de orden, cuánto se ha eliminado del montaje y cuántos puntos son nuevos.
 4.  Haz clic en **Aplicar** o cierra sin cambios con **Cancelar**.
 
-La asignación se hace mediante el material de origen: cinta, nombre del clip y timecode de origen. Por eso las escenas acortadas, alargadas, borradas, insertadas y reordenadas se tratan igual.
+La asignación se hace mediante el material de origen: cinta, nombre del clip y código de tiempo de origen. Por eso las escenas acortadas, alargadas, eliminadas, insertadas y reordenadas se tratan igual.
 
 - Las tomas, la automatización de todas las pistas y buses, los marcadores y los capítulos se mueven con su imagen al nuevo lugar.
 - Las tomas que están sobre un punto de corte modificado se dividen allí.
@@ -579,22 +604,40 @@ La asignación se hace mediante el material de origen: cinta, nombre del clip y 
 - Cada punto nuevo del montaje recibe un marcador "Nuevo en el montaje". Allí hay que volver a grabar la locución.
 - El audio del montaje, es decir, el audio del vídeo y las pistas del archivo de vídeo, no se mueve. Carga después la nueva versión del vídeo y su audio se volverá a cargar.
 
-Después, la app indica cuántos clips se han movido, dividido y eliminado y cuántos marcadores son nuevos. Reconform es un único paso de deshacer.
+Después, la app indica cuántas regiones se han movido, dividido y eliminado y cuántos marcadores son nuevos. Reconform es un único paso de deshacer.
 
-Requisitos: el timecode inicial y la frecuencia de imagen del proyecto encajan con la EDL (botón **PROYECTO...**). Si los tiempos no encajan, la app avisa "Los tiempos de la EDL no encajan con el timecode inicial del proyecto - compruébalo en la ventana del proyecto". Si hay tomas con la posición bloqueada en el camino, Reconform se interrumpe con un aviso. Durante una grabación o al guardar, Reconform no es posible. Todavía no se admite un archivo AAF como entrada.
+Requisitos: el código de tiempo inicial y la velocidad de fotogramas del proyecto encajan con la EDL (botón **PROYECTO...**). Si los tiempos no encajan, la app avisa "Los tiempos de la EDL no encajan con el código de tiempo inicial del proyecto - compruébalo en la ventana del proyecto". Si hay tomas con la posición bloqueada en el camino, Reconform se interrumpe con un aviso. Durante una grabación o al guardar, Reconform no es posible. Todavía no se admite un archivo AAF como entrada.
 
-### 6.14 Preescuchar el corte y agrupar regiones
+### 6.14 Tapar pasajes con pitido y distorsionar la voz
 
-**Preescuchar el corte:** seleccione lo que quiere cortar: un rango de tiempo sobre las pistas, o una o varias regiones. Pulse **Alt+Espacio** o elija Edición \> **Preescuchar el corte**. La reproducción empieza el tiempo PRE antes del rango ([sección 4.2](#k4-2)), salta el rango y sigue hasta que la detenga. Todas las pistas saltan. Así oye cómo suena el corte antes de hacerlo. El proyecto no cambia. Si la reproducción ya está en marcha, vuelve a empezar antes del rango.
+Puedes sustituir palabras sueltas o pasajes enteros por un pitido o reproducirlos con una voz distorsionada. La app corta el pasaje y coloca una región nueva en su lugar. La duración y la posición no cambian. Cmd+Z deshace el paso.
 
-**Agrupar regiones:** seleccione al menos dos regiones, también en pistas distintas (Cmd+clic), y pulse **Cmd+G** o elija Edición \> **Agrupar regiones**. Delante del nombre de cada región del grupo aparecen dos eslabones. Un clic en una región del grupo selecciona todo el grupo. Actúan entonces sobre todas las regiones del grupo:
+1.  Selecciona el pasaje: palabras en el editor de guion, un rango de tiempo o una o varias tomas en la línea de tiempo.
+2.  Elige **Tapar con pitido** o **Distorsionar voz** con el clic derecho. Para una selección en la línea de tiempo, los mismos comandos están en el menú **Edición**.
 
-- Mover, copiar, pegar, borrar, desplazar y situar (spot)
+**Distorsionar voz** ofrece seis sonidos: **Más grave**, **Más aguda**, **Intensa**, **Dos voces**, **Robot** y **Susurro**.
+
+**Tapar palabras con pitido...** busca palabras en la transcripción. Escribe una o varias, separadas por comas. La lista muestra todas las coincidencias con su tiempo y su contexto; un clic en una línea salta a ese punto. Las palabras completas están marcadas, las partes de palabras no. Solo el botón de abajo a la derecha sustituye los pasajes marcados. El comando necesita una transcripción ([sección 5.2](#k5-2)).
+
+En la transcripción, un pasaje con pitido aparece como `[Beep]`, también en los subtítulos y textos exportados. En AAF y AES31, el pasaje sustituido queda en silencio en el archivo de audio incluido.
+
+Ten en cuenta dos puntos si un pasaje debe permanecer en secreto:
+
+- La grabación original se queda en la carpeta del proyecto. En ese caso entrega la exportación, no el proyecto.
+- Una voz distorsionada es más difícil de reconocer, pero no es anónima. La forma de hablar, el acento y la elección de palabras se mantienen.
+
+### 6.15 Preescuchar el corte y agrupar regiones
+
+**Preescuchar el corte:** selecciona lo que quieres cortar: un rango de tiempo sobre las pistas, o una o varias regiones. Pulsa **Alt+Espacio** o elige Edición \> **Preescuchar el corte**. La reproducción empieza el tiempo PRE antes del rango ([sección 4.2](#k4-2)), salta el rango y sigue hasta que la detengas. Todas las pistas saltan. Así oyes cómo suena el corte antes de hacerlo. El proyecto no cambia. Si la reproducción ya está en marcha, vuelve a empezar antes del rango.
+
+**Agrupar regiones:** selecciona al menos dos regiones, también en pistas distintas (Cmd+clic), y pulsa **Cmd+G** o elige Edición \> **Agrupar regiones**. Delante del nombre de cada región del grupo aparecen dos eslabones. Un clic en una región del grupo selecciona todo el grupo. Actúan entonces sobre todas las regiones del grupo:
+
+- Mover, copiar, pegar, eliminar, desplazar y posicionar
 - Recortar y alargar en el borde, fundidos: todas las regiones cambian en la misma cantidad
-- Dividir (Cmd+E): se dividen todas las regiones bajo el cursor. Lo que queda a la derecha del corte forma un grupo propio.
+- Dividir (Cmd+E): se dividen todas las regiones bajo el cursor de reproducción. Lo que queda a la derecha del corte forma un grupo propio.
 - Bloquear la posición y silenciar (M)
 
-Una copia pegada de un grupo vuelve a ser un grupo. **Cmd+Mayús+G** o Edición \> **Desagrupar** disuelve el grupo de la selección. Agrupar y desagrupar se pueden deshacer y se guardan con el proyecto.
+Una copia pegada de un grupo vuelve a ser un grupo. **Cmd+Shift+G** o Edición \> **Desagrupar** disuelve el grupo de la selección. Agrupar y desagrupar se pueden deshacer y se guardan con el proyecto.
 
 ## 7 Modo Assist y AUTO MIX
 
@@ -602,7 +645,7 @@ En el modo Assist, la app se encarga de la mezcla. **AUTO MIX** (o Cmd+M) proces
 
 ### 7.1 Preparación: perfil, estilo de mezcla y roles
 
-En **PROYECTO...** \> Perfil de sonoridad fijas para qué norma entregas. El perfil determina solo la entrega: la sonoridad objetivo, el pico máximo admisible (true peak) y la normalización. Cómo suena la mezcla lo determina el estilo de mezcla (ver más abajo).
+En **PROYECTO...** \> Perfil de sonoridad eliges la norma para la que entregas. El perfil determina solo la entrega: la sonoridad objetivo, el pico máximo admisible (true peak) y la normalización. Cómo suena la mezcla lo determina el estilo de mezcla (ver más abajo).
 
 | Grupo | Perfil | Sonoridad | True peak |
 |---|---|---|---|
@@ -624,37 +667,39 @@ En **PROYECTO...** \> Perfil de sonoridad fijas para qué norma entregas. El per
 | Tráiler / promo | TRÁILER |
 | Documental | DOCU |
 | Deporte / comentario | DEPORTE |
-| Pódcast / tertulia | PÓDCAST |
+| Podcast / tertulia | PODCAST |
 | Audiolibro / radioteatro | AUDIOLIBRO |
 
-El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, el locutor queda más denso por encima y, bajo el locutor, la música solo cede en su rango de frecuencias. Los graves y los medios bajos se mantienen. Para ello, el AUTO MIX crea el bus AUX "Clave del locutor" y equipa las pistas de música y ambiente con bandas de EQ dinámicas que lo escuchan ([sección 8.6](#k8-6)).
+El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, y la voz queda por encima, pero a menor distancia.
+
+Con **Reportaje / magacín** y **Tráiler / promo**, AUTO MIX baja la música y el ambiente por debajo de la voz y el sonido directo de dos maneras. Una curva de volumen reduce el nivel y unas bandas de EQ dinámicas bajan además el rango de frecuencias de la voz. Por eso los graves bajan menos que los medios. Las bandas escuchan el bus AUX "Key de voz", que AUTO MIX crea para ello ([sección 8.6](#k8-6)). Con los demás estilos de mezcla solo actúa la curva de volumen.
 
 **Estilo de mezcla propio:** si un estilo de mezcla te sirve en lo esencial, pero corriges los mismos faders después de cada AUTO MIX, guarda esa corrección como estilo de mezcla propio. Solo conserva las relaciones de nivel entre los roles, no el sonido: el ecualizador, el compresor y el resto del procesado siguen viniendo de los roles y del estilo de mezcla en el que se basa.
 
 1. Elige el estilo de mezcla más cercano a lo que buscas y haz clic en **AUTO MIX**.
-2. Mueve los faders hasta que el equilibrio sea el correcto, por ejemplo locutor y sonido directo +2,5 dB, efectos −2 dB.
+2. Mueve los faders hasta que el equilibrio sea el correcto, por ejemplo voz y sonido directo +2,5 dB, efectos -2 dB.
 3. Haz clic en el botón del estilo de mezcla y elige **Guardar como estilo de mezcla propio...**. La ventana muestra para cada rol la media de sus faders; ahí todavía puedes cambiar los valores. Escribe un nombre y haz clic en **Guardar**.
 
 En el modo Assist, los faders retroceden después ese valor, normalmente hasta 0: esa parte está ahora en el estilo de mezcla y AUTO MIX la aplica. En el modo Manual los faders se quedan donde están; el estilo de mezcla propio se aplica en el próximo AUTO MIX en el modo Assist.
 
-Los estilos de mezcla propios aparecen en **Estilos de mezcla propios** en la lista del botón junto a **AUTO MIX** y en **PROYECTO...**, en la fila **Estilo de mezcla**. El botón muestra entonces su nombre. El proyecto guarda una copia de los valores y por eso suena igual en otro ordenador. **Mostrar estilos de mezcla propios en el Finder** abre la carpeta con los archivos; desde ahí puedes pasarlos a otro ordenador o eliminarlos. Si guardas con un nombre que ya existe, la app pregunta si debe reemplazarlo.
+Los estilos de mezcla propios aparecen en **Estilos de mezcla propios** en la lista del botón junto a **AUTO MIX** y en **PROYECTO...**, en la fila **Estilo de mezcla**. El botón muestra entonces el nombre del estilo elegido. El proyecto guarda una copia de los valores y por eso suena igual en otro ordenador. **Mostrar estilos de mezcla propios en el Finder** abre la carpeta con los archivos; desde ahí puedes pasarlos a otro ordenador o eliminarlos. Si guardas con un nombre que ya existe, la app pregunta si debe reemplazarlo.
 
 Los proyectos guardados con los antiguos perfiles Trailer, Documental, Deportes, Podcast o Audiolibro se abren con el perfil de sonoridad y el estilo de mezcla correspondientes.
 
 Además, cada pista necesita un rol. El rol indica al automatismo qué hay en la pista. Lo eliges con el botón de rol de la cabecera de pista o en el mezclador.
 
-| Rol | Abreviatura | Nivel respecto al locutor | Procesamiento del automatismo |
+| Rol | Abreviatura | Nivel respecto a la voz | Procesamiento del automatismo |
 |---|---|---|---|
-| Voz | LOC | Nivel de referencia | La voz se procesa y se nivela |
-| Sonido directo | OT | igual de alto (0 LU) | Se nivela respecto al locutor, cadena de voz propia |
-| Música | MUS | 4 LU más bajo | Se baja bajo el locutor y el sonido original |
-| Efectos | FX | 4 LU más bajo | Se baja |
-| Ambiente | ATMO | 16 LU más bajo | Se baja |
-| Estadio | STAD | 5 LU más bajo | Se compensan los saltos de nivel, pero la pista nunca se baja |
+| Voz | VOZ | Nivel de referencia | La voz se procesa y se nivela |
+| Sonido directo | SD | igual de alto (0 LU) | Se nivela respecto a la voz, con cadena de voz propia |
+| Música | MUS | 4 LU más bajo | Se baja por debajo de la voz y el sonido directo |
+| Efectos | FX | 4 LU más bajo | Se bajan |
+| Ambiente | AMB | 14 LU más bajo | Se baja |
+| Estadio | EST | 5 LU más bajo | Se compensan los saltos de nivel, pero la pista nunca se baja |
 | Premezcla IT | IT | sin cambios | Para una premezcla terminada procedente del montaje; se comporta como "Sin rol" |
 | Sin rol | ROL | sin cambios | Sin procesamiento |
 
-Las pistas nuevas tienen el rol Voz. Una pista de playout mono se convierte en pista de voz con la opción de menú "Voz - convertir en pista de voz".
+Las pistas nuevas tienen el rol Voz. Una pista de reproducción mono se convierte en pista de voz con la opción de menú "Voz - convertir en pista de voz". Sin pista de voz, manda el sonido directo: la música y el ambiente bajan entonces por debajo de él. Donde no suena música, el ambiente queda un poco más alto.
 
 ### 7.2 Iniciar AUTO MIX
 
@@ -663,7 +708,7 @@ Las pistas nuevas tienen el rol Voz. Una pista de playout mono se convierte en p
 3.  Una ventana de progreso muestra los distintos pasos: preparar, preparar la voz, compresión y nivel, timbre, cama y ducking, sonoridad. Con **Cancelar** detienes el proceso en cualquier momento.
 4.  Después reproduces la mezcla terminada con **PLAY**.
 
-Antes del cálculo, en el modo Assist la app pone todos los faders del mezclador a 0 dB. Esto se puede deshacer. Si ya se han puesto puntos de automatización propios en pistas de playout, la app pregunta: **Recalcular**, **Mantener la mía** o **Cancelar**.
+Antes del cálculo, en el modo Assist la app pone a 0 dB los faders de todas las pistas, grupos y VCA. Esto se puede deshacer. Si ya se han puesto puntos de automatización propios en pistas de reproducción, la app pregunta: **Recalcular**, **Mantener las mías** o **Cancelar**.
 
 **AUTO MIX** no se inicia durante una grabación ("No durante la grabación."), con el solo activo ("Desactiva **SOLO** antes de AUTO MIX.") ni en el modo Manual. En el modo Manual, en su lugar, normaliza la exportación.
 
@@ -675,22 +720,22 @@ Todas las decisiones del automatismo se pueden ver y cambiar:
 - **Ducking como automatización de volumen:** la bajada de la música y el ambiente bajo el habla figura como curva en la automatización de volumen de cada pista.
 - **Valores en el channel strip:** el EQ, el compresor, el de-esser y los demás módulos tienen los valores calculados. Clic derecho en un botón \> **Ver...** muestra el módulo bloqueado con esos valores.
 
-La música, los efectos, el ambiente y el sonido original tienen cada uno su propia protección de picos. Solo actúa si el archivo final superaría de otro modo el límite de true peak del perfil. Así, un golpe fuerte en la música ya no hunde toda la cama.
+La música, los efectos, el ambiente y el sonido directo tienen cada uno su propia protección de picos. Solo actúa si el archivo final superaría de otro modo el límite de true peak del perfil. Así, un golpe fuerte en la música ya no hunde toda la cama.
 
 Si **AUTO MIX** se ilumina en azul, la mezcla guardada ya no corresponde al proyecto, por ejemplo tras una grabación nueva o un corte. Pulsa entonces el botón de nuevo.
 
-Los proyectos de la versión 1.6 necesitan un nuevo **AUTO MIX**, porque la cadena de señal ha cambiado en la versión 2.0.
+Después de actualizar la app, **AUTO MIX** puede iluminarse en azul incluso en un proyecto sin cambios, porque el cálculo ha cambiado. Pulsa entonces el botón de nuevo.
 
 ### 7.4 Opciones de ajuste en el modo Assist
 
-- Los faders de las pistas se pueden mover. Los faders del grupo VOICE y del master son fijos en el modo Assist (indicación **FIXED**).
+- Los faders de las pistas se pueden mover. Los faders del grupo VOICE y del máster son fijos en el modo Assist (indicación **FIXED**).
 - Los botones del channel strip solo activan y desactivan módulos. El ajuste de los módulos lo hace el automatismo.
 - Las ranuras de insert para plug-ins son visibles, pero solo se activan en el modo Manual.
 - Las salidas, los envíos, los grupos y los buses AUX se pueden ver, pero solo se cambian en el modo Manual.
 
 Quien quiera mezclar por sí mismo pasa al modo Manual con **MANUAL**. La mezcla de AUTO MIX se adopta por completo como punto de partida ([capítulo 8](#k8)).
 
-## 8 Modo Manual: mezclador, channel strip, grupos, master
+## 8 Modo Manual: mezclador, channel strip, grupos, máster
 
 En el modo Manual, voyzSESSION PRO es una DAW completa y mezclas tú mismo. La app no modifica ningún fader, la escucha suena sin procesamiento adicional y la exportación escribe en el archivo exactamente lo que oyes.
 
@@ -706,17 +751,17 @@ Flujo habitual: grabar en el modo Assist y ejecutar **AUTO MIX**, y después pas
 | Botones del channel strip | solo activar/desactivar | activar/desactivar, abre el módulo para editarlo |
 | Ranuras de insert (plug-ins) | visibles, inactivas | activas |
 | Automatización | desactivada (indicación AUTO en gris) | Read, Touch, Latch, Write, Trim |
-| Faders de VOICE y del master | fijos (indicación FIXED) | libres |
+| Faders de VOICE y del máster | fijos (indicación FIXED) | libres |
 | Salidas, envíos, grupos, AUX | ver | editar |
 | Polaridad (Ø) y BYP | visibles, no se pueden usar | se pueden usar |
 | Saturate y reverberación | no se oyen | se oyen |
 | Normalización | siempre, mediante AUTO MIX | solo con la casilla "Normalizar" de la ventana de exportación |
 
-Si la mezcla satura en el modo Manual, un limitador en la salida protege el oído. La app avisa entonces de que la exportación recortaría (clipping). En ese caso, baja el fader del master o marca la casilla "Normalizar" al exportar.
+Si la mezcla satura en el modo Manual, un limitador en la salida protege el oído. La app avisa entonces de que la exportación saturaría. En ese caso, baja el fader del máster o marca la casilla "Normalizar" al exportar.
 
 ### 8.2 Mezclador
 
-El mezclador se abre con **MIXER** en la barra superior. De izquierda a derecha están las pistas, los grupos (primero VOICE e IT, luego los tuyos), los buses AUX y los VCA. Esta zona se puede desplazar lateralmente. A la derecha están fijos el master y el channel strip CUE.
+El mezclador se abre con **MIXER** en la barra superior. De izquierda a derecha están las pistas, los grupos (primero VOICE e IT, luego los tuyos), los buses AUX y los VCA. Esta zona se puede desplazar lateralmente. A la derecha están fijos el máster y el channel strip CUE.
 
 Cada pista tiene un channel strip con las siguientes zonas, de arriba abajo:
 
@@ -729,7 +774,7 @@ Cada pista tiene un channel strip con las siguientes zonas, de arriba abajo:
 7.  **PAN:** posición en la imagen estéreo; en pistas estéreo, **BAL**
 8.  **LINK** y **VCA** ([sección 8.7](#k8-7))
 9.  Fader con medidor de nivel, rango de menos infinito a +12 dB. El fader aprovecha toda la altura libre de la ventana.
-10. **S**, **M**, tecla de grabación e **I:** solo, silencio, preparación para grabar, escucha de la entrada
+10. **S**, **M**, tecla de grabación e **I:** solo, silencio, armado, escucha de la entrada
 11. Rol y nombre
 
 En ambos modos, el fader actúa detrás de los módulos de sonido y de los plug-ins de la pista.
@@ -738,7 +783,7 @@ En ambos modos, el fader actúa detrás de los módulos de sonido y de los plug-
 - **BYP** puentea a la vez todos los plug-ins del channel strip. Otro clic los vuelve a activar. El botón solo se puede usar en el modo Manual y solo si hay un plug-in cargado.
 - **I** equivale al botón I de la cabecera de pista ([sección 4.1](#k4-1)). Alt+clic actúa sobre todas las pistas.
 - **Protección de solo:** Cmd+clic en **S**. Los demás solos ya no silencian esta pista. El botón muestra (S).
-- **Protección de grabación:** Cmd+clic en la tecla de grabación. La pista ya no se puede preparar para grabar, tampoco con Alt+clic, desde la cabecera de pista ni desde la superficie de control. El botón muestra su símbolo entre paréntesis.
+- **Protección de grabación:** Cmd+clic en la tecla de grabación. La pista ya no se puede armar, tampoco con Alt+clic, desde la cabecera de pista ni desde la superficie de control. El botón muestra su símbolo entre paréntesis.
 - **Rol:** un clic en el rol, abajo en el channel strip, lo cambia, igual que en la cabecera de pista.
 
 La polaridad, la protección de solo y la protección de grabación se pueden deshacer y se guardan con el proyecto.
@@ -759,7 +804,7 @@ Cada channel strip tiene una cuadrícula de nueve botones. Leída en el orden de
 
 | | | |
 |---|---|---|
-| REPR reparación | NR reducción de ruido | EQ ecualizador |
+| REPR restauración | NR reducción de ruido | EQ ecualizador |
 | TAME resonancia | DES de-esser | CMP compresor |
 | BRTH De-Breath | SAT Saturate | REV reverberación |
 
@@ -767,13 +812,13 @@ Cada channel strip tiene una cuadrícula de nueve botones. Leída en el orden de
 - **Cambiar el orden:** EQ, TAME, DES, CMP, BRTH y SAT se pueden arrastrar a otra posición como los inserts. Un asterisco azul indica que el orden se ha cambiado. Clic derecho \> Orden estándar lo restablece. REPR y NR están fijos al principio, REV fijo al final. Estos botones llevan un pequeño punto.
 - Un botón gris con el aviso "Solo en Manual" solo actúa en el modo Manual.
 
-Las pistas de playout (música, ambiente, sonido original, etc.) tienen la misma cuadrícula. Con el rol "Sin rol", REPR, EQ, TAME, DES, CMP y SAT están bloqueados hasta que se elige un rol. El aviso dice "Asigna primero un rol - sin rol la pista no tiene cadena de canal". **NR** existe en todas las pistas, en ambos modos y también sin rol. Por defecto, NR está desactivado. BRTH todavía no existe en las pistas de playout. El de-esser solo actúa sobre el habla (roles sonido original y locutor). En las pistas de playout, REPR solo contiene De-Click, no De-Plosive.
+Las pistas de reproducción (música, ambiente, sonido directo, etc.) tienen la misma cuadrícula. Con el rol "Sin rol", REPR, EQ, TAME, DES, CMP y SAT están bloqueados hasta que se elige un rol. El aviso dice "Asigna primero un rol - sin rol la pista no tiene channel strip". **NR** existe en todas las pistas, en ambos modos y también sin rol. Por defecto, NR está desactivado. BRTH todavía no existe en las pistas de reproducción. El de-esser solo actúa sobre el habla (roles Sonido directo y Voz). En las pistas de reproducción, REPR solo contiene De-Click, no De-Plosive.
 
 ### 8.4 Grupos y salidas
 
 Cada pista, cada grupo y cada bus AUX tiene una salida. Un grupo reúne las pistas cuya salida apunta a él. Un bus AUX se alimenta mediante envíos ([sección 8.5](#k8-5)). Los grupos y los buses AUX tienen el mismo channel strip: fader, modo de automatización, **S** y **M**, cinco ranuras de insert, envíos, salida, el campo **VCA** y una cuadrícula con **EQ**, **TAME**, **CMP** y **REV**, que solo está activa en el modo Manual.
 
-**VOICE e IT:** un proyecto nuevo tiene dos grupos. A VOICE van las pistas de voz y a IT todas las demás pistas, es decir, la mezcla internacional sin locutor. En el mezclador aparecen como VOICE e IT/FX. Ambos son grupos normales: se pueden redirigir y eliminar como cualquier otro. En el modo Assist, el fader de VOICE es fijo (indicación **FIXED**).
+**VOICE e IT:** un proyecto nuevo tiene dos grupos. A VOICE van las pistas de voz y a IT todas las demás pistas, es decir, la mezcla internacional sin locutor. Ambos son grupos normales: se pueden redirigir y eliminar como cualquier otro. En el modo Assist, el fader de VOICE es fijo (indicación **FIXED**).
 
 **Elegir la salida de una pista:** haz clic en el channel strip en el campo bajo **SALIDA** o elige **Salida** en el menú contextual de la cabecera de pista. Puedes elegir:
 
@@ -782,7 +827,7 @@ Cada pista, cada grupo y cada bus AUX tiene una salida. Un grupo reúne las pist
 - **Nuevo grupo** y **Nuevo AUX:** crea el bus y dirige la pista a él
 - **Sin salida:** la pista no entra en la mezcla.
 
-Los destinos que cerrarían un bucle están bloqueados y llevan el añadido "(cerraría un bucle)". Si la pista en la que haces clic forma parte de varias pistas marcadas, la elección vale para todas las marcadas. Así, con **Nuevo grupo** pones varias pistas en un grupo nuevo en un solo paso. Las salidas solo se cambian en el modo Manual. En el modo Assist, la primera opción, **Editar en Manual**, pasa al modo Manual. Cada cambio se puede deshacer.
+Los destinos que crearían un bucle de realimentación están bloqueados y llevan la indicación "(crearía un bucle de realimentación)". Si la pista en la que haces clic forma parte de varias pistas marcadas, la elección vale para todas las marcadas. Así, con **Nuevo grupo** pones varias pistas en un grupo nuevo en un solo paso. Las salidas solo se cambian en el modo Manual. En el modo Assist, la primera opción, **Editar en Manual**, pasa al modo Manual. Cada cambio se puede deshacer.
 
 **Grupo dentro de grupo:** los grupos y los buses AUX también tienen un campo bajo **SALIDA**. Con él diriges un grupo a otro grupo o a un bus AUX. Un bus con **Sin salida** no suena en la mezcla.
 
@@ -790,7 +835,7 @@ Los destinos que cerrarían un bucle están bloqueados y llevan el añadido "(ce
 
 **S y M en grupos y buses AUX:** **M** silencia la salida y los envíos del bus. **S** pone el bus en solo. Las pistas y buses que van a él siguen oyéndose.
 
-**Renombrar y eliminar:** un clic en el nombre de un channel strip de grupo o de AUX abre un menú con **Renombrar grupo...** o **Renombrar AUX...** y **Eliminar grupo** o **Eliminar AUX**. Eliminar solo es posible en el modo Manual. VOICE e IT no se pueden renombrar. Si el bus todavía se usa, una pregunta de confirmación nombra las salidas, los envíos y los sidechains que apuntan a él. Después de eliminarlo, esas salidas quedan en **Sin salida**. Las pistas afectadas quedan, por tanto, en silencio hasta que elijas una salida nueva. Los envíos y sidechains hacia el bus se quitan. Deshacer (Cmd+Z) lo recupera todo, también un grupo VOICE o IT eliminado. Las pistas nuevas de un rol cuyo grupo falta van al master.
+**Renombrar y eliminar:** un clic en el nombre de un channel strip de grupo o de AUX abre un menú con **Renombrar grupo...** o **Renombrar AUX...** y **Eliminar grupo** o **Eliminar AUX**. Eliminar solo es posible en el modo Manual. VOICE e IT se pueden renombrar y eliminar del mismo modo. Si el bus todavía se usa, una pregunta de confirmación nombra las salidas, los envíos y los sidechains que apuntan a él. Después de eliminarlo, esas salidas quedan en **Sin salida**. Las pistas afectadas quedan, por tanto, en silencio hasta que elijas una salida nueva. Los envíos y sidechains hacia el bus se quitan. Deshacer (Cmd+Z) lo recupera todo, también un grupo VOICE o IT eliminado. Las pistas nuevas de un rol cuyo grupo falta van al máster.
 
 Un proyecto puede tener hasta 32 grupos y buses AUX propios. VOICE e IT no cuentan.
 
@@ -798,7 +843,7 @@ Un proyecto puede tener hasta 32 grupos y buses AUX propios. VOICE e IT no cuent
 
 Un envío deriva una parte de la señal de una pista a un bus AUX, además de la salida. Un ejemplo típico es una reverb común: varias pistas envían una parte a un bus AUX que lleva la reverb, como **REV** o como plug-in.
 
-**Crear un envío:** haz clic en una ranura vacía de la zona **SENDS**. El menú muestra los buses AUX y tus propios grupos, además de **Nuevo AUX**. Un bus AUX nuevo se llama "AUX 1", "AUX 2", etc. y va al master. Después se abre la ventana del envío. Un envío nuevo empieza en -inf, para que el sonido no cambie hasta que lo subas.
+**Crear un envío:** haz clic en una ranura vacía de la zona **SENDS**. El menú muestra los buses AUX y tus propios grupos, además de **Nuevo AUX**. Un bus AUX nuevo se llama "AUX 1", "AUX 2", etc. y va al máster. Después se abre la ventana del envío. Un envío nuevo empieza en -inf, para que el sonido no cambie hasta que lo subas.
 
 **Manejo en la ranura:** la ranura muestra el destino y el nivel. Una P delante indica pre-fader. Arrastrar hacia arriba o hacia abajo cambia el nivel. Por debajo de -60 dB, el envío salta a -inf. Alt+clic lo pone a 0 dB; un clic abre la ventana del envío.
 
@@ -810,7 +855,7 @@ Un envío deriva una parte de la señal de una pista a un bus AUX, además de la
 | Pan sigue a la pista | El envío adopta el pan de la pista. Activado por defecto. |
 | Silenciar envío | Silencia el envío |
 | Destino... | Elegir otro bus |
-| Quitar envío | Borra el envío |
+| Quitar envío | Elimina el envío |
 
 También un envío pre-fader enmudece cuando la pista está silenciada. En el modo Assist, la ventana muestra los valores bloqueados, con el botón **Editar en Manual**. Los cambios en los envíos se pueden deshacer.
 
@@ -824,13 +869,13 @@ Con un sidechain, un plug-in o una banda de EQ reacciona a una señal distinta d
 2.  Pon la salida del nuevo bus AUX en **Sin salida**. Así no suena en la mezcla y solo sirve de fuente.
 3.  En el plug-in o en la banda de EQ de la pista de música, elige este bus AUX como sidechain.
 
-**Plug-ins:** en la ventana de un plug-in de una pista, arriba, está la línea **Sidechain**. Allí eliges **Sin sidechain** o un bus. Si el plug-in no tiene entrada sidechain, la selección está bloqueada. Los buses que cerrarían un bucle están bloqueados y llevan el añadido "(cerraría un bucle)". La elección se puede deshacer.
+**Plug-ins:** en la ventana de un plug-in de una pista, arriba, está la línea **Sidechain**. Allí eliges **Sin sidechain** o un bus. Si el plug-in no tiene entrada sidechain, la selección está bloqueada. Los buses que crearían un bucle de realimentación están bloqueados y llevan la indicación "(crearía un bucle de realimentación)". La elección se puede deshacer.
 
-**Bandas de EQ:** las campanas y los shelvings del módulo EQ de una pista tienen el botón **SC**. Elige a qué escucha el detector de la banda: **Señal propia de la banda** o un bus. El sidechain actúa junto con **DYN** ([sección 9.3](#k9-3)). En el menú **ANALYZER**, la opción **SC** muestra el espectro del sidechain como línea discontinua del color de la banda, en la misma escala que el umbral. **SC** solo se ajusta en el modo Manual. En grupos, buses AUX y master no existe este botón.
+**Bandas de EQ:** las campanas y los shelves del módulo EQ de una pista tienen el botón **SC**. Con él eliges qué escucha el detector de la banda: **Señal propia de la banda** o un bus. El sidechain actúa junto con **DYN** ([sección 9.3](#k9-3)). En el menú **ANALYZER**, la opción **SC** muestra el espectro del sidechain como línea discontinua del color de la banda, en la misma escala que el threshold. **SC** solo se ajusta en el modo Manual. En grupos, buses AUX y máster no existe este botón.
 
 Si se elimina un bus, todos los plug-ins y bandas de EQ que lo escuchan pierden su sidechain. En las bandas de EQ se desactiva además **DYN**.
 
-**Tráiler:** con el estilo de mezcla **Tráiler / promo**, el AUTO MIX crea el bus AUX "Clave del locutor" sin salida. Todas las pistas de voz y de sonido original lo alimentan mediante un envío pre-fader a 0 dB. En las pistas de música y ambiente, el AUTO MIX coloca en el módulo EQ cuatro campanas dinámicas a 500 Hz, 1 kHz, 2 kHz y 4 kHz que escuchan este bus. Las pistas de efectos no reciben esas bandas. En el modo Assist ves las bandas con un clic derecho en **EQ** \> **Ver...**; en el modo Manual puedes cambiarlas. Con otro estilo de mezcla, el siguiente AUTO MIX quita las bandas. El bus AUX se mantiene hasta que lo eliminas.
+**Key de voz de AUTO MIX:** con los estilos de mezcla **Reportaje / magacín** y **Tráiler / promo**, AUTO MIX crea el bus AUX "Key de voz" sin salida si el proyecto contiene música o ambiente. Todas las pistas de voz y de sonido directo lo alimentan mediante un envío pre-fader a 0 dB. En las pistas de música y ambiente, AUTO MIX coloca en el módulo EQ cuatro campanas dinámicas a 500 Hz, 1 kHz, 2 kHz y 4 kHz que escuchan este bus. Las bandas complementan el ducking de la automatización de volumen ([sección 7.1](#k7-1)). No reciben esas bandas las pistas de efectos ni las pistas cuya automatización conservas con **Mantener las mías**. En el modo Assist ves las bandas con un clic derecho en **EQ** \> **Ver...**; en el modo Manual puedes cambiarlas. Con otro estilo de mezcla, el siguiente AUTO MIX quita las bandas. El bus AUX se mantiene hasta que lo elimines.
 
 ### 8.7 VCA y Links
 
@@ -839,26 +884,26 @@ Si se elimina un bus, todos los plug-ins y bandas de EQ que lo escuchan pierden 
 - **Asignar:** haz clic en el channel strip en el campo **VCA** y elige **Sin VCA**, un VCA existente o **Nuevo VCA**. Un VCA nuevo se llama "VCA 1", "VCA 2", etc. Un proyecto tiene hasta ocho VCA.
 - **Channel strip del VCA:** está detrás de los buses AUX y tiene fader, **S**, **M** y modo de automatización. Encima del fader aparece el número de miembros. **S** y **M** actúan sobre todos los miembros. Con un clic derecho eliges **Renombrar VCA...** o **Eliminar VCA**. Después de eliminarlo, los miembros suenan sin la aportación del VCA.
 - **Los miembros del VCA siguen al VCA:** esta opción está en el menú contextual del mezclador. Por defecto está activada. El fader de un miembro muestra entonces la suma de su propio valor y el VCA, y al moverlo cambia su propio valor. Si la opción está desactivada, el fader se queda en su propio valor y una marca muestra la suma. Al final del recorrido del fader y con un VCA en -inf, esto vale también con la opción activada.
-- **Línea de tiempo:** en la vista Volume de un miembro, una línea azul con el rótulo VCA muestra lo que actúa al final: curva propia, valor del VCA y curva del VCA. Solo sirve de indicación. Lo que se edita es la curva propia.
+- **Línea de tiempo:** en la vista Volumen de un miembro, una línea azul con el rótulo VCA muestra lo que actúa al final: curva propia, valor del VCA y curva del VCA. Solo sirve de indicación. Lo que se edita es la curva propia.
 - Si el grupo VOICE es miembro de un VCA, el fader de ese VCA es fijo en el modo Assist, igual que el fader de VOICE.
 
-**Links:** un Link une pistas de modo que el volumen, el silencio, el solo y la preparación para grabar reaccionan juntos. Haz clic en el channel strip de una pista en el campo **LINK** y elige **Sin Link**, un Link existente o **Nuevo Link**. Un Link nuevo se llama "Link 1", "Link 2", etc. Un proyecto tiene hasta 16 Links. En el submenú **Ajustes de ...** encontrarás **Link activo**, **Vincular volumen**, **Vincular silencio**, **Vincular solo**, **Vincular grabación**, **Renombrar Link...** y **Eliminar Link**.
+**Links:** un Link une pistas de modo que el volumen, el silencio, el solo y el armado para grabar reaccionan juntos. Haz clic en el channel strip de una pista en el campo **LINK** y elige **Sin Link**, un Link existente o **Nuevo Link**. Un Link nuevo se llama "Link 1", "Link 2", etc. Un proyecto tiene hasta 16 Links. En el submenú **Ajustes de ...** encontrarás **Link activo**, **Vincular volumen**, **Vincular silencio**, **Vincular solo**, **Vincular grabación**, **Renombrar Link...** y **Eliminar Link**.
 
 - Los faders se mueven de forma relativa: cada miembro cambia en el mismo valor en dB.
 - Mantén pulsada la tecla Control para suspender el Link en una sola acción. **Suspender todos los Links (embrague)** desactiva temporalmente todos los Links. El embrague no se guarda.
-- Los Links actúan en el mezclador, en la cabecera de pista y en la superficie MCU. Una pista con protección de grabación tampoco se prepara para grabar a través de un Link.
+- Los Links actúan en el mezclador, en la cabecera de pista y en la superficie MCU. Una pista con protección de grabación tampoco se arma a través de un Link.
 
-### 8.8 Master
+### 8.8 Máster
 
-El master es la suma que se exporta.
+El máster es la suma que se exporta.
 
-- Fader del master con automatización.
+- Fader del máster con automatización.
 - **PRE-GAIN** (hasta 24 dB hacia arriba o hacia abajo) antes del fader. Aquí deja AUTO MIX su compensación de nivel, para que el fader quede en 0 dB tras pasar al modo Manual. Arrastrar cambia el valor, Shift permite pasos finos y un doble clic lo pone a 0.
 - **EQ** y **CMP** (compresor de bus), solo en el modo Manual.
 - **Medidores de nivel:** nivel de pico izquierdo y derecho, y sonoridad en LUFS como valor momentáneo, de corto plazo e integrado. El valor grande LUFS I aparece en verde si se desvía como máximo 1 LU del objetivo, en naranja hasta 3 LU y en rojo por encima.
 - **LRA**: el rango de sonoridad, es decir, cuánto varía la sonoridad a lo largo del programa.
 - Indicador **CLIP**: se ilumina tras una saturación. Un clic en el channel strip lo restablece.
-- **MONO** y **DIM**, abajo en el channel strip del master: **MONO** reproduce la mezcla por los altavoces en mono (L+R), **DIM** baja los altavoces 20 dB. Ambos actúan solo sobre los altavoces, no sobre la exportación ni los medidores de nivel, y no se guardan.
+- **MONO** y **DIM**, abajo en el channel strip del máster: **MONO** reproduce la mezcla por los altavoces en mono (L+R), **DIM** baja los altavoces 20 dB. Ambos actúan solo sobre los altavoces, no sobre la exportación ni los medidores de nivel, y no se guardan.
 
 El channel strip propio **CUE** alimenta la ruta de auriculares (**AURICULARES**) y tiene una ranura de insert.
 
@@ -879,7 +924,7 @@ Los rótulos de los controles, conmutadores, pestañas y grupos están en inglé
 
 - "Valores de AUTO MIX" (punto azul)
 - "Editado (difiere del AUTO MIX)" (punto naranja)
-- "Aún no hay AUTO MIX - se muestra la escucha"
+- "Aún no hay AUTO MIX - se muestra la reproducción"
 - "Aún sin analizar - graba una toma o ejecuta AUTO MIX"
 - "Assist: solo lectura - edita en Manual"
 
@@ -891,17 +936,17 @@ Los rótulos de los controles, conmutadores, pestañas y grupos están en inglé
 - Las ventanas se quedan delante de la ventana principal, también durante la reproducción. Su tamaño se puede cambiar; solo la ventana de la reverb tiene un tamaño fijo.
 - Cmd+Z, Cmd+Shift+Z, Cmd+S y la barra espaciadora también funcionan cuando hay una ventana de módulo en primer plano.
 
-**En el modo Assist**, clic derecho en el botón del channel strip \> **Ver...** abre el módulo bloqueado. Los controles aparecen oscurecidos y muestran los valores con los que calcula la escucha. Bajo el módulo aparece "Ajustado por **AUTO MIX**" y "Assist: solo ver". El botón **Editar en Manual** pasa al modo Manual y desbloquea el módulo. Para EQ y COMP en grupos y master, el aviso dice "Grupos y máster: solo funciona en modo Manual".
+**En el modo Assist**, clic derecho en el botón del channel strip \> **Ver...** abre el módulo bloqueado. Los controles aparecen oscurecidos y muestran los valores con los que calcula la escucha. Bajo el módulo aparece "Ajustado por **AUTO MIX**" y "Assist: solo ver". El botón **Editar en Manual** pasa al modo Manual y desbloquea el módulo. Para EQ y COMP en grupos y máster, el aviso dice "Grupos y máster: solo funciona en modo Manual".
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR y REVERB): el botón muestra el nombre del preset al que corresponde el ajuste. Tras un cambio aparece un asterisco detrás. El menú contiene los presets de fábrica por categorías, además de "Propios", "Guardar preset..." y "Mostrar carpeta de presets". Los presets propios están en `~/Library/SATK/Presets/`. En el modo Assist no se pueden cargar presets. El compresor tiene su propio menú de presets (ver [9.6](#k9-6)); NR y DE-BREATH no tienen presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR y REVERB): el botón muestra el nombre del preset al que corresponde el ajuste. Tras un cambio aparece un asterisco detrás. El menú contiene los presets de fábrica por categorías, además de "Propios", "Guardar preset..." y "Mostrar carpeta de presets". Los presets propios están en `~/Library/Application Support/voyzSESSION/Presets/`. En el modo Assist no se pueden cargar presets. El compresor tiene su propio menú de presets (ver [9.6](#k9-6)); NR y DE-BREATH no tienen presets.
 
-### 9.1 REPR: reparación (De-Click y De-Plosive)
+### 9.1 REPR: restauración (De-Click y De-Plosive)
 
 De-Click elimina clics y chasquidos de la boca; De-Plosive atenúa las explosivas de P y B por debajo de 240 Hz. La ventana se llama REPAIR.
 
 [[IMG:repr.png|El módulo REPAIR con De-Click y De-Plosive]]
 
-El gráfico muestra arriba toda la pista y, debajo, una lupa alrededor de la posición de reproducción. Los clics encontrados aparecen como puntos sobre la forma de onda. La leyenda distingue "Grabación" y "Eliminado por el de-click" (cian). La línea de información indica la latencia (0 ms) y el número de clics reparados, también por minuto.
+El gráfico muestra arriba toda la pista y, debajo, una lupa alrededor del cursor de reproducción. Los clics encontrados aparecen como puntos sobre la forma de onda. La leyenda distingue "Grabación" y "Eliminado por el de-click" (cian). La línea de información indica la latencia (0 ms) y el número de clics reparados, también por minuto.
 
 La barra de controles tiene dos grupos, cada uno con su propio botón de encendido en el título: **DE-CLICK** y **DE-PLOSIVE**.
 
@@ -921,13 +966,13 @@ NR elimina ruidos de fondo constantes, como ventiladores, zumbidos o el ruido de
 
 [[IMG:nr-2.png|El módulo NR con el control AMOUNT]]
 
-El botón de encendido está, como en todos los módulos, a la izquierda de la cabecera. El estado dice "Activo en directo en escucha y exportación", "NR está desactivado - actívalo arriba a la izquierda", "Sin NR al monitorizar la entrada (pista armada)" o "Empieza con la reproducción".
+El botón de encendido está, como en todos los módulos, a la izquierda de la cabecera. El estado dice "Activo en directo en reproducción y exportación", "NR está desactivado - actívalo arriba a la izquierda", "Sin NR al monitorizar la entrada (pista armada)" o "Empieza con la reproducción".
 
 Durante la reproducción, el gráfico muestra el espectro: la entrada como línea, la salida como superficie y lo eliminado en cian. Sin reproducción aparece "Inicia la reproducción para ver los niveles".
 
 El grupo **REDUCTION** tiene un único control, **AMOUNT** (0 a 100, valor por defecto 100). Un doble clic lo pone a 100; con la tecla Shift pulsada arrastras con precisión. El cambio actúa de inmediato en la escucha.
 
-NR está disponible en todas las pistas, en las pistas de voz y en todas las pistas de playout. Está desactivado por defecto, y AUTO MIX tampoco lo activa. En el modo Assist, el botón NR solo lo activa y desactiva; en el modo Manual abre el módulo.
+NR está disponible en todas las pistas, en las pistas de voz y en todas las pistas de reproducción. Está desactivado por defecto, y AUTO MIX tampoco lo activa. En el modo Assist, el botón NR solo lo activa y desactiva; en el modo Manual abre el módulo.
 
 ### 9.3 EQ: ecualizador
 
@@ -945,17 +990,17 @@ La barra de controles vale para la banda elegida. Grupo **BAND**:
 | GAIN (dB) | -18 a +18 dB |
 | Q | Campanas 0,15 a 14, shelves 0,1 a 10, filtros de corte 0,3 a 4 |
 
-Además están el botón de encendido de la banda y **SOLO**. SOLO (u Opción+clic en un punto de banda, mientras se mantiene) reproduce solo la zona de frecuencias de esa banda. Funciona también en el modo Assist y nunca afecta a la exportación.
+Además están el botón de encendido de la banda y **SOLO**. SOLO (o Alt+clic en un punto de banda, mientras se mantiene) reproduce solo la zona de frecuencias de esa banda. Funciona también en el modo Assist y nunca afecta a la exportación.
 
 Grupo **DYNAMICS**: las campanas y los shelves se pueden hacer dinámicos con **DYN**. La banda reacciona entonces al nivel y baja una frecuencia, por ejemplo, solo cuando se vuelve demasiado alta. Controles: **RANGE** (-24 a +24 dB), **THRESHOLD** (-80 a 0 dB), **ATTACK** (0,1 a 500 ms), **RELEASE** (5 ms a 5 s). Con **AUTO**, el tiempo de liberación se adapta al material y el control RELEASE queda en reposo.
 
-**Sidechain:** con **SC**, la banda dinámica escucha un bus AUX en lugar de su propia señal. El menú ofrece "Señal propia de la banda" y los buses AUX existentes. Un bus que cerraría un bucle está bloqueado y lleva el añadido "(cerraría un bucle)". Sin bus AUX aparece "Ningún bus AUX". SC actúa junto con DYN. La línea junto a los controles dice entonces, por ejemplo, "El detector escucha ... (sidechain)". En el analizador, el nivel del sidechain aparece como línea discontinua del color de la banda, rotulada SC. El sidechain existe en las pistas, no en grupos ni en el master. Cómo crear un bus AUX se explica en el capítulo 8.
+**Sidechain:** con **SC**, la banda dinámica escucha un bus AUX en lugar de su propia señal. El menú ofrece "Señal propia de la banda" y los buses AUX existentes. Un bus que crearía un bucle de realimentación está bloqueado y lleva la indicación "(crearía un bucle de realimentación)". Sin bus AUX aparece "Ningún bus AUX". SC actúa junto con DYN. La línea junto a los controles dice entonces, por ejemplo, "El detector escucha ... (sidechain)". En el analizador, el nivel del sidechain aparece como línea discontinua del color de la banda, rotulada SC. El sidechain existe en las pistas, no en grupos ni en el máster. Cómo crear un bus AUX se explica en el capítulo 8.
 
 **Analizador:** muestra niveles por bandas de sexto de octava. El menú **ANALYZER** ofrece:
 
 - Visualización: **POST** (después del EQ), **PRE+POST** (antes del EQ como línea, después del EQ como superficie, realce en claro, atenuación en cian), **OFF** y **SC** (línea del sidechain).
-- Resolución: Baja (1024) a Máximo (8192).
-- Velocidad: Muy lento a Muy rápido.
+- Resolución: Baja (1024) a Máxima (8192).
+- Velocidad: Muy lenta a Muy rápida.
 - Rango: 60, 90 o 120 dB.
 - Tilt: OFF, 3.0 o 4.5 dB/oct.
 - Freeze (mantener picos). Una raya azul en el botón indica que Freeze está activado.
@@ -973,7 +1018,7 @@ El gráfico muestra el espectro de entrada como superficie (eje de frecuencias a
 **Bandas de sensibilidad:** con hasta ocho bandas determinas en qué zonas de frecuencia TAME trabaja con más o menos fuerza. Formas: Low cut, Low shelf, Bell, Band pass, Band reject, Tilt, High shelf, High cut.
 
 - Un doble clic en un lugar libre crea una banda (en el borde izquierdo Low cut, en el derecho High cut, en el resto Bell). Un doble clic en un punto de banda activa o desactiva la banda.
-- Clic derecho en un lugar libre: "Añadir ..." con la forma. Clic derecho en un punto de banda: elegir la forma, "Bypass de banda" o "Activar banda", "Borrar banda".
+- Clic derecho en un lugar libre: "Añadir ..." con la forma. Clic derecho en un punto de banda: elegir la forma, "Bypass de banda" o "Activar banda", "Eliminar banda".
 - Para la banda elegida aparece en el gráfico un panel de banda: encendido, las ocho formas, **FREQ**, **DEPTH** y, según la forma, **Q** o **SLOPE**, además de una papelera. La rueda del ratón sobre un punto cambia Q o SLOPE.
 
 | Control | Rango | Función |
@@ -991,7 +1036,7 @@ Los grupos se llaman AMOUNT (DEPTH, DETAIL), TIME (ATTACK, RELEASE), TILT, SCALE
 
 Barra de chips: **SOFT** / **HARD** (modo de trabajo suave o enérgico), **BYPASS** (igual que el botón de encendido), **DELTA** (reproduce solo lo eliminado), **LOW LATENCY** y el rango de visualización. La línea de información indica la latencia. Sin LOW LATENCY puede aparecer allí el añadido "baja latencia mientras se monitoriza la pista".
 
-Hay 15 presets de fábrica en las categorías General, Habla, Mezcla y Música, por ejemplo "Voz - punto de partida".
+Hay 15 presets de fábrica en las categorías General, Voz hablada, Mezcla y Música, por ejemplo "Voz - punto de partida".
 
 ### 9.5 DES: de-esser
 
@@ -1001,7 +1046,7 @@ El de-esser suaviza las eses, ches y zetas agudas sin que la voz suene apagada. 
 
 En la barra de chips bajo el gráfico están los conmutadores **SINGLE VOCAL** / **ALLROUND** (voz individual o material mezclado) y **WIDE** / **SPLIT** (bajar toda la señal o solo la zona de frecuencias aguda).
 
-El gráfico tiene dos partes. A la izquierda, **DETECTOR BAND** muestra la zona de frecuencias a la que reacciona el de-esser (con SPLIT: DETECTOR BAND - SPLIT REDUCTION). Los límites se pueden arrastrar allí. A la derecha está la evolución del nivel: nivel del detector como superficie, entrada como línea, reducción en cian. El umbral es una línea que se puede arrastrar. Al lado, a la derecha, DET y GR muestran el nivel del detector y la reducción.
+El gráfico tiene dos partes. A la izquierda, **DETECTOR BAND** muestra la zona de frecuencias a la que reacciona el de-esser (con SPLIT: DETECTOR BAND - SPLIT REDUCTION). Los límites se pueden arrastrar allí. A la derecha está la evolución del nivel: nivel del detector como superficie, entrada como línea, reducción en cian. El threshold es una línea que se puede arrastrar. Al lado, a la derecha, DET y GR muestran el nivel del detector y la reducción.
 
 | Control | Rango | Función |
 |---|---|---|
@@ -1019,9 +1064,9 @@ El compresor iguala los pasajes fuertes y suaves para que la voz suene uniforme 
 
 [[IMG:comp.png|El módulo de compresor con curva característica y evolución del nivel]]
 
-En la barra de chips bajo el gráfico eliges el modo de trabajo: **SMOOTH** (suave, orientado al valor medio), **CLEAN** (orientado a los picos, para la voz) o **BUS** (orientado a los picos, estéreo enlazado, para grupos y master). La línea de información de al lado describe lo que está fijado en el modo elegido.
+En la barra de chips bajo el gráfico eliges el modo de trabajo: **SMOOTH** (suave, orientado al valor medio), **CLEAN** (orientado a los picos, para la voz) o **BUS** (orientado a los picos, estéreo enlazado, para grupos y máster). La línea de información de al lado describe lo que está fijado en el modo elegido.
 
-A la izquierda, el gráfico muestra la curva característica (TRANSFER CURVE). A la derecha corre la evolución del nivel: entrada como superficie, salida como línea, reducción de nivel en cian. El umbral es una línea con su valor y se puede arrastrar en el gráfico. A la derecha, IN, OUT y GR muestran los niveles.
+A la izquierda, el gráfico muestra la curva característica (TRANSFER CURVE). A la derecha corre la evolución del nivel: entrada como superficie, salida como línea, reducción de nivel en cian. El threshold es una línea con su valor y se puede arrastrar en el gráfico. A la derecha, IN, OUT y GR muestran los niveles.
 
 | Control | Rango | Función |
 |---|---|---|
@@ -1037,25 +1082,25 @@ A la izquierda, el gráfico muestra la curva característica (TRANSFER CURVE). A
 
 Los grupos se llaman LEVEL, TIME y OUTPUT. HOLD y RANGE solo actúan con CLEAN y BUS. Con SMOOTH no muestran ningún valor. **AUTO** bajo RELEASE adapta el tiempo de liberación al material. Con SMOOTH se mueve entre 0,75 y 1,5 veces el valor ajustado; los extremos de la escala del control muestran ese rango. **AUTO** bajo MAKEUP existe con CLEAN y BUS. El botón muestra la compensación en dB.
 
-El botón de presets de la cabecera indica el preset al que corresponde el ajuste. Si lleva un asterisco detrás, el ratio y el umbral se han medido a partir de la voz. Un preset fija el modo de trabajo, el ratio, el knee, los tiempos y el mix, pero no el threshold ni el makeup. Presets de fábrica para pistas: Habla - broadcast, Habla - suave, Música - glue de bus, Música - cama densa, Ambiente - colchón, Efectos - contener picos. Para grupos y master: Máster - glue, Máster - densidad, Máster - control de picos, Grupo - diálogo, Grupo - música. "Valores de AUTO MIX" restablece el ajuste del automatismo.
+El botón de presets de la cabecera indica el preset al que corresponde el ajuste. Si lleva un asterisco detrás, el ratio y el threshold se han medido a partir de la voz. Un preset fija el modo de trabajo, el ratio, el knee, los tiempos y el mix, pero no el threshold ni el makeup. Presets de fábrica para pistas: Voz hablada - broadcast, Voz hablada - suave, Música - glue de bus, Música - cama densa, Ambiente - colchón, Efectos - contener picos. Para grupos y máster: Máster - glue, Máster - densidad, Máster - control de picos, Grupo - diálogo, Grupo - música. "Valores de AUTO MIX" restablece el ajuste del automatismo.
 
 ### 9.7 BRTH: De-Breath
 
-De-Breath baja las respiraciones entre las frases sin alterar el habla. Las respiraciones se detectan por su sonido, no solo por el volumen. La ventana se llama DE-BREATH.
+De-Breath atenúa las respiraciones entre las frases sin alterar el habla. Las respiraciones se detectan por su sonido, no solo por el volumen. La ventana se llama DE-BREATH.
 
 [[IMG:debreath-2.png|El módulo DE-BREATH con vista general y lupa]]
 
-El gráfico muestra arriba toda la pista y, debajo, una lupa alrededor del cursor con la forma de onda antes y después del procesamiento. La leyenda distingue "Grabación", "Atenuado" y "Dudoso".
+El gráfico muestra arriba toda la pista y, debajo, una lupa alrededor del cursor de reproducción con la forma de onda antes y después del procesamiento. La leyenda distingue "Grabación", "Atenuada" y "Dudosa".
 
 - Un clic en una respiración detectada la excluye del procesamiento; otro clic la vuelve a incluir.
-- Un clic en una respiración dudosa la baja.
-- Con la tecla Opción pulsada arrastras sobre una respiración y la marcas a mano.
+- Un clic en una respiración dudosa la atenúa.
+- Con la tecla Alt pulsada arrastras sobre una respiración y la marcas a mano.
 
 Al pasar el ratón sobre una respiración, un aviso indica su estado y lo que hace un clic.
 
-Barra de chips: la sensibilidad avanza con cada clic: **NORMAL**, **THOROUGH** (toma también respiraciones cortas y suaves), **CAREFUL** (solo baja respiraciones claras). En el modo Assist está fija en NORMAL. **BREATHS ONLY** reproduce solo las respiraciones, solo en la escucha y nunca en la exportación. La línea de información indica la latencia (0 ms) y, por ejemplo, "Respiraciones encontradas: 12, 2 a mano, 1 dudosas".
+Barra de chips: la sensibilidad avanza con cada clic: **NORMAL**, **THOROUGH** (toma también respiraciones cortas y suaves), **CAREFUL** (solo atenúa respiraciones claras). En el modo Assist está fija en NORMAL. **BREATHS ONLY** reproduce solo las respiraciones, solo en la escucha y nunca en la exportación. La línea de información indica la latencia (0 ms) y, por ejemplo, "Respiraciones encontradas: 12, 2 a mano, 1 dudosas".
 
-En el grupo **REDUCTION**, **RANGE** ajusta cuánto se baja cada respiración detectada (0 a 24 dB, valor por defecto 12 dB). Un doble clic en el control abre un campo de entrada. El grupo **HELP** resume el manejo.
+En el grupo **REDUCTION**, **RANGE** ajusta cuánto se atenúa cada respiración detectada (0 a 24 dB, valor por defecto 12 dB). Un doble clic en el control abre un campo de entrada. El grupo **HELP** resume el manejo.
 
 De-Breath actúa donde está BRTH en la cadena (estándar: detrás del compresor). Actúa en la reproducción y en la exportación, pero no durante la grabación, y solo en las pistas de voz. En el modo Assist, De-Breath está activado por defecto y se activa y desactiva con el botón BRTH.
 
@@ -1105,7 +1150,7 @@ Los grupos se llaman ROOM (DISTANCE, BRIGHTNESS, CHARACTER), DECAY (SPACE, DECAY
 
 En las ranuras de insert cargas plug-ins de otros fabricantes en los formatos Audio Unit (AU, también AUv3) y VST3. No se ofrecen instrumentos. Los plug-ins solo están activos en el modo Manual. En el modo Assist las ranuras son visibles, pero no tienen efecto.
 
-Cada pista, cada grupo, cada bus AUX y el master tienen cinco ranuras cada uno; el channel strip CUE tiene una. Los plug-ins trabajan en orden de arriba abajo y van después de los módulos integrados.
+Cada pista, cada grupo, cada bus AUX y el máster tienen cinco ranuras cada uno; el channel strip CUE tiene una. Los plug-ins trabajan en orden de arriba abajo y van después de los módulos integrados.
 
 ### 10.1 Insertar un plug-in
 
@@ -1119,7 +1164,7 @@ Cada pista, cada grupo, cada bus AUX y el master tienen cinco ranuras cada uno; 
 | Clic en el nombre | Abrir la ventana del plug-in |
 | Símbolo de encendido/apagado o Cmd+clic | Bypass (puentear el plug-in) |
 | x al pasar el ratón por encima | Quitar el plug-in (Cmd+Z lo restaura) |
-| Clic derecho | Menú con Abrir editor, Bypass, Quitar y Volver a escanear plugins... |
+| Clic derecho | Menú con Abrir editor, Bypass, Quitar y Volver a escanear plug-ins... |
 
 El botón **BYP**, a la derecha del título **INSERTS** de un channel strip de pista, puentea a la vez todos los plug-ins ([sección 8.2](#k8-2)). Los plug-ins de las pistas pueden escuchar un sidechain ([sección 8.6](#k8-6)).
 
@@ -1127,9 +1172,9 @@ Si hay una ventana de plug-in en primer plano, la app sigue pasando al transport
 
 ### 10.3 Lista de plug-ins y nuevo escaneo
 
-Al iniciarse, la app comprueba los plug-ins instalados. Cada plug-in se prueba en un proceso auxiliar propio. Si un plug-in falla, pasa a una lista de bloqueo y no pone en peligro la app. Tras instalar plug-ins nuevos o actualizar un plug-in, elige **Volver a escanear plugins...** en el menú de la ranura. Así también se vacía la lista de bloqueo, y los plug-ins que ya no existen desaparecen de la lista.
+Al iniciarse, la app comprueba los plug-ins instalados. Cada plug-in se prueba en un proceso auxiliar propio. Si un plug-in falla, pasa a una lista de bloqueo y no pone en peligro la app. Tras instalar plug-ins nuevos o actualizar un plug-in, elige **Volver a escanear plug-ins...** en el menú de la ranura. Así también se vacía la lista de bloqueo, y los plug-ins que ya no existen desaparecen de la lista.
 
-El retardo (latencia) de los plug-ins se compensa automáticamente, también en los grupos, en los buses AUX y en el master, y en todos los caminos que forman las salidas y los envíos.
+El retardo (latencia) de los plug-ins se compensa automáticamente, también en los grupos, en los buses AUX y en el máster, y en todos los caminos que forman las salidas y los envíos.
 
 ## 11 Automatización
 
@@ -1137,10 +1182,10 @@ La automatización graba los movimientos de los controles y los reproduce en cad
 
 ### 11.1 Parámetros automatizables
 
-- Volumen (fader) en pistas, grupos, buses AUX, VCA y master
+- Volumen (fader) en pistas, grupos, buses AUX, VCA y máster
 - Pan
 - Mute
-- **Parámetros de plug-in:** cualquier control de un plug-in que muevas durante la grabación de automatización, tanto en pistas como en grupos, buses AUX y master
+- **Parámetros de plug-in:** cualquier control de un plug-in que muevas durante la grabación de automatización, tanto en pistas como en grupos, buses AUX y máster
 
 El channel strip CUE no tiene automatización.
 
@@ -1160,9 +1205,9 @@ Automatización de mute: en **TOUCH**, la tecla de mute funciona como un pulsado
 
 ### 11.3 Automatización en la línea de tiempo
 
-En la cabecera de pista cambias la vista entre forma de onda y volumen. Alt+clic cambia todas las pistas. En la vista de volumen ves la curva y puedes poner, mover y borrar puntos (seleccionarlos y pulsar Supr). También el ducking de AUTO MIX se ve aquí como curva.
+En la cabecera de pista cambias la vista entre forma de onda y volumen. Alt+clic cambia todas las pistas. En la vista de volumen ves la curva y puedes poner, mover y eliminar puntos (seleccionarlos y pulsar Supr). También el ducking de AUTO MIX se ve aquí como curva.
 
-En el modo Manual, los grupos, los buses AUX y el master tienen cada uno su propio carril bajo las pistas. Allí editas la curva de volumen o, con **Elegir parámetro ...**, un parámetro de un plug-in del bus. El botón **BUS**, encima de las cabeceras de pista, abre la lista **Pistas de bus**, en la que muestras u ocultas cada carril. Una estrella detrás del nombre indica que el bus tiene automatización. Un carril oculto sigue actuando. **Mostrar todas las pistas de bus** vuelve a mostrarlos todos.
+En el modo Manual, los grupos, los buses AUX y el máster tienen cada uno su propio carril bajo las pistas. Allí editas la curva de volumen o, con **Elegir parámetro ...**, un parámetro de un plug-in del bus. El botón **BUS**, encima de las cabeceras de pista, abre la lista **Carriles de bus**, en la que muestras u ocultas cada carril. Una estrella detrás del nombre indica que el bus tiene automatización. Un carril oculto sigue actuando. **Mostrar todos los carriles de bus** vuelve a mostrarlos todos.
 
 Los modos de automatización se guardan con el proyecto.
 
@@ -1180,9 +1225,9 @@ Con **EXPORT** en la barra de transporte creas los archivos de entrega: la mezcl
 
 En lugar de exportar enseguida, con **Añadir a la cola** puedes reunir varias exportaciones y hacer que se ejecuten una tras otra ([sección 12.9](#k12-9)).
 
-La ventana de exportación está dividida en grupos: **NOMBRE Y DESTINO**, **RANGO**, **VIDEO**, **AUDIO**, **PARA OTROS PROGRAMAS** y **SONORIDAD**. Si una casilla está bloqueada, el motivo aparece al lado, por ejemplo "No hay vídeo en el proyecto", "Rango definido - solo audio" o "Solo con una fuente MXF".
+La ventana de exportación está dividida en grupos: **NOMBRE Y DESTINO**, **RANGO**, **VÍDEO**, **AUDIO**, **PARA OTROS PROGRAMAS** y **SONORIDAD**. Si una casilla está bloqueada, el motivo aparece al lado, por ejemplo "No hay vídeo en el proyecto", "Rango definido - solo audio" o "Solo con una fuente MXF".
 
-**Destino:** en la fila **Destino** de la ventana de exportación eliges "Preguntar en cada exportación", uno de los destinos usados recientemente o **Elegir carpeta...**, por ejemplo una carpeta en un servidor. El destino se guarda en el proyecto y, con ello, también en las plantillas de sesión. Si al exportar no es accesible, por ejemplo porque la unidad del servidor no está conectada, o faltan permisos de escritura, la exportación se cancela con un mensaje en lugar de dejar los archivos en otro lugar. La ventana muestra entonces "Destino no accesible - ¿está conectado el servidor?".
+**Destino:** en la fila **Destino** de la ventana de exportación eliges "Preguntar en cada exportación", uno de los destinos usados recientemente o **Elegir carpeta...**, por ejemplo una carpeta en un servidor. El destino se guarda en el proyecto y, con ello, también en las plantillas. Si al exportar no es accesible, por ejemplo porque la unidad del servidor no está conectada, o faltan permisos de escritura, la exportación se cancela con un mensaje en lugar de dejar los archivos en otro lugar. La ventana muestra entonces "Destino no accesible - ¿está conectado el servidor?".
 
 En la carpeta de destino se crea una subcarpeta con el nombre de la entrega. Los archivos se llaman, por ejemplo, `Beitrag_2026-11-19_v1_mix.wav` y `Beitrag_2026-11-19_v1_voice.wav`. Con cada exportación adicional sube el número de versión (v2, v3, etc.).
 
@@ -1192,7 +1237,7 @@ En la carpeta de destino se crea una subcarpeta con el nombre de la entrega. Los
 |---|---|---|
 | Mezcla de audio | Mezcla terminada (estéreo o mono) | activado, WAV 24 bits |
 | Stem de voz | Solo la voz o las voces, por ejemplo para una remezcla posterior | desactivado |
-| Cada pista por separado (un archivo por pista, antes de grupos y máster) | Un archivo por pista con el fader, el pan y la automatización de la pista, pero sin grupos, master ni normalización. Formato igual que el stem de voz | desactivado |
+| Cada pista por separado (un archivo por pista, antes de grupos y máster) | Un archivo por pista con el fader, el pan y la automatización de la pista, pero sin grupos, máster ni normalización. Formato igual que el stem de voz | desactivado |
 
 Formatos disponibles: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC y Opus.
 
@@ -1208,7 +1253,7 @@ Los archivos WAV reciben una marca de tiempo según el estándar BWF, a partir d
 
 **Cada pista por separado:** los archivos están en la misma carpeta de entrega y llevan el número y el nombre de la pista, por ejemplo `Beitrag_2026-12-04_v1_01_Sprecher.wav`. Todos los archivos tienen la misma duración y empiezan al principio de la línea de tiempo. Por eso se pueden colocar directamente uno debajo de otro en otro programa. Los archivos de pista no se limitan. Si una pista supera 0 dBFS, la app avisa tras la exportación de que hay archivos de pista que saturan. Elige entonces para el stem de voz WAV de 32 bits float.
 
-La lista de edición para otros DAW está en el grupo **PARA OTROS PROGRAMAS** ([sección 12.8](#k12-8)).
+La lista de edición para otras DAW está en el grupo **PARA OTROS PROGRAMAS** ([sección 12.8](#k12-8)).
 
 ### 12.3 Normalizar
 
@@ -1221,39 +1266,41 @@ La casilla "Normalizar a -23 LUFS (...)" lleva el archivo a la sonoridad objetiv
 
 ### 12.4 Vídeo y MXF
 
-En el grupo **VIDEO** eliges **Vídeo (MOV/MP4)** o **MXF (broadcast)**. Está activa la opción que corresponde al vídeo cargado. La imagen se adopta sin cambios y se inserta el sonido nuevo. Si hay un rango elegido ([sección 12.7](#k12-7)), ambas opciones están bloqueadas. La incrustación del vídeo se puede detener con **Cancelar** en la ventana de progreso: el archivo de vídeo empezado se elimina y los archivos de audio ya escritos se conservan.
+En el grupo **VÍDEO** eliges **Vídeo (MOV/MP4)** o **MXF (broadcast)**. Está activa la opción que corresponde al vídeo cargado. La imagen se adopta sin cambios y se inserta el sonido nuevo. Si hay un rango elegido ([sección 12.7](#k12-7)), ambas opciones están bloqueadas. La incrustación del vídeo se puede detener con **Cancelar** en la ventana de progreso: el archivo de vídeo empezado se elimina y los archivos de audio ya escritos se conservan.
 
 Con MXF hay ajustes adicionales:
 
-- **Perfil de entrega:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. Si la normalización está activada ([sección 12.3](#k12-3)), en la exportación MXF el perfil de sonoridad se rige por el perfil de entrega. La ventana muestra entonces "El perfil de sonoridad sigue al perfil de entrega: ...", y la línea de la normalización ya indica el nuevo objetivo. La app cambia el perfil de sonoridad del proyecto en consecuencia al exportar e indica el cambio en el mensaje tras la exportación. Con Deshacer anulas el cambio. Los niveles de las tomas, las líneas de AUTO MIX y los niveles de clip no cambian.
+- **Perfil de entrega:** EBU R128, US ATSC - IT 8, Stereo, DE ARD/ZDF - HDF01a, JP ARIB - RDD9, FR CST - AS-10. Si la normalización está activada ([sección 12.3](#k12-3)), en la exportación MXF el perfil de sonoridad se rige por el perfil de entrega. La ventana muestra entonces "El perfil de sonoridad sigue al perfil de entrega: ...", y la línea de la normalización ya indica el nuevo objetivo. La app cambia el perfil de sonoridad del proyecto en consecuencia al exportar e indica el cambio en el mensaje tras la exportación. Con Deshacer anulas el cambio. Los niveles de las tomas, las líneas de AUTO MIX y el clip gain no cambian.
 - **Número de pistas:** 8 o 16 pistas de audio. Los perfiles de entrega JP ARIB - RDD9 y FR CST - AS-10 solo admiten 8 pistas de audio. Con ellos, la app cambia a 8 y lo indica.
-- Preajuste para las pistas de audio, por ejemplo "Mezcla 1+2, voz 7+8". En "Mis presets" están tus asignaciones guardadas.
+- Preset para las pistas de audio, por ejemplo "Mezcla 1+2, voz 7+8". En "Mis presets" están tus asignaciones guardadas.
 - **Asignación de pistas:** para cada pista (T1 a T8 o T16) fijas qué lleva (mezcla L o R, voz, silencio o un canal de la fuente). La denominación de una pista es solo un nombre y no cambia su contenido.
 
-Con **Guardar asignación como preset...** en la lista de preajustes guardas la asignación actual con un nombre. Se guardan el número de pistas y el contenido y la denominación de cada pista.
+Con **Guardar asignación como preset...** en la lista de presets guardas la asignación actual con un nombre. Se guardan el número de pistas y el contenido y la denominación de cada pista.
 
 Junto al MXF se crea automáticamente una hoja de asignación (`<Nombre>_tracks.txt`) que describe la asignación real de las pistas.
 
 ### 12.5 Podcast: capítulos y datos del episodio
 
-Para los podcasts abres la ventana Capítulos (Ventana \> Capítulos, Cmd+Shift+K):
+Para empezar un podcast nuevo, elige **ARCHIVO** \> **Nuevo desde plantilla** \> **Podcast (4 pistas, -16 LUFS)**. El proyecto tiene entonces cuatro pistas, una para voz, otra para sonido directo, otra para ambiente y otra para música, además del perfil de sonoridad Podcast y el estilo de mezcla Podcast / tertulia. El editor de guion está visible; el vídeo y el prompter están ocultos.
 
-1.  Coloca el cursor al principio del capítulo y haz clic en **Añadir en el cursor**.
-2.  Escribe el título y, si quieres, una imagen y un enlace. Los capítulos sin título no se exportan.
+1.  Coloca el cursor de reproducción al principio del capítulo y elige **Poner capítulo en el cursor de reproducción** en el menú **MARKER**, debajo de la línea de tiempo (Cmd+Shift+Return). También funciona durante la reproducción.
+2.  Escribe el título: el capítulo aparece como un marcapáginas violeta en la regla. Un clic en su texto abre el campo del título, arrastrar el marcapáginas mueve el capítulo y un doble clic en él lo elimina. Los capítulos sin título no se exportan. La imagen y el enlace se ponen en la ventana Capítulos (**MARKER** \> **Editar capítulos...**, Cmd+Shift+K).
 3.  En **PROYECTO...** \> EPISODIO escribe el título, el autor, el programa, el comentario y la imagen de portada. La imagen de portada debe ser cuadrada y medir de 1400 a 3000 píxeles; las imágenes de capítulo, al menos 600 píxeles.
 
-Al exportar, la mezcla recibe datos ID3 y capítulos. Además se crea un archivo de capítulos `<Nombre>-chapters.json` según el estándar Podcasting 2.0, junto con las imágenes de los capítulos. A partir de tres capítulos se crea además `<Nombre>-youtube-chapters.txt` con marcas de tiempo y títulos para pegar en la descripción del vídeo en YouTube. El primer capítulo aparece en 00:00. YouTube exige al menos tres capítulos de al menos 10 segundos cada uno. Si un capítulo es más corto, el archivo no se crea y el mensaje tras la exportación indica el motivo. Los capítulos, el archivo de capítulos y la lista de YouTube solo se crean si se exporta la **Mezcla de audio**.
+En EPISODIO, la ventana de exportación muestra el título y el número de capítulos e indica dónde se escriben. Solo el formato MP3 lleva título, portada y capítulos. Mientras el proyecto no esté guardado, la ventana propone el título del episodio como nombre de archivo. Al exportar, la mezcla recibe etiquetas ID3 y capítulos. Además se crea un archivo de capítulos `<Nombre>-chapters.json` según el estándar Podcasting 2.0, junto con las imágenes de los capítulos. A partir de tres capítulos se crea además `<Nombre>-youtube-chapters.txt` con marcas de tiempo y títulos para pegar en la descripción del vídeo en YouTube. El primer capítulo aparece en 00:00. YouTube exige al menos tres capítulos de al menos 10 segundos cada uno. Si un capítulo es más corto, el archivo no se crea y el mensaje tras la exportación indica el motivo. Los capítulos, el archivo de capítulos y la lista de YouTube solo se crean si se exporta la **Mezcla de audio**.
+
+**Capítulos de un MP3:** si importas un MP3 con capítulos como primer material en un proyecto vacío, la aplicación incorpora los capítulos con título, imagen y enlace, además de título, autor y programa. Así puedes seguir trabajando en un episodio terminado. Si el proyecto ya contiene material, los capítulos se convierten en marcadores.
 
 ### 12.6 Subtítulos y transcripción
 
-Los subtítulos se exportan en el Script Editor (botón **GUION**) con **TEXT EXPORT**. Puedes elegir SubRip (.srt), WebVTT (.vtt), texto sin formato (.txt) y JSON (Podcast 2.0). En el mismo menú hay dos opciones. **Nombres de los hablantes** (activado de serie) escribe los nombres de los hablantes en el texto sin formato y en los subtítulos: en SubRip delante del texto cuando empieza otro hablante, en WebVTT como etiqueta de hablante en cada subtítulo. Los subtítulos solo nombran a los hablantes si hay más de uno. **Marcas de tiempo en el texto** (desactivado de serie) pone la hora delante de cada párrafo del texto sin formato, por ejemplo `[00:01:35]`. Los párrafos son los mismos que en el Script Editor.
+Los subtítulos se exportan en el editor de guion (botón **GUION**) con **TEXT EXPORT**. Puedes elegir SubRip (.srt), WebVTT (.vtt), texto sin formato (.txt) y JSON (Podcast 2.0). En el mismo menú hay dos opciones. **Nombres de los hablantes** (activado de serie) escribe los nombres de los hablantes en el texto sin formato y en los subtítulos: en SubRip delante del texto cuando empieza otro hablante, en WebVTT como etiqueta de hablante en cada subtítulo. Los subtítulos solo nombran a los hablantes si hay más de uno. **Marcas de tiempo en el texto** (desactivado de serie) pone la hora delante de cada párrafo del texto sin formato, por ejemplo `[00:01:35]`. Los párrafos son los mismos que en el editor de guion.
 
 ### 12.7 Exportar solo un rango
 
 En lugar de todo el proyecto puedes exportar el rango de la regla ([sección 4.3](#k4-3)):
 
 1.  Define un rango en la regla.
-2.  En la ventana de exportación, en el grupo **RANGO**, marca la casilla "Solo el rango de la regla: ...". Detrás aparecen el inicio y el final del rango como tiempo a partir del timecode inicial. Si **LOOP** está activado, la casilla ya está marcada.
+2.  En la ventana de exportación, en el grupo **RANGO**, marca la casilla "Solo el rango de la regla: ...". Detrás aparecen el inicio y el final del rango como tiempo a partir del código de tiempo inicial. Si **LOOP** está activado, la casilla ya está marcada.
 3.  Haz clic en **EXPORT**.
 
 Si no hay ningún rango definido, la casilla dice "Solo un rango (define primero un rango en la regla)" y no se puede elegir.
@@ -1272,24 +1319,25 @@ En el grupo **PARA OTROS PROGRAMAS** eliges los complementos de la entrega.
 
 | Casilla | Resultado | Requisito |
 |---|---|---|
-| Lista de edición para otros DAW (AES31, .adl) | Lista de edición para abrir el proyecto en otra DAW | Proyecto guardado, sin rango |
+| Lista de edición para otras DAW (AES31, .adl) | Lista de edición para abrir el proyecto en otra DAW | Proyecto guardado, sin rango |
 | Informe de música (CSV y PDF) | Lista de todos los pasajes musicales como tabla (CSV) y como PDF | Al menos un pasaje musical |
-| Sesión para otras DAW con medios (AAF, .aaf) | Archivo AAF con todas las pistas y clips, junto con una carpeta con copias de los archivos de audio | Proyecto guardado, sin rango |
+| Proyecto para otras DAW con medios (AAF, .aaf) | Archivo AAF con todas las pistas y regiones, junto con una carpeta con copias de los archivos de audio | Proyecto guardado, sin rango |
+| Datos cart para la automatización radiofónica (en el WAV de la mezcla) | Datos cart en el archivo WAV de la mezcla | **Mezcla de audio** como WAV o MP2 (.wav) |
 
-**Sesión con medios (AAF):** se crean el archivo `<Nombre>.aaf` y, al lado, la carpeta `<Nombre>_AAF_Media` con copias de los archivos de audio utilizados. El AAF remite a esas copias, así que la carpeta de entrega está completa.
+**Proyecto con medios (AAF):** se crean el archivo `<Nombre>.aaf` y, al lado, la carpeta `<Nombre>_AAF_Media` con copias de los archivos de audio utilizados. El AAF remite a esas copias, así que la carpeta de entrega está completa.
 
 El AAF contiene:
 
-- cada pista con sus clips: posición, punto de entrada en el archivo de origen y duración;
-- el nivel del clip junto con la línea de clip gain;
+- cada pista con sus regiones: posición, punto de entrada en el archivo de origen y duración;
+- el nivel de las regiones junto con la línea de clip gain;
 - fundidos y fundidos cruzados;
-- el timecode inicial y la frecuencia de imagen del proyecto.
+- el código de tiempo inicial y la velocidad de fotogramas del proyecto.
 
 Las pistas estéreo se escriben como dos pistas mono (izquierda y derecha). Las formas de fundido que AAF no conoce salen como fundido lineal.
 
-El AAF no incluye faders, pan, automatización, plug-ins ni el procesamiento integrado (módulos de sonido). La mezcla se hace en el programa que lo recibe. Faltan los clips silenciados y los clips con una frecuencia de muestreo distinta de la del proyecto. Lo que se ha omitido o adaptado lo indica el mensaje tras la exportación, por ejemplo "AAF escrito - 2 regiones omitidas (silenciadas, sin guardar o con otra frecuencia)". Si el proyecto aún no está guardado, aparece "Guarda primero el proyecto: el AAF apunta a sus archivos de audio."
+El AAF no incluye faders, pan, automatización, plug-ins ni el procesamiento integrado (módulos de sonido). La mezcla se hace en el programa que lo recibe. Faltan las regiones silenciadas y las regiones con una frecuencia de muestreo distinta de la del proyecto. Lo que se ha omitido o adaptado lo indica el mensaje tras la exportación, por ejemplo "AAF escrito - 2 regiones omitidas (silenciadas, sin guardar o con otra frecuencia de muestreo)". Si el proyecto aún no está guardado, aparece "Guarda primero el proyecto: el AAF apunta a sus archivos de audio."
 
-**Informe de música:** enumera cada pasaje musical en orden cronológico, por ejemplo para declararlo a una entidad de gestión de derechos. Cuenta cada clip de una pista con el rol Música. Quedan fuera las pistas silenciadas o desactivadas y los clips silenciados. No se tienen en cuenta los silencios por automatización, el solo de otras pistas ni los puntos tapados por otros clips. Por eso, en caso de duda, la lista puede contener un pasaje más de los que se oyen.
+**Informe de música:** enumera cada pasaje musical en orden cronológico, por ejemplo para declararlo a una entidad de gestión de derechos. Cuenta cada región de una pista con el rol Música. Quedan fuera las pistas silenciadas o desactivadas y las regiones silenciadas. No se tienen en cuenta los silencios por automatización, el solo de otras pistas ni los puntos tapados por otras regiones. Por eso, en caso de duda, la lista puede contener un pasaje más de los que se oyen.
 
 | Columna | Contenido |
 |---|---|
@@ -1297,12 +1345,14 @@ El AAF no incluye faders, pan, automatización, plug-ins ni el procesamiento int
 | Título, Intérprete, Compositor, Editorial, Álbum, ISRC, Copyright | Datos del archivo de música. Si falta el título, aparece el nombre del archivo |
 | Archivo de origen | Nombre del archivo importado |
 | Pista | Nombre de la pista |
-| Entrada, Salida | Timecode a partir del timecode inicial del proyecto |
+| Entrada, Salida | Código de tiempo a partir del código de tiempo inicial del proyecto |
 | Duración | Minutos:segundos |
 
-La app lee los datos del archivo al importar un archivo de audio y al importar un AAF, por ejemplo de las etiquetas ID3 de un MP3 o de los datos de un archivo M4A, AIFF o WAV. Se quedan en el clip aunque el archivo se haya convertido a otro formato dentro del proyecto. Los cambios posteriores en el archivo original no llegan al proyecto.
+La app lee los datos del archivo al importar un archivo de audio y al importar un AAF, por ejemplo de las etiquetas ID3 de un MP3 o de los datos de un archivo M4A, AIFF o WAV. Se quedan en la región aunque el archivo se haya convertido a otro formato dentro del proyecto. Los cambios posteriores en el archivo original no llegan al proyecto.
 
 Se crean `<Nombre>_music_report.csv` y `<Nombre>_music_report.pdf`. El archivo CSV usa punto y coma y se abre en las hojas de cálculo habituales con los acentos correctos. El PDF, en A4 apaisado, indica arriba el número de pasajes musicales y su duración total, por ejemplo "Pasajes musicales: 4, total 3:12". El informe de música no necesita un proyecto guardado. Con un rango ([sección 12.7](#k12-7)) solo contiene los pasajes del rango, recortados al rango. Si el proyecto no contiene música, no se escribe ningún archivo, y el mensaje tras la exportación lo indica.
+
+**Datos cart para la automatización radiofónica:** muchos sistemas de automatización radiofónica leen el título, el identificador y el periodo de emisión directamente del archivo WAV (cart chunk según AES46). Introduce los datos en **PROYECTO...** \> AUTOMATIZACIÓN RADIOFÓNICA (CART) ([sección 15.3](#k15-3)). Con la casilla activada se escriben en el archivo de la mezcla, no en los stems. Los marcadores con un identificador cart ([sección 4.5](#k4-5)) se añaden como marcas de tiempo, ocho como máximo. El mensaje tras la exportación las indica.
 
 ### 12.9 Cola de exportación
 
@@ -1312,20 +1362,20 @@ Con la cola creas varias exportaciones con ajustes distintos y haces que se ejec
 2.  Cambia los ajustes para la siguiente exportación y vuelve a hacer clic en **Añadir a la cola**.
 3.  En la ventana **Cola de exportación**, haz clic en **Iniciar cola**.
 
-La ventana se abre en cualquier momento con Archivo \> **Cola de exportación...**. Cada trabajo muestra el nombre, las salidas y la carpeta de destino, además de su estado: en espera, en curso, terminado, terminado con avisos, fallido o cancelado. **Quitar** borra el trabajo elegido; **Quitar terminados**, todos los que ya no están en espera. Al final, la app avisa "Cola de exportación terminada: ... hechos, ... sin hacer."
+La ventana se abre en cualquier momento con Archivo \> **Cola de exportación...**. Cada trabajo muestra el nombre, las salidas y la carpeta de destino, además de su estado: en espera, en curso, terminado, terminado con avisos, fallido o cancelado. **Quitar** elimina el trabajo elegido; **Quitar terminados**, todos los que ya no están en espera. Al final, la app avisa "Cola de exportación terminada: ... hechos, ... sin hacer."
 
 - Se guardan los ajustes de la ventana de exportación: salidas y formatos, nombre, destino, normalización, rango de sonoridad y un rango elegido. Al procesar cada trabajo se calcula con el estado actual del proyecto. Cada trabajo entrega los mismos archivos que la misma exportación con **EXPORT**.
 - Si **Destino** está en "Preguntar en cada exportación", un trabajo usa la última carpeta de exportación utilizada. No se pregunta.
 - Si la carpeta de destino de un trabajo no es accesible, el trabajo se salta con "fallido: destino no accesible" y los demás siguen.
 
-### 12.10 Exportar clip como archivo
+### 12.10 Exportar región como archivo
 
-Un clic derecho en un clip y **Exportar clip como archivo...** guarda el audio de ese clip como archivo propio. El nombre del archivo y la carpeta los eliges en el diálogo siguiente. Se proponen el nombre del clip y la última carpeta de exportación utilizada.
+Un clic derecho en una región y **Exportar región como archivo...** guarda el audio de esa región como archivo propio. El nombre del archivo y la carpeta los eliges en el diálogo siguiente. Se proponen el nombre de la región y la última carpeta de exportación utilizada.
 
-- Se exporta el audio que se oye en el clip, es decir, dentro de sus límites en la línea de tiempo.
-- Formato: WAV de 24 bits con la frecuencia de muestreo del clip. Un clip mono sigue siendo mono.
+- Se exporta el audio que se oye en la región, es decir, dentro de sus límites en la línea de tiempo.
+- Formato: WAV de 24 bits con la frecuencia de muestreo de la región. Una región mono sigue siendo mono.
 - El clip gain, los fundidos y el procesamiento de la pista no se incluyen. Si necesitas el resultado sonoro, exporta con **Cada pista por separado** y un rango ([sección 12.7](#k12-7)) o usa Renderizar en el sitio ([sección 12.11](#k12-11)).
-- El archivo lleva una marca de tiempo BWF con la posición del clip en la línea de tiempo, a partir del timecode inicial del proyecto.
+- El archivo lleva una marca de tiempo BWF con la posición de la región en la línea de tiempo, a partir del código de tiempo inicial del proyecto.
 
 ### 12.11 Renderizar en el sitio
 
@@ -1334,7 +1384,7 @@ Renderizar en el sitio calcula una pista con su channel strip y sus inserts en u
 1.  Haz clic derecho en la cabecera de pista y elige **Renderizar en el sitio...**.
 2.  En la ventana **Renderizar en el sitio**, ajusta:
     - **Nombre de la pista nueva:** se propone el nombre de la pista con la terminación `.rnd`.
-    - **Renderizar:** **Canal e inserciones** o **Salida de pista con fader y panorama**.
+    - **Renderizar:** **Channel strip e inserts** o **Salida de pista con fader y panorama**.
     - **Pista de origen:** **Desactivar** (ajuste por defecto), **Silenciar** o **Conservar**.
 3.  Haz clic en **Renderizar**.
 
@@ -1342,10 +1392,10 @@ La pista nueva se crea justo debajo de la pista de origen. No tiene rol, ni inse
 
 | Renderizar | Qué se calcula | Pista nueva |
 |---|---|---|
-| Canal e inserciones | Señal antes del fader | Adopta el fader, el pan, la automatización, los envíos, la salida, el VCA y el Link de la pista de origen y por eso suena igual que ella |
+| Channel strip e inserts | Señal antes del fader | Adopta el fader, el pan, la automatización, los envíos, la salida, el VCA y el Link de la pista de origen y por eso suena igual que ella |
 | Salida de pista con fader y panorama | Salida de la pista con fader, pan y automatización | Fader a 0 dB, pan en el centro, sin automatización. Salida y envíos como en la pista de origen |
 
-Si has seleccionado un rango de tiempo en la pista ([sección 6.3](#k6-3)), solo se renderiza ese rango. La ventana lo indica, y la línea **Pista de origen** se llama entonces **Clips del rango en la pista de origen**: solo se desactivan o se silencian los clips del rango.
+Si has seleccionado un rango de tiempo en la pista ([sección 6.3](#k6-3)), solo se renderiza ese rango. La ventana lo indica, y la línea **Pista de origen** se llama entonces **Regiones del rango en la pista de origen**: solo se desactivan o se silencian las regiones del rango.
 
 La pista tiene que estar activa y audible, es decir, no puede estar silenciada, y el solo de las demás pistas tiene que estar desactivado. Si una pista mono pasa a estéreo por su channel strip y su pan no está en el centro, renderiza la salida de la pista. En ese caso la app lo indica.
 
@@ -1358,9 +1408,9 @@ La curva de sonoridad muestra, como carril propio "SONORIDAD" bajo las pistas y 
 - A la izquierda aparecen la sonoridad integrada de todo el programa y el valor objetivo del perfil de sonoridad.
 - La línea verde muestra el valor objetivo y la banda verde, la tolerancia de 1 LU por encima y por debajo. La línea roja está 5 LU por encima del objetivo. Los puntos en los que la sonoridad a corto plazo la supera aparecen con fondo rojo.
 
-## 13 Locución remota, cámara virtual y cue
+## 13 Grabación remota, cámara virtual y cue
 
-En la locución remota, el locutor está en otro lugar y se conecta a través de un servicio de navegador o de videoconferencia. Para ello, voyzSESSION PRO incluye un dispositivo de audio virtual propio y una cámara virtual. El locutor ve tu imagen, oye el vídeo y la dirección y habla directamente en tu pista de grabación.
+En la grabación remota, el locutor está en otro lugar y se conecta a través de un servicio de navegador o de videoconferencia. Para ello, voyzSESSION PRO incluye un dispositivo de audio virtual propio y una cámara virtual. El locutor ve tu imagen, oye el vídeo y la dirección y habla directamente en tu pista de grabación.
 
 ### 13.1 Configuración inicial
 
@@ -1373,13 +1423,13 @@ En la locución remota, el locutor está en otro lugar y se conecta a través de
 
 1.  En el servicio de videoconferencia o de navegador (por ejemplo SessionLink PRO, Zoom o Teams), configura: micrófono = voyzSESSION Send, altavoz = voyzSESSION Return, cámara = voyzSESSION.
 2.  En voyzSESSION PRO, asigna a la pista de voz la entrada voyzSESSION Return L (o R).
-3.  En el mezclador, en el channel strip **CUE**, mide la latencia con **MESSEN**. La app envía un tono de prueba suave al locutor y lo busca en la ruta de retorno. El resultado se muestra en milisegundos.
+3.  En el mezclador, en el channel strip **CUE**, mide la latencia con **MEDIR**. La app envía un tono de prueba suave al locutor y lo busca en la ruta de retorno. El resultado se muestra en milisegundos.
 4.  Graba como de costumbre ([capítulo 4](#k4)).
 5.  **Después de la grabación:** clic derecho en la toma \> **Alinear por latencia del enlace**. La toma se desplaza hacia delante el retardo medido y vuelve a quedar sincronizada con la imagen.
 
 ### 13.3 Cue: lo que oye el locutor
 
-La ruta de cue hacia el locutor contiene el sonido del vídeo y de las pistas de playout, las tomas grabadas hasta el momento y el talkback. La propia voz en directo no se devuelve, para que el locutor no se oiga con retardo.
+La ruta de cue hacia el locutor contiene el sonido del vídeo y de las pistas de reproducción, las tomas grabadas hasta el momento y el talkback. La propia voz en directo no se devuelve, para que el locutor no se oiga con retardo.
 
 - **TALK** en el channel strip **CUE** activa el micrófono de talkback, solo con el transporte parado. El talkback nunca se oye en tus propios altavoces.
 - El fader de cue regula el volumen hacia el locutor (-48 a +6 dB). Se envía a -23 LUFS.
@@ -1399,7 +1449,7 @@ voyzSESSION PRO se puede controlar con un Elgato Stream Deck, una superficie Mac
 2.  En **Stream Deck: cargar disposición**, elige la plantilla adecuada: Stream Deck (15 teclas), Stream Deck MK.2 (15 teclas), Stream Deck Mini (6 teclas), Stream Deck XL (32 teclas) o Stream Deck + (controles giratorios).
 3.  En los ajustes de A/V, activa **Control remoto OSC**. El plug-in se comunica con la app por OSC.
 
-Las teclas muestran el estado de la app, por ejemplo activado/desactivado o valores actuales. Las teclas del channel strip están en el mismo orden que en el mezclador y también conmutan pistas de playout.
+Las teclas muestran el estado de la app, por ejemplo activado/desactivado o valores actuales. Las teclas del channel strip están en el mismo orden que en el mezclador y también conmutan pistas de reproducción.
 
 ### 14.2 Superficie Mackie Control (MCU)
 
@@ -1407,22 +1457,22 @@ En los ajustes de A/V, en **CONTROLADOR DE FADERS MCU (MIDI)**, elige el puerto 
 
 | Elemento de la superficie | Función |
 |---|---|
-| 8 faders (sensibles al tacto) | Volumen de los canales, como el fader de la pantalla |
+| 8 faders (sensibles al tacto) | Volumen de los channel strips, como el fader de la pantalla |
 | V-Pot, pulsar V-Pot | Pan, pan al centro |
-| REC, SOLO, MUTE, SELECT | Por canal (REC solo en pistas de voz) |
+| REC, SOLO, MUTE, SELECT | Por channel strip (REC solo en pistas de voz) |
 | PLAY, STOP, RECORD | Transporte (STOP con el transporte parado salta al principio) |
 | CYCLE | Loop |
 | Retroceso, avance | Bobinar |
-| BANK, CHANNEL | Desplazar el banco de faders 8 canales o 1 canal |
+| BANK, CHANNEL | Desplazar el banco de faders 8 channel strips o 1 |
 
-El banco de faders contiene primero las pistas, luego tus grupos y buses AUX, los faders VCA, los grupos VOICE e IT, si existen, y por último el master. El visor de código de tiempo de la superficie avanza a la par.
+El banco de faders contiene primero las pistas, luego tus grupos y buses AUX, los faders VCA, los grupos VOICE e IT, si existen, y por último el máster. El visor de código de tiempo de la superficie avanza a la par.
 
-### 14.3 OSC y visualizaciones en el navegador
+### 14.3 OSC y pantallas en el navegador
 
 - **OSC:** con **Control remoto OSC**, la app recibe en el puerto 8000. Por defecto solo acepta comandos de programas del mismo ordenador, por ejemplo del Stream Deck. Para una superficie de control o un script en otro ordenador, activa **Aceptar OSC de otros ordenadores**. Entonces cualquier dispositivo de la red puede controlar la app, porque OSC no tiene contraseña. El conmutador actúa de inmediato y solo se puede usar con el control remoto OSC activado. Si OSC ya estaba activado antes de actualizar a la versión 2.1, la recepción desde la red sigue activada.
 - **Respuestas:** la app devuelve los estados, por defecto a 127.0.0.1:9000 (modificable en **RESPUESTA OSC A**, por ejemplo `192.168.1.42:9000` para otro ordenador).
 - Por OSC se puede acceder al transporte, a las funciones de pista (arm, solo, mute, modo de automatización, polaridad), a la edición, los marcadores, las vistas, mono y dim de la escucha, **AUTO MIX**, guardar, exportar y talkback. Una exportación por OSC entrega siempre todo el proyecto ([sección 12.7](#k12-7)).
-- **Visualizaciones de consola en el navegador:** activa **Pantallas de consola (web)**, copia las direcciones con **COPIAR URL** y ábrelas en una tableta o en un segundo ordenador de la misma red (puerto 8422, con clave de acceso en la dirección). La conexión no está cifrada: quien pueda leer el tráfico de la red ve la clave de acceso y también puede abrir las visualizaciones. El proyecto y la mezcla no se pueden modificar así, solo ver; la tesela táctil puede además desplazar y ampliar la vista de la línea de tiempo.
+- **Pantallas de la superficie de control en el navegador:** activa **Pantallas de la superficie de control (web)**, copia las direcciones con **COPIAR URL** y ábrelas en una tableta o en un segundo ordenador de la misma red (puerto 8422, con clave de acceso en la dirección). La conexión no está cifrada: quien pueda leer el tráfico de la red ve la clave de acceso y también puede abrir las pantallas. El proyecto y la mezcla no se pueden modificar así, solo ver; la tesela táctil puede además desplazar y ampliar la vista de la línea de tiempo.
 
 ## 15 Ajustes, proyectos, guardar y recuperar
 
@@ -1433,7 +1483,7 @@ El banco de faders contiene primero las pistas, luego tus grupos y buses AUX, lo
 | Idioma | Automático (idioma del sistema), Deutsch, English, Français, Español, Italiano, Português. El cambio se aplica en el próximo inicio. |
 | Idioma del prompter | Idioma en el que el reconocimiento de voz sigue el texto |
 | Control de nivel | "Mostrar el control de nivel al iniciar" activado o desactivado. Desactivado por defecto. |
-| Transcripción | "Transcribir grabaciones automáticamente" activado o desactivado. Desactivado por defecto: la app transcribe entonces en cuanto el Script Editor está visible o una función necesita el texto ([sección 5.2](#k5-2)). |
+| Transcripción | "Transcribir grabaciones automáticamente" activado o desactivado. Desactivado por defecto: la app transcribe entonces en cuanto el editor de guion está visible o una función necesita el texto ([sección 5.2](#k5-2)). |
 | Idioma de la transcripción | **Automático (detectar)** o un idioma fijo. Se aplica a las grabaciones que se transcriban después. |
 | Consejos | "Volver a mostrar los consejos" vuelve a mostrar los avisos que solo aparecen una vez |
 | Copias de seguridad del proyecto | Cuántas versiones anteriores del archivo del proyecto se conservan: Desactivado, 3, 5, 10, 20 o 50. Por defecto, 10 ([sección 15.4](#k15-4)) |
@@ -1445,29 +1495,30 @@ Directamente en el menú Ajustes está el conmutador **Fundido cruzado al solapa
 La ventana está dividida en los grupos **DISPOSITIVO DE AUDIO**, **ENRUTAMIENTO**, **MONITORIZACIÓN Y GRABACIÓN** y **CONTROL**.
 
 - **SALIDA y ENTRADA:** dispositivo de salida y de entrada, que se eligen por separado, por ejemplo un micrófono USB junto con una interfaz.
-- **FRECUENCIA DE MUESTREO y TAMAÑO DE BÚFER:** tamaño de búfer de 32 a 1024 samples. Un búfer pequeño reduce el retardo en los auriculares, pero aumenta la carga de cálculo. Debajo figura el retardo total medido ("Ida y vuelta ... ms").
+- **FRECUENCIA DE MUESTREO y TAMAÑO DE BÚFER:** tamaño de búfer de 32 a 1024 muestras. Un búfer pequeño reduce el retardo en los auriculares, pero aumenta la carga de cálculo. Debajo figura el retardo total medido ("Ida y vuelta ... ms").
 - **Monitorización directa por hardware (silencia el monitor de software):** déjalo activado si te escuchas a través de la interfaz (valor por defecto). La escucha por software queda entonces muda, para que no te oigas por duplicado.
-- **RETARDO DE GRABACIÓN:** desplaza las tomas nuevas unos samples, por si la interfaz las graba desplazadas.
-- **Monitorización de baja latencia - en pistas armadas / monitorizadas:** reduce el retardo de la escucha durante la grabación. En las pistas preparadas para grabar y en las que se escuchan, se puentean los plug-ins en cuanto su retardo conjunto supera el valor **Límite** (0 a 30 ms, valor por defecto 5 ms). Estos plug-ins se marcan en naranja. Además, estas pistas quedan fuera de la compensación de latencia de los grupos y buses AUX, para que su entrada se oiga sin retardo adicional. La exportación no se ve afectada. Tras cada inicio, el conmutador está desactivado. La app recuerda el valor **Límite**.
-- **Además:** superficie MCU, dispositivo de audio virtual, visualizaciones de consola en el navegador, OSC y cámara virtual ([capítulo 13](#k13) y 14).
+- **RETARDO DE GRABACIÓN:** desplaza las tomas nuevas unas muestras, por si la interfaz las graba desplazadas.
+- **Monitorización de baja latencia - en pistas armadas / monitorizadas:** reduce el retardo de la escucha durante la grabación. En las pistas armadas y en las que se escuchan, se puentean los plug-ins en cuanto su retardo conjunto supera el valor **Límite** (0 a 30 ms, valor por defecto 5 ms). Estos plug-ins se marcan en naranja. Además, estas pistas quedan fuera de la compensación de latencia de los grupos y buses AUX, para que su entrada se oiga sin retardo adicional. La exportación no se ve afectada. Tras cada inicio, el conmutador está desactivado. La app recuerda el valor **Límite**.
+- **Además:** superficie MCU, dispositivo de audio virtual, pantallas de la superficie de control en el navegador, OSC y cámara virtual ([capítulo 13](#k13) y 14).
 
 ### 15.3 Ajustes del proyecto (botón PROYECTO...)
 
 Los cambios se aplican de inmediato.
 
 - **AUDIO, frecuencia de muestreo:** la frecuencia de muestreo la determina el proyecto, no la interfaz. En un proyecto vacío la ajustas directamente. Si el proyecto ya contiene material, elige **Guardar copia con otra frecuencia de muestreo**. La app convierte entonces una copia; el original no cambia.
-- **TIEMPO E IMAGEN:** frecuencia de imagen (23,976 a 60 fps, también drop frame), código de tiempo inicial (selección rápida 00:00:00:00 o 10:00:00:00) y **Tomar del vídeo**. Si la frecuencia de imagen del vídeo es distinta, se muestra en rojo.
+- **TIEMPO E IMAGEN:** velocidad de fotogramas (23,976 a 60 fps, también drop frame), código de tiempo inicial (selección rápida 00:00:00:00 o 10:00:00:00) y **Tomar del vídeo**. Si la velocidad de fotogramas del vídeo es distinta, se muestra en rojo.
 - **SONORIDAD:** perfil de sonoridad y estilo de mezcla ([sección 7.1](#k7-1)).
 - **EPISODIO:** datos para podcasts ([sección 12.5](#k12-5)).
+- **AUTOMATIZACIÓN RADIOFÓNICA (CART):** ID de corte, categoría, clasificación, ID de cliente, últimas palabras, dirección web y periodo de emisión. Sin fecha, la pieza es válida de inmediato y no caduca. El título, el autor y el comentario vienen del episodio. Los datos solo se escriben en el archivo si la casilla **Datos cart** está activada en la exportación ([sección 12.8](#k12-8)).
 
 ### 15.4 Guardar, plantillas, recuperar
 
-- Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.satkproj`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación.
+- Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.voyz`. Los proyectos de versiones hasta la 2.2.0 terminan en `.satkproj`; la app sigue abriéndolos y conserva su extensión al guardar. Esas versiones anteriores no pueden abrir `.voyz`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación.
 - **Copias de seguridad del proyecto:** cada vez que guardas, la app deposita el archivo del proyecto guardado hasta entonces en la subcarpeta `Backups` del proyecto. Es solo el archivo del proyecto, sin audio. Cuántas copias se conservan lo ajustas en Ajustes \> **General...** (por defecto, 10). Al alcanzar ese número, se descarta la copia más antigua.
 - **Volver a una versión anterior:** en el botón **ARCHIVO**, **Volver a la versión guardada** abre el proyecto tal como se guardó por última vez. Se pierden todos los cambios desde el último guardado, y esto no se puede deshacer. En **Volver a una copia de seguridad** aparecen las copias con fecha y hora, la más reciente primero. Se abre la copia elegida; el proyecto guardado no cambia hasta que guardes. Después, él mismo pasa a ser una copia de seguridad. Ambos comandos piden confirmación antes y solo están disponibles con un proyecto guardado.
 - Cmd+S durante un **AUTO MIX** queda anotado y se ejecuta después.
-- **Plantillas:** **ARCHIVO** \> **Guardar el actual como plantilla...** guarda las pistas, los ajustes, los inserts, el perfil y el texto del prompter, pero no las grabaciones, el vídeo, los capítulos ni los marcadores. Los proyectos nuevos los creas después con **ARCHIVO** \> **Nuevo desde plantilla**. En la plantilla, las pistas de playout conservan su rol y su asignación a las pistas de audio del vídeo. En la siguiente importación de vídeo, la app rellena esas pistas ([sección 3.4](#k3-4)). La plantilla guarda también el destino de exportación.
-- **Copia de seguridad automática:** cuando hay cambios, la app guarda cada 30 segundos un estado de recuperación. Tras un cierre inesperado, en el siguiente inicio pregunta si se debe restaurar o descartar ese estado.
+- **Plantillas:** **ARCHIVO** \> **Guardar el actual como plantilla...** guarda las pistas, los ajustes, los inserts, el perfil y el texto del prompter, pero no las grabaciones, el vídeo, los capítulos ni los marcadores. Los proyectos nuevos los creas después con **ARCHIVO** \> **Nuevo desde plantilla**. En la plantilla, las pistas de reproducción conservan su rol y su asignación a las pistas de audio del vídeo. En la siguiente importación de vídeo, la app rellena esas pistas ([sección 3.4](#k3-4)). La plantilla guarda también el destino de exportación.
+- **Copia de seguridad automática:** cuando hay cambios, la app guarda cada 30 segundos un estado de recuperación. Tras un cierre inesperado, lo ofrece en el siguiente inicio. **Restaurar** abre ese estado, **Descartar** lo mueve a la papelera. **Más tarde** o Esc lo deja donde está, y la app vuelve a preguntar en el siguiente inicio.
 - **Grabación interrumpida:** si un cierre inesperado interrumpió una grabación en curso, la próxima vez que abras el proyecto la app muestra "Se encontró una grabación interrumpida". **Restaurar** la crea como toma, **Descartar** mueve los archivos a la papelera. **Más tarde**, Esc o cerrar la ventana la dejan como está, y la app vuelve a preguntar la próxima vez que lo abras.
 - **Salir:** si hay cambios sin guardar, la app pregunta si se deben guardar, descartar o cancelar. La misma pregunta aparece con Nuevo y Abrir.
 
@@ -1491,35 +1542,37 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Ámbito | Tecla | Función |
 |---|---|---|
 | Transporte | Barra espaciadora | Reproducción, parada |
-| Transporte | Alt+Espacio | Preescuchar el corte ([sección 6.14](#k6-14)) |
+| Transporte | Alt+Espacio | Preescuchar el corte ([sección 6.15](#k6-15)) |
 | Transporte | R | Iniciar o terminar la grabación |
 | Transporte | L | Activar o desactivar el loop |
 | Transporte | Return, Fin, Inicio | Al principio, al final, a la posición 0 |
 | Transporte | Coma, punto | 1 segundo atrás o adelante |
 | Marcadores | Alt+M | Poner un marcador |
+| Marcadores | Cmd+Shift+Return  | Poner un capítulo en el cursor de reproducción |
 | Marcadores | 1 a 9, Shift+1 a 9 | Poner un marcador, saltar a un marcador |
 | Marcadores | Alt+coma, Alt+punto | Marcador anterior o siguiente |
 | Edición | Cmd+Z, Cmd+Shift+Z | Deshacer, rehacer |
 | Edición | Cmd+E | Dividir |
-| Edición | Cmd+G, Cmd+Mayús+G | Agrupar regiones, desagrupar |
+| Edición | Cmd+G, Cmd+Shift+G | Agrupar regiones, desagrupar |
 | Edición | Cmd+X | Cortar |
 | Edición | Cmd+C, Cmd+V, Cmd+D | Copiar, pegar, duplicar |
 | Edición | Cmd+A | Seleccionar todas las tomas |
-| Edición | Supr o Retroceso | Borrar la selección (rango de tiempo, tomas o pistas seleccionadas) |
+| Edición | Supr o Retroceso | Eliminar la selección (rango de tiempo, tomas o pistas seleccionadas) |
 | Edición | M | Silenciar la toma |
 | Edición | S | AutoCut |
-| Edición | Q, W | Recortar el inicio hasta el cursor, Recortar el final desde el cursor |
+| Edición | Q, W | Recortar el inicio hasta el cursor de reproducción, Recortar el final desde el cursor de reproducción |
 | Edición | Cmd+Alt+1 a 9 | Guardar la selección en la bandeja 1 a 9 ([sección 6.11](#k6-11)) |
 | Edición | F | Fundido o fundido cruzado |
-| Edición | I | Importar audio en la posición de reproducción |
+| Edición | I | Importar audio en el cursor de reproducción |
 | Edición | Cmd+flecha arriba/abajo | Mover la toma a la pista vecina; con Shift, copiarla |
 | Edición | Flecha izquierda/derecha | Desplazar la selección 1 fotograma; con Shift, 1 segundo |
 | Vista | Cmd+=, Cmd+Menos | Zoom |
 | Vista | 0, Z | Todo el proyecto, selección |
 | Vista | Control+Alt+flecha arriba/abajo | Altura de pista |
-| Vista | Cmd+1, Cmd+2, Cmd+3 | Vídeo, prompter, Script Editor activar/desactivar |
+| Vista | Cmd+1, Cmd+2, Cmd+3 | Vídeo, prompter, editor de guion activar/desactivar |
 | Vista | Cmd+Alt+flecha arriba/abajo | Altura de la forma de onda |
 | Mezcla | Cmd+M | AUTO MIX |
+| Proyecto | Cmd+N, Cmd+O | Nuevo proyecto vacío, abrir proyecto |
 | Proyecto | Cmd+S, Cmd+Shift+S | Guardar, guardar como |
 | Ventana | Cmd+, | Ajustes \> General |
 | Ventana | Alt+K | Ajustes \> Comandos de teclado |
@@ -1542,11 +1595,11 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | Fader | Control deslizante del volumen |
 | Grupo | Canal colector al que van las pistas a través de su salida, por ejemplo VOICE e IT |
 | Insert | Ranura para un plug-in en el channel strip |
-| IT (mezcla internacional) | Todos los componentes excepto el locutor: sonido original, música, ambiente, efectos |
-| Link | Unión de pistas cuyos faders, silencio, solo y preparación para grabar reaccionan juntos |
+| IT (mezcla internacional) | Todos los componentes excepto el locutor: sonido directo, música, ambiente, efectos |
+| Link | Unión de pistas cuyos faders, silencio, solo y armado para grabar reaccionan juntos |
 | LRA | Rango de sonoridad, es decir, cuánto varía la sonoridad a lo largo del programa |
 | LUFS, LU | Unidades de medida de la sonoridad percibida. -23 LUFS es la norma de televisión en Europa. |
-| Sonido original | Sonido original del vídeo, por ejemplo una entrevista |
+| Sonido directo | Sonido original del vídeo, por ejemplo una entrevista |
 | Polaridad | Orientación de la oscilación. Invertida, se anula con el original. |
 | Pre-fader, post-fader | Toma de un envío antes o después del fader |
 | Pre-roll, post-roll | Tiempo previo y posterior de una grabación |
@@ -1572,25 +1625,26 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | La propia voz se oye por duplicado o con eco | La voz llega a la vez por la interfaz y por el software. En A/V..., activa Monitorización directa por hardware o desactiva el Direct Monitor en la interfaz. |
 | AUTO MIX no se inicia | Desactiva el solo, termina la grabación en curso y pasa al modo Assist. Debe haber al menos una toma. |
 | AUTO MIX se ilumina en azul | La mezcla guardada ya no corresponde al proyecto. Vuelve a ejecutar AUTO MIX. |
-| Aviso de que la exportación recortaría (modo Manual) | Baja el fader del master o activa "Normalizar" al exportar. |
-| Falta un plug-in en la lista | En el menú de la ranura, elige Volver a escanear plugins... Los instrumentos no se ofrecen nunca. |
+| Aviso de que la exportación saturaría (modo Manual) | Baja el fader del máster o activa "Normalizar" al exportar. |
+| Falta un plug-in en la lista | En el menú de la ranura, elige Volver a escanear plug-ins... Los instrumentos no se ofrecen nunca. |
 | Un plug-in hace que la app se cierre inesperadamente | El plug-in pasa a la lista de bloqueo en el siguiente inicio. Tras una actualización del plug-in, vuelve a escanear. |
 | El prompter no sigue la voz | Permite el reconocimiento de voz en macOS y activa el dictado. Con LANG ajusta el idioma del texto. |
-| El Script Editor se queda vacío | Pulsa Transcribir. Las pistas de playout no se transcriben. |
+| El editor de guion se queda vacío | Comprueba el rol de la pista: solo se transcriben las pistas de voz y de sonido directo. Un archivo importado suele tener "Sin rol"; en ese caso, elige **Sonido directo**. Después pulsa Transcribir si aparece el botón ([sección 5.2](#k5-2)). |
 | La cámara virtual no aparece | La app debe estar en la carpeta Aplicaciones. Autoriza la extensión en Ajustes del Sistema, reinicia el Mac si es necesario y activa la cámara en A/V... |
 | Falta voyzSESSION Send o Return | Instala el controlador en A/V... y reinicia la app. |
-| La frecuencia de imagen se muestra en rojo | El vídeo y el proyecto tienen frecuencias de imagen distintas. En PROYECTO..., elige "Tomar del vídeo". |
+| La velocidad de fotogramas se muestra en rojo | El vídeo y el proyecto tienen velocidades de fotogramas distintas. En PROYECTO..., elige "Tomar del vídeo". |
 | La exportación se cancela: destino no accesible | Conecta la unidad del servidor o elige otra carpeta en la ventana de exportación, en Destino. |
 | Importación AAF: archivos multimedia no encontrados | Haz clic en **Elegir carpeta...** e indica la carpeta con los medios del montaje. La app busca también en las subcarpetas. |
 | Una toma no se puede mover | Su posición está bloqueada (candado delante del nombre). Desactiva Bloquear posición con un clic derecho. |
 | Insertar tiempo o Eliminar y desplazar no hace nada | Arrastra primero un rango de tiempo sobre las pistas. Si la app avisa de regiones bloqueadas, quita su bloqueo. |
 | Pegar no lo pega todo | Bajo la pista de destino faltan pistas para el contenido de varias pistas. Crea pistas o pega más arriba. |
-| Mover a la marca de tiempo original falta o está en gris | El archivo no tiene marca de tiempo BWF, o la marca de tiempo está antes del timecode inicial del proyecto. Comprueba el timecode inicial en PROYECTO... |
-| Reconform: los tiempos no encajan con el timecode inicial | Ajusta el timecode inicial y la frecuencia de imagen en PROYECTO... a la secuencia y vuelve a ejecutar Reconform. |
+| Mover a la marca de tiempo original falta o está en gris | El archivo no tiene marca de tiempo BWF, o la marca de tiempo está antes del código de tiempo inicial del proyecto. Comprueba el código de tiempo inicial en PROYECTO... |
+| Reconform: los tiempos no encajan con el código de tiempo inicial | Ajusta el código de tiempo inicial y la velocidad de fotogramas en PROYECTO... a la secuencia y vuelve a ejecutar Reconform. |
 | Una pista ha desaparecido al abrir | Está oculta. Una línea azul bajo la pista anterior muestra el lugar. Clic derecho en una cabecera de pista, Mostrar todas las pistas. |
 | Una pista queda en silencio tras eliminar un grupo | Su salida está en Sin salida. En el channel strip, elige un nuevo destino en SALIDA o deshaz la eliminación con Cmd+Z. |
 | La app se ha cerrado inesperadamente | En el siguiente inicio, elige la recuperación. Cuando hay cambios, la app guarda una copia cada 30 segundos. |
-| Varias regiones se mueven juntas | Están agrupadas (eslabones delante del nombre). Cmd+Mayús+G disuelve el grupo. |
+| Soporte pide el registro | En el menú de la app voyzSESSION PRO, elige Mostrar el registro en el Finder. El Finder selecciona el archivo `voyzSESSION.log`. |
+| Varias regiones se mueven juntas | Están agrupadas (eslabones delante del nombre). Cmd+Shift+G disuelve el grupo. |
 | Idioma de la interfaz incorrecto | Elige Ajustes \> General \> Idioma y reinicia la app. |
 
 ### D Marcas

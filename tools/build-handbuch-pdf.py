@@ -106,7 +106,7 @@ def build(lang, outdir):
                 f'<div class="sub">{html.escape(t.get("version", ""))}</div><div class="date">{date}</div></section>'
                 f'<nav id="TOC">{tochtml}</nav>{body}</body></html>')
         hp = os.path.join(tmp, "handbuch.html"); open(hp, "w", encoding="utf-8").write(page)
-        out = os.path.join(outdir, f"voyzSESSION-PRO-{FILE[lang]}-2.1-{lang}.pdf")
+        out = os.path.join(outdir, f"voyzSESSION-PRO-{FILE[lang]}-2.2-{lang}.pdf")
         subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
                         "--allow-file-access-from-files", f"--print-to-pdf={out}", "file://" + hp],
                        check=True, capture_output=True)

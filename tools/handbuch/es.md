@@ -244,7 +244,7 @@ Tras la importación, un informe resume lo que se ha adoptado y lo que no. No se
 
 1.  En la cabecera de la pista de voz, haz clic en **R** para armar la pista. La tecla se ilumina en rojo.
 2.  Pulsa **REC** o la tecla R. Tras el pre-roll (**PRE**, por defecto 4 segundos) empieza la grabación.
-3.  Termina la grabación con **STOP REC** o pulsando de nuevo la tecla R.
+3.  Detén la grabación y la reproducción con la barra espaciadora. **STOP REC** o la tecla R termina solo la grabación; la reproducción continúa.
 4.  Con la barra espaciadora reproduces la grabación.
 
 El [capítulo 4](#k4) describe la grabación en detalle, el [capítulo 7](#k7) la mezcla automática y el [capítulo 12](#k12) la exportación.
@@ -287,7 +287,7 @@ Las pistas también se pueden mover arrastrando la cabecera de pista. Con Cmd+cl
 
 - **PRE** (pre-roll) determina cuánto tiempo arranca el vídeo antes del punto de grabación. Se puede ajustar de 0 a 10 segundos; el valor por defecto es 4 segundos. Con un doble clic en el número introduces un valor.
 - **POST** (post-roll) determina cuánto tiempo sigue la reproducción tras el final de una grabación en rango.
-- Durante el pre-roll el botón hace una cuenta atrás (por ejemplo "**PRE** 3.2s") y después muestra **STOP REC**. Una nueva pulsación cancela la grabación.
+- Durante el pre-roll el botón hace una cuenta atrás (por ejemplo "**PRE** 3.2s") y después muestra **STOP REC**. Si lo pulsas durante el pre-roll, se cancela. Durante la grabación termina solo la grabación y la reproducción continúa: así puedes entrar y salir varias veces en una misma pasada. La barra espaciadora detiene ambas.
 - **REC durante la reproducción** graba de inmediato en el cursor de reproducción, sin salto y sin pre-roll (punch-in en marcha). El pre-roll solo se aplica al arrancar desde parado.
 - Si se graba sobre una toma existente, la nueva grabación sustituye la parte solapada. Lo que queda antes y después se conserva. Una toma que la nueva grabación cubre por completo no se descarta. Pasa a la lista de tomas ([sección 4.6](#k4-6)).
 

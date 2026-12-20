@@ -244,7 +244,7 @@ Nach dem Import fasst ein Bericht zusammen, was übernommen wurde und was nicht.
 
 1.  Klicken Sie im Spurkopf der Sprecherspur auf **R**, um die Spur scharf zu schalten. Die Taste leuchtet rot.
 2.  Drücken Sie **REC** oder die Taste R. Nach dem Vorlauf (**PRE**, Grundeinstellung 4 Sekunden) beginnt die Aufnahme.
-3.  Beenden Sie die Aufnahme mit **STOP REC** oder erneut mit der Taste R.
+3.  Beenden Sie Aufnahme und Wiedergabe mit der Leertaste. **STOP REC** oder die Taste R beendet nur die Aufnahme, die Wiedergabe läuft weiter.
 4.  Mit der Leertaste spielen Sie die Aufnahme ab.
 
 [Kapitel 4](#k4) beschreibt die Aufnahme ausführlich, [Kapitel 7](#k7) die automatische Mischung und [Kapitel 12](#k12) den Export.
@@ -287,7 +287,7 @@ Spuren lassen sich auch durch Ziehen am Spurkopf verschieben. Mit Cmd- oder Shif
 
 - **PRE** (Pre-Roll) bestimmt, wie lange das Video vor dem Aufnahmepunkt anläuft. Einstellbar sind 0 bis 10 Sekunden, die Grundeinstellung ist 4 Sekunden. Per Doppelklick auf die Zahl geben Sie einen Wert ein.
 - **POST** (Post-Roll) bestimmt, wie lange die Wiedergabe nach dem Ende einer Bereichsaufnahme weiterläuft.
-- Während des Vorlaufs zählt der Knopf herunter (zum Beispiel „**PRE** 3.2s“), danach zeigt er **STOP REC**. Ein erneuter Druck bricht die Aufnahme ab.
+- Während des Vorlaufs zählt der Knopf herunter (zum Beispiel „**PRE** 3.2s“), danach zeigt er **STOP REC**. Ein Druck während des Vorlaufs bricht ab. Während der Aufnahme beendet er nur die Aufnahme, die Wiedergabe läuft weiter: So steigen Sie in einem Durchgang mehrmals ein und aus. Die Leertaste hält beides an.
 - **REC während der Wiedergabe** nimmt sofort am Abspielkopf auf, ohne Sprung und ohne Vorlauf (Punch-In im Lauf). Der Vorlauf gilt nur beim Start aus dem Stillstand.
 - Wird über einen vorhandenen Take aufgenommen, ersetzt die neue Aufnahme den überlappten Teil. Was davor und dahinter liegt, bleibt erhalten. Ein Take, den die neue Aufnahme ganz überdeckt, wird nicht verworfen. Er kommt in die Take-Liste ([Abschnitt 4.6](#k4-6)).
 

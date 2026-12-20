@@ -244,7 +244,7 @@ Depois da importação, um relatório resume o que foi importado e o que não fo
 
 1.  No cabeçalho da faixa de voz, clique em **R** para armar a faixa. O botão acende-se a vermelho.
 2.  Prima **REC** ou a tecla R. Depois do pre-roll (**PRE**, predefinição de 4 segundos), a gravação começa.
-3.  Termine a gravação com **STOP REC** ou de novo com a tecla R.
+3.  Pare a gravação e a reprodução com a barra de espaço. **STOP REC** ou a tecla R termina só a gravação e a reprodução continua.
 4.  Com a barra de espaços reproduz a gravação.
 
 O [capítulo 4](#k4) descreve a gravação em pormenor, o [capítulo 7](#k7) a mistura automática e o [capítulo 12](#k12) a exportação.
@@ -287,7 +287,7 @@ As faixas também podem ser deslocadas arrastando o cabeçalho. Com Cmd+clique o
 
 - **PRE** (pre-roll) determina durante quanto tempo o vídeo corre antes do ponto de gravação. É possível definir de 0 a 10 segundos; a predefinição é de 4 segundos. Com um duplo clique no número, introduz um valor.
 - **POST** (post-roll) determina durante quanto tempo a reprodução continua depois do fim de uma gravação num intervalo.
-- Durante o pre-roll, o botão faz a contagem decrescente (por exemplo «**PRE** 3.2s») e depois mostra **STOP REC**. Premir de novo cancela a gravação.
+- Durante o pre-roll, o botão faz a contagem decrescente (por exemplo «**PRE** 3.2s») e depois mostra **STOP REC**. Premir durante o pre-roll cancela. Durante a gravação termina só a gravação e a reprodução continua: assim é possível entrar e sair várias vezes numa só passagem. A barra de espaço para ambas.
 - **REC durante a reprodução** grava de imediato no cursor de reprodução, sem salto e sem pre-roll (punch-in em andamento). O pre-roll só se aplica ao arrancar com o transporte parado.
 - Se gravar sobre um take existente, a nova gravação substitui a parte sobreposta. O que fica antes e depois mantém-se. Um take que a nova gravação cubra por completo não é descartado. Vai para a lista de takes ([secção 4.6](#k4-6)).
 

@@ -244,7 +244,7 @@ After the import, a report summarizes what was imported and what was not. Not im
 
 1.  In the track header of the voice track, click **R** to arm the track. The button lights up red.
 2.  Press **REC** or the R key. After the pre-roll (**PRE**, default 4 seconds) the recording starts.
-3.  End the recording with **STOP REC** or by pressing the R key again.
+3.  End recording and playback with the space bar. **STOP REC** or the R key ends only the recording, playback continues.
 4.  Press the space bar to play back the recording.
 
 [Chapter 4](#k4) describes recording in detail, [Chapter 7](#k7) automatic mixing and [Chapter 12](#k12) export.
@@ -287,7 +287,7 @@ You can also move tracks by dragging the track header. With Cmd-click or Shift-c
 
 - **PRE** (pre-roll) determines how long the video runs before the recording point. You can set 0 to 10 seconds; the default is 4 seconds. Double-click the number to enter a value.
 - **POST** (post-roll) determines how long playback continues after the end of a range recording.
-- During the pre-roll, the button counts down (for example "**PRE** 3.2s"), after that it shows **STOP REC**. Pressing it again cancels the recording.
+- During the pre-roll, the button counts down (for example "**PRE** 3.2s"), after that it shows **STOP REC**. Pressing it during the pre-roll cancels. While recording, it ends only the recording and playback continues, so you can punch in and out several times in one pass. The space bar stops both.
 - **REC during playback** records immediately at the playhead, without a jump and without pre-roll (punch-in on the fly). The pre-roll only applies when starting from a stop.
 - If you record over an existing take, the new recording replaces the overlapped part. Whatever lies before and after it is kept. A take that the new recording covers completely is not discarded. It goes into the take list ([Section 4.6](#k4-6)).
 

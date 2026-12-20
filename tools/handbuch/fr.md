@@ -244,7 +244,7 @@ Après l'import, un rapport résume ce qui a été repris et ce qui ne l'a pas �
 
 1.  Dans l'en-tête de la piste voix, cliquez sur **R** pour armer la piste. La touche s'allume en rouge.
 2.  Appuyez sur **REC** ou sur la touche R. Après le pre-roll (**PRE**, 4 secondes par défaut), l'enregistrement commence.
-3.  Terminez l'enregistrement avec **STOP REC** ou à nouveau avec la touche R.
+3.  Arrêtez l'enregistrement et la lecture avec la barre d'espace. **STOP REC** ou la touche R ne termine que l'enregistrement, la lecture continue.
 4.  La barre d'espace lit l'enregistrement.
 
 Le [chapitre 4](#k4) décrit l'enregistrement en détail, le [chapitre 7](#k7) le mixage automatique et le [chapitre 12](#k12) l'export.
@@ -287,7 +287,7 @@ Vous pouvez aussi déplacer les pistes en faisant glisser leur en-tête. Avec Cm
 
 - **PRE** (pre-roll) détermine combien de temps la vidéo démarre avant le point d'enregistrement. Les valeurs vont de 0 à 10 secondes, le réglage par défaut est de 4 secondes. Un double-clic sur le nombre permet de saisir une valeur.
 - **POST** (post-roll) détermine combien de temps la lecture continue après la fin d'un enregistrement dans la plage.
-- Pendant le pre-roll, le bouton décompte (par exemple « **PRE** 3.2s »), puis il affiche **STOP REC**. Une nouvelle pression interrompt l'enregistrement.
+- Pendant le pre-roll, le bouton décompte (par exemple « **PRE** 3.2s »), puis il affiche **STOP REC**. Une pression pendant le pre-roll annule. Pendant l'enregistrement, elle ne termine que l'enregistrement et la lecture continue : vous pouvez ainsi entrer et sortir plusieurs fois en un seul passage. La barre d'espace arrête les deux.
 - **REC pendant la lecture** enregistre immédiatement à la tête de lecture, sans saut ni pre-roll (punch-in en cours de lecture). Le pre-roll ne s'applique qu'au démarrage depuis l'arrêt.
 - Si vous enregistrez par-dessus un take existant, le nouvel enregistrement remplace la partie chevauchée. Ce qui se trouve avant et après est conservé. Un take entièrement recouvert par le nouvel enregistrement n'est pas supprimé. Il rejoint la liste des takes ([section 4.6](#k4-6)).
 

@@ -244,7 +244,7 @@ Dopo l'importazione un resoconto riassume che cosa è stato importato e che cosa
 
 1.  Nell'intestazione della traccia voce fai clic su **R** per armare la traccia. Il tasto si illumina in rosso.
 2.  Premi **REC** o il tasto R. Dopo il pre-roll (**PRE**, impostazione predefinita 4 secondi) inizia la registrazione.
-3.  Termina la registrazione con **STOP REC** o di nuovo con il tasto R.
+3.  Ferma registrazione e riproduzione con la barra spaziatrice. **STOP REC** o il tasto R termina solo la registrazione, la riproduzione continua.
 4.  Con la barra spaziatrice riproduci la registrazione.
 
 Il [capitolo 4](#k4) descrive la registrazione in dettaglio, il [capitolo 7](#k7) il mix automatico e il [capitolo 12](#k12) l'esportazione.
@@ -287,7 +287,7 @@ Puoi spostare le tracce anche trascinandone l'intestazione. Con Cmd+clic o Shift
 
 - **PRE** (pre-roll) stabilisce per quanto tempo il video scorre prima del punto di registrazione. Puoi impostare da 0 a 10 secondi, l'impostazione predefinita è 4 secondi. Con un doppio clic sul numero inserisci un valore.
 - **POST** (post-roll) stabilisce per quanto tempo la riproduzione prosegue dopo la fine di una registrazione nell'intervallo.
-- Durante il pre-roll il pulsante esegue un conto alla rovescia (per esempio “**PRE** 3.2s”), poi mostra **STOP REC**. Una nuova pressione interrompe la registrazione.
+- Durante il pre-roll il pulsante esegue un conto alla rovescia (per esempio “**PRE** 3.2s”), poi mostra **STOP REC**. Una pressione durante il pre-roll annulla. Durante la registrazione termina solo la registrazione e la riproduzione continua: così puoi entrare e uscire più volte in un solo passaggio. La barra spaziatrice ferma entrambe.
 - **REC durante la riproduzione** registra subito dalla testina, senza salto e senza pre-roll (punch-in in corsa). Il pre-roll vale solo per l'avvio da fermo.
 - Se registri sopra un take esistente, la nuova registrazione sostituisce la parte sovrapposta. Ciò che si trova prima e dopo resta invariato. Un take coperto interamente dalla nuova registrazione non viene scartato. Finisce nell'elenco dei take ([sezione 4.6](#k4-6)).
 

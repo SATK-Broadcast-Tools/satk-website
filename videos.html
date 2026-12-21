@@ -13,12 +13,12 @@
 <script src="/lang-menu.js?v=4" defer></script>
 <!--/LANG-HEAD-->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>pegelWERK Videos, Trailer, Produktvideos & Tutorials</title>
-<meta name="description" content="Produktvideos, Trailer und Tutorials zu pegelWERK voyzSESSION PRO und dem gesamten pegelWERK-Lineup. Datenschutzfreundlich eingebettet, YouTube lädt erst nach Klick.">
+<title>pegelWERK Videos: voyzSESSION PRO Quick Look</title>
+<meta name="description" content="Quick Look: kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion. Datenschutzfreundlich eingebettet, YouTube lädt erst nach Klick.">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="pegelWERK Videos, Trailer & Tutorials">
-<meta property="og:description" content="Produktvideos, Trailer und Tutorials zu pegelWERK voyzSESSION PRO und dem gesamten Lineup.">
+<meta property="og:title" content="pegelWERK Videos: voyzSESSION PRO Quick Look">
+<meta property="og:description" content="Quick Look: kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion.">
 <meta property="og:url" content="https://pegelwerk.com/videos">
 <meta property="og:image" content="https://pegelwerk.com/og-image.png?v=9">
 <meta property="og:site_name" content="pegelWERK">
@@ -139,7 +139,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="page-hero">
  <div class="page-eyebrow" data-i18n="page_eyebrow">Videos</div>
  <h1 data-i18n="page_h1">Videos &amp; Tutorials</h1>
- <p class="tagline" data-i18n="page_tagline">Trailer, Produktvideos und Tutorials zu pegelWERK voyzSESSION PRO und dem gesamten Lineup. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.</p>
+ <p class="tagline" data-i18n="page_tagline">Quick Look: kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.</p>
 </section>
 
 <section class="section">
@@ -182,26 +182,42 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </footer>
 
 <script>
-// ── Videoliste: ein Eintrag pro Video. Neues Video = ein Objekt ergaenzen. ──
+// ── Videoliste: ein Eintrag pro Thema, je Sprache ein eigenes Video. ──
+// Deutsche Seite zeigt die deutschen Videos, jede andere Sprache die englischen.
 // id    = YouTube-Video-ID
 // thumb = lokales Vorschaubild (kein externer Abruf beim Seitenaufruf)
-// title/desc = Deutsch, title_en/desc_en = Englisch
 const VIDEOS = [
  {
- id: '87JCZzzo5jI',
- thumb: '/videos/ipad-launch.jpg',
- title: 'voyzSESSION jetzt fürs iPad',
- title_en: 'voyzSESSION is now on iPad',
- desc: 'voyzSESSION gibt es jetzt auch fürs iPad. Vertonen mit Prompter, Auto Mix und EBU R128, jetzt auch mobil. Englischer Ton.',
- desc_en: 'voyzSESSION is now available on iPad. Voiceover with prompter, Auto Mix and EBU R128, now on the go.'
+ de: { id: 'DmvW60SrZ3k', thumb: '/videos/quicklook-podcast-de.jpg',
+       title: 'Quick Look: Deine erste Podcast-Folge',
+       desc: 'Aufnehmen mit einer Spur je Mikrofon, im Text schneiden, Musik dazu und AUTO MIX, dann als MP3 mit Kapiteln exportieren.' },
+ en: { id: 'inH1DZ3c-20', thumb: '/videos/quicklook-podcast-en.jpg',
+       title: 'Quick Look: Your first podcast episode',
+       desc: 'Record with one track per microphone, edit in the text, add music and AUTO MIX, then export an MP3 with chapters.' }
  },
  {
- id: 'CbWFldaMI6Q',
- thumb: '/videos/overdub-studio-trailer.jpg',
- title: 'voyzSESSION PRO, der Trailer',
- title_en: 'voyzSESSION PRO, the Trailer',
- desc: 'Vertonen ohne Studio und ohne Technikwissen. Video laden, Text vom Prompter ablesen, ein Klick auf Auto Mix, fertig.',
- desc_en: 'Voiceover without a studio and without technical know-how. Load a video, read from the prompter, one click on Auto Mix, done.'
+ de: { id: 'FTcuPkVvlQ0', thumb: '/videos/quicklook-automix-de.jpg',
+       title: 'Quick Look: AUTO MIX',
+       desc: 'Rollen vergeben, ein Klick auf AUTO MIX: Pegel, dynamischer EQ mit Sidechain und Lautheit im Ziel. In MANUAL geht es von Hand weiter.' },
+ en: { id: 'nO3KAdEZq8E', thumb: '/videos/quicklook-automix-en.jpg',
+       title: 'Quick Look: AUTO MIX',
+       desc: 'Assign roles, one click on AUTO MIX: levels, dynamic EQ with sidechain and loudness on target. Carry on by hand in MANUAL.' }
+ },
+ {
+ de: { id: 'uiewFiEuP5g', thumb: '/videos/quicklook-beep-de.jpg',
+       title: 'Quick Look: Beep setzen und Stimmen verfremden',
+       desc: 'Namen im Transkript durch einen Beep ersetzen, einzeln oder alle Stellen auf einmal, und ganze Passagen verfremden.' },
+ en: { id: 'ZBof71ZqBCc', thumb: '/videos/quicklook-bleep-en.jpg',
+       title: 'Quick Look: Bleep words, disguise voices',
+       desc: 'Bleep names in the transcript, one at a time or all matches at once, and disguise whole passages.' }
+ },
+ {
+ de: { id: 'lFGAp4Rcue0', thumb: '/videos/quicklook-module-de.jpg',
+       title: 'Quick Look: Die neun Klangmodule',
+       desc: 'Von REPAIR bis REVERB in der Reihenfolge des Signalwegs: was jedes Modul tut und welche Regler es hat.' },
+ en: { id: 'jjsGYY6UYVA', thumb: '/videos/quicklook-modules-en.jpg',
+       title: 'Quick Look: The nine sound modules',
+       desc: 'From REPAIR to REVERB in signal flow order: what each module does and which controls it has.' }
  }
 ];
 
@@ -210,7 +226,7 @@ const I18N = {
  nav_videos: 'Videos', nav_info: 'Supportanfrage', nav_manage: 'Lizenz',
  page_eyebrow: 'Videos',
  page_h1: 'Videos & Tutorials',
- page_tagline: 'Trailer, Produktvideos und Tutorials zu pegelWERK voyzSESSION PRO und dem gesamten Lineup. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.',
+ page_tagline: 'Quick Look: kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.',
  privacy_note: 'Hinweis zum Datenschutz: Die Vorschaubilder liegen auf unserem eigenen Server, es wird beim Laden dieser Seite keine Verbindung zu YouTube oder Google aufgebaut. Erst wenn du auf ein Video klickst, wird der YouTube-Player im datenschutzfreundlichen Modus (youtube-nocookie.com) nachgeladen.',
  consent: 'Mit Klick lädt das Video von YouTube. Dann gelten die <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzbestimmungen von Google</a>.',
  nav_mac: 'Mac Apps', nav_ios: 'iOS Apps', f_col_products: 'Produkte', f_col_support: 'Support', f_col_legal: 'Rechtliches',
@@ -221,7 +237,7 @@ const I18N = {
  nav_videos: 'Videos', nav_info: 'Support', nav_manage: 'License',
  page_eyebrow: 'Videos',
  page_h1: 'Videos & Tutorials',
- page_tagline: 'Trailers, product videos and tutorials for pegelWERK voyzSESSION PRO and the entire lineup. For privacy reasons a video only starts after you click.',
+ page_tagline: 'Quick Look: short tutorials on voyzSESSION PRO for Mac, one feature per video. For privacy reasons a video only starts after you click.',
  privacy_note: 'Privacy note: the preview images are hosted on our own server, no connection to YouTube or Google is made when this page loads. Only when you click a video the YouTube player is loaded in privacy-friendly mode (youtube-nocookie.com).',
  consent: 'Clicking loads the video from YouTube. Google\'s <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a> then applies.',
  nav_mac: 'Mac Apps', nav_ios: 'iOS Apps', f_col_products: 'Products', f_col_support: 'Support', f_col_legal: 'Legal',
@@ -244,10 +260,12 @@ function loadVideo(frame, id, title){
  frame.style.cursor = 'default';
 }
 
-function buildVideos(){
+function buildVideos(lang){
+ const dict = I18N[lang] || I18N.en;
  const grid = document.getElementById('videoGrid');
  grid.innerHTML = '';
- VIDEOS.forEach(v => {
+ VIDEOS.forEach(entry => {
+ const v = entry[lang] || entry.en;
  const card = document.createElement('div');
  card.className = 'video-card';
 
@@ -255,8 +273,7 @@ function buildVideos(){
  frame.className = 'video-frame';
  frame.setAttribute('role', 'button');
  frame.setAttribute('tabindex', '0');
- const labelPlay = (document.documentElement.lang === 'en' ? 'Play video: ' : 'Video abspielen: ');
- frame.setAttribute('aria-label', labelPlay + v.title);
+ frame.setAttribute('aria-label', (lang === 'de' ? 'Video abspielen: ' : 'Play video: ') + v.title);
 
  const img = document.createElement('img');
  img.src = v.thumb;
@@ -271,11 +288,7 @@ function buildVideos(){
  frame.appendChild(img);
  frame.appendChild(overlay);
 
- const playNow = () => {
- const lang = document.documentElement.lang === 'en' ? 'en' : 'de';
- const title = lang === 'en' ? v.title_en : v.title;
- loadVideo(frame, v.id, title);
- };
+ const playNow = () => loadVideo(frame, v.id, v.title);
  frame.addEventListener('click', playNow);
  frame.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); playNow(); } });
 
@@ -283,28 +296,18 @@ function buildVideos(){
  meta.className = 'video-meta';
  const h = document.createElement('div');
  h.className = 'video-title';
+ h.textContent = v.title;
  const p = document.createElement('div');
  p.className = 'video-desc';
+ p.textContent = v.desc;
  const c = document.createElement('div');
  c.className = 'video-consent';
+ c.innerHTML = dict.consent;
  meta.appendChild(h); meta.appendChild(p); meta.appendChild(c);
 
  card.appendChild(frame);
  card.appendChild(meta);
  grid.appendChild(card);
-
- // Referenzen fuer Sprachwechsel
- card._v = v; card._h = h; card._p = p; card._c = c;
- });
-}
-
-function updateVideoLang(lang){
- const dict = I18N[lang] || I18N.de;
- document.querySelectorAll('.video-card').forEach(card => {
- const v = card._v;
- card._h.textContent = lang === 'en' ? v.title_en : v.title;
- card._p.textContent = lang === 'en' ? v.desc_en : v.desc;
- card._c.innerHTML = dict.consent;
  });
 }
 
@@ -315,10 +318,9 @@ function setLang(lang){
  const k = el.getAttribute('data-i18n');
  if (dict[k]) el.textContent = dict[k];
  });
- updateVideoLang(lang);
+ buildVideos(lang);   // jede Sprache hat eigene Videos
 }
 
-buildVideos();
 (function(){
  let lang = 'de';
  try{

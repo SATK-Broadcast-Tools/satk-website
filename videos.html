@@ -139,7 +139,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="page-hero">
  <div class="page-eyebrow" data-i18n="page_eyebrow">Videos</div>
  <h1 data-i18n="page_h1">Videos &amp; Tutorials</h1>
- <p class="tagline" data-i18n="page_tagline">Quick Look: kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.</p>
+ <p class="tagline" data-i18n="page_tagline">Der Trailer und Quick Look, kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.</p>
 </section>
 
 <section class="section">
@@ -188,6 +188,14 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 // thumb = lokales Vorschaubild (kein externer Abruf beim Seitenaufruf)
 const VIDEOS = [
  {
+ de: { id: '0BuWqJKvNjs', thumb: '/videos/trailer-record-automix-deliver.jpg',
+       title: 'voyzSESSION PRO: Record. Auto Mix. Deliver.',
+       desc: 'Der Trailer: Sprachproduktion für Broadcast auf dem Mac, von der Aufnahme über AUTO MIX bis zur Auslieferung.' },
+ en: { id: '0BuWqJKvNjs', thumb: '/videos/trailer-record-automix-deliver.jpg',
+       title: 'voyzSESSION PRO: Record. Auto Mix. Deliver.',
+       desc: 'The trailer: voice production for broadcast on the Mac, from recording through AUTO MIX to delivery.' }
+ },
+ {
  de: { id: 'DmvW60SrZ3k', thumb: '/videos/quicklook-podcast-de.jpg',
        title: 'Quick Look: Deine erste Podcast-Folge',
        desc: 'Aufnehmen mit einer Spur je Mikrofon, im Text schneiden, Musik dazu und AUTO MIX, dann als MP3 mit Kapiteln exportieren.' },
@@ -226,7 +234,7 @@ const I18N = {
  nav_videos: 'Videos', nav_info: 'Supportanfrage', nav_manage: 'Lizenz',
  page_eyebrow: 'Videos',
  page_h1: 'Videos & Tutorials',
- page_tagline: 'Quick Look: kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.',
+ page_tagline: 'Der Trailer und Quick Look, kurze Tutorials zu voyzSESSION PRO für den Mac, je Video eine Funktion. Aus Datenschutzgründen startet ein Video erst nach deinem Klick.',
  privacy_note: 'Hinweis zum Datenschutz: Die Vorschaubilder liegen auf unserem eigenen Server, es wird beim Laden dieser Seite keine Verbindung zu YouTube oder Google aufgebaut. Erst wenn du auf ein Video klickst, wird der YouTube-Player im datenschutzfreundlichen Modus (youtube-nocookie.com) nachgeladen.',
  consent: 'Mit Klick lädt das Video von YouTube. Dann gelten die <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzbestimmungen von Google</a>.',
  nav_mac: 'Mac Apps', nav_ios: 'iOS Apps', f_col_products: 'Produkte', f_col_support: 'Support', f_col_legal: 'Rechtliches',
@@ -237,7 +245,7 @@ const I18N = {
  nav_videos: 'Videos', nav_info: 'Support', nav_manage: 'License',
  page_eyebrow: 'Videos',
  page_h1: 'Videos & Tutorials',
- page_tagline: 'Quick Look: short tutorials on voyzSESSION PRO for Mac, one feature per video. For privacy reasons a video only starts after you click.',
+ page_tagline: 'The trailer and Quick Look, short tutorials on voyzSESSION PRO for Mac, one feature per video. For privacy reasons a video only starts after you click.',
  privacy_note: 'Privacy note: the preview images are hosted on our own server, no connection to YouTube or Google is made when this page loads. Only when you click a video the YouTube player is loaded in privacy-friendly mode (youtube-nocookie.com).',
  consent: 'Clicking loads the video from YouTube. Google\'s <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a> then applies.',
  nav_mac: 'Mac Apps', nav_ios: 'iOS Apps', f_col_products: 'Products', f_col_support: 'Support', f_col_legal: 'Legal',

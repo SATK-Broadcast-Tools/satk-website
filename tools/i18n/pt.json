@@ -850,5 +850,18 @@
  "voyzSESSION PRO: die DAW für Broadcast und Podcast am Mac. Sprachproduktion mit Auto Mix nach EBU R128, ATSC A/85 und Podcast-Lautheit, Schnitt im Transkript, Sprechererkennung, Kapiteln, DNN-Entrauschung, AU/VST3-Inserts und MXF-Delivery. Für macOS; für das iPad gibt es voyzSESSION im App Store.": "voyzSESSION PRO: a DAW para broadcast e podcast no Mac. Produção de voz com Auto Mix conforme EBU R128, ATSC A/85 e loudness para podcast, edição na transcrição, deteção de oradores, capítulos, redução de ruído DNN, inserts AU/VST3 e entrega MXF. Para macOS; para o iPad existe o voyzSESSION na App Store.",
  "Die DAW für Broadcast und Podcast - Voice-over, Beitrag, Podcast, Hörspiel. Assist mischt automatisch normgerecht (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), Manual bietet den vollen DAW-Umfang: AU/VST3-Inserts, Einzelspur-Stems, Hardware-Konsolen, MXF-Delivery. Prompter und Script-Editor an Bord. Für macOS; die iPad-App heißt voyzSESSION.": "A DAW para broadcast e podcast - locução, peça, podcast, audiodrama. O Assist faz a mistura automaticamente dentro da norma (EBU R128, ATSC A/85, ARIB TR-B32, OP-59), o Manual oferece todas as funcionalidades de uma DAW: inserts AU/VST3, stems por faixa, consolas de hardware, entrega MXF. Prompter e editor de guião a bordo. Para macOS; a app para iPad chama-se voyzSESSION.",
  "In 4 Schritten zum fertigen Beitrag": "Em 4 passos até à peça pronta",
- "Video laden": "Carregue o vídeo"
+ "Video laden": "Carregue o vídeo",
+ "So arbeitest du mit voyzSESSION PRO": "Como trabalhar com o voyzSESSION PRO",
+ "Kurze Tutorials, je Video eine Funktion, gezeigt an der echten Oberfläche.": "Tutoriais curtos, uma função por vídeo, mostrada na interface real.",
+ "Die Videos sind auf Englisch.": "Os vídeos estão em inglês.",
+ "Mit Klick lädt das Video von YouTube. Dann gelten die <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Datenschutzbestimmungen von Google</a>.": "Ao clicar, o vídeo é carregado a partir do YouTube. A partir daí aplica-se a <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">política de privacidade da Google</a>.",
+ "Alle Videos": "Todos os vídeos",
+ "AUTO MIX": "AUTO MIX",
+ "Rollen vergeben, ein Klick, Lautheit im Ziel. In MANUAL geht es von Hand weiter.": "Atribua as funções, um clique, sonoridade no alvo. No MANUAL continua à mão.",
+ "Deine erste Podcast-Folge": "O seu primeiro episódio de podcast",
+ "Aufnehmen, im Text schneiden, mischen und als MP3 mit Kapiteln exportieren.": "Grave, edite no texto, misture e exporte um MP3 com capítulos.",
+ "Beep setzen und Stimmen verfremden": "Bipes e vozes disfarçadas",
+ "Namen im Transkript ersetzen und ganze Passagen verfremden.": "Substitua nomes na transcrição e disfarce passagens inteiras.",
+ "Die neun Klangmodule": "Os nove módulos de som",
+ "Von REPAIR bis REVERB in der Reihenfolge des Signalwegs.": "De REPAIR a REVERB, pela ordem do percurso do sinal."
 }

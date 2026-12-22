@@ -428,6 +428,34 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 .cta-final .btn-ghost{color:#fff;border-color:rgba(255,255,255,.55);background:rgba(255,255,255,.06)}
 .cta-final .btn-ghost:hover{border-color:#fff}
 @media(max-width:900px){.cta-final{margin:80px 16px 0;padding:56px 22px 60px;border-radius:22px}}
+
+/* Quick Look: Videobuehne + Liste (Zwei-Klick: YouTube erst nach Klick auf Abspielen) */
+.ql{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:22px;align-items:start}
+.ql-stage{background:var(--sf);border:1px solid var(--bd);border-radius:14px;overflow:hidden}
+.ql-frame{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;overflow:hidden}
+.ql-frame img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease,opacity .2s}
+.ql-frame:hover img{transform:scale(1.02);opacity:.88}
+.ql-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ql-play{position:absolute;left:50%;top:82%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--ac);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(18,208,255,.35);transition:transform .2s}
+.ql-frame:hover .ql-play{transform:scale(1.08)}
+.ql-play svg{width:26px;height:26px;margin-left:4px}
+.ql-meta{padding:18px 22px 20px}
+.ql-meta h3{font-family:'Arimo',sans-serif;font-size:19px;font-weight:700;color:var(--tx);margin-bottom:6px}
+.ql-meta p{font-size:14px;color:var(--mu2);line-height:1.65}
+.ql-consent{font-size:11px;color:var(--mu);line-height:1.6;margin-top:12px;padding-top:10px;border-top:1px solid var(--bd)}
+.ql-consent a{color:var(--mu2);text-decoration:underline;text-underline-offset:2px}
+.ql-list{display:flex;flex-direction:column;gap:10px}
+.ql-item{display:grid;grid-template-columns:124px 1fr;gap:14px;align-items:center;text-align:left;width:100%;padding:10px;background:var(--sf);border:1px solid var(--bd);border-radius:12px;color:inherit;font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
+.ql-item:hover{border-color:rgba(18,208,255,.3)}
+.ql-item[aria-current="true"]{border-color:var(--ac);background:linear-gradient(90deg,rgba(18,208,255,.08),rgba(18,208,255,0) 70%),var(--sf)}
+.ql-item img{width:124px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:7px;display:block}
+.ql-item .ql-t{display:block;font-family:'Arimo',sans-serif;font-size:14px;font-weight:700;color:var(--tx);line-height:1.3;margin-bottom:4px}
+.ql-time{font-family:'DM Mono',monospace;font-size:11px;color:var(--mu)}
+.ql-more{text-align:center;margin-top:26px;font-size:14px}
+.ql-more a{color:var(--ac);text-decoration:none}
+.ql-more a:hover{text-decoration:underline}
+.ql-langnote{text-align:center;font-size:12px;color:var(--mu);margin-top:-36px;margin-bottom:30px}
+@media(max-width:900px){.ql{grid-template-columns:1fr}.ql-item{grid-template-columns:112px 1fr}.ql-item img{width:112px;height:auto}}
 </style>
 <script type="application/ld+json">
 {
@@ -612,6 +640,47 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
 </section>
 </div>
+
+
+<!-- ╔══ QUICK LOOK: Videos (Zwei-Klick, Vorschaubilder vom eigenen Server) ══╗ -->
+<section class="section" id="quicklook">
+ <p class="eyebrow">Quick Look</p>
+ <h2 class="section-h2" data-i18n="ql_title">So arbeitest du mit voyzSESSION PRO</h2>
+ <p class="section-intro" data-i18n="ql_intro">Kurze Tutorials, je Video eine Funktion, gezeigt an der echten Oberfläche.</p>
+ <p class="ql-langnote" data-i18n="ql_langnote" hidden>Die Videos sind auf Englisch.</p>
+ <div class="ql">
+ <div class="ql-stage">
+ <div class="ql-frame" id="ql-frame" role="button" tabindex="0">
+ <img id="ql-img" src="/videos/quicklook-automix-de.jpg" alt="" width="1280" height="720" loading="lazy">
+ <span class="ql-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#0a0a0b"/></svg></span>
+ </div>
+ <div class="ql-meta">
+ <h3 id="ql-title">AUTO MIX</h3>
+ <p id="ql-desc"></p>
+ <p class="ql-consent" data-i18n-html="ql_consent">Mit Klick lädt das Video von YouTube. Dann gelten die <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzbestimmungen von Google</a>.</p>
+ </div>
+ </div>
+ <div class="ql-list">
+ <button class="ql-item" type="button" data-yt-de="DmvW60SrZ3k" data-yt-en="inH1DZ3c-20" data-thumb-de="/videos/quicklook-automix-de.jpg" data-thumb-en="/videos/quicklook-automix-en.jpg" aria-current="true">
+ <img src="/videos/quicklook-automix-de.jpg" alt="" width="1280" height="720" loading="lazy">
+ <span><span class="ql-t" data-i18n="ql1_t">AUTO MIX</span><span class="ql-desc" hidden data-i18n="ql1_p">Rollen vergeben, ein Klick, Lautheit im Ziel. In MANUAL geht es von Hand weiter.</span><span class="ql-time">1:20</span></span>
+ </button>
+ <button class="ql-item" type="button" data-yt-de="3LRj478HyCw" data-yt-en="uiewFiEuP5g" data-thumb-de="/videos/quicklook-podcast-de.jpg" data-thumb-en="/videos/quicklook-podcast-en.jpg">
+ <img src="/videos/quicklook-podcast-de.jpg" alt="" width="1280" height="720" loading="lazy">
+ <span><span class="ql-t" data-i18n="ql2_t">Deine erste Podcast-Folge</span><span class="ql-desc" hidden data-i18n="ql2_p">Aufnehmen, im Text schneiden, mischen und als MP3 mit Kapiteln exportieren.</span><span class="ql-time">1:19</span></span>
+ </button>
+ <button class="ql-item" type="button" data-yt-de="lFGAp4Rcue0" data-yt-en="jjsGYY6UYVA" data-thumb-de="/videos/quicklook-beep-de.jpg" data-thumb-en="/videos/quicklook-bleep-en.jpg">
+ <img src="/videos/quicklook-beep-de.jpg" alt="" width="1280" height="720" loading="lazy">
+ <span><span class="ql-t" data-i18n="ql3_t">Beep setzen und Stimmen verfremden</span><span class="ql-desc" hidden data-i18n="ql3_p">Namen im Transkript ersetzen und ganze Passagen verfremden.</span><span class="ql-time">0:40</span></span>
+ </button>
+ <button class="ql-item" type="button" data-yt-de="FTcuPkVvlQ0" data-yt-en="nO3KAdEZq8E" data-thumb-de="/videos/quicklook-module-de.jpg" data-thumb-en="/videos/quicklook-modules-en.jpg">
+ <img src="/videos/quicklook-module-de.jpg" alt="" width="1280" height="720" loading="lazy">
+ <span><span class="ql-t" data-i18n="ql4_t">Die neun Klangmodule</span><span class="ql-desc" hidden data-i18n="ql4_p">Von REPAIR bis REVERB in der Reihenfolge des Signalwegs.</span><span class="ql-time">0:51</span></span>
+ </button>
+ </div>
+ </div>
+ <p class="ql-more"><a href="/videos" data-i18n="ql_more">Alle Videos</a></p>
+</section>
 
 
 <!-- ╔══ Neu in 2.3 ═════════════════════════════════════════════════════╗ -->
@@ -1006,6 +1075,44 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </dialog>
 
 <script>
+/* Quick Look: Liste waehlt das Video, YouTube laedt erst nach Klick auf die Buehne (danach direkt). */
+(function(){
+ const lang = (document.documentElement.lang || 'de').slice(0,2);
+ const L = lang === 'de' ? 'de' : 'en';
+ const frame = document.getElementById('ql-frame'); if (!frame) return;
+ const img = document.getElementById('ql-img'), ti = document.getElementById('ql-title'), de = document.getElementById('ql-desc');
+ const items = Array.from(document.querySelectorAll('.ql-item'));
+ if (lang !== 'de' && lang !== 'en') document.querySelector('.ql-langnote').hidden = false;
+ let cur = items[0], ja = false;
+ function play(){
+  const f = document.createElement('iframe');
+  f.src = 'https://www.youtube-nocookie.com/embed/' + cur.dataset['yt' + (L === 'de' ? 'De' : 'En')] + '?autoplay=1&rel=0';
+  f.title = cur.querySelector('.ql-t').textContent;
+  f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+  f.setAttribute('allowfullscreen', '');
+  frame.querySelectorAll('iframe').forEach(x => x.remove());
+  frame.appendChild(f); frame.style.cursor = 'default'; ja = true;
+ }
+ function select(b){
+  cur = b;
+  items.forEach(x => x.setAttribute('aria-current', x === b ? 'true' : 'false'));
+  img.src = b.dataset['thumb' + (L === 'de' ? 'De' : 'En')];
+  ti.textContent = b.querySelector('.ql-t').textContent;
+  de.textContent = b.querySelector('.ql-desc').textContent;
+  frame.setAttribute('aria-label', ti.textContent);
+  if (ja) play();
+ }
+ items.forEach(b => {
+  b.querySelector('img').src = b.dataset['thumb' + (L === 'de' ? 'De' : 'En')];
+  b.addEventListener('click', () => select(b));
+ });
+ frame.addEventListener('click', () => { if (!frame.querySelector('iframe')) play(); });
+ frame.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && !frame.querySelector('iframe')) { e.preventDefault(); play(); } });
+ select(items[0]);
+})();
+</script>
+
+<script>
 const i18n = {
  de: {
  nav_manual: 'Handbuch',
@@ -1054,6 +1161,19 @@ const i18n = {
  t_edit: 'Die Zeitleiste: Jede Spur zeigt ihre Rolle, darunter liegt der Lautheitsverlauf der Mischung mit Zielwert und Toleranz.',
  t_mixer: 'Der Mixer: Kanalzüge mit Klangmodulen, Inserts und Sends sowie Gruppen, AUX-Busse und der Master mit Lautheitsmessung.',
 
+ ql_title: 'So arbeitest du mit voyzSESSION PRO',
+ ql_intro: 'Kurze Tutorials, je Video eine Funktion, gezeigt an der echten Oberfläche.',
+ ql_langnote: 'Die Videos sind auf Englisch.',
+ ql_consent: 'Mit Klick lädt das Video von YouTube. Dann gelten die <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzbestimmungen von Google</a>.',
+ ql_more: 'Alle Videos',
+ ql1_t: 'AUTO MIX',
+ ql1_p: 'Rollen vergeben, ein Klick, Lautheit im Ziel. In MANUAL geht es von Hand weiter.',
+ ql2_t: 'Deine erste Podcast-Folge',
+ ql2_p: 'Aufnehmen, im Text schneiden, mischen und als MP3 mit Kapiteln exportieren.',
+ ql3_t: 'Beep setzen und Stimmen verfremden',
+ ql3_p: 'Namen im Transkript ersetzen und ganze Passagen verfremden.',
+ ql4_t: 'Die neun Klangmodule',
+ ql4_p: 'Von REPAIR bis REVERB in der Reihenfolge des Signalwegs.',
  n_label: 'Neu in Version 2.3',
  n_title: 'Podcast, Interview und Textschnitt',
  n_intro: 'Version 2.3 bringt vor allem Gespräche schneller ans Ziel: Die App erkennt, wer spricht, lässt dich ganze Sätze im Text umstellen und schreibt beim Export alles mit, was ein Podcast braucht.',
@@ -1215,6 +1335,19 @@ const i18n = {
  t_edit: 'The timeline: every track shows its role, and below it lies the loudness history of the mix with target and tolerance.',
  t_mixer: 'The mixer: channel strips with sound modules, inserts and sends, plus groups, AUX buses and the master with loudness metering.',
 
+ ql_title: 'How to work with voyzSESSION PRO',
+ ql_intro: 'Short tutorials, one feature per video, shown in the real interface.',
+ ql_langnote: 'The videos are in English.',
+ ql_consent: 'Clicking loads the video from YouTube. Google\'s <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a> then applies.',
+ ql_more: 'All videos',
+ ql1_t: 'AUTO MIX',
+ ql1_p: 'Assign roles, one click, loudness on target. Carry on by hand in MANUAL.',
+ ql2_t: 'Your first podcast episode',
+ ql2_p: 'Record, edit in the text, mix and export an MP3 with chapters.',
+ ql3_t: 'Bleep words, disguise voices',
+ ql3_p: 'Replace names in the transcript and disguise whole passages.',
+ ql4_t: 'The nine sound modules',
+ ql4_p: 'From REPAIR to REVERB in signal flow order.',
  n_label: 'New in version 2.3',
  n_title: 'Podcast, interview and text editing',
  n_intro: 'Version 2.3 gets conversations finished faster: the app recognises who is speaking, edits whole sentences in the text and writes everything a podcast needs on export.',

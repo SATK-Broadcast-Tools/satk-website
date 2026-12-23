@@ -356,7 +356,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="card-vat" data-i18n="vat_incl">TVA incluse</div>
  <div class="card-cta">
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.bm)">Télécharger – essai gratuit de 7 jours</button>
- <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="openCheckout(PRICES.bm)">ou achetez directement</button>
+ <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="macBuy('bm')">ou achetez directement</button>
  <div class="card-claim" data-i18n="trial_claim">Sans compte · sans e-mail</div>
  <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
@@ -383,7 +383,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="card-vat" data-i18n="vat_incl">TVA incluse</div>
  <div class="card-cta">
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.lc)">Télécharger – essai gratuit de 7 jours</button>
- <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="openCheckout(PRICES.lc)">ou achetez directement</button>
+ <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="macBuy('lc')">ou achetez directement</button>
  <div class="card-claim" data-i18n="trial_claim">Sans compte · sans e-mail</div>
  <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
@@ -398,7 +398,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <div class="lic-dlg" id="licDlg" hidden role="dialog" aria-modal="true" aria-labelledby="licDlgTitle">
  <div class="lic-dlg-box">
  <h3 id="licDlgTitle" data-i18n="lic_dlg_title">Avant l’achat</h3>
- <p data-i18n-html="od_lic_note">Aucune adresse e-mail n’est nécessaire pour l’essai. Une licence achetée s’active avec l’adresse e-mail de l’achat (lien ou code par e-mail) ; elle couvre un Mac. L’app vérifie la licence en ligne au moins tous les 90 jours. Après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués ; après la fin de l’abonnement, l’export est bloqué. Ouvrir, lire et enregistrer de l’audio restent possibles. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
+ <p data-lic="od" data-i18n-html="od_lic_note">Aucune adresse e-mail n’est nécessaire pour l’essai. Une licence achetée s’active avec l’adresse e-mail de l’achat (lien ou code par e-mail) ; elle couvre un Mac. L’app vérifie la licence en ligne au moins tous les 90 jours. Après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués ; après la fin de l’abonnement, l’export est bloqué. Ouvrir, lire et enregistrer de l’audio restent possibles. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
+ <p data-lic="bm" hidden data-i18n-html="bm_lic_note">7 jours d’essai sans adresse e-mail, une fois par Mac. Une licence achetée couvre un Mac ; vous l’activez avec l’adresse e-mail de l’achat (lien ou code par e-mail). Après la période d’essai ou sans licence, la mesure de l’entrée est bloquée : l’app délivre du silence et un signal de rappel une fois par minute. L’app vérifie une licence achetée en ligne au moins tous les 90 jours. Si cette vérification manque, elle continue de mesurer et affiche un avis. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
+ <p data-lic="lc" hidden data-i18n-html="lc_lic_note">7 jours d’essai sans adresse e-mail, une fois par Mac. Une licence achetée couvre un Mac ; vous l’activez avec l’adresse e-mail de l’achat (lien ou code par e-mail). Après la période d’essai ou sans licence, vous pouvez toujours mesurer des fichiers, mais plus les corriger. L’app vérifie une licence achetée en ligne au moins tous les 90 jours. Si cette vérification manque, la correction est bloquée jusqu’à ce qu’elle soit faite. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
  <div class="lic-dlg-btns">
  <button class="card-btn-link" type="button" data-i18n="lic_dlg_cancel" onclick="closeLicDlg()">Annuler</button>
  <button class="card-btn buy" type="button" data-i18n="lic_dlg_continue" onclick="licDlgContinue()">Continuer vers l’achat</button>
@@ -412,7 +414,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="info-item">
  <h3 data-i18n="info_lic_h">Licence</h3>
  <p data-i18n="info_lic_p">Chaque licence est valable pour un ordinateur. loudness METER PRO et loudness CORRECT : paiement unique. voyzSESSION PRO : abonnement mensuel ou annuel. Paiement sécurisé via Paddle.</p>
- <p class="info-sub" data-i18n-html="od_lic_short">voyzSESSION PRO : essai sans e-mail, vérification en ligne au moins tous les 90 jours. Ce qui s’applique après l’essai ou l’abonnement : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
+ <p class="info-sub" data-i18n-html="od_lic_short">Les trois programmes : essai sans e-mail, vérification en ligne au moins tous les 90 jours. Ce qui s’applique après l’essai ou l’abonnement : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
  </div>
  <div class="info-item">
  <h3>Updates</h3>
@@ -513,12 +515,13 @@ function setOdPlan(plan) {
 function odPriceId() {
  return (typeof PRICES.od === 'string') ? PRICES.od : PRICES.od[odInterval];
 }
-// Vor dem Kauf von voyzSESSION PRO: Lizenzbedingungen zeigen (Online-Abgleich, ein Mac, Sperren).
+// Vor jedem Kauf: Lizenzbedingungen des Produkts zeigen (Online-Abgleich, ein Mac, Sperren).
 // Beim kostenlosen Download nicht -- dort bestaetigt die App den Lizenzvertrag beim ersten Start.
 let licDlgNext = null;
-function openLicDlg(next) {
+function openLicDlg(product, next) {
  licDlgNext = next;
  const d = document.getElementById('licDlg');
+ d.querySelectorAll('[data-lic]').forEach(p => { p.hidden = p.dataset.lic !== product; });
  d.hidden = false;
  d.querySelector('.card-btn.buy').focus();
 }
@@ -526,15 +529,16 @@ function closeLicDlg() { document.getElementById('licDlg').hidden = true; licDlg
 function licDlgContinue() { const n = licDlgNext; closeLicDlg(); if (n) n(); }
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && !document.getElementById('licDlg').hidden) closeLicDlg(); });
 document.getElementById('licDlg').addEventListener('click', e => { if (e.target.id === 'licDlg') closeLicDlg(); });
-function odBuy() { openLicDlg(() => openCheckout(odPriceId())); }
+function odBuy() { openLicDlg('od', () => openCheckout(odPriceId())); }
+function macBuy(product) { openLicDlg(product, () => openCheckout(PRICES[product])); }
 
 // Trial-Download-URLs (R2). null = noch nicht verfuegbar (Pre-Launch),
 // Klick zeigt dann eine "Bald verfuegbar"-Meldung. Sobald der DMG-Build
 // in R2 liegt, hier eintragen, fertig.
 const TRIAL_URLS = {
- bm: 'https://download.pegelwerk.com/loudness-meter-pro-1.0.9.dmg',
+ bm: 'https://download.pegelwerk.com/loudness-meter-pro-1.1.0.dmg',
  od: 'https://download.pegelwerk.com/voyzsession-2.3.0.dmg',
- lc: 'https://download.pegelwerk.com/loudness-correct/loudness-correct-1.1.0.dmg'
+ lc: 'https://download.pegelwerk.com/loudness-correct-1.2.0.dmg'
 };
 
 // DSGVO-Lazy-Load: Paddle.js wird NICHT im <head> geladen, sondern erst
@@ -584,8 +588,8 @@ window.addEventListener('load', () => {
    const pid = (typeof PRICES[buyParam] === 'string')
              ? PRICES[buyParam]
              : PRICES[buyParam][odInterval];   // overdub-Abo: aktuelles Intervall (Default Monat)
-   // voyzSESSION PRO auch aus der App erst ueber die Lizenzbedingungen (wie der Knopf auf der Seite).
-   if (buyParam === 'od') openLicDlg(() => openCheckout(pid)); else openCheckout(pid);
+   // Auch aus der App erst ueber die Lizenzbedingungen (wie der Knopf auf der Seite).
+   openLicDlg(buyParam, () => openCheckout(pid));
  }
 
  // overdub-Abo-Umschalter initialisieren (aktiver Zustand + Labels nach Sprache).
@@ -621,7 +625,7 @@ function openTrial(url) {
 }
 
 const i18n = {'fr': {
-"od_lic_short": "voyzSESSION PRO : essai sans e-mail, vérification en ligne au moins tous les 90 jours. Ce qui s’applique après l’essai ou l’abonnement : <a href=\"/lizenzvertrag\">contrat de licence</a>.",
+"od_lic_short": "Les trois programmes : essai sans e-mail, vérification en ligne au moins tous les 90 jours. Ce qui s’applique après l’essai ou l’abonnement : <a href=\"/lizenzvertrag\">contrat de licence</a>.",
 "lic_terms_link": "Conditions de licence ›",
 "lic_dlg_title": "Avant l’achat",
 "lic_dlg_continue": "Continuer vers l’achat",
@@ -657,6 +661,8 @@ const i18n = {'fr': {
 "trial_claim": "Sans compte · sans e-mail",
 "od_trial_claim": "Essai sans e-mail · sans mot de passe",
 "od_lic_note": "Aucune adresse e-mail n’est nécessaire pour l’essai. Une licence achetée s’active avec l’adresse e-mail de l’achat (lien ou code par e-mail) ; elle couvre un Mac. L’app vérifie la licence en ligne au moins tous les 90 jours. Après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués ; après la fin de l’abonnement, l’export est bloqué. Ouvrir, lire et enregistrer de l’audio restent possibles. Détails : <a href=\"/lizenzvertrag\">contrat de licence</a>.",
+"bm_lic_note": "7 jours d’essai sans adresse e-mail, une fois par Mac. Une licence achetée couvre un Mac ; vous l’activez avec l’adresse e-mail de l’achat (lien ou code par e-mail). Après la période d’essai ou sans licence, la mesure de l’entrée est bloquée : l’app délivre du silence et un signal de rappel une fois par minute. L’app vérifie une licence achetée en ligne au moins tous les 90 jours. Si cette vérification manque, elle continue de mesurer et affiche un avis. Détails : <a href=\"/lizenzvertrag\">contrat de licence</a>.",
+"lc_lic_note": "7 jours d’essai sans adresse e-mail, une fois par Mac. Une licence achetée couvre un Mac ; vous l’activez avec l’adresse e-mail de l’achat (lien ou code par e-mail). Après la période d’essai ou sans licence, vous pouvez toujours mesurer des fichiers, mais plus les corriger. L’app vérifie une licence achetée en ligne au moins tous les 90 jours. Si cette vérification manque, la correction est bloquée jusqu’à ce qu’elle soit faite. Détails : <a href=\"/lizenzvertrag\">contrat de licence</a>.",
 "od_req": "<b>Recommandé : Mac avec puce Apple (M1 ou plus récente).</b> AUTO MIX, la réduction de bruit et la transcription y sont nettement plus rapides que sur Intel. Au moins 16 Go de mémoire, macOS 14 Sonoma ou plus récent.",
 "trial_pending": "Le téléchargement sera bientôt disponible. Vous pourrez alors essayer l’app gratuitement pendant 7 jours, sans compte et sans saisir d’e-mail.",
 "also_appstore": "Également sur le Mac App Store",

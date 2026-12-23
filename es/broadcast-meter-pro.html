@@ -141,6 +141,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .section-label{font-family:'Arimo',sans-serif;font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--ac);margin-bottom:16px;text-align:center}
 .section-h2{font-family:'Arimo',sans-serif;font-size:clamp(26px,3.5vw,40px);font-weight:700;letter-spacing:-.5px;line-height:1.1;text-align:center;margin-bottom:14px}
 .section-intro{color:var(--mu2);font-size:15px;line-height:1.7;text-align:center;max-width:680px;margin:0 auto 56px;text-wrap:balance}
+.section-intro a{color:var(--ac);text-decoration:underline}
 
 /* ── Features ─────────────────── */
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
@@ -519,6 +520,13 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
 </section>
 
+<!-- Lizenz: Ziffer 9.3 des Lizenzvertrags verweist hierher (was ohne Lizenz gesperrt ist) -->
+<section class="section" id="lizenz">
+ <div class="section-label" data-i18n="f_manage_lic">Licencia</div>
+ <h2 class="section-h2" data-i18n="bm_lic_title">Licencia de la app para Mac</h2>
+ <p class="section-intro" style="margin-bottom:0" data-i18n-html="bm_lic_p">7 días de prueba sin dirección de correo electrónico, una vez por Mac. Una licencia comprada vale para un Mac; se activa con la dirección de correo de la compra (enlace o código por correo). Tras el periodo de prueba o sin licencia, la medición de la entrada queda bloqueada: hay silencio y un tono de aviso una vez por minuto. La app comprueba en línea una licencia comprada al menos cada 90 días. Si falta esa comprobación, sigue midiendo y muestra un aviso. Detalles: <a href="/lizenzvertrag-en">contrato de licencia</a>.</p>
+</section>
+
 <!-- ╔══ Closing Credo ═════════════════════════════════════════╗ -->
 <section class="section">
  <div class="section-label" data-i18n="bm_credo_label">Qué lo hace especial</div>
@@ -563,6 +571,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 const i18n = {'es': {
 "nav_shop": "Tienda",
 "nav_manage": "Licencia",
+"f_manage_lic": "Licencia",
+"bm_lic_title": "Licencia de la app para Mac",
+"bm_lic_p": "7 días de prueba sin dirección de correo electrónico, una vez por Mac. Una licencia comprada vale para un Mac; se activa con la dirección de correo de la compra (enlace o código por correo). Tras el periodo de prueba o sin licencia, la medición de la entrada queda bloqueada: hay silencio y un tono de aviso una vez por minuto. La app comprueba en línea una licencia comprada al menos cada 90 días. Si falta esa comprobación, sigue midiendo y muestra un aviso. Detalles: <a href=\"/lizenzvertrag\">contrato de licencia</a>.",
 "nav_info": "Solicitud de soporte",
 "nav_back": "Volver a la tienda",
 "ph_eyebrow": "Standalone · macOS · iPad · iPhone Mini",

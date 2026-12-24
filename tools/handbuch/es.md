@@ -122,6 +122,14 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 | voyzSESSION PRO | Manual | Cmd+Shift+/ |
 | voyzSESSION PRO | Mostrar el registro en el Finder                                                             |                     |
 | voyzSESSION PRO | Salir de pegelWERK voyzSESSION PRO | Cmd+Q |
+| Archivo | Nuevo proyecto vacío | Cmd+N |
+| Archivo | Nuevo proyecto con pista de voz, Nuevo desde plantilla ([capítulo 15](#k15)) |  |
+| Archivo | Abrir proyecto... | Cmd+O |
+| Archivo | Recientes |  |
+| Archivo | Guardar | Cmd+S |
+| Archivo | Guardar como... | Cmd+Shift+S |
+| Archivo | Volver a la versión guardada, Volver a una copia de seguridad ([capítulo 15](#k15)) |  |
+| Archivo | Guardar el actual como plantilla... ([capítulo 15](#k15)) |  |
 | Archivo | Importar AAF... ([sección 3.5](#k3-5)) | |
 | Archivo | Importar proyecto Hindenburg... ([sección 3.5](#k3-5)) | |
 | Archivo | Reconform... ([sección 6.13](#k6-13)) | |
@@ -152,7 +160,7 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 
 El menú Edición se describe en la [sección 6.4](#k6-4).
 
-Proyecto nuevo, abrir, guardar, volver a la versión guardada, copias de seguridad y plantillas están en el botón **ARCHIVO** de la barra superior, no en el menú Archivo.
+Proyecto nuevo, abrir, guardar, volver a la versión guardada, copias de seguridad y plantillas están en el botón **ARCHIVO** de la barra superior y en el menú Archivo.
 
 ## 3 Primeros pasos
 

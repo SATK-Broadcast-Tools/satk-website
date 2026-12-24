@@ -122,6 +122,14 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | voyzSESSION PRO | Benutzerhandbuch                                                                             | Cmd+Shift+/         |
 | voyzSESSION PRO | Protokoll im Finder zeigen                                                                   |                     |
 | voyzSESSION PRO | pegelWERK voyzSESSION PRO beenden                                                            | Cmd+Q               |
+| Datei | Neues leeres Projekt | Cmd+N |
+| Datei | Neues Projekt mit Sprecherspur, Neu aus Vorlage ([Kapitel 15](#k15)) |  |
+| Datei | Projekt öffnen... | Cmd+O |
+| Datei | Zuletzt verwendet |  |
+| Datei | Speichern | Cmd+S |
+| Datei | Speichern unter... | Cmd+Shift+S |
+| Datei | Zurück zur gespeicherten Fassung, Zurück zu Backup ([Kapitel 15](#k15)) |  |
+| Datei | Aktuelles als Vorlage speichern... ([Kapitel 15](#k15)) |  |
 | Datei           | AAF importieren... ([Abschnitt 3.5](#k3-5))                                                 |                     |
 | Datei           | Hindenburg-Projekt importieren... ([Abschnitt 3.5](#k3-5))                                  |                     |
 | Datei           | Reconform... ([Abschnitt 6.13](#k6-13))                                                      |                     |
@@ -152,7 +160,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 
 Das Menü Bearbeiten beschreibt [Abschnitt 6.4](#k6-4).
 
-Neues Projekt, Öffnen, Speichern, Zurück zur gespeicherten Fassung, Backups und Vorlagen liegen im Knopf **DATEI** in der Kopfleiste, nicht im Menü Datei der Menüleiste.
+Neues Projekt, Öffnen, Speichern, Zurück zur gespeicherten Fassung, Backups und Vorlagen finden Sie im Knopf **DATEI** in der Kopfleiste und im Menü Datei der Menüleiste.
 
 ## 3 Erste Schritte
 

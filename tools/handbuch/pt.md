@@ -122,6 +122,14 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 | voyzSESSION PRO | Manual                                                                                                                 | Cmd+Shift+/         |
 | voyzSESSION PRO | Mostrar o registo no Finder                                                                  |                     |
 | voyzSESSION PRO | Sair de pegelWERK voyzSESSION PRO                                                                                      | Cmd+Q               |
+| Ficheiro | Novo projeto vazio | Cmd+N |
+| Ficheiro | Novo projeto com faixa de voz, Novo a partir de modelo ([capítulo 15](#k15)) |  |
+| Ficheiro | Abrir projeto... | Cmd+O |
+| Ficheiro | Recentes |  |
+| Ficheiro | Guardar | Cmd+S |
+| Ficheiro | Guardar como... | Cmd+Shift+S |
+| Ficheiro | Reverter para a versão guardada, Reverter para uma cópia de segurança ([capítulo 15](#k15)) |  |
+| Ficheiro | Guardar atual como modelo... ([capítulo 15](#k15)) |  |
 | Ficheiro        | Importar AAF... ([secção 3.5](#k3-5))                                                                                  |                     |
 | Ficheiro | Importar projeto Hindenburg... ([secção 3.5](#k3-5)) | |
 | Ficheiro        | Reconform... ([secção 6.13](#k6-13))                                                                                   |                     |
@@ -152,7 +160,7 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 
 O menu Editar é descrito na [secção 6.4](#k6-4).
 
-Novo projeto, Abrir, Guardar, Reverter para a versão guardada, cópias de segurança e Modelos estão no botão **FICHEIRO** da barra superior, não no menu Ficheiro.
+Novo projeto, Abrir, Guardar, Reverter para a versão guardada, cópias de segurança e Modelos estão no botão **FICHEIRO** da barra superior e no menu Ficheiro.
 
 ## 3 Primeiros passos
 

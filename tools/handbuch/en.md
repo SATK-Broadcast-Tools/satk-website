@@ -122,6 +122,14 @@ On the left you enter the **START**, **END** and **LENGTH** of the range. On the
 | voyzSESSION PRO | User Guide                                                                                   | Cmd+Shift+/         |
 | voyzSESSION PRO | Show log in Finder                                                                           |                     |
 | voyzSESSION PRO | Quit pegelWERK voyzSESSION PRO                                                               | Cmd+Q               |
+| File | New empty project | Cmd+N |
+| File | New project with voice track, New from template ([Chapter 15](#k15)) |  |
+| File | Open project... | Cmd+O |
+| File | Recent |  |
+| File | Save | Cmd+S |
+| File | Save as... | Cmd+Shift+S |
+| File | Revert to saved, Revert to backup ([Chapter 15](#k15)) |  |
+| File | Save current as template... ([Chapter 15](#k15)) |  |
 | File            | Import AAF... ([Section 3.5](#k3-5))                                                         |                     |
 | File | Import Hindenburg project... ([Section 3.5](#k3-5)) | |
 | File            | Reconform... ([Section 6.13](#k6-13))                                                        |                     |
@@ -152,7 +160,7 @@ On the left you enter the **START**, **END** and **LENGTH** of the range. On the
 
 [Section 6.4](#k6-4) describes the Edit menu.
 
-New project, Open, Save, Revert to saved, Project backups and Templates are in the **FILE** button in the header bar, not in the File menu.
+New project, Open, Save, Revert to saved, Project backups and Templates are in the **FILE** button in the header bar and in the File menu.
 
 ## 3 Getting started
 

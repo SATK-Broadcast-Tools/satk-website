@@ -122,6 +122,14 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 | voyzSESSION PRO | Manuale                                                                                                     | Cmd+Shift+/         |
 | voyzSESSION PRO | Mostra il registro nel Finder                                                                |                     |
 | voyzSESSION PRO | Esci da pegelWERK voyzSESSION PRO                                                                           | Cmd+Q               |
+| File | Nuovo progetto vuoto | Cmd+N |
+| File | Nuovo progetto con traccia voce, Nuovo da modello ([capitolo 15](#k15)) |  |
+| File | Apri progetto... | Cmd+O |
+| File | Recenti |  |
+| File | Salva | Cmd+S |
+| File | Salva con nome... | Cmd+Shift+S |
+| File | Torna alla versione salvata, Torna a un backup ([capitolo 15](#k15)) |  |
+| File | Salva l'attuale come modello... ([capitolo 15](#k15)) |  |
 | File            | Importa AAF... ([sezione 3.5](#k3-5))                                                                       |                     |
 | File | Importa progetto Hindenburg... ([sezione 3.5](#k3-5)) | |
 | File            | Reconform... ([sezione 6.13](#k6-13))                                                                       |                     |
@@ -152,7 +160,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 
 Il menu Modifica è descritto nella [sezione 6.4](#k6-4).
 
-Nuovo progetto, Apri, Salva, Torna alla versione salvata, Backup e Modelli si trovano nel pulsante **FILE** della barra superiore, non nel menu File.
+Nuovo progetto, Apri, Salva, Torna alla versione salvata, Backup e Modelli si trovano nel pulsante **FILE** della barra superiore e nel menu File.
 
 ## 3 Primi passi
 

@@ -122,6 +122,14 @@ Vous affichez et masquez la barre de navigation via Affichage \> Barre de naviga
 | voyzSESSION PRO | Manuel                                                                                       | Cmd+Shift+/         |
 | voyzSESSION PRO | Afficher le journal dans le Finder                                                           |                     |
 | voyzSESSION PRO | Quitter pegelWERK voyzSESSION PRO                                                            | Cmd+Q               |
+| Fichier | Nouveau projet vide | Cmd+N |
+| Fichier | Nouveau projet avec piste voix, Nouveau depuis un modèle ([chapitre 15](#k15)) |  |
+| Fichier | Ouvrir un projet... | Cmd+O |
+| Fichier | Récents |  |
+| Fichier | Enregistrer | Cmd+S |
+| Fichier | Enregistrer sous... | Cmd+Shift+S |
+| Fichier | Revenir à la version enregistrée, Revenir à une sauvegarde ([chapitre 15](#k15)) |  |
+| Fichier | Enregistrer l'actuel comme modèle... ([chapitre 15](#k15)) |  |
 | Fichier         | Importer un AAF... ([section 3.5](#k3-5))                                                    |                     |
 | Fichier | Importer un projet Hindenburg... ([section 3.5](#k3-5)) | |
 | Fichier         | Reconformation... ([section 6.13](#k6-13))                                                        |                     |
@@ -152,7 +160,7 @@ Vous affichez et masquez la barre de navigation via Affichage \> Barre de naviga
 
 Le menu Édition est décrit à la [section 6.4](#k6-4).
 
-Nouveau projet, Ouvrir, Enregistrer, Revenir à la version enregistrée, les sauvegardes et les modèles se trouvent dans le bouton **FICHIER** de la barre d'en-tête, pas dans le menu Fichier.
+Nouveau projet, Ouvrir, Enregistrer, Revenir à la version enregistrée, les sauvegardes et les modèles se trouvent dans le bouton **FICHIER** de la barre d'en-tête et dans le menu Fichier.
 
 ## 3 Premiers pas
 

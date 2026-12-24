@@ -51,7 +51,7 @@ Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn starte
 
 Haben Sie einen Lizenzschlüssel, klicken Sie beim ersten Start unter **Schon eine Lizenz?** auf **Oder Lizenzschlüssel aus der Kaufmail einfügen...** (der Link in der Kaufmail öffnet das Feld von selbst), fügen Sie ihn unter **Lizenzschlüssel** ein oder ziehen Sie die Datei `license.lic` auf das Fenster, und klicken Sie auf **Aktivieren**.
 
-Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
+Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. Bei einem Abo muss er außerdem nach jeder Verlängerung einmal online sein, beim Monatsabo also etwa einmal im Monat; ohne Verbindung läuft die App noch drei Tage weiter, danach ist nur der Export gesperrt. Aufnehmen, Schneiden und Mischen brauchen kein Internet. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
 
 Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie sich anmelden oder eine Lizenz aktivieren. Dasselbe gilt, wenn der Mac die Lizenz nicht rechtzeitig online prüfen konnte. Ist ein Abo abgelaufen, ist nur der Export gesperrt, Speichern geht weiter. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
 
@@ -122,10 +122,10 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | voyzSESSION PRO | Benutzerhandbuch                                                                             | Cmd+Shift+/         |
 | voyzSESSION PRO | Protokoll im Finder zeigen                                                                   |                     |
 | voyzSESSION PRO | pegelWERK voyzSESSION PRO beenden                                                            | Cmd+Q               |
-| Ablage          | AAF importieren... ([Abschnitt 3.5](#k3-5))                                                 |                     |
-| Ablage          | Hindenburg-Projekt importieren... ([Abschnitt 3.5](#k3-5))                                  |                     |
-| Ablage          | Reconform... ([Abschnitt 6.13](#k6-13))                                                      |                     |
-| Ablage          | Export-Warteschlange... ([Abschnitt 12.9](#k12-9))                                           |                     |
+| Datei           | AAF importieren... ([Abschnitt 3.5](#k3-5))                                                 |                     |
+| Datei           | Hindenburg-Projekt importieren... ([Abschnitt 3.5](#k3-5))                                  |                     |
+| Datei           | Reconform... ([Abschnitt 6.13](#k6-13))                                                      |                     |
+| Datei           | Export-Warteschlange... ([Abschnitt 12.9](#k12-9))                                           |                     |
 | Bearbeiten      | Widerrufen, Wiederholen                                                                      | Cmd+Z, Cmd+Shift+Z  |
 | Bearbeiten      | Undo-Verlauf                                                                                 |                     |
 | Bearbeiten      | Ausschneiden, Kopieren, Einfügen                                                             | Cmd+X, Cmd+C, Cmd+V |
@@ -152,7 +152,7 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 
 Das Menü Bearbeiten beschreibt [Abschnitt 6.4](#k6-4).
 
-Neues Projekt, Öffnen, Speichern, Zurück zur gespeicherten Fassung, Backups und Vorlagen liegen im Knopf **DATEI** in der Kopfleiste, nicht im Menü Ablage.
+Neues Projekt, Öffnen, Speichern, Zurück zur gespeicherten Fassung, Backups und Vorlagen liegen im Knopf **DATEI** in der Kopfleiste, nicht im Menü Datei der Menüleiste.
 
 ## 3 Erste Schritte
 
@@ -213,9 +213,9 @@ Eine Sequenz aus dem Videoschnitt übernehmen Sie über eine AAF-Datei ([Abschni
 
 ### 3.5 Sequenz aus dem Schnitt importieren (AAF)
 
-Mit Ablage \> **AAF importieren...** holen Sie die Tonspuren einer Sequenz aus dem Videoschnitt in das offene Projekt, zum Beispiel aus Avid Media Composer, Adobe Premiere Pro oder DaVinci Resolve. Die Spuren werden hinzugefügt, jeder Clip liegt an seiner Timecode-Position.
+Mit Datei \> **AAF importieren...** holen Sie die Tonspuren einer Sequenz aus dem Videoschnitt in das offene Projekt, zum Beispiel aus Avid Media Composer, Adobe Premiere Pro oder DaVinci Resolve. Die Spuren werden hinzugefügt, jeder Clip liegt an seiner Timecode-Position.
 
-1.  Ablage \> **AAF importieren...** wählen und die AAF-Datei öffnen.
+1.  Datei \> **AAF importieren...** wählen und die AAF-Datei öffnen.
 2.  Im Fenster „AAF importieren“ entscheiden, ob **Clip-Pegel aus dem Schnitt übernehmen** gilt. In der Grundeinstellung ist der Schalter aus: Clip-Lautstärke und Pegel-Keyframes aus dem Schnitt werden ignoriert, und der AUTO MIX arbeitet mit dem Rohmaterial. Eingeschaltet wirken sie zusätzlich zur Pegelung des AUTO MIX, als Clip-Gain-Linie am Take.
 3.  **Importieren** klicken. Die App liest die Sequenz und dekodiert die Medien. Ein Fortschrittsbalken zeigt den Vorgang.
 4.  Liegen Mediendateien nicht unter dem Pfad, der im AAF steht, erscheint „Mediendateien nicht gefunden“. Mit **Ordner wählen ...** sucht die App in einem Ordner samt Unterordnern danach, mit **Ohne sie importieren** fehlen die betroffenen Clips.
@@ -231,7 +231,7 @@ Die Medien dürfen im AAF eingebettet oder als eigene Dateien verknüpft sein, a
 
 Nach dem Import fasst ein Bericht zusammen, was übernommen wurde und was nicht. Nicht übernommen werden unter anderem Clip- und Spureffekte, Zeitverzerrungen (die Clips laufen in Originalgeschwindigkeit), Pan an einzelnen Clips und besondere Blendenformen, die durch die Standardform ersetzt werden. Bei Clips mit mehr als zwei Kanälen werden Kanal 1 und 2 übernommen. Der Import ist während einer Aufnahme oder beim Speichern nicht möglich.
 
-**Hindenburg-Projekt übernehmen:** Mit Ablage \> **Hindenburg-Projekt importieren...** kommt ein Projekt aus Hindenburg (Datei `.nhsx`) auf demselben Weg in das offene Projekt. Sie können die Datei auch in das Fenster ziehen.
+**Hindenburg-Projekt übernehmen:** Mit Datei \> **Hindenburg-Projekt importieren...** kommt ein Projekt aus Hindenburg (Datei `.nhsx`) auf demselben Weg in das offene Projekt. Sie können die Datei auch in das Fenster ziehen.
 
 - Übernommen werden Spuren, Regionen mit Position, Länge und Namen, Blenden, stummgeschaltete Regionen und Spuren, Panorama, Regionsgruppen, der vorhandene Text mit Sprechern und die Ablage.
 - **Regionspegel und Spurlautstärke übernehmen** ist in der Grundeinstellung aus, wie beim AAF. Eingeschaltet kommen Regionspegel, Pegelverläufe und die Spurlautstärke mit.
@@ -591,7 +591,7 @@ Jeder gewählte Kanal wird eine Monospur direkt unter der Spur des Takes. Ihre R
 
 Ändert sich der Bildschnitt, nachdem Sie schon aufgenommen haben, passt Reconform das Projekt an die neue Fassung an. Dazu brauchen Sie die Bild-EDL der alten und der neuen Fassung im Format CMX3600.
 
-1.  Ablage \> **Reconform...** wählen.
+1.  Datei \> **Reconform...** wählen.
 2.  Zuerst die alte Bild-EDL wählen, dann die neue.
 3.  Das Fenster „Reconform“ fasst die Änderungen zusammen: wie viele Bildereignisse beide Fassungen haben, wie viele Abschnitte wandern und wie viele davon die Reihenfolge ändern, wie viel aus dem Schnitt entfernt wurde und wie viele Stellen neu sind.
 4.  **Anwenden** klicken oder mit **Abbrechen** ohne Änderung schließen.
@@ -1362,7 +1362,7 @@ Mit der Warteschlange legen Sie mehrere Exporte mit unterschiedlichen Einstellun
 2.  Einstellungen für den nächsten Export ändern und wieder **Zur Warteschlange** klicken.
 3.  Im Fenster **Export-Warteschlange** auf **Warteschlange starten** klicken.
 
-Das Fenster öffnen Sie jederzeit über Ablage \> **Export-Warteschlange...**. Jeder Auftrag zeigt Namen, Ausgaben und Zielordner sowie seinen Zustand: wartet, läuft, fertig, fertig mit Hinweisen, fehlgeschlagen oder abgebrochen. **Entfernen** löscht den gewählten Auftrag, **Erledigte entfernen** alle, die nicht mehr warten. Am Ende meldet die App „Export-Warteschlange fertig: ... erledigt, ... nicht erledigt.“
+Das Fenster öffnen Sie jederzeit über Datei \> **Export-Warteschlange...**. Jeder Auftrag zeigt Namen, Ausgaben und Zielordner sowie seinen Zustand: wartet, läuft, fertig, fertig mit Hinweisen, fehlgeschlagen oder abgebrochen. **Entfernen** löscht den gewählten Auftrag, **Erledigte entfernen** alle, die nicht mehr warten. Am Ende meldet die App „Export-Warteschlange fertig: ... erledigt, ... nicht erledigt.“
 
 - Gespeichert werden die Einstellungen des Export-Fensters: Ausgaben und Formate, Name, Ziel, Normalisieren, Lautheitsumfang und ein gewählter Bereich. Gerechnet wird beim Abarbeiten jeweils mit dem aktuellen Stand des Projekts. Jeder Auftrag liefert dieselben Dateien wie derselbe Export über **EXPORT**.
 - Steht **Ziel** auf „Bei jedem Export fragen“, verwendet ein Auftrag den zuletzt benutzten Exportordner. Es wird nicht nachgefragt.
@@ -1524,7 +1524,7 @@ Das Fenster ist in die Gruppen **AUDIOGERÄT**, **ROUTING**, **MONITORING UND AU
 
 ### 15.5 Einstellungen > Tastaturbefehle (Alt+K)
 
-Unter Einstellungen \> **Tastaturbefehle...** belegen Sie die Tasten der App nach Ihren Wünschen. Das Fenster **Tastaturbefehle** listet die Befehle nach Bereichen geordnet, zum Beispiel Transport, Bearbeiten, Ablage und Ansicht. Neben jedem Befehl stehen seine Tasten.
+Unter Einstellungen \> **Tastaturbefehle...** belegen Sie die Tasten der App nach Ihren Wünschen. Das Fenster **Tastaturbefehle** listet die Befehle nach Bereichen geordnet, zum Beispiel Transport, Bearbeiten, Datei und Ansicht. Neben jedem Befehl stehen seine Tasten.
 
 - **Taste hinzufügen:** auf das Pluszeichen neben dem Befehl klicken und die gewünschte Taste bzw. Tastenkombination drücken.
 - **Taste ändern oder entfernen:** auf die Taste klicken und **Diese Taste ändern** oder **Diese Taste entfernen** wählen.

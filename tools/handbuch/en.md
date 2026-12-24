@@ -51,7 +51,7 @@ First tick **I accept the license agreement**. Without it, neither the trial nor
 
 If you have a license key, on first launch click **Or paste the license key from your purchase e-mail ...** under **Already have a license?** (the link in the purchase email opens the field by itself), paste it under **License key** or drag the `license.lic` file onto the window, then click **Activate**.
 
-The Mac checks the license online automatically and needs an internet connection at least once every 90 days. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
+The Mac checks the license online automatically and needs an internet connection at least once every 90 days. With a subscription, it also has to go online once after each renewal, so about once a month with a monthly subscription; without a connection, the app keeps working for three more days, after that only the export is locked. Recording, editing and mixing need no internet. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
 
 When the trial period has ended, the app still opens projects, plays back and records; saving and export are locked until you sign in or activate a license. The same applies when the Mac could not check the license online in time. When a subscription has expired, only export is locked and saving keeps working. The recovery copy keeps running in every case, so your work is not lost.
 

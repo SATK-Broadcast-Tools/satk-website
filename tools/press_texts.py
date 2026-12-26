@@ -10,8 +10,8 @@ auf die komplette App. Die ist ja fuer Redakteure in Gaenze neu"):
 REGELN: keine fremden Produkte als Vergleich, keine Superlative, keine Aussage ohne
 Beleg im Code oder Handbuch (tools/handbuch/). Schnittstellen-Namen sind erlaubt.
 """
-VERSION  = "2.3"
-DATE_DE, DATE_EN   = "19. Dezember 2026", "19 December 2026"
+VERSION  = "2.4"
+DATE_DE, DATE_EN   = "28. Dezember 2026", "28 December 2026"
 MONTH_DE, MONTH_EN = "Dezember 2026", "December 2026"
 
 DE = {
@@ -215,20 +215,19 @@ DE = {
   ],
  },
 
- # ------------------------------------------------------------ Neu in 2.3
+ # ------------------------------------------------------------ Neu in 2.4
  "news": {
   "kicker": "NEUE VERSION",
   "title": f"Neu in voyzSESSION PRO {VERSION}",
-  "lead": f"Siegburg, {DATE_DE}. Version {VERSION} richtet sich an alle, die Gespräche schneiden: mit "
-          "Sprechererkennung, Umstellen von Sätzen im Text und einem erweiterten Podcast-Export.",
+  "lead": f"Siegburg, {DATE_DE}. Version {VERSION} lässt sich auch auf Rechnern ohne Internet freischalten, "
+          "gibt das Bild über ein Videogerät aus und mischt Podcasts mit präsenterer Musik.",
   "bullets": [
-   "<b>Sprechererkennung:</b> Die Anwendung erkennt, wer spricht, schreibt die Namen ins Transkript und legt auf Wunsch jede Person auf eine eigene Spur.",
-   "<b>Textschnitt:</b> Ganze Sätze lassen sich im Transkript umstellen, der Ton wandert mit. Das neue Sprachmodell hält mehr Füllwörter fest, auch O-Töne erscheinen als Text.",
-   "<b>Podcast:</b> Neue Podcasts starten mit vier Spuren und -16 LUFS, Kapitel stehen in der Zeitleiste. Export mit Kapiteln für MP3, Podcasting 2.0 und YouTube, Mischung in Mono, Text mit Sprechernamen und Zeitmarken.",
-   "<b>Schnitt und Abhören:</b> Shuffle-Modus, Vorhören eines Schnitts, Gruppen von Regionen, Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe.",
-   "<b>Import:</b> Hindenburg-Projekte (.nhsx) mit Schnitt, Text und Sprechern, Pegel auf Wunsch, ohne Effekte. Kapitel aus MP3 und Marken aus WAV bleiben erhalten.",
-   "<b>Hörfunk:</b> Cart-Daten in der WAV der Mischung, mit Cut-ID, Sendezeitraum und Zeitmarken für die Sendeautomation (AES46).",
-   "<b>Überpiepen und Verfremden:</b> Bestimmte Wörter finden und überpiepen, eine Stimme verfremden. Die Originalaufnahme bleibt erhalten.",
+   "<b>Freischalten ohne Internet:</b> Dauerlizenz und Jahresabo lassen sich per Datei freischalten, für Produktionsrechner ohne Netz. Die Anwendung schreibt eine Anfragedatei, pegelwerk.com/offline liefert dazu die Lizenzdatei.",
+   "<b>Videohardware:</b> Das Bild läuft bildgenau über ein Videogerät von Blackmagic Design an den Kontrollmonitor oder in die Sprecherkabine, wahlweise mit Prompter und Timecode. Geprüft mit dem UltraStudio Express Monitor 3G.",
+   "<b>Podcast:</b> Die Musik macht der Stimme in ihrem Frequenzbereich Platz und muss dafür insgesamt weniger leiser werden.",
+   "<b>Textschnitt:</b> Umgestellte Sätze nehmen Musikabsenkung, Automation, Marken und Kapitel mit.",
+   "<b>Aufnahme:</b> Scharfschalten und Abhören des Eingangs unterbrechen die Wiedergabe nicht mehr, die Transkription wartet auf das Ende der Aufnahme.",
+   "<b>Bedienung:</b> Menü Datei in der Menüleiste, Gruppen von Regionen gemeinsam duplizieren und dehnen, VCA-Fader über OSC.",
   ],
   "avail_h": "Verfügbarkeit",
   "avail": "Ab sofort auf pegelwerk.com, für Bestandskunden kostenlos. Das Abo kostet 29,99 EUR im Monat oder 299 EUR im "
@@ -439,16 +438,15 @@ EN = {
  "news": {
   "kicker": "NEW VERSION",
   "title": f"New in voyzSESSION PRO {VERSION}",
-  "lead": f"Siegburg, {DATE_EN}. Version {VERSION} is for everyone who edits conversations: with speaker "
-          "detection, rearranging sentences in the text and an extended podcast export.",
+  "lead": f"Siegburg, {DATE_EN}. Version {VERSION} can also be activated on computers without internet, sends the "
+          "picture to a video device and mixes podcasts with more present music.",
   "bullets": [
-   "<b>Speaker detection:</b> the application recognises who is speaking, writes the names into the transcript and, on request, puts each person on a separate track.",
-   "<b>Text editing:</b> whole sentences can be rearranged in the transcript, and the audio moves along. The new speech model captures more filler words, and production sound appears as text too.",
-   "<b>Podcast:</b> new podcasts start with four tracks and -16 LUFS, and chapters appear in the timeline. Export with chapters for MP3, Podcasting 2.0 and YouTube, a mono mix, and text with speaker names and time marks.",
-   "<b>Editing and listening:</b> shuffle mode, cut preview, groups of regions, playback speed from 0.5x to 3x at the same pitch.",
-   "<b>Import:</b> Hindenburg projects (.nhsx) with edits, text and speakers, levels on request, without effects. Chapters from MP3 and markers from WAV are kept.",
-   "<b>Radio:</b> cart data in the WAV file of the mix, with cut ID, air dates and timers for radio automation (AES46).",
-   "<b>Beep and disguise:</b> find and beep out specific words, disguise a voice. The original recording is kept.",
+   "<b>Activation without internet:</b> perpetual licences and yearly subscriptions can be activated with a file, for production computers that are not on the network. The application writes a request file, and pegelwerk.com/offline returns the licence file.",
+   "<b>Video hardware:</b> the picture goes frame-accurately through a Blackmagic Design video device to the control monitor or the voice booth, with prompter and timecode if required. Tested with the UltraStudio Express Monitor 3G.",
+   "<b>Podcast:</b> the music makes room for the voice in its frequency range, so it no longer has to drop as far overall.",
+   "<b>Text editing:</b> rearranged sentences take music ducking, automation, markers and chapters along.",
+   "<b>Recording:</b> arming a track and monitoring the input no longer interrupt playback, and transcription waits until the recording is finished.",
+   "<b>Operation:</b> File menu in the menu bar, groups of regions duplicated and stretched together, VCA faders via OSC.",
   ],
   "avail_h": "Availability",
   "avail": "Available now at pegelwerk.com, free for existing customers. The subscription costs EUR 29.99 per month or EUR 299 "

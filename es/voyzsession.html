@@ -256,7 +256,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @media(max-width:520px){.tour-tab{padding:9px 12px;font-size:11px;letter-spacing:.08em}}
 
-/* ── Karten (Neu in 2.3 / Highlights) ────────────────────────────────── */
+/* ── Karten (Neu in 2.3 und 2.4 / Highlights) ────────────────────────────────── */
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .feature{background:var(--sf);border:1px solid var(--bd);border-radius:12px;padding:32px 28px;transition:transform .3s ease,border-color .3s ease}
 .feature:hover{transform:translateY(-3px);border-color:rgba(18,208,255,.22)}
@@ -732,13 +732,28 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 </section>
 
 
-<!-- ╔══ Neu in 2.3 ═════════════════════════════════════════════════════╗ -->
+<!-- ╔══ Neu in 2.3 und 2.4 ═════════════════════════════════════════════════════╗ -->
 <section class="section" id="new">
- <p class="eyebrow" data-i18n="n_label">Novedades de la versión 2.3</p>
+ <p class="eyebrow" data-i18n="n_label">Novedades de las versiones 2.3 y 2.4</p>
  <h2 class="section-h2" data-i18n="n_title">Pódcast, entrevista y edición en el texto</h2>
- <p class="section-intro" data-i18n="n_intro">La versión 2.3 agiliza sobre todo las conversaciones: la app reconoce quién habla, edita frases enteras en el texto y escribe al exportar todo lo que necesita un pódcast.</p>
+ <p class="section-intro" data-i18n="n_intro">La versión 2.4 activa los Mac sin Internet, muestra la imagen en un dispositivo de vídeo y mezcla mejor los pódcast. La detección de hablantes, la edición en el texto y la exportación de pódcast llegaron con la versión 2.3.</p>
 
  <div class="features new">
+ <div class="feature">
+ <div class="feature-icon">Offline</div>
+ <h3 data-i18n="n7_h">Activar un Mac sin Internet</h3>
+ <p data-i18n="n7_p">Muchos ordenadores de producción no están conectados a la red. Una licencia perpetua o una suscripción anual se activa allí con un archivo: guarda el archivo de solicitud en la app, súbelo a pegelwerk.com/offline y llévate el archivo de licencia.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Video</div>
+ <h3 data-i18n="n8_h">Imagen en hardware de vídeo</h3>
+ <p data-i18n="n8_p">Un dispositivo de vídeo de Blackmagic Design lleva la imagen al monitor de control o a la cabina: solo el vídeo, o el prompter, la imagen y el código de tiempo juntos. Probado con el UltraStudio Express Monitor 3G.</p>
+ </div>
+ <div class="feature">
+ <div class="feature-icon">Mix</div>
+ <h3 data-i18n="n9_h">Pódcast mejor mezclados</h3>
+ <p data-i18n="n9_p">En el tipo de mezcla Pódcast, la música deja sitio a la voz en su rango de frecuencias y por eso tiene que bajar menos en conjunto. El perfil de sonoridad Pódcast cambia también el tipo de mezcla.</p>
+ </div>
  <div class="feature">
  <div class="feature-icon">Speakers</div>
  <h3 data-i18n="n1_h">Detección de hablantes</h3>
@@ -974,7 +989,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flotante · mezcla, stems por grupo y AUX, cada pista por separado · exportación de un rango · cola de exportación · hoja de música (CSV, PDF) · mono · capítulos para MP3, Podcasting 2.0 y YouTube · datos Cart para la automatización de radio (AES46)</dd></div>
  <div class="band-row"><dt>Subtitles</dt><dd>SubRip (.srt) · WebVTT (.vtt)</dd></div>
  <div class="band-row"><dt>Projects</dt><dd data-i18n="s_proj">Proyectos del turno con estado de entrega · copia de seguridad en cada guardado · plantillas de sesión · nueve bandejas y favoritos para todos los proyectos</dd></div>
- <div class="band-row"><dt>Licence</dt><dd data-i18n-html="s_lic">Suscripción a través de Paddle · periodo de prueba sin correo electrónico · activación con la dirección de correo de la compra (enlace o código) · una licencia por Mac · comprobación en línea al menos cada 90 días; tras el periodo de prueba o sin comprobación a tiempo, guardar y exportar quedan bloqueados, y al terminar la suscripción, exportar · <a href="/lizenzvertrag-en">Contrato de licencia</a></dd></div>
+ <div class="band-row"><dt>Licence</dt><dd data-i18n-html="s_lic">Suscripción a través de Paddle · periodo de prueba sin correo electrónico · activación con la dirección de correo de la compra (enlace o código) · una licencia por Mac · comprobación en línea al menos cada 90 días, Mac sin Internet mediante archivo (licencia perpetua, suscripción anual); tras el periodo de prueba o sin comprobación a tiempo, guardar y exportar quedan bloqueados, y al terminar la suscripción, exportar · <a href="/lizenzvertrag-en">Contrato de licencia</a></dd></div>
  <div class="band-row"><dt>macOS</dt><dd data-i18n="s_mac">14 Sonoma o posterior · Recomendado: Mac con chip de Apple (M1 o posterior), mucho más rápido que Intel · al menos 16 GB de memoria (32 GB para proyectos largos con vídeo 4K)</dd></div>
  <div class="band-row"><dt>iPad</dt><dd data-i18n-html="s_ipad">Producto independiente: <a href="/es/voyzsession-ios">voyzSESSION para iPad</a>, iPadOS 16 o posterior, también con prompter</dd></div>
  </dl>
@@ -1217,9 +1232,15 @@ const i18n = {'es': {
 "ql3_p": "Sustituye nombres en la transcripción y distorsiona pasajes enteros.",
 "ql4_t": "Los nueve módulos de sonido",
 "ql4_p": "De REPAIR a REVERB, en el orden de la cadena de señal.",
-"n_label": "Novedades de la versión 2.3",
+"n_label": "Novedades de las versiones 2.3 y 2.4",
 "n_title": "Pódcast, entrevista y edición en el texto",
-"n_intro": "La versión 2.3 agiliza sobre todo las conversaciones: la app reconoce quién habla, edita frases enteras en el texto y escribe al exportar todo lo que necesita un pódcast.",
+"n_intro": "La versión 2.4 activa los Mac sin Internet, muestra la imagen en un dispositivo de vídeo y mezcla mejor los pódcast. La detección de hablantes, la edición en el texto y la exportación de pódcast llegaron con la versión 2.3.",
+"n7_h": "Activar un Mac sin Internet",
+"n7_p": "Muchos ordenadores de producción no están conectados a la red. Una licencia perpetua o una suscripción anual se activa allí con un archivo: guarda el archivo de solicitud en la app, súbelo a pegelwerk.com/offline y llévate el archivo de licencia.",
+"n8_h": "Imagen en hardware de vídeo",
+"n8_p": "Un dispositivo de vídeo de Blackmagic Design lleva la imagen al monitor de control o a la cabina: solo el vídeo, o el prompter, la imagen y el código de tiempo juntos. Probado con el UltraStudio Express Monitor 3G.",
+"n9_h": "Pódcast mejor mezclados",
+"n9_p": "En el tipo de mezcla Pódcast, la música deja sitio a la voz en su rango de frecuencias y por eso tiene que bajar menos en conjunto. El perfil de sonoridad Pódcast cambia también el tipo de mezcla.",
 "n1_h": "Detección de hablantes",
 "n1_p": "El Script Editor reconoce quién habla y coloca el nombre junto al párrafo. Si lo deseas, pone cada voz de una grabación conjunta en su propia pista, para tratar por separado al invitado y al presentador.",
 "n2_h": "Reordenar frases en el texto",
@@ -1313,7 +1334,7 @@ const i18n = {'es': {
 "s_mxf": "Hasta 16 pistas de sonido con asignación libre (RDD 9 y AS-10: hasta 8), hoja de asignación, grupos y AUX como pistas de sonido propias, se conserva el M&E de la fuente · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10",
 "s_exp": "WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flotante · mezcla, stems por grupo y AUX, cada pista por separado · exportación de un rango · cola de exportación · hoja de música (CSV, PDF) · mono · capítulos para MP3, Podcasting 2.0 y YouTube · datos Cart para la automatización de radio (AES46)",
 "s_proj": "Proyectos del turno con estado de entrega · copia de seguridad en cada guardado · plantillas de sesión · nueve bandejas y favoritos para todos los proyectos",
-"s_lic": "Suscripción a través de Paddle · periodo de prueba sin correo electrónico · activación con la dirección de correo de la compra (enlace o código) · una licencia por Mac · comprobación en línea al menos cada 90 días; tras el periodo de prueba o sin comprobación a tiempo, guardar y exportar quedan bloqueados, y al terminar la suscripción, exportar · <a href=\"/lizenzvertrag\">Contrato de licencia</a>",
+"s_lic": "Suscripción a través de Paddle · periodo de prueba sin correo electrónico · activación con la dirección de correo de la compra (enlace o código) · una licencia por Mac · comprobación en línea al menos cada 90 días, Mac sin Internet mediante archivo (licencia perpetua, suscripción anual); tras el periodo de prueba o sin comprobación a tiempo, guardar y exportar quedan bloqueados, y al terminar la suscripción, exportar · <a href=\"/lizenzvertrag\">Contrato de licencia</a>",
 "s_mac": "14 Sonoma o posterior · Recomendado: Mac con chip de Apple (M1 o posterior), mucho más rápido que Intel · al menos 16 GB de memoria (32 GB para proyectos largos con vídeo 4K)",
 "s_ipad": "Producto independiente: <a href=\"/voyzsession-ios\">voyzSESSION para iPad</a>, iPadOS 16 o posterior, también con prompter",
 "c_label": "Lo que no es",

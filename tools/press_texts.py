@@ -11,7 +11,7 @@ REGELN: keine fremden Produkte als Vergleich, keine Superlative, keine Aussage o
 Beleg im Code oder Handbuch (tools/handbuch/). Schnittstellen-Namen sind erlaubt.
 """
 VERSION  = "2.4"
-DATE_DE, DATE_EN   = "28. Dezember 2026", "28 December 2026"
+DATE_DE, DATE_EN   = "27. Dezember 2026", "27 December 2026"
 MONTH_DE, MONTH_EN = "Dezember 2026", "December 2026"
 
 DE = {

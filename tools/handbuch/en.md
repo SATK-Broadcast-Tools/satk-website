@@ -53,6 +53,14 @@ If you have a license key, on first launch click **Or paste the license key from
 
 The Mac checks the license online automatically and needs an internet connection at least once every 90 days. With a subscription, it also has to go online once after each renewal, so about once a month with a monthly subscription; without a connection, the app keeps working for three more days, after that only the export is locked. Recording, editing and mixing need no internet. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
 
+**Mac without internet:** With a perpetual license or a yearly subscription, you can activate a Mac that is never online.
+
+1.  In the license window, click **This Mac has no internet access ...** and then **Save request file...**.
+2.  Take the file to a computer with internet, open [pegelwerk.com/offline](https://pegelwerk.com/offline), choose the file and confirm with the code you receive by email. Then save the license file.
+3.  On the Mac without internet, open the license file with **Open license file...**, or drag it onto the license window.
+
+With a perpetual license, the license file does not expire. With a yearly subscription, it is valid until the end of the paid period; after each renewal, get a new one the same way, the app reminds you. **Release this Mac...** frees the license for another Mac: without internet, the app saves a release file that you upload on the same web page. The monthly subscription and the trial need internet.
+
 When the trial period has ended, the app still opens projects, plays back and records; saving and export are locked until you sign in or activate a license. The same applies when the Mac could not check the license online in time. When a subscription has expired, only export is locked and saving keeps working. The recovery copy keeps running in every case, so your work is not lost.
 
 ## 2 The interface

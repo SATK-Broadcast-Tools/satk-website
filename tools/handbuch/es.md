@@ -53,6 +53,14 @@ Si tienes una clave de licencia, en el primer inicio haz clic en **O pega la cla
 
 El Mac comprueba la licencia automáticamente en línea y para ello necesita una conexión a Internet al menos una vez cada 90 días. Con una suscripción, además debe conectarse una vez después de cada renovación, es decir, aproximadamente una vez al mes con la suscripción mensual; sin conexión, la app sigue funcionando tres días más y después solo se bloquea la exportación. Grabar, editar y mezclar no requieren Internet. **Comprobar en línea** lanza la comprobación al momento. **Cerrar sesión en este Mac** libera la licencia para otro Mac. **Comprar licencia** lleva a la tienda; con una suscripción, el botón se llama **Gestionar suscripción**.
 
+**Mac sin Internet:** con una licencia perpetua o una suscripción anual puedes activar un Mac que nunca está conectado.
+
+1.  En la ventana de licencia, haz clic en **Este Mac no tiene acceso a Internet ...** y después en **Guardar solicitud...**.
+2.  Lleva el archivo a un ordenador con Internet, abre [pegelwerk.com/offline](https://pegelwerk.com/offline), elige el archivo y confirma con el código que recibes por correo. Después guarda el archivo de licencia.
+3.  En el Mac sin Internet, abre el archivo de licencia con **Abrir licencia...** o arrástralo a la ventana de licencia.
+
+Con una licencia perpetua, el archivo de licencia no caduca. Con una suscripción anual es válido hasta el final del periodo pagado; después de cada renovación, obtén uno nuevo de la misma forma, la app te lo recuerda. **Liberar este Mac...** libera la licencia para otro Mac: sin Internet, la app guarda un archivo de liberación que subes a la misma página web. La suscripción mensual y el periodo de prueba necesitan Internet.
+
 Al terminar el periodo de prueba, la app sigue abriendo proyectos, reproduciendo y grabando; guardar y exportar quedan bloqueados hasta que inicies sesión o actives una licencia. Lo mismo ocurre si el Mac no pudo comprobar la licencia en línea a tiempo. Si una suscripción ha caducado, solo se bloquea la exportación; guardar sigue siendo posible. La copia de recuperación sigue funcionando en todos los casos, así que no pierdes tu trabajo.
 
 ## 2 La interfaz

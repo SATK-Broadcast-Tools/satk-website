@@ -53,6 +53,14 @@ Si vous avez une clé de licence, au premier lancement cliquez sous **Déjà une
 
 Le Mac vérifie la licence automatiquement en ligne et a besoin pour cela d'une connexion Internet au moins une fois tous les 90 jours. Avec un abonnement, il doit en outre être en ligne une fois après chaque renouvellement, donc environ une fois par mois pour l'abonnement mensuel ; sans connexion, l'app continue de fonctionner trois jours, ensuite seul l'export est bloqué. L'enregistrement, le montage et le mixage ne nécessitent pas d'Internet. **Vérifier en ligne** lance la vérification immédiatement. **Déconnecter ce Mac** libère la licence pour un autre Mac. **Acheter une licence** mène à la boutique ; pour un abonnement, le bouton s'appelle **Gérer l'abonnement**.
 
+**Mac sans Internet :** avec une licence perpétuelle ou un abonnement annuel, vous pouvez activer un Mac qui n'est jamais connecté.
+
+1.  Dans la fenêtre de licence, cliquez sur **Ce Mac n'a pas accès à Internet ...**, puis sur **Enregistrer la demande...**.
+2.  Emportez le fichier sur un ordinateur connecté à Internet, ouvrez [pegelwerk.com/offline](https://pegelwerk.com/offline), choisissez le fichier et confirmez avec le code reçu par e-mail. Enregistrez ensuite le fichier de licence.
+3.  Sur le Mac sans Internet, ouvrez le fichier de licence avec **Ouvrir la licence...** ou faites-le glisser sur la fenêtre de licence.
+
+Avec une licence perpétuelle, le fichier de licence n'expire pas. Avec un abonnement annuel, il est valable jusqu'à la fin de la période payée ; après chaque renouvellement, procurez-vous-en un nouveau de la même façon, l'app vous le rappelle. **Libérer ce Mac...** libère la licence pour un autre Mac : sans Internet, l'app enregistre un fichier de libération que vous envoyez sur la même page web. L'abonnement mensuel et la période d'essai nécessitent Internet.
+
 À la fin de la période d'essai, l'app continue d'ouvrir des projets, de lire et d'enregistrer ; la sauvegarde du projet et l'export sont bloqués jusqu'à ce que vous vous connectiez ou activiez une licence. Il en va de même lorsque le Mac n'a pas pu vérifier la licence en ligne à temps. Lorsqu'un abonnement a expiré, seul l'export est bloqué ; la sauvegarde du projet reste possible. La copie de récupération continue dans tous les cas, votre travail n'est pas perdu.
 
 ## 2 L'interface

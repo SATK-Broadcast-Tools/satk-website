@@ -53,6 +53,14 @@ Se hai una chiave di licenza, al primo avvio fai clic su **Oppure incolla la chi
 
 Il Mac verifica la licenza automaticamente online e per farlo ha bisogno di una connessione a Internet almeno una volta ogni 90 giorni. Con un abbonamento deve inoltre collegarsi una volta dopo ogni rinnovo, quindi circa una volta al mese con l'abbonamento mensile; senza connessione l'app continua a funzionare per altri tre giorni, poi viene bloccata solo l'esportazione. Registrare, montare e mixare non richiedono Internet. **Verifica online** avvia subito la verifica. **Disconnetti questo Mac** libera la licenza per un altro Mac. **Acquista licenza** porta al negozio online; con un abbonamento il pulsante si chiama **Gestisci abbonamento**.
 
+**Mac senza Internet:** con una licenza perpetua o un abbonamento annuale puoi attivare un Mac che non è mai collegato.
+
+1.  Nella finestra della licenza fai clic su **Questo Mac non ha accesso a Internet ...** e poi su **Salva richiesta...**.
+2.  Porta il file su un computer con Internet, apri [pegelwerk.com/offline](https://pegelwerk.com/offline), scegli il file e conferma con il codice che ricevi per e-mail. Poi salva il file di licenza.
+3.  Sul Mac senza Internet apri il file di licenza con **Apri licenza...** oppure trascinalo sulla finestra della licenza.
+
+Con una licenza perpetua il file di licenza non scade. Con un abbonamento annuale vale fino alla fine del periodo pagato; dopo ogni rinnovo procuratene uno nuovo allo stesso modo, l'app te lo ricorda. **Rilascia questo Mac...** libera la licenza per un altro Mac: senza Internet l'app salva un file di rilascio che carichi sulla stessa pagina web. L'abbonamento mensile e il periodo di prova richiedono Internet.
+
 Al termine del periodo di prova l'app continua ad aprire progetti, riprodurre e registrare; salvataggio ed esportazione sono bloccati finché non accedi o attivi una licenza. Lo stesso vale se il Mac non è riuscito a verificare la licenza online in tempo. Se un abbonamento è scaduto, è bloccata solo l'esportazione; il salvataggio resta possibile. La copia di ripristino continua in ogni caso, il tuo lavoro non va perso.
 
 ## 2 L'interfaccia

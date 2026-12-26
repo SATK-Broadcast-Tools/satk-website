@@ -53,6 +53,14 @@ Haben Sie einen Lizenzschlüssel, klicken Sie beim ersten Start unter **Schon ei
 
 Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. Bei einem Abo muss er außerdem nach jeder Verlängerung einmal online sein, beim Monatsabo also etwa einmal im Monat; ohne Verbindung läuft die App noch drei Tage weiter, danach ist nur der Export gesperrt. Aufnehmen, Schneiden und Mischen brauchen kein Internet. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
 
+**Mac ohne Internet:** Mit einer Dauerlizenz oder einem Jahresabo schalten Sie einen Mac frei, der nie am Netz hängt.
+
+1.  Klicken Sie im Lizenzfenster auf **Dieser Mac hat kein Internet ...** und dann auf **Anfragedatei sichern...**.
+2.  Bringen Sie die Datei an einen Rechner mit Internet, öffnen Sie [pegelwerk.com/offline](https://pegelwerk.com/offline), wählen Sie die Datei aus und bestätigen Sie mit dem Code, den Sie per E-Mail bekommen. Sichern Sie dann die Lizenzdatei.
+3.  Öffnen Sie die Lizenzdatei auf dem Mac ohne Internet mit **Lizenzdatei öffnen...**, oder ziehen Sie sie auf das Lizenzfenster.
+
+Bei einer Dauerlizenz läuft die Lizenzdatei nicht ab. Beim Jahresabo gilt sie bis zum Ende der bezahlten Laufzeit; holen Sie nach jeder Verlängerung auf demselben Weg eine neue, die App erinnert Sie daran. Mit **Diesen Mac freigeben...** wird die Lizenz für einen anderen Mac frei: Ohne Internet sichert die App dabei eine Freigabedatei, die Sie auf derselben Webseite hochladen. Das Monatsabo und die Testphase brauchen Internet.
+
 Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie sich anmelden oder eine Lizenz aktivieren. Dasselbe gilt, wenn der Mac die Lizenz nicht rechtzeitig online prüfen konnte. Ist ein Abo abgelaufen, ist nur der Export gesperrt, Speichern geht weiter. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
 
 ## 2 Die Oberfläche

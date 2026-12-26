@@ -164,7 +164,7 @@ On the left you enter the **START**, **END** and **LENGTH** of the range. On the
 | Window          | Booth window                                                                                 | Cmd+Shift+B         |
 | Window          | Chapters                                                                                     | Cmd+Shift+K         |
 | Window          | Video window                                                                               | Cmd+9               |
-| Window          | Video on: Automatic, an external display, As window, Show timecode ([Section 13.4](#k13-4))  |                     |
+| Window          | Video on: Automatic, an external display, As window, Show timecode ([Section 13.4](#k13-4)), Video hardware ([Section 13.5](#k13-5))  |                     |
 
 [Section 6.4](#k6-4) describes the Edit menu.
 
@@ -282,7 +282,7 @@ Recording takes place on every track that is armed. Several tracks can be armed 
 | IMPORT  | Import                       | Bring an audio file onto this track                                                                                                           |
 | Input   | Input selection              | Input of the interface that feeds the track                                                                                                   |
 
-The I button only appears on voice tracks and only when hardware monitoring is switched off.
+The I button appears when hardware monitoring is switched off, and always on tracks whose input is voyzSESSION Return. You can switch **R** and **I** during playback as well; the sound carries on without a gap.
 
 The MM button appears on voice and production sound tracks. All tracks with MM form one group, voice and production sound together. It works from two tracks, in the monitoring and in the export alike. MM2 and MM3 give a track priority over tracks with MM1. On a stereo track both channels count. The cue to the voice artist gets the tracks without this reduction. If MM cannot be switched on, the track's sidechain would depend on its own group ([section 8.6](#k8-6)); the app tells you so.
 
@@ -399,7 +399,7 @@ The Script Editor shows the transcript of all voice and production sound tracks,
 - **Transcribe** appears as long as there is no text yet. If text is missing only for individual takes, the button is called **Transcribe missing**.
 - A click on a word puts the playhead in the pause before it.
 - **Editing audio:** Select words by dragging and press Delete. The app cuts out the audio, places the cuts in the nearest pauses and closes the gap. The operation can be undone in one step. Only the speech tracks (Voice, Production sound) are cut, also with **Remove filler words**. Music, atmosphere and effects play on without a cut; their automation with the AUTO MIX ducks, the group and AUX curves, markers and chapters move with the speech. In a project with video the gap remains, so the sound stays with the picture.
-- **Moving sentences:** Select words and press Cmd+X (Cmd+C only copies). Then click the word they should come before and press Cmd+V. Text and sound move together, the speech tracks make room at that point, and music and atmosphere stay untouched. In a project with video, pasting in the text is not available; paste in the timeline instead.
+- **Moving sentences:** Select words and press Cmd+X (Cmd+C only copies). Then click the word they should come before and press Cmd+V. Text and sound move together, the speech tracks make room at that point, and music and atmosphere play on without a cut. The ducking of the music, the automation and any markers and chapters at that point move along with the sentence. In a project with video, pasting in the text is not available; paste in the timeline instead.
 - **Correcting a word:** Double-click the word, change the text, press Return. This changes only the text, not the audio.
 - **Detecting speakers:** If several people can be heard on one track, click **Speakers** and choose **Detect speakers**, then the number, from 2 to 6, or **Number unknown**. If several tracks have text, choose the track first. Detection runs on the Mac itself. After that, the text shows who is speaking, for example "Speaker 1". If two voices sound alike, choose the exact number.
 - **Changing a name:** Click the name, type the new name, press Return. The name changes throughout the project. Two speakers with the same name count as one person.
@@ -648,12 +648,13 @@ Keep two points in mind if a passage must stay secret:
 
 **Group regions:** Select at least two regions, also on different tracks (Cmd-click), and press **Cmd+G** or choose Edit \> **Group regions**. Two chain links appear before the name of every region in the group. Clicking one region of the group selects the whole group. These then act on all regions of the group:
 
-- Moving, copying, pasting, deleting, nudging and spotting
+- Moving, copying, pasting, duplicating (Cmd+D), deleting, nudging and spotting
 - Trimming and extending at the edge, fades: all regions change by the same amount
+- Stretching: if you arm stretching on one region and drag its edge, the whole group stretches by the same ratio. The opposite edge of the group stays in place.
 - Splitting (Cmd+E): all regions under the playhead are split. What lies to the right of the cut forms a group of its own.
 - Lock position and mute (M)
 
-A pasted copy of a group is a group again. **Cmd+Shift+G** or Edit \> **Ungroup regions** dissolves the group of the selection. Grouping and ungrouping can be undone and are saved with the project.
+A pasted or duplicated copy of a group is a group again. **Cmd+Shift+G** or Edit \> **Ungroup regions** dissolves the group of the selection. Grouping and ungrouping can be undone and are saved with the project.
 
 ## 7 Assist mode and AUTO MIX
 
@@ -686,9 +687,9 @@ Under **PROJECT...** \> Loudness profile you specify which standard you deliver 
 | Podcast / talk          | PODCAST    |
 | Audiobook / radio drama | AUDIOBOOK  |
 
-The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, and the voice sits above them by a smaller margin.
+The default is **Report / magazine**. The mix style sets the starting values, for example how far the bed sits below the voice. With **Trailer / promo**, music and effects lead, and the voice sits above them by a smaller margin. If the mix style is still at its default, the Podcast loudness profile switches it to **Podcast / talk**, and the app tells you so. If you then change to another profile, the mix style goes back, unless you chose it yourself.
 
-With **Report / magazine** and **Trailer / promo**, the AUTO MIX lowers music and atmosphere under voice and production sound in two ways. A volume curve reduces the level, and dynamic EQ bands also lower the frequency range of the voice. As a result, the bass drops less than the mids. The bands listen to the AUX bus "Voice key", which the AUTO MIX creates for this purpose ([Section 8.6](#k8-6)). With the other mix styles, only the volume curve is used.
+With **Report / magazine**, **Podcast / talk** and **Trailer / promo**, the AUTO MIX lowers music and atmosphere under voice and production sound in two ways. A volume curve reduces the level, and dynamic EQ bands also lower the frequency range of the voice. As a result, the bass drops less than the mids. The bands listen to the AUX bus "Voice key", which the AUTO MIX creates for this purpose ([Section 8.6](#k8-6)). With the other mix styles, only the volume curve is used.
 
 **Your own mix style:** If a mix style is basically right but you correct the same faders after every AUTO MIX, save that correction as your own mix style. It only keeps the level ratios between the roles, not the sound: EQ, compressor and the rest of the processing still come from the roles and from the mix style it builds on.
 
@@ -891,7 +892,7 @@ With a sidechain, a plugin or an EQ band reacts to a signal other than its own. 
 
 If a bus is deleted, all plugins and EQ bands that listen to it lose their sidechain. For EQ bands, **DYN** is switched off as well.
 
-**Voice key of the AUTO MIX:** With the mix styles **Report / magazine** and **Trailer / promo**, the AUTO MIX creates the AUX bus "Voice key" without an output if the project contains music or atmosphere. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX sets up four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. The bands complement the ducking in the volume automation ([Section 7.1](#k7-1)). Effects tracks do not get such bands, nor do tracks whose automation you leave in place with **Keep mine**. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
+**Voice key of the AUTO MIX:** With the mix styles **Report / magazine**, **Podcast / talk** and **Trailer / promo**, the AUTO MIX creates the AUX bus "Voice key" without an output if the project contains music or atmosphere. All voice and production sound tracks feed it via a pre-fader send at 0 dB. On music and atmosphere tracks the AUTO MIX sets up four dynamic bells in the EQ module at 500 Hz, 1 kHz, 2 kHz and 4 kHz that listen to this bus. The bands complement the ducking in the volume automation ([Section 7.1](#k7-1)). Effects tracks do not get such bands, nor do tracks whose automation you leave in place with **Keep mine**. In Assist mode you view the bands by right-clicking **EQ** \> **View...**, in Manual mode you can change them. With a different mix style the next AUTO MIX removes the bands. The AUX bus stays until you delete it.
 
 ### 8.7 VCA and links
 
@@ -1309,7 +1310,7 @@ Under EPISODE, the export window shows the title and the number of chapters and 
 
 ### 12.6 Subtitles and transcript
 
-You export subtitles in the Script Editor (**SCRIPT** button) with **TEXT EXPORT**. You can choose SubRip (.srt), WebVTT (.vtt), plain text (.txt) and JSON (Podcast 2.0). The same menu has two switches. **Speaker names** (on by default) writes the speakers' names into plain text and subtitles: in SubRip before the text whenever another speaker begins, in WebVTT as a speaker tag on each subtitle. Subtitles only name speakers when there is more than one. **Timestamps in the text** (off by default) puts the time in front of each paragraph of the plain text, for example `[00:01:35]`. The paragraphs are the same as in the Script Editor.
+You export subtitles in the Script Editor (**SCRIPT** button) with **TEXT EXPORT**. You can choose SubRip (.srt), WebVTT (.vtt), plain text (.txt) and JSON (Podcast 2.0). The same menu has two switches. **Speaker names** (on by default) writes the speakers' names into plain text and subtitles: in SubRip before the text whenever another speaker begins, in WebVTT as a speaker tag on each subtitle. Subtitles only name speakers when there is more than one. **Timestamps in the text** (off by default) puts the time in front of each paragraph of the plain text, for example `[00:01:35]`. The paragraphs are the same as in the Script Editor. Text from muted takes and tracks is left out of the file, also when a track is silenced by a solo on another track. The menu names the tracks concerned before you export.
 
 ### 12.7 Exporting only a range
 
@@ -1453,7 +1454,28 @@ The cue path to the voice artist contains the sound of the video and playback tr
 
 ### 13.4 Booth window and video window
 
-For a voice artist in your own booth there is the booth window (Window \> Booth window, Cmd+Shift+B). It is shown on a monitor connected via HDMI and is therefore free of delay. The prompter is on the left, the picture with timecode on the right; during recording a red frame appears. The video window (Window \> Video window, Cmd+9) shows only the video without a frame. Under Window \> Video on you choose where it appears (automatically, on an external display or as a window) and show the timecode.
+For a voice artist in your own booth there is the booth window (Window \> Booth window, Cmd+Shift+B). It is shown on a monitor connected via HDMI and is therefore free of delay. The prompter is on the left, the picture with timecode on the right; during recording a red frame appears. The video window (Window \> Video window, Cmd+9) shows only the video without a frame. Under Window \> Video on you choose where it appears (automatically, on an external display or as a window) and show the timecode. The picture or the booth view can also be sent to a video device ([Section 13.5](#k13-5)).
+
+### 13.5 Sending the picture to a video device
+
+voyzSESSION PRO can output the picture through a video device from Blackmagic Design, for example to a reference monitor or to the monitor in the voice booth. The output has been tested with the UltraStudio Express Monitor 3G. The sound continues to run through your interface.
+
+**Setting up**
+
+1.  Download "Desktop Video" version 16 or newer from the Blackmagic Design support page and install it. Check which macOS version the driver requires: it may be newer than the one voyzSESSION PRO needs.
+2.  macOS then asks about new extensions. Open System Settings \> General \> Login Items & Extensions, choose the "By Category" tab under "Extensions" and switch on the Blackmagic entries. There are several, and the next one may only appear once the previous one is switched on.
+3.  Connect the device with a Thunderbolt cable. A simple USB-C charging cable fits the socket but is not enough: the app will not find the device.
+
+**Switching it on:** Open Settings \> Audio/Video... and, in the **VIDEO HARDWARE** section, choose under **CONTENT** what the device puts out. The same choice is in the menu under Window \> Video on \> Video hardware.
+
+- **Picture only:** the video filling the screen, without overlays. During the pre-roll the streamer runs along if it is switched on ([Section 4.2](#k4-2)).
+- **Booth (prompter, picture, timecode):** the view of the booth window, with the prompter on the left, the picture with timecode on the right and a red frame during recording.
+- **FORMAT:** the format your monitor accepts. 1080p50 suits material with 25 and with 50 frames per second. For material with 23.976 or 24 frames, choose the format with the same frame rate, otherwise frames repeat unevenly.
+- **PICTURE OFFSET:** Many monitors show the picture with a delay. Choose a value marked "earlier" until picture and sound match.
+
+The settings apply to the Mac, not to the project, and are kept after a restart. If you unplug the device, the app keeps working; when you plug it back in, the picture returns.
+
+**The entry is greyed out:** The reason is given next to it. Either the driver is missing, it is too old (Desktop Video 16 or newer is needed), or no device is connected. If the app reports "The video device is in use by another application.", stop the video output there.
 
 ## 14 External control: Stream Deck, control surfaces, OSC
 
@@ -1475,7 +1497,7 @@ In the A/V settings, under **MCU FADER CONTROLLER (MIDI)**, select the MIDI port
 |---------------------------------|---------------------------------------------------------|
 | 8 faders (touch-sensitive)      | Volume of the strips, like the fader on screen          |
 | V-Pot, press V-Pot              | Pan, pan to center                                      |
-| REC, SOLO, MUTE, SELECT         | Per channel (REC on voice tracks only)                  |
+| REC, SOLO, MUTE, SELECT         | Per channel (REC on tracks, not on buses)                  |
 | PLAY, STOP, RECORD              | Transport (STOP while stopped jumps to the start)       |
 | CYCLE                           | Loop                                                    |
 | Rewind, Fast forward            | Winding                                                 |
@@ -1487,7 +1509,7 @@ The fader bank contains first the tracks, then your groups and AUX buses, the VC
 
 - **OSC:** With **OSC remote control** the app receives on port 8000. By default it only accepts commands from programs on the same computer, for example from the Stream Deck. For a control surface or script on another computer, switch on **Accept OSC from other computers**. Then any device in the network can control the app, because OSC has no password. The switch takes effect immediately and can only be operated when OSC remote control is switched on. If OSC was already switched on before the update to version 2.1, reception from the network stays switched on.
 - **Replies:** The app reports states back, by default to 127.0.0.1:9000 (changeable under **OSC REPLY TO**, for example `192.168.1.42:9000` for another computer).
-- Via OSC you can reach transport, track functions (arm, solo, mute, automation mode, polarity), editing, markers, views, mono and dim of the monitoring, **AUTO MIX**, save, export and talkback. An export via OSC always delivers the whole project ([Section 12.7](#k12-7)).
+- Via OSC you can reach transport, track functions (arm, solo, mute, automation mode, polarity), editing, markers, views, mono and dim of the monitoring, **AUTO MIX**, save, export and talkback. An export via OSC always delivers the whole project ([Section 12.7](#k12-7)). On an OSC console with a fader bank, the VCA faders come after the AUX buses, with fader, mute, solo and name.
 - **Console displays in the browser:** Switch on **Console displays (web)**, copy the addresses with **COPY URLS** and open them on a tablet or second computer in the same network (port 8422, with an access key in the address). The connection is not encrypted: anyone who can read the network traffic sees the access key and can open the displays too. The project and the mix cannot be changed this way, only viewed; the touch tile can also scroll and zoom the timeline view.
 
 ## 15 Settings, projects, saving and recovery
@@ -1508,10 +1530,11 @@ Directly in the Settings menu is the **Crossfade on overlap** switch (switched o
 
 ### 15.2 Settings > Audio/Video (A/V... button)
 
-The window is divided into the groups **AUDIO DEVICE**, **ROUTING**, **MONITORING AND RECORDING** and **CONTROL**.
+The window is divided into the groups **AUDIO DEVICE**, **VIDEO HARDWARE**, **ROUTING**, **MONITORING AND RECORDING** and **CONTROL**.
 
 - **OUTPUT and INPUT:** output and input device, selectable independently of each other, for example a USB microphone together with an interface.
 - **SAMPLE RATE and BUFFER SIZE:** buffer size from 32 to 1024 samples. A small buffer shortens the delay in the headphones, but increases the processing load. Below it is the measured total delay ("Round trip ... ms").
+- **VIDEO HARDWARE:** picture output through a video device from Blackmagic Design, with **DEVICE**, **CONTENT**, **FORMAT** and **PICTURE OFFSET** ([Section 13.5](#k13-5)). If the driver is missing, only a note about it appears here.
 - **Direct hardware monitoring (mute software monitor):** leave it switched on if you monitor yourself through the interface (default). Software monitoring is then silent, so that you do not hear yourself twice.
 - **RECORDING DELAY:** shifts new takes by a few samples if the interface records them offset.
 - **Low latency monitoring - on armed / monitored tracks:** shortens the delay when monitoring during recording. On armed and monitored tracks, plugins are bypassed as soon as their combined delay exceeds the **Limit** value (0 to 30 ms, default 5 ms). These plugins are marked orange. In addition, these tracks drop out of the latency compensation of the groups and AUX buses, so that their input can be heard without additional delay. The export is not affected. After every start the switch is off. The app remembers the **Limit** value.
@@ -1529,11 +1552,11 @@ Changes take effect immediately.
 
 ### 15.4 Saving, templates, recovery
 
-- Save with Cmd+S, Save as with Cmd+Shift+S or with the **FILE** button. A project is a folder with the extension `.voyz`. Projects from versions up to 2.2.0 end in `.satkproj`; the app still opens them and keeps their extension when saving. Those older versions cannot open `.voyz`. Recordings are stored directly in the `audio` subfolder of the saved project. A new project should therefore be saved before the first recording.
+- Save with Cmd+S, Save as with Cmd+Shift+S or with the **FILE** button. A project is a folder with the extension `.voyz`. Projects from versions up to 2.2.0 end in `.satkproj`; the app still opens them and keeps their extension when saving. Those older versions cannot open `.voyz`. Recordings are stored directly in the `audio` subfolder of the saved project. A new project should therefore be saved before the first recording. The project also remembers the position of the playhead; the next time you open it, the playhead is back in the same place.
 - **Project backups:** Each time you save, the app places the previously saved project file in the `Backups` subfolder of the project. This is only the project file, without audio. You set how many backups are kept under Settings \> **General...** (default 10). When that number is reached, the oldest backup is dropped.
 - **Going back to an earlier version:** In the **FILE** button, **Revert to saved** opens the project as it was last saved. All changes since the last save are lost, and this cannot be undone. Under **Revert to backup** are the backups with date and time, the newest first. The chosen backup is opened, and the saved project stays unchanged until you save. After that it becomes a backup itself. Both commands ask for confirmation first and are only available for a saved project.
 - Cmd+S during an **AUTO MIX** is queued and carried out afterwards.
-- **Templates:** **FILE** \> **Save current as template...** saves tracks, settings, inserts, profile and prompter text, but no recordings, no video, no chapters and no markers. You then create new projects with **FILE** \> **New from template**. In the template, playback tracks keep their role and their assignment to the audio tracks of the video. At the next video import, the app fills these tracks ([Section 3.4](#k3-4)). The export destination is also saved in the template.
+- **Templates:** **FILE** \> **Save current as template...** saves tracks, settings, inserts, profile and prompter text, but no recordings, no video, no chapters and no markers. Sound module values you set by hand are included, those of the EQ too. What the AUTO MIX calculated from the audio is left out, as are playback speed and shuffle. You then create new projects with **FILE** \> **New from template**. In the template, playback tracks keep their role and their assignment to the audio tracks of the video. At the next video import, the app fills these tracks ([Section 3.4](#k3-4)). The export destination is also saved in the template.
 - **Automatic backup:** When there are changes, the app saves a recovery state every 30 seconds. After a crash, it offers this state at the next start. **Restore** opens it, **Discard** moves it to the Trash. **Later** or Esc leaves it in place, and the app asks again at the next start.
 - **Interrupted recording:** If a running recording was interrupted by a crash, the app reports "Interrupted recording found" the next time it opens. **Restore** creates a take from it, **Discard** moves the files to the Trash. **Later**, Esc or closing the window leave it unchanged, and the app asks again the next time it opens.
 - **Quitting:** If there are unsaved changes, the app asks whether to save, discard or cancel. The same question appears with New and Open.
@@ -1648,6 +1671,7 @@ The table shows the default assignment. Under Settings \> **Key commands...** (A
 | The Script Editor stays empty                           | Check the role of the track: only voice and production sound tracks get text. An imported file often has "No role"; in that case, choose **Production sound**. After that, press Transcribe if the button appears ([Section 5.2](#k5-2)).                                                                                                                          |
 | The virtual camera does not appear                      | The app must be in the Applications folder. Approve the extension in System Settings, restart the Mac if necessary and switch on the camera under A/V...                     |
 | voyzSESSION Send or Return is missing                   | Install the driver under A/V... and restart the app.                                                                                                                           |
+| Video hardware is greyed out or shows no picture | The reason is given there: install or update Desktop Video (version 16 or newer), switch on its extensions in System Settings, connect the device with a Thunderbolt cable. If another application is using the device, stop the video output there ([Section 13.5](#k13-5)). |
 | The frame rate is shown in red                          | Video and project have different frame rates. Under PROJECT..., choose "Take from video".                                                                                      |
 | Export stops: destination not reachable                 | Connect the server drive or choose another folder under Destination in the export window. |
 | AAF import: media files not found                       | Click **Choose folder...** and select the folder with the media of the edit. The app also searches subfolders. |

@@ -164,7 +164,7 @@ A la izquierda introduces **START**, **FIN** y **DURACIÓN** del rango. A la der
 | Ventana | Ventana de cabina | Cmd+Shift+B |
 | Ventana | Capítulos | Cmd+Shift+K |
 | Ventana | Ventana de vídeo | Cmd+9 |
-| Ventana | Vídeo en: Automático, una pantalla externa, Como ventana, Mostrar código de tiempo ([sección 13.4](#k13-4)) | |
+| Ventana | Vídeo en: Automático, una pantalla externa, Como ventana, Mostrar código de tiempo ([sección 13.4](#k13-4)), Hardware de vídeo ([sección 13.5](#k13-5)) | |
 
 El menú Edición se describe en la [sección 6.4](#k6-4).
 
@@ -282,7 +282,7 @@ Se graba en cada pista que esté armada. Puede haber varias pistas armadas a la 
 | IMPORT | Importar | Traer un archivo de audio a esta pista |
 | Entrada | Selección de entrada | Entrada de la interfaz que va a la pista |
 
-La tecla I solo aparece en las pistas de voz y solo cuando la monitorización por hardware está desactivada.
+La tecla I aparece cuando la monitorización por hardware está desactivada, y siempre en las pistas cuya entrada es voyzSESSION Return. También puedes activar y desactivar **R** e **I** durante la reproducción; el sonido sigue sin interrupción.
 
 La tecla MM aparece en las pistas de voz y de sonido directo. Todas las pistas con MM forman un solo grupo, voz y sonido directo juntos. Actúa a partir de dos pistas, igual en la escucha que en la exportación. MM2 y MM3 dan a una pista prioridad sobre las pistas con MM1. En una pista estéreo cuentan los dos canales. El cue hacia el locutor recibe las pistas sin esta atenuación. Si MM no se puede activar, el sidechain de la pista dependería de su propio grupo ([sección 8.6](#k8-6)); la aplicación lo indica.
 
@@ -399,7 +399,7 @@ El editor de guion muestra la transcripción de todas las pistas de voz y de son
 - **Transcribir** aparece mientras todavía no haya texto. Si solo falta el texto de algunas tomas, el botón se llama **Transcribir faltantes**.
 - Un clic en una palabra coloca el cursor de reproducción en la pausa anterior a ella.
 - **Editar el audio:** marca palabras arrastrando y pulsa Supr. La app recorta el audio, coloca los cortes en las pausas más cercanas y cierra el hueco. La operación se puede deshacer en un solo paso. Solo se cortan las pistas de voz (Voz, Sonido directo), también con **Quitar muletillas**. La música, el ambiente y los efectos siguen sin corte; su automatización con los ducks del AUTO MIX, las curvas de grupo y AUX, los marcadores y los capítulos se desplazan con el habla. En un proyecto con vídeo el hueco se mantiene, para que el sonido siga con la imagen.
-- **Mover frases:** marca palabras y pulsa Cmd+X (Cmd+C solo copia). Luego haz clic en la palabra delante de la que deben ir y pulsa Cmd+V. El texto y el sonido se mueven juntos, las pistas de voz abren espacio en ese punto y la música y el ambiente no se tocan. En un proyecto con vídeo no se puede pegar en el texto; pega en la línea de tiempo.
+- **Mover frases:** marca palabras y pulsa Cmd+X (Cmd+C solo copia). Luego haz clic en la palabra delante de la que deben ir y pulsa Cmd+V. El texto y el sonido se mueven juntos, las pistas de voz abren espacio en ese punto y la música y el ambiente siguen sin corte. Con la frase se mueven también la atenuación de la música, la automatización y los marcadores y capítulos que haya en ese punto. En un proyecto con vídeo no se puede pegar en el texto; pega en la línea de tiempo.
 - **Corregir una palabra:** doble clic en la palabra, cambia el texto y pulsa Return. Solo cambia el texto, no el audio.
 - **Detectar hablantes:** si en una pista se oye a varias personas, haz clic en **Hablantes** y elige **Detectar hablantes** y después el número, de 2 a 6, o **Número desconocido**. Si hay varias pistas con texto, elige primero la pista. La detección se realiza en el propio Mac. Después, el texto indica quién habla, por ejemplo "Hablante 1". Si dos voces se parecen, indica el número exacto.
 - **Cambiar un nombre:** haz clic en el nombre, escribe el nuevo y pulsa Return. El nombre cambia en todo el proyecto. Dos hablantes con el mismo nombre cuentan como una sola persona.
@@ -648,12 +648,13 @@ Ten en cuenta dos puntos si un pasaje debe permanecer en secreto:
 
 **Agrupar regiones:** selecciona al menos dos regiones, también en pistas distintas (Cmd+clic), y pulsa **Cmd+G** o elige Edición \> **Agrupar regiones**. Delante del nombre de cada región del grupo aparecen dos eslabones. Un clic en una región del grupo selecciona todo el grupo. Actúan entonces sobre todas las regiones del grupo:
 
-- Mover, copiar, pegar, eliminar, desplazar y posicionar
+- Mover, copiar, pegar, duplicar (Cmd+D), eliminar, desplazar y posicionar
 - Recortar y alargar en el borde, fundidos: todas las regiones cambian en la misma cantidad
+- Estirar: si activas el estiramiento en una región y arrastras su borde, todo el grupo se estira en la misma proporción. El borde opuesto del grupo se queda en su sitio.
 - Dividir (Cmd+E): se dividen todas las regiones bajo el cursor de reproducción. Lo que queda a la derecha del corte forma un grupo propio.
 - Bloquear la posición y silenciar (M)
 
-Una copia pegada de un grupo vuelve a ser un grupo. **Cmd+Shift+G** o Edición \> **Desagrupar** disuelve el grupo de la selección. Agrupar y desagrupar se pueden deshacer y se guardan con el proyecto.
+Una copia pegada o duplicada de un grupo vuelve a ser un grupo. **Cmd+Shift+G** o Edición \> **Desagrupar** disuelve el grupo de la selección. Agrupar y desagrupar se pueden deshacer y se guardan con el proyecto.
 
 ## 7 Modo Assist y AUTO MIX
 
@@ -686,9 +687,9 @@ En **PROYECTO...** \> Perfil de sonoridad eliges la norma para la que entregas. 
 | Podcast / tertulia | PODCAST |
 | Audiolibro / radioteatro | AUDIOLIBRO |
 
-El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, y la voz queda por encima, pero a menor distancia.
+El ajuste predeterminado es **Reportaje / magacín**. El estilo de mezcla fija los valores iniciales, por ejemplo cuánto queda la cama por debajo de la voz. Con **Tráiler / promo** mandan la música y los efectos, y la voz queda por encima, pero a menor distancia. Si el estilo de mezcla sigue en el ajuste predeterminado, el perfil de sonoridad Podcast lo cambia a **Podcast / tertulia** y la app te avisa. Si después pasas a otro perfil, el estilo de mezcla vuelve atrás, salvo que lo hayas elegido tú.
 
-Con **Reportaje / magacín** y **Tráiler / promo**, AUTO MIX baja la música y el ambiente por debajo de la voz y el sonido directo de dos maneras. Una curva de volumen reduce el nivel y unas bandas de EQ dinámicas bajan además el rango de frecuencias de la voz. Por eso los graves bajan menos que los medios. Las bandas escuchan el bus AUX "Key de voz", que AUTO MIX crea para ello ([sección 8.6](#k8-6)). Con los demás estilos de mezcla solo actúa la curva de volumen.
+Con **Reportaje / magacín**, **Podcast / tertulia** y **Tráiler / promo**, AUTO MIX baja la música y el ambiente por debajo de la voz y el sonido directo de dos maneras. Una curva de volumen reduce el nivel y unas bandas de EQ dinámicas bajan además el rango de frecuencias de la voz. Por eso los graves bajan menos que los medios. Las bandas escuchan el bus AUX "Key de voz", que AUTO MIX crea para ello ([sección 8.6](#k8-6)). Con los demás estilos de mezcla solo actúa la curva de volumen.
 
 **Estilo de mezcla propio:** si un estilo de mezcla te sirve en lo esencial, pero corriges los mismos faders después de cada AUTO MIX, guarda esa corrección como estilo de mezcla propio. Solo conserva las relaciones de nivel entre los roles, no el sonido: el ecualizador, el compresor y el resto del procesado siguen viniendo de los roles y del estilo de mezcla en el que se basa.
 
@@ -891,7 +892,7 @@ Con un sidechain, un plug-in o una banda de EQ reacciona a una señal distinta d
 
 Si se elimina un bus, todos los plug-ins y bandas de EQ que lo escuchan pierden su sidechain. En las bandas de EQ se desactiva además **DYN**.
 
-**Key de voz de AUTO MIX:** con los estilos de mezcla **Reportaje / magacín** y **Tráiler / promo**, AUTO MIX crea el bus AUX "Key de voz" sin salida si el proyecto contiene música o ambiente. Todas las pistas de voz y de sonido directo lo alimentan mediante un envío pre-fader a 0 dB. En las pistas de música y ambiente, AUTO MIX coloca en el módulo EQ cuatro campanas dinámicas a 500 Hz, 1 kHz, 2 kHz y 4 kHz que escuchan este bus. Las bandas complementan el ducking de la automatización de volumen ([sección 7.1](#k7-1)). No reciben esas bandas las pistas de efectos ni las pistas cuya automatización conservas con **Mantener las mías**. En el modo Assist ves las bandas con un clic derecho en **EQ** \> **Ver...**; en el modo Manual puedes cambiarlas. Con otro estilo de mezcla, el siguiente AUTO MIX quita las bandas. El bus AUX se mantiene hasta que lo elimines.
+**Key de voz de AUTO MIX:** con los estilos de mezcla **Reportaje / magacín**, **Podcast / tertulia** y **Tráiler / promo**, AUTO MIX crea el bus AUX "Key de voz" sin salida si el proyecto contiene música o ambiente. Todas las pistas de voz y de sonido directo lo alimentan mediante un envío pre-fader a 0 dB. En las pistas de música y ambiente, AUTO MIX coloca en el módulo EQ cuatro campanas dinámicas a 500 Hz, 1 kHz, 2 kHz y 4 kHz que escuchan este bus. Las bandas complementan el ducking de la automatización de volumen ([sección 7.1](#k7-1)). No reciben esas bandas las pistas de efectos ni las pistas cuya automatización conservas con **Mantener las mías**. En el modo Assist ves las bandas con un clic derecho en **EQ** \> **Ver...**; en el modo Manual puedes cambiarlas. Con otro estilo de mezcla, el siguiente AUTO MIX quita las bandas. El bus AUX se mantiene hasta que lo elimines.
 
 ### 8.7 VCA y Links
 
@@ -1309,7 +1310,7 @@ En EPISODIO, la ventana de exportación muestra el título y el número de capí
 
 ### 12.6 Subtítulos y transcripción
 
-Los subtítulos se exportan en el editor de guion (botón **GUION**) con **TEXT EXPORT**. Puedes elegir SubRip (.srt), WebVTT (.vtt), texto sin formato (.txt) y JSON (Podcast 2.0). En el mismo menú hay dos opciones. **Nombres de los hablantes** (activado de serie) escribe los nombres de los hablantes en el texto sin formato y en los subtítulos: en SubRip delante del texto cuando empieza otro hablante, en WebVTT como etiqueta de hablante en cada subtítulo. Los subtítulos solo nombran a los hablantes si hay más de uno. **Marcas de tiempo en el texto** (desactivado de serie) pone la hora delante de cada párrafo del texto sin formato, por ejemplo `[00:01:35]`. Los párrafos son los mismos que en el editor de guion.
+Los subtítulos se exportan en el editor de guion (botón **GUION**) con **TEXT EXPORT**. Puedes elegir SubRip (.srt), WebVTT (.vtt), texto sin formato (.txt) y JSON (Podcast 2.0). En el mismo menú hay dos opciones. **Nombres de los hablantes** (activado de serie) escribe los nombres de los hablantes en el texto sin formato y en los subtítulos: en SubRip delante del texto cuando empieza otro hablante, en WebVTT como etiqueta de hablante en cada subtítulo. Los subtítulos solo nombran a los hablantes si hay más de uno. **Marcas de tiempo en el texto** (desactivado de serie) pone la hora delante de cada párrafo del texto sin formato, por ejemplo `[00:01:35]`. Los párrafos son los mismos que en el editor de guion. El texto de las tomas y pistas silenciadas no se incluye en el archivo, tampoco cuando una pista queda muda por el solo de otra. El menú indica las pistas afectadas antes de exportar.
 
 ### 12.7 Exportar solo un rango
 
@@ -1453,7 +1454,28 @@ La ruta de cue hacia el locutor contiene el sonido del vídeo y de las pistas de
 
 ### 13.4 Ventana de cabina y ventana de vídeo
 
-Para un locutor en tu propia cabina está la ventana de cabina (Ventana \> Ventana de cabina, Cmd+Shift+B). Se muestra en un monitor conectado por HDMI y, por tanto, sin retardo. A la izquierda está el prompter, a la derecha la imagen con código de tiempo; durante la grabación aparece un marco rojo. La ventana de vídeo (Ventana \> Ventana de vídeo, Cmd+9) muestra solo el vídeo, sin marco. En Ventana \> Vídeo en eliges dónde aparece (automáticamente, en una pantalla externa o como ventana) y muestras el código de tiempo.
+Para un locutor en tu propia cabina está la ventana de cabina (Ventana \> Ventana de cabina, Cmd+Shift+B). Se muestra en un monitor conectado por HDMI y, por tanto, sin retardo. A la izquierda está el prompter, a la derecha la imagen con código de tiempo; durante la grabación aparece un marco rojo. La ventana de vídeo (Ventana \> Ventana de vídeo, Cmd+9) muestra solo el vídeo, sin marco. En Ventana \> Vídeo en eliges dónde aparece (automáticamente, en una pantalla externa o como ventana) y muestras el código de tiempo. La imagen o la vista de cabina también se puede enviar a un dispositivo de vídeo ([sección 13.5](#k13-5)).
+
+### 13.5 Enviar la imagen a un dispositivo de vídeo
+
+voyzSESSION PRO puede enviar la imagen por un dispositivo de vídeo de Blackmagic Design, por ejemplo a un monitor de control o al monitor de la cabina del locutor. La salida se ha comprobado con el UltraStudio Express Monitor 3G. El sonido sigue saliendo por tu interfaz.
+
+**Configuración**
+
+1.  Descarga "Desktop Video" en la versión 16 o posterior desde la página de soporte de Blackmagic Design e instálalo. Comprueba qué versión de macOS exige el controlador: puede ser más reciente que la que necesita voyzSESSION PRO.
+2.  Después, macOS avisa de que hay extensiones nuevas. Abre Ajustes del Sistema \> General \> Ítems de inicio y extensiones, elige en "Extensiones" la pestaña "Por categoría" y activa las entradas de Blackmagic. Son varias, y puede que la siguiente no aparezca hasta que la anterior esté activada.
+3.  Conecta el dispositivo con un cable Thunderbolt. Un simple cable de carga USB-C entra en el conector, pero no basta: la app no encontrará el dispositivo.
+
+**Activación:** abre Ajustes \> Audio/vídeo... y elige en la sección **HARDWARE DE VÍDEO**, en **CONTENIDO**, qué muestra el dispositivo. La misma selección está en el menú Ventana \> Vídeo en \> Hardware de vídeo.
+
+- **Solo imagen:** el vídeo a pantalla completa, sin elementos superpuestos. Durante el pre-roll se ve el streamer si está activado ([sección 4.2](#k4-2)).
+- **Cabina (prompter, imagen, código de tiempo):** la vista de la ventana de cabina, con el prompter a la izquierda, la imagen con código de tiempo a la derecha y un marco rojo durante la grabación.
+- **FORMATO:** el formato que admite tu monitor. 1080p50 sirve para material de 25 y de 50 fotogramas por segundo. Con material de 23,976 o 24 fotogramas, elige el formato con la misma velocidad; de lo contrario, los fotogramas se repiten de forma irregular.
+- **DESFASE DE LA IMAGEN:** muchos monitores muestran la imagen con retardo. Elige un valor con la indicación "antes" hasta que imagen y sonido coincidan.
+
+Los ajustes valen para el Mac, no para el proyecto, y se conservan tras reiniciar. Si desconectas el dispositivo, la app sigue funcionando; cuando lo vuelves a conectar, la imagen regresa.
+
+**La opción está en gris:** el motivo se indica al lado. O falta el controlador, o es demasiado antiguo (se necesita Desktop Video 16 o posterior), o no hay ningún dispositivo conectado. Si la app indica "Otra aplicación está usando el dispositivo de vídeo.", detén allí la salida de vídeo.
 
 ## 14 Control externo: Stream Deck, superficies de control, OSC
 
@@ -1475,7 +1497,7 @@ En los ajustes de A/V, en **CONTROLADOR DE FADERS MCU (MIDI)**, elige el puerto 
 |---|---|
 | 8 faders (sensibles al tacto) | Volumen de los channel strips, como el fader de la pantalla |
 | V-Pot, pulsar V-Pot | Pan, pan al centro |
-| REC, SOLO, MUTE, SELECT | Por channel strip (REC solo en pistas de voz) |
+| REC, SOLO, MUTE, SELECT | Por channel strip (REC en pistas, no en buses) |
 | PLAY, STOP, RECORD | Transporte (STOP con el transporte parado salta al principio) |
 | CYCLE | Loop |
 | Retroceso, avance | Bobinar |
@@ -1487,7 +1509,7 @@ El banco de faders contiene primero las pistas, luego tus grupos y buses AUX, lo
 
 - **OSC:** con **Control remoto OSC**, la app recibe en el puerto 8000. Por defecto solo acepta comandos de programas del mismo ordenador, por ejemplo del Stream Deck. Para una superficie de control o un script en otro ordenador, activa **Aceptar OSC de otros ordenadores**. Entonces cualquier dispositivo de la red puede controlar la app, porque OSC no tiene contraseña. El conmutador actúa de inmediato y solo se puede usar con el control remoto OSC activado. Si OSC ya estaba activado antes de actualizar a la versión 2.1, la recepción desde la red sigue activada.
 - **Respuestas:** la app devuelve los estados, por defecto a 127.0.0.1:9000 (modificable en **RESPUESTA OSC A**, por ejemplo `192.168.1.42:9000` para otro ordenador).
-- Por OSC se puede acceder al transporte, a las funciones de pista (arm, solo, mute, modo de automatización, polaridad), a la edición, los marcadores, las vistas, mono y dim de la escucha, **AUTO MIX**, guardar, exportar y talkback. Una exportación por OSC entrega siempre todo el proyecto ([sección 12.7](#k12-7)).
+- Por OSC se puede acceder al transporte, a las funciones de pista (arm, solo, mute, modo de automatización, polaridad), a la edición, los marcadores, las vistas, mono y dim de la escucha, **AUTO MIX**, guardar, exportar y talkback. Una exportación por OSC entrega siempre todo el proyecto ([sección 12.7](#k12-7)). En una consola OSC con banco de faders, los faders VCA están detrás de los buses AUX, con fader, mute, solo y nombre.
 - **Pantallas de la superficie de control en el navegador:** activa **Pantallas de la superficie de control (web)**, copia las direcciones con **COPIAR URL** y ábrelas en una tableta o en un segundo ordenador de la misma red (puerto 8422, con clave de acceso en la dirección). La conexión no está cifrada: quien pueda leer el tráfico de la red ve la clave de acceso y también puede abrir las pantallas. El proyecto y la mezcla no se pueden modificar así, solo ver; la tesela táctil puede además desplazar y ampliar la vista de la línea de tiempo.
 
 ## 15 Ajustes, proyectos, guardar y recuperar
@@ -1508,10 +1530,11 @@ Directamente en el menú Ajustes está el conmutador **Fundido cruzado al solapa
 
 ### 15.2 Ajustes > Audio/vídeo (botón A/V...)
 
-La ventana está dividida en los grupos **DISPOSITIVO DE AUDIO**, **ENRUTAMIENTO**, **MONITORIZACIÓN Y GRABACIÓN** y **CONTROL**.
+La ventana está dividida en los grupos **DISPOSITIVO DE AUDIO**, **HARDWARE DE VÍDEO**, **ENRUTAMIENTO**, **MONITORIZACIÓN Y GRABACIÓN** y **CONTROL**.
 
 - **SALIDA y ENTRADA:** dispositivo de salida y de entrada, que se eligen por separado, por ejemplo un micrófono USB junto con una interfaz.
 - **FRECUENCIA DE MUESTREO y TAMAÑO DE BÚFER:** tamaño de búfer de 32 a 1024 muestras. Un búfer pequeño reduce el retardo en los auriculares, pero aumenta la carga de cálculo. Debajo figura el retardo total medido ("Ida y vuelta ... ms").
+- **HARDWARE DE VÍDEO:** salida de imagen por un dispositivo de vídeo de Blackmagic Design, con **DISPOSITIVO**, **CONTENIDO**, **FORMATO** y **DESFASE DE LA IMAGEN** ([sección 13.5](#k13-5)). Si falta el controlador, aquí solo aparece el aviso correspondiente.
 - **Monitorización directa por hardware (silencia el monitor de software):** déjalo activado si te escuchas a través de la interfaz (valor por defecto). La escucha por software queda entonces muda, para que no te oigas por duplicado.
 - **RETARDO DE GRABACIÓN:** desplaza las tomas nuevas unas muestras, por si la interfaz las graba desplazadas.
 - **Monitorización de baja latencia - en pistas armadas / monitorizadas:** reduce el retardo de la escucha durante la grabación. En las pistas armadas y en las que se escuchan, se puentean los plug-ins en cuanto su retardo conjunto supera el valor **Límite** (0 a 30 ms, valor por defecto 5 ms). Estos plug-ins se marcan en naranja. Además, estas pistas quedan fuera de la compensación de latencia de los grupos y buses AUX, para que su entrada se oiga sin retardo adicional. La exportación no se ve afectada. Tras cada inicio, el conmutador está desactivado. La app recuerda el valor **Límite**.
@@ -1529,11 +1552,11 @@ Los cambios se aplican de inmediato.
 
 ### 15.4 Guardar, plantillas, recuperar
 
-- Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.voyz`. Los proyectos de versiones hasta la 2.2.0 terminan en `.satkproj`; la app sigue abriéndolos y conserva su extensión al guardar. Esas versiones anteriores no pueden abrir `.voyz`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación.
+- Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.voyz`. Los proyectos de versiones hasta la 2.2.0 terminan en `.satkproj`; la app sigue abriéndolos y conserva su extensión al guardar. Esas versiones anteriores no pueden abrir `.voyz`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación. El proyecto recuerda también la posición del cursor de reproducción; la próxima vez que lo abras estará en el mismo sitio.
 - **Copias de seguridad del proyecto:** cada vez que guardas, la app deposita el archivo del proyecto guardado hasta entonces en la subcarpeta `Backups` del proyecto. Es solo el archivo del proyecto, sin audio. Cuántas copias se conservan lo ajustas en Ajustes \> **General...** (por defecto, 10). Al alcanzar ese número, se descarta la copia más antigua.
 - **Volver a una versión anterior:** en el botón **ARCHIVO**, **Volver a la versión guardada** abre el proyecto tal como se guardó por última vez. Se pierden todos los cambios desde el último guardado, y esto no se puede deshacer. En **Volver a una copia de seguridad** aparecen las copias con fecha y hora, la más reciente primero. Se abre la copia elegida; el proyecto guardado no cambia hasta que guardes. Después, él mismo pasa a ser una copia de seguridad. Ambos comandos piden confirmación antes y solo están disponibles con un proyecto guardado.
 - Cmd+S durante un **AUTO MIX** queda anotado y se ejecuta después.
-- **Plantillas:** **ARCHIVO** \> **Guardar el actual como plantilla...** guarda las pistas, los ajustes, los inserts, el perfil y el texto del prompter, pero no las grabaciones, el vídeo, los capítulos ni los marcadores. Los proyectos nuevos los creas después con **ARCHIVO** \> **Nuevo desde plantilla**. En la plantilla, las pistas de reproducción conservan su rol y su asignación a las pistas de audio del vídeo. En la siguiente importación de vídeo, la app rellena esas pistas ([sección 3.4](#k3-4)). La plantilla guarda también el destino de exportación.
+- **Plantillas:** **ARCHIVO** \> **Guardar el actual como plantilla...** guarda las pistas, los ajustes, los inserts, el perfil y el texto del prompter, pero no las grabaciones, el vídeo, los capítulos ni los marcadores. Los valores de los módulos de sonido ajustados a mano se incluyen, también los del EQ. Lo que AUTO MIX ha calculado a partir del audio queda fuera, igual que la velocidad de reproducción y el modo Shuffle. Los proyectos nuevos los creas después con **ARCHIVO** \> **Nuevo desde plantilla**. En la plantilla, las pistas de reproducción conservan su rol y su asignación a las pistas de audio del vídeo. En la siguiente importación de vídeo, la app rellena esas pistas ([sección 3.4](#k3-4)). La plantilla guarda también el destino de exportación.
 - **Copia de seguridad automática:** cuando hay cambios, la app guarda cada 30 segundos un estado de recuperación. Tras un cierre inesperado, lo ofrece en el siguiente inicio. **Restaurar** abre ese estado, **Descartar** lo mueve a la papelera. **Más tarde** o Esc lo deja donde está, y la app vuelve a preguntar en el siguiente inicio.
 - **Grabación interrumpida:** si un cierre inesperado interrumpió una grabación en curso, la próxima vez que abras el proyecto la app muestra "Se encontró una grabación interrumpida". **Restaurar** la crea como toma, **Descartar** mueve los archivos a la papelera. **Más tarde**, Esc o cerrar la ventana la dejan como está, y la app vuelve a preguntar la próxima vez que lo abras.
 - **Salir:** si hay cambios sin guardar, la app pregunta si se deben guardar, descartar o cancelar. La misma pregunta aparece con Nuevo y Abrir.
@@ -1648,6 +1671,7 @@ La tabla muestra los valores de fábrica. En Ajustes \> **Comandos de teclado...
 | El editor de guion se queda vacío | Comprueba el rol de la pista: solo se transcriben las pistas de voz y de sonido directo. Un archivo importado suele tener "Sin rol"; en ese caso, elige **Sonido directo**. Después pulsa Transcribir si aparece el botón ([sección 5.2](#k5-2)). |
 | La cámara virtual no aparece | La app debe estar en la carpeta Aplicaciones. Autoriza la extensión en Ajustes del Sistema, reinicia el Mac si es necesario y activa la cámara en A/V... |
 | Falta voyzSESSION Send o Return | Instala el controlador en A/V... y reinicia la app. |
+| El hardware de vídeo está en gris o no muestra imagen | El motivo se indica ahí: instala o actualiza Desktop Video (versión 16 o posterior), activa sus extensiones en Ajustes del Sistema y conecta el dispositivo con un cable Thunderbolt. Si otra aplicación está usando el dispositivo, detén allí la salida de vídeo ([sección 13.5](#k13-5)). |
 | La velocidad de fotogramas se muestra en rojo | El vídeo y el proyecto tienen velocidades de fotogramas distintas. En PROYECTO..., elige "Tomar del vídeo". |
 | La exportación se cancela: destino no accesible | Conecta la unidad del servidor o elige otra carpeta en la ventana de exportación, en Destino. |
 | Importación AAF: archivos multimedia no encontrados | Haz clic en **Elegir carpeta...** e indica la carpeta con los medios del montaje. La app busca también en las subcarpetas. |

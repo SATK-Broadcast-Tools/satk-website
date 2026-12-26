@@ -19,6 +19,9 @@
 # Auf /lizenzvertrag/r1 zeigt der Zustimmungsnachweis der App (Fassung eula-2026-12-r1).
 /lizenzvertrag/r1 /lizenzvertrag-r1 200
 /lizenzvertrag-en/r1 /lizenzvertrag-r1-en 200
+# Fassung eula-2026-12-r2 (Mac ohne Internet), ab voyzSESSION PRO 2.4.0. r1 bleibt: aeltere Apps stimmen ihr zu.
+/lizenzvertrag/r2 /lizenzvertrag-r2 200
+/lizenzvertrag-en/r2 /lizenzvertrag-r2-en 200
 /easy-editor.html /easy-editor 301
 # Alte Broadcast-Meter-Standalone-Page → Pro-Marketing-Page (Schutz vor alten Backlinks)
 /broadcast-meter.html /broadcast-meter-pro 301

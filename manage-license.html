@@ -102,6 +102,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .device-info{font-size:12px;color:var(--tx);flex:1;min-width:0}
 .device-name{font-weight:600}
 .device-meta{font-size:10px;color:var(--mu);margin-top:2px}
+.device-meta a{color:var(--ac)}
 .device-empty{padding:14px 16px;background:var(--bg);border:1px dashed var(--bd);border-radius:6px;font-size:12px;color:var(--mu);text-align:center}
 .device-deactivate{background:transparent;color:var(--mu2);border:1px solid var(--bd);font-family:'Inter',sans-serif;font-size:9px;letter-spacing:1.2px;text-transform:uppercase;
  padding:7px 14px;border-radius:5px;cursor:pointer;transition:all .2s;flex-shrink:0}
@@ -314,6 +315,7 @@ const i18n = {
  devices_empty: 'Noch keine Geräte aktiviert, klicke den "Mit einem Klick aktivieren"-Button in der Lizenz-Mail.',
  device_lastseen: 'Zuletzt aktiv',
  btn_device_deactivate: 'Freigeben',
+ device_offline: 'Ohne Internet freigeschaltet. Freigeben geht im Lizenzfenster dieses Macs, danach unter <a href="/offline">pegelwerk.com/offline</a>.',
  confirm_deactivate: 'Gerät "{name}" freigeben? Die Aktivierung wird vom Server entfernt, du kannst danach einen anderen Mac aktivieren. Die App auf diesem Gerät läuft bis zum nächsten Status-Check weiter.',
  f_shop: 'Shop', f_support: 'Support', f_terms: 'AGB', f_eula: 'Lizenzvertrag', f_cancel: 'Verträge hier kündigen', f_refund: 'Widerruf', f_imprint: 'Impressum', f_privacy: 'Datenschutz',
  nav_mac: 'Mac Apps',
@@ -355,6 +357,7 @@ const i18n = {
  devices_empty: 'No devices activated yet, click the "Activate with one click" button in the license mail.',
  device_lastseen: 'Last seen',
  btn_device_deactivate: 'Release',
+ device_offline: 'Activated without internet. Release it in the license window of that Mac, then at <a href="/offline">pegelwerk.com/offline</a>.',
  confirm_deactivate: 'Release device "{name}"? The activation will be removed from the server, you can then activate another Mac. The app on this device will keep running until the next status check.',
  f_shop: 'Shop', f_support: 'Support', f_terms: 'Terms', f_eula: 'Licence Agreement', f_cancel: 'Cancel contracts here', f_refund: 'Refund', f_imprint: 'Legal', f_privacy: 'Privacy',
  nav_mac: 'Mac Apps',
@@ -442,9 +445,9 @@ function renderResult(data) {
  <div class="device-row">
  <div class="device-info">
  <div class="device-name">${escapeHtml(d.device_name || d.device_id_short)}</div>
- <div class="device-meta">${t.device_lastseen}: ${fmtDate(d.last_seen_at)}</div>
+ <div class="device-meta">${d.offline ? t.device_offline : t.device_lastseen + ': ' + fmtDate(d.last_seen_at)}</div>
  </div>
- <button class="device-deactivate" data-device-id="${escapeHtml(d.device_id)}" data-device-name="${escapeHtml(d.device_name || d.device_id_short)}" ${data.license.revoked ? 'disabled' : ''}>${t.btn_device_deactivate}</button>
+ ${d.offline ? '' : `<button class="device-deactivate" data-device-id="${escapeHtml(d.device_id)}" data-device-name="${escapeHtml(d.device_name || d.device_id_short)}" ${data.license.revoked ? 'disabled' : ''}>${t.btn_device_deactivate}</button>`}
  </div>
  `).join('');
 

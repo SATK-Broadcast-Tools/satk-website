@@ -95,7 +95,7 @@ PAIR_SLUGS = ("agb", "datenschutz", "impressum", "widerruf", "security", "open-s
 for _s in PAIR_SLUGS:
     GROUPS.append({"kind": "pair", "urls": {"de": "/" + _s, "en": "/%s-en" % _s},
                    "files": {"de": _s + ".html", "en": _s + "-en.html"}})
-for _s in ("changelog", "press", "videos", "manage-license"):
+for _s in ("changelog", "press", "videos", "manage-license", "offline"):
     GROUPS.append({"kind": "inpage", "urls": {"de": "/" + _s, "en": "/" + _s},
                    "files": {"de": _s + ".html"}})
 GROUPS.append({"kind": "404", "urls": {}, "files": {"de": "404.html"}})

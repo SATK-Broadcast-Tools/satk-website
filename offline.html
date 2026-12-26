@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<link rel="icon" href="/favicon.ico?v=10" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=10">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=10">
+<link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=10">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=10">
+<link rel="canonical" href="https://pegelwerk.com/offline">
+<!--LANG-HEAD-->
+<link rel="stylesheet" href="/lang-menu.css?v=4">
+<script src="/lang-menu.js?v=4" defer></script>
+<!--/LANG-HEAD-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>voyzSESSION PRO ohne Internet freischalten - pegelWERK</title>
+<meta name="description" content="voyzSESSION PRO auf einem Mac ohne Internet freischalten: Anfragedatei gegen Lizenzdatei tauschen oder einen Mac freigeben.">
+<meta name="robots" content="noindex,follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="voyzSESSION PRO ohne Internet freischalten">
+<meta property="og:description" content="Anfragedatei gegen Lizenzdatei tauschen.">
+<meta property="og:url" content="https://pegelwerk.com/offline">
+<meta property="og:site_name" content="pegelWERK">
+<meta property="og:locale" content="de_DE">
+
+<link href="fonts.css" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--sf:#101114;--bd:#1a1a20;--ac:#4fb99a;--tx:#e8e8ec;--mu:#9a9aa8;--mu2:#d4d4dc;--err:#ff6e6e}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
+
+nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;
+ padding:16px 48px;background:rgba(10,10,11,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+ border-bottom:1px solid rgba(255,255,255,.04)}
+.nav-logo{display:inline-flex;flex-direction:column;align-items:stretch;gap:5px;text-decoration:none;line-height:1}
+.nav-logo-mark{font-family:'Arimo',sans-serif;font-weight:700;font-size:20px;color:var(--ac);letter-spacing:1px}.nav-logo-img{height:45px;width:auto;display:block;align-self:flex-start}
+.nav-logo-accent{color:var(--tx)}
+.nav-logo-sub{font-family:'Inter',sans-serif;font-size:8px;color:var(--mu);letter-spacing:1.5px;text-transform:uppercase;font-weight:300;white-space:nowrap}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{color:var(--mu2);text-decoration:none;font-size:11px;letter-spacing:.5px;transition:color .2s}
+.nav-links a:hover{color:var(--tx)}
+.nav-back{color:var(--mu);font-size:10px;letter-spacing:.5px;text-decoration:none;opacity:.6;transition:opacity .2s}
+.nav-back:hover{opacity:1}
+
+/* ── Nav Platforms (Pill-Tabs) ─────── */
+.nav-platforms{display:flex;gap:2px;background:rgba(255,255,255,.03);border:1px solid var(--bd);border-radius:999px;padding:3px}
+.nav-platforms a{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:1.5px;text-transform:uppercase;padding:7px 16px;border-radius:999px;color:var(--mu2);text-decoration:none;transition:all .2s}
+.nav-platforms a.active{background:var(--ac);color:#0a0a0b}
+.nav-platforms a:hover:not(.active){color:var(--tx);background:rgba(255,255,255,.04)}
+.lang-sw{display:flex;align-items:center;gap:6px}
+.lang{font-size:10px;letter-spacing:1px;color:var(--mu);cursor:pointer;transition:color .2s}
+.lang:hover{color:var(--tx)}
+.lang.active{color:var(--ac)}
+.lang-sep{color:var(--mu);font-size:10px}
+
+.page-hero{text-align:center;padding:80px 32px 32px;max-width:680px;margin:0 auto}
+.page-eyebrow{font-family:'Arimo',sans-serif;font-size:11px;font-weight:700;letter-spacing:.4em;color:var(--ac);text-transform:uppercase;margin-bottom:18px}
+.page-hero h1{font-family:'Arimo',sans-serif;font-size:clamp(32px,4.5vw,48px);font-weight:700;letter-spacing:-.5px;line-height:1.05;margin-bottom:18px}
+.page-hero .tagline{color:var(--mu2);font-size:14px;letter-spacing:.3px;line-height:1.7}
+
+.section{max-width:720px;margin:0 auto;padding:32px 32px 0}
+
+/* Form */
+.form-wrap{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:36px 36px;margin-bottom:32px}
+.form-label{display:block;font-family:'Arimo',sans-serif;font-size:10px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--ac);margin-bottom:8px}
+.form-row{margin-bottom:22px}
+.form-row:last-child{margin-bottom:0}
+.form-input{
+ width:100%;background:var(--bg);border:1px solid var(--bd);border-radius:6px;
+ padding:12px 14px;color:var(--tx);font-family:'Inter',sans-serif;font-size:13px;
+ letter-spacing:.2px;line-height:1.5;transition:border-color .2s
+}
+.form-input:focus{outline:none;border-color:var(--ac)}
+.form-hint{font-size:10px;color:var(--mu);margin-top:6px;letter-spacing:.2px;line-height:1.5}
+.form-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.btn{display:inline-block;font-family:'Inter',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
+ padding:14px 28px;border-radius:6px;border:none;cursor:pointer;font-weight:500;transition:all .25s;text-decoration:none}
+.btn-primary{background:var(--ac);color:#0a0a0b}
+.btn-primary:hover:not(:disabled){background:#6ecfb4;transform:scale(1.02)}
+.btn-secondary{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.btn-secondary:hover:not(:disabled){border-color:var(--ac);color:var(--ac)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+
+/* Lookup-Result */
+.result-wrap{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:32px 32px;margin-bottom:32px}
+.result-header{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--bd);margin-bottom:24px}
+.result-product{font-family:'Arimo',sans-serif;font-size:18px;font-weight:700;color:var(--tx)}
+.result-licid{font-size:10px;color:var(--mu);font-family:'Inter',sans-serif;letter-spacing:.2px;margin-top:4px;word-break:break-all}
+.result-status{font-family:'Arimo',sans-serif;font-size:10px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;padding:6px 12px;border-radius:4px}
+.status-ok{background:rgba(79,185,154,.12);color:var(--ac)}
+.status-revoked{background:rgba(255,110,110,.12);color:var(--err)}
+.result-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-bottom:24px}
+.meta-item{font-size:11px}
+.meta-label{font-family:'Arimo',sans-serif;font-size:9px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--mu);margin-bottom:4px}
+.meta-value{color:var(--tx);font-size:13px}
+
+.devices-h{font-family:'Arimo',sans-serif;font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--ac);margin-bottom:16px}
+.device-row{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:var(--bg);border:1px solid var(--bd);border-radius:6px;margin-bottom:8px;flex-wrap:wrap;gap:8px}
+.device-info{font-size:12px;color:var(--tx);flex:1;min-width:0}
+.device-name{font-weight:600}
+.device-meta{font-size:10px;color:var(--mu);margin-top:2px}
+.device-empty{padding:14px 16px;background:var(--bg);border:1px dashed var(--bd);border-radius:6px;font-size:12px;color:var(--mu);text-align:center}
+.device-deactivate{background:transparent;color:var(--mu2);border:1px solid var(--bd);font-family:'Inter',sans-serif;font-size:9px;letter-spacing:1.2px;text-transform:uppercase;
+ padding:7px 14px;border-radius:5px;cursor:pointer;transition:all .2s;flex-shrink:0}
+.device-deactivate:hover:not(:disabled){border-color:var(--err);color:var(--err)}
+.device-deactivate:disabled{opacity:.4;cursor:not-allowed}
+
+/* Banners */
+.banner{padding:18px 22px;border-radius:8px;font-size:13px;line-height:1.55;letter-spacing:.2px;margin-bottom:24px}
+.banner-success{border:1px solid var(--ac);background:rgba(79,185,154,.06);color:var(--ac)}
+.banner-error{border:1px solid var(--err);background:rgba(255,110,110,.06);color:var(--err)}
+.banner-info{border:1px solid var(--bd);background:var(--sf);color:var(--mu2)}
+.banner-info strong{color:var(--tx)}
+.banner-info a{color:var(--ac);text-decoration:none}
+.banner-info a:hover{text-decoration:underline}
+
+/* Footer */
+footer{text-align:center;padding:60px 32px 40px;margin-top:60px;border-top:1px solid rgba(255,255,255,.03)}
+footer p{font-size:9px;color:var(--mu);letter-spacing:.3px}
+footer a{color:var(--mu2);text-decoration:none}
+footer a:hover{color:var(--ac)}
+footer .fl{font-family:'Arimo',sans-serif;font-weight:700;color:var(--ac);font-size:14px;letter-spacing:3px;margin-bottom:10px}
+
+@media(max-width:600px){
+ nav{padding:14px 20px}
+ .nav-links{gap:14px}
+ .nav-links a:not(.nav-back){display:none}
+ .page-hero{padding:48px 20px 24px}
+ .section{padding:24px 20px 0}
+ .form-wrap,.result-wrap{padding:24px 22px}
+ .result-header{flex-direction:column}
+}
+/* ── Footer (3-spaltig) ──────────── */
+footer{padding:72px 48px 36px;margin-top:120px;border-top:1px solid rgba(255,255,255,.06);background:#15161a;text-align:left}
+.footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;max-width:1120px;margin:0 auto 48px;text-align:center}
+.footer-col h4{font-family:'Arimo',sans-serif;font-size:10px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--mu);margin-bottom:18px}
+.footer-col a{display:block;font-family:'Inter',sans-serif;font-size:11px;color:var(--mu2);text-decoration:none;letter-spacing:.3px;padding:5px 0;transition:color .2s}
+.footer-col a:hover{color:var(--ac)}
+.footer-col+.footer-col{border-left:1px solid rgba(255,255,255,.12)}
+.footer-bar{display:flex;justify-content:center;align-items:center;gap:16px;max-width:1120px;margin:0 auto;padding-top:24px;border-top:1px solid rgba(255,255,255,.03);font-family:'Inter',sans-serif;font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--mu)}
+.footer-brand{font-family:'Arimo',sans-serif;font-weight:700;color:var(--ac);font-size:14px;letter-spacing:1px}.footer-brand-img{height:17px;width:auto;display:block}
+.footer-brand-accent{color:var(--tx)}
+.footer-meta{color:var(--mu2);text-transform:none;letter-spacing:.3px}
+@media(max-width:720px){.footer-grid{grid-template-columns:repeat(3,1fr);gap:24px}.footer-bar{flex-direction:column;gap:12px;text-align:center}}
+@media(max-width:600px){footer{padding:48px 24px 24px;margin-top:64px}}
+@media(max-width:480px){.footer-grid{grid-template-columns:1fr;gap:32px;text-align:center}.footer-col+.footer-col{border-left:none}}
+
+h1,h2,h3,h4,h5,p,li{text-wrap:balance}
+/* Dateiwahl */
+.drop{display:block;border:1px dashed #3a3a44;border-radius:8px;background:var(--bg);padding:30px 22px;text-align:center;cursor:pointer;transition:border-color .2s,background .2s}
+.drop:hover,.drop.over{border-color:var(--ac);background:rgba(79,185,154,.05)}
+.drop:focus-within{border-color:var(--ac)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.drop b{display:block;font-size:14px;font-weight:600;color:var(--tx);margin-bottom:6px}
+.drop span{font-size:12px;color:var(--mu2)}
+.mac{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:20px;margin-bottom:24px;border-bottom:1px solid var(--bd)}
+.mac-name{font-size:17px;font-weight:600;overflow-wrap:anywhere}
+.mac-sub{font-size:12px;color:var(--mu);margin-top:4px}
+.linkbtn{background:none;border:none;color:var(--mu2);font:inherit;font-size:12px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px 0}
+.linkbtn:hover{color:var(--tx)}
+.code-in{font-size:22px;letter-spacing:.35em;max-width:220px;font-variant-numeric:tabular-nums}
+.card-p{font-size:13px;line-height:1.65;color:var(--mu2);margin-bottom:22px}
+.steps{list-style:none;counter-reset:s;margin:0 0 32px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.steps li{counter-increment:s;font-size:13px;line-height:1.6;color:var(--mu2);text-wrap:pretty}
+.steps li::before{content:counter(s);display:block;font-family:'Arimo',sans-serif;font-weight:700;font-size:18px;color:var(--ac);margin-bottom:6px}
+.more{font-size:13px;line-height:1.7;color:var(--mu2)}
+.more h2{font-family:'Arimo',sans-serif;font-size:17px;color:var(--tx);margin:28px 0 8px}
+.more p{text-wrap:pretty}.more a{color:var(--ac);text-decoration:none}.more a:hover{text-decoration:underline}
+[hidden]{display:none!important}
+@media(max-width:600px){.steps{grid-template-columns:1fr;gap:14px}}
+/*VB-START voyz brackets + readability*/
+.hero h1,.page-hero h1{position:relative;display:inline-block;padding:0 8px}
+.hero h1::before,.hero h1::after,.page-hero h1::before,.page-hero h1::after{content:"";position:absolute;top:-4px;bottom:-4px;width:16px;border:2px solid var(--ac);opacity:.9}
+.hero h1::before,.page-hero h1::before{left:-22px;border-right:0}
+.hero h1::after,.page-hero h1::after{right:-22px;border-left:0}
+@media(max-width:600px){.hero h1::before,.page-hero h1::before{left:-14px;width:10px}.hero h1::after,.page-hero h1::after{right:-14px;width:10px}}
+/*VB-END*/
+
+/* Kopfzeile: gleiche Masse auf jeder Seite, auch unterhalb 900 px.
+   Die Uebersichtsseiten hatten diese Stufen, die Produktseiten nicht --
+   dadurch wuchsen die Mac/iOS-Pillen beim Wechsel auf eine Produktseite. */
+@media(max-width:900px){nav{padding:14px 20px;gap:12px}.nav-platforms a{font-size:9px;padding:6px 12px;letter-spacing:1px}}
+@media(max-width:600px){nav{padding:12px 16px;gap:8px}.nav-platforms a{font-size:8px;padding:5px 10px;letter-spacing:.8px}}
+</style>
+</head>
+<body>
+
+<nav>
+ <a href="/" class="nav-logo">
+ <img class="nav-logo-img" src="/logo-lockup-2.svg" alt="pegelWERK">
+ </a>
+ <div class="nav-platforms">
+ <a href="/mac">Mac</a>
+ <a href="/ios">iOS</a>
+ </div>
+ <div class="nav-links">
+ <a href="/support" data-i18n="nav_info">Supportanfrage</a>
+ <a href="/manage-license" data-i18n="nav_manage">Lizenz</a>
+ <!--LANG-MENU--><div class="lm" data-inpage data-labels='{"de": "Sprache", "en": "Language"}'><button type="button" class="lm-btn" aria-expanded="false" aria-controls="lm-list"><span class="lm-flag lm-flag-de" aria-hidden="true"></span><span class="lm-code">DE</span><span class="lm-sr"> – Sprache: Deutsch</span><svg class="lm-chev" aria-hidden="true" width="9" height="6" viewBox="0 0 12 8" fill="currentColor"><path d="M6 8L0 0h12z"/></svg></button><ul class="lm-list" id="lm-list" hidden><li><a href="/offline" lang="de" hreflang="de" data-lang="de" aria-current="true"><span class="lm-flag lm-flag-de" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Deutsch</span></span></a></li><li><a href="/offline" lang="en" hreflang="en" data-lang="en"><span class="lm-flag lm-flag-en" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">English</span></span></a></li><li><a href="/offline" lang="fr" hreflang="en" data-lang="fr"><span class="lm-flag lm-flag-fr" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Français</span><small>page en anglais</small></span></a></li><li><a href="/offline" lang="es" hreflang="en" data-lang="es"><span class="lm-flag lm-flag-es" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Español</span><small>página en inglés</small></span></a></li><li><a href="/offline" lang="it" hreflang="en" data-lang="it"><span class="lm-flag lm-flag-it" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Italiano</span><small>pagina in inglese</small></span></a></li><li><a href="/offline" lang="pt-PT" hreflang="en" data-lang="pt"><span class="lm-flag lm-flag-pt" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Português</span><small>página em inglês</small></span></a></li></ul></div><!--/LANG-MENU-->
+ </div>
+</nav>
+
+<section class="page-hero">
+ <div class="page-eyebrow" data-i18n="hero_eyebrow">voyzSESSION PRO</div>
+ <h1 data-i18n="hero_title">Ohne Internet freischalten</h1>
+ <p class="tagline" data-i18n="hero_tagline"></p>
+</section>
+
+<section class="section">
+ <ol class="steps">
+ <li data-i18n="step1"></li>
+ <li data-i18n="step2"></li>
+ <li data-i18n="step3"></li>
+ </ol>
+
+ <div id="errBanner" class="banner banner-error" role="alert" hidden></div>
+
+ <div class="form-wrap" id="pick">
+ <label class="drop" id="drop">
+ <input type="file" id="file" accept=".voyzrequest,.voyzrelease">
+ <b data-i18n="drop_title"></b>
+ <span data-i18n="drop_hint"></span>
+ </label>
+ </div>
+
+ <div class="form-wrap" id="work" hidden>
+ <div class="mac">
+ <div><div class="mac-name" id="macName"></div><div class="mac-sub" id="macSub"></div></div>
+ <button type="button" class="linkbtn" id="btnOther" data-i18n="btn_other"></button>
+ </div>
+
+ <form id="mailForm">
+ <div class="form-row">
+ <label class="form-label" for="email" data-i18n="label_email"></label>
+ <input class="form-input" type="email" id="email" required autocomplete="email">
+ <div class="form-hint" data-i18n="hint_email"></div>
+ </div>
+ <div class="form-actions"><button class="btn btn-primary" type="submit" data-i18n="btn_code"></button></div>
+ </form>
+
+ <form id="codeForm" hidden>
+ <p class="card-p" id="codeSent"></p>
+ <div class="form-row">
+ <label class="form-label" for="code" data-i18n="label_code"></label>
+ <input class="form-input code-in" type="text" id="code" required inputmode="numeric" autocomplete="one-time-code" maxlength="7">
+ </div>
+ <div class="form-actions"><button class="btn btn-primary" type="submit" data-i18n="btn_license"></button>
+ <button class="btn btn-secondary" type="button" id="btnMail" data-i18n="btn_mail"></button></div>
+ </form>
+
+ <form id="releaseForm" hidden>
+ <p class="card-p" data-i18n="release_text"></p>
+ <div class="form-actions"><button class="btn btn-primary" type="submit" data-i18n="btn_release"></button></div>
+ </form>
+
+ <div id="done" hidden>
+ <div class="banner banner-success" id="doneText" role="status"></div>
+ <p class="card-p" id="doneNext"></p>
+ <div class="form-actions"><button class="btn btn-primary" type="button" id="btnSave" data-i18n="btn_save"></button></div>
+ </div>
+ </div>
+
+ <div class="more">
+ <h2 data-i18n="q1"></h2><p data-i18n="a1"></p>
+ <h2 data-i18n="q2"></h2><p data-i18n="a2"></p>
+ <h2 data-i18n="q3"></h2><p data-i18n="a3"></p>
+ </div>
+</section>
+
+<footer>
+ <div class="footer-grid">
+ <div class="footer-col">
+ <h4 data-i18n="f_col_products">Produkte</h4>
+ <a href="/mac" data-i18n="nav_mac">Mac Apps</a>
+ <a href="/ios" data-i18n="nav_ios">iOS Apps</a>
+ </div>
+ <div class="footer-col">
+ <h4 data-i18n="f_col_support">Support</h4>
+ <a href="/videos" data-i18n="nav_videos">Videos</a>
+ <a href="/support" data-i18n="nav_info">Supportanfrage</a>
+ <a href="/manage-license" data-i18n="f_manage">Lizenz verwalten</a>
+ <a href="/changelog" data-i18n="f_changelog">Changelog</a>
+ <a href="/press" data-i18n="f_press">Presse</a>
+ </div>
+ <div class="footer-col">
+ <h4 data-i18n="f_col_legal">Rechtliches</h4>
+ <a href="/security" data-i18n="f_security">Security</a>
+ <a href="/agb" data-i18n="f_terms">AGB</a>
+ <a href="/lizenzvertrag" data-i18n="f_eula">Lizenzvertrag</a>
+ <a href="/widerruf" data-i18n="f_refund">Widerruf</a>
+ <a href="https://paddle.net" target="_blank" rel="noopener" data-i18n="f_cancel">Verträge hier kündigen</a>
+ <a href="/datenschutz" data-i18n="f_privacy">Datenschutz</a>
+ <a href="/open-source">Open Source</a>
+ <a href="/impressum" data-i18n="f_imprint_contact">Kontakt &amp; Impressum</a>
+ </div>
+ </div>
+ <div class="footer-bar">
+ <img class="footer-brand-img" src="/logo-2.svg" alt="pegelWERK">
+ <span class="footer-meta">pegelWERK · © 2026</span>
+ </div>
+</footer>
+
+<script>
+const WORKER = 'https://satk-license-worker.weathered-lake-eea9.workers.dev';
+
+const i18n = {
+ de: {
+ nav_shop: 'Shop', nav_support: 'Support', nav_back: 'Zurück zum Shop',
+ f_shop: 'Shop', f_support: 'Support', f_terms: 'AGB', f_eula: 'Lizenzvertrag', f_cancel: 'Verträge hier kündigen', f_refund: 'Widerruf', f_imprint: 'Impressum', f_privacy: 'Datenschutz',
+ nav_mac: 'Mac Apps',
+ nav_ios: 'iOS Apps',
+ nav_info: 'Supportanfrage',
+ f_col_products: 'Produkte',
+ f_col_support: 'Support',
+ f_col_legal: 'Rechtliches',
+ f_changelog: 'Changelog',
+ f_manage: 'Lizenz verwalten',
+ f_press: 'Presse',
+ f_imprint_contact: 'Kontakt & Impressum',
+ hero_eyebrow: "voyzSESSION PRO",
+ hero_title: "Ohne Internet freischalten",
+ hero_tagline: "Für Macs, die nicht am Netz hängen: Tausche hier die Anfragedatei gegen eine Lizenzdatei. Das geht an jedem Rechner mit Internet.",
+ step1: "In voyzSESSION PRO auf dem Mac ohne Internet: Lizenzfenster öffnen, „Dieser Mac hat kein Internet“, „Anfragedatei sichern“.",
+ step2: "Datei auf einem USB-Stick hierher bringen, auswählen und mit deiner E-Mail-Adresse bestätigen.",
+ step3: "Lizenzdatei zurück auf den Mac bringen und im Lizenzfenster öffnen. Fertig.",
+ drop_title: "Datei auswählen oder hierher ziehen",
+ drop_hint: "Anfragedatei (.voyzrequest) oder Freigabedatei (.voyzrelease)",
+ btn_other: "Andere Datei",
+ sub_request: "Anfragedatei für eine Lizenz",
+ sub_release: "Freigabedatei",
+ label_email: "E-Mail-Adresse aus dem Kauf",
+ hint_email: "Wir schicken dir einen sechsstelligen Code.",
+ btn_code: "Code senden",
+ code_sent: "Wir haben einen Code an {email} geschickt. Er gilt 10 Minuten. Schau auch im Spam-Ordner nach.",
+ label_code: "Code aus der E-Mail",
+ btn_license: "Lizenzdatei holen",
+ btn_mail: "Neuer Code",
+ release_text: "Dieser Mac gibt seine Lizenz zurück. Danach kannst du einen anderen Mac freischalten.",
+ btn_release: "Mac freigeben",
+ btn_save: "Lizenzdatei sichern",
+ ok_forever: "Die Lizenzdatei für „{name}“ ist fertig. Sie läuft nicht ab.",
+ ok_until: "Die Lizenzdatei für „{name}“ ist fertig. Sie gilt bis {date}.",
+ next_forever: "Sichere die Datei auf einem USB-Stick und öffne sie auf dem Mac im Lizenzfenster von voyzSESSION PRO.",
+ next_until: "Sichere die Datei auf einem USB-Stick und öffne sie auf dem Mac im Lizenzfenster von voyzSESSION PRO. Nach jeder Verlängerung holst du hier eine neue; die Anfragedatei kannst du dafür aufheben.",
+ ok_released: "„{name}“ ist freigegeben. Du kannst jetzt einen anderen Mac freischalten.",
+ err_file: "Das ist keine Anfrage- oder Freigabedatei von voyzSESSION PRO.",
+ err_is_license: "Das ist schon die Lizenzdatei. Öffne sie auf dem Mac im Lizenzfenster von voyzSESSION PRO.",
+ err_network: "Der Server ist nicht erreichbar. Bitte prüfe die Internetverbindung und versuche es noch einmal.",
+ err_invalid_request_file: "Die Anfragedatei ist beschädigt. Bitte sichere sie in voyzSESSION PRO neu.",
+ err_terms_unknown: "Die Anfragedatei stammt aus einer Fassung, die wir nicht mehr annehmen. Bitte aktualisiere voyzSESSION PRO und sichere die Datei neu.",
+ err_invalid_code: "Der Code stimmt nicht. Noch {n} Versuche.",
+ err_code_expired: "Der Code gilt nicht mehr. Bitte fordere einen neuen an.",
+ err_rate_limited: "Zu viele Versuche. Bitte warte eine Stunde und versuche es noch einmal.",
+ err_offline_monthly: "Ein Monatsabo geht nur mit Internet: Es müsste jeden Monat eine neue Datei bekommen. Ohne Internet geht es mit dem Jahresabo oder der Dauerlizenz.",
+ err_no_license: "Zu dieser E-Mail-Adresse gibt es keine Lizenz für voyzSESSION PRO. Bitte nimm die Adresse aus deinem Kauf.",
+ err_max_devices: "Deine Lizenz ist schon auf einem anderen Mac in Gebrauch. Gib ihn zuerst frei: ohne Internet mit einer Freigabedatei hier, sonst unter <a href=\"/manage-license\">Lizenz verwalten</a>.",
+ err_device_change_limit: "Diese Lizenz ist in den letzten 30 Tagen zu oft auf neue Macs gewechselt. Bitte schreibe an info@pegelwerk.com.",
+ err_subscription_expired: "Dein Abo ist abgelaufen. Nach der Verlängerung bekommst du hier eine neue Lizenzdatei.",
+ err_revoked: "Diese Lizenz ist gesperrt. Bitte schreibe an info@pegelwerk.com.",
+ err_mail_failed: "Die E-Mail ließ sich nicht verschicken. Bitte versuche es in ein paar Minuten noch einmal.",
+ err_missing_or_invalid_fields: "Bitte prüfe die E-Mail-Adresse.",
+ err_trial_used: "Deine befristete Testlizenz ist abgelaufen.",
+ err_terms_not_accepted: "Bitte setze in voyzSESSION PRO zuerst den Haken beim Lizenzvertrag und sichere die Anfragedatei neu.",
+ err_offline_support: "Dieser Mac wurde zwischendurch neu eingerichtet oder von einem zweiten Benutzer freigeschaltet. Seinen Platz geben wir von Hand frei, bitte schreibe an info@pegelwerk.com.",
+ err_device_unknown: "Dieser Mac belegt keine Lizenz mehr. Wahrscheinlich wurde die Freigabedatei schon verwendet.",
+ err_other: "Das hat nicht geklappt ({reason}). Bitte versuche es später noch einmal oder schreibe an info@pegelwerk.com.",
+ q1: "Welche Lizenzen gehen ohne Internet?",
+ a1: "Die Dauerlizenz: Ihre Lizenzdatei läuft nicht ab. Das Jahresabo: Die Datei gilt bis zum Ende der bezahlten Laufzeit, nach jeder Verlängerung holst du hier eine neue. Das Monatsabo und die kostenlose Testphase brauchen Internet.",
+ q2: "Wie wechsle ich auf einen anderen Mac?",
+ a2: "Im Lizenzfenster des alten Macs auf „Diesen Mac freigeben“ klicken, die Freigabedatei sichern und oben hochladen. Danach ist die Lizenz frei.",
+ q3: "Der Mac ist defekt oder gelöscht?",
+ a3: "Dann gibt es keine Freigabedatei mehr. Schreibe uns an <a href=\"mailto:info@pegelwerk.com\">info@pegelwerk.com</a>, wir geben den Platz frei."
+ },
+ en: {
+ nav_shop: 'Shop', nav_support: 'Support', nav_back: 'Back to Shop',
+ f_shop: 'Shop', f_support: 'Support', f_terms: 'Terms', f_eula: 'Licence Agreement', f_cancel: 'Cancel contracts here', f_refund: 'Refund', f_imprint: 'Legal', f_privacy: 'Privacy',
+ nav_mac: 'Mac Apps',
+ nav_ios: 'iOS Apps',
+ nav_info: 'Support',
+ f_col_products: 'Products',
+ f_col_support: 'Support',
+ f_col_legal: 'Legal',
+ f_changelog: 'Changelog',
+ f_manage: 'Manage License',
+ f_press: 'Press',
+ f_imprint_contact: 'Contact & Legal Notice',
+ hero_eyebrow: "voyzSESSION PRO",
+ hero_title: "Activate without internet",
+ hero_tagline: "For Macs that are not connected: exchange the request file for a license file here, on any computer with internet.",
+ step1: "In voyzSESSION PRO on the Mac without internet: open the license window, choose “This Mac has no internet access”, then “Save request file”.",
+ step2: "Bring the file here on a USB stick, choose it and confirm with your e-mail address.",
+ step3: "Take the license file back to the Mac and open it in the license window. Done.",
+ drop_title: "Choose a file or drop it here",
+ drop_hint: "Request file (.voyzrequest) or release file (.voyzrelease)",
+ btn_other: "Different file",
+ sub_request: "Request file for a license",
+ sub_release: "Release file",
+ label_email: "E-mail address of your purchase",
+ hint_email: "We will send you a six-digit code.",
+ btn_code: "Send code",
+ code_sent: "We have sent a code to {email}. It is valid for 10 minutes. Please check your spam folder too.",
+ label_code: "Code from the e-mail",
+ btn_license: "Get license file",
+ btn_mail: "New code",
+ release_text: "This Mac returns its license. After that you can activate another Mac.",
+ btn_release: "Release Mac",
+ btn_save: "Save license file",
+ ok_forever: "The license file for “{name}” is ready. It does not expire.",
+ ok_until: "The license file for “{name}” is ready. It is valid until {date}.",
+ next_forever: "Save the file to a USB stick and open it on the Mac in the license window of voyzSESSION PRO.",
+ next_until: "Save the file to a USB stick and open it on the Mac in the license window of voyzSESSION PRO. After each renewal you get a new one here; you can keep the request file for that.",
+ ok_released: "“{name}” is released. You can now activate another Mac.",
+ err_file: "This is not a request or release file from voyzSESSION PRO.",
+ err_is_license: "This already is the license file. Open it on the Mac in the license window of voyzSESSION PRO.",
+ err_network: "The server cannot be reached. Please check your connection and try again.",
+ err_invalid_request_file: "The request file is damaged. Please save it again in voyzSESSION PRO.",
+ err_terms_unknown: "The request file comes from a version we no longer accept. Please update voyzSESSION PRO and save the file again.",
+ err_invalid_code: "The code is not correct. {n} attempts left.",
+ err_code_expired: "The code is no longer valid. Please request a new one.",
+ err_rate_limited: "Too many attempts. Please wait an hour and try again.",
+ err_offline_monthly: "A monthly subscription needs internet: it would need a new file every month. Without internet, the yearly subscription or the perpetual license works.",
+ err_no_license: "There is no voyzSESSION PRO license for this e-mail address. Please use the address of your purchase.",
+ err_max_devices: "Your license is already in use on another Mac. Release it first: without internet using a release file here, otherwise at <a href=\"/manage-license\">Manage license</a>.",
+ err_device_change_limit: "This license has moved to new Macs too often in the last 30 days. Please write to info@pegelwerk.com.",
+ err_subscription_expired: "Your subscription has expired. After the renewal you can get a new license file here.",
+ err_revoked: "This license is locked. Please write to info@pegelwerk.com.",
+ err_mail_failed: "The e-mail could not be sent. Please try again in a few minutes.",
+ err_missing_or_invalid_fields: "Please check the e-mail address.",
+ err_trial_used: "Your time-limited test license has expired.",
+ err_terms_not_accepted: "Please accept the license agreement in voyzSESSION PRO first and save the request file again.",
+ err_offline_support: "This Mac was set up again or activated by a second user in the meantime. We release it by hand, please write to info@pegelwerk.com.",
+ err_device_unknown: "This Mac no longer uses a license. The release file has probably been used already.",
+ err_other: "That did not work ({reason}). Please try again later or write to info@pegelwerk.com.",
+ q1: "Which licenses work without internet?",
+ a1: "The perpetual license: its file does not expire. The yearly subscription: the file is valid until the end of the paid period, and you get a new one here after each renewal. The monthly subscription and the free trial need internet.",
+ q2: "How do I move to another Mac?",
+ a2: "Click “Release this Mac” in the license window of the old Mac, save the release file and upload it above. The license is free after that.",
+ q3: "The Mac is broken or was erased?",
+ a3: "Then there is no release file. Write to us at <a href=\"mailto:info@pegelwerk.com\">info@pegelwerk.com</a> and we will free the license."
+ }
+};
+
+const PRODUCTS = { 'satk-overdubstudio': 'voyzSESSION PRO' };
+const $ = (id) => document.getElementById(id);
+let currentLang = 'de', req = null, license = null, lastErr = null;
+
+function setLang(lang) {
+ currentLang = lang;
+ document.documentElement.lang = lang;
+ const t = i18n[lang];
+ document.querySelectorAll('[data-i18n]').forEach(el => { if (t[el.dataset.i18n]) el.innerHTML = t[el.dataset.i18n]; });
+ if (req) fillTexts();
+ if (lastErr) showError(...lastErr);
+}
+
+// Platzhalter kommen aus Dateien und Eingaben: immer als Text einsetzen, nie als HTML.
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
+const fill = (key, v = {}) => (i18n[currentLang][key] || '').replace(/\{(\w+)\}/g, (_, k) => esc(v[k] ?? ''));
+
+function showError(key, v) {
+ lastErr = [key, v];
+ $('errBanner').innerHTML = fill(key, v);
+ $('errBanner').hidden = false;
+}
+function clearError() { lastErr = null; $('errBanner').hidden = true; }
+function show(step) { for (const id of ['mailForm', 'codeForm', 'releaseForm', 'done']) $(id).hidden = id !== step; }
+
+function fillTexts() {
+ $('macName').textContent = req.device_name || 'Mac';
+ $('macSub').textContent = PRODUCTS[req.product] + ' · ' + i18n[currentLang][req.kind === 'offline-release' ? 'sub_release' : 'sub_request'];
+ $('codeSent').innerHTML = fill('code_sent', { email: $('email').value.trim() });
+ if (!license) return;
+ const name = req.device_name || 'Mac';
+ $('btnSave').hidden = !license.file;
+ if (!license.file) { $('doneText').innerHTML = fill('ok_released', { name }); $('doneNext').textContent = ''; return; }
+ const date = license.valid_until ? new Date(license.valid_until * 1000).toLocaleDateString(currentLang === 'de' ? 'de-DE' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+ $('doneText').innerHTML = fill(date ? 'ok_until' : 'ok_forever', { name, date });
+ $('doneNext').textContent = i18n[currentLang][date ? 'next_until' : 'next_forever'];
+}
+
+async function readFile(file) {
+ clearError();
+ let f = null;
+ try { if (file.size <= 65536) f = JSON.parse(await file.text()); } catch (e) {}
+ if (f && f.kind === 'offline-license') return showError('err_is_license');
+ if (!f || !PRODUCTS[f.product] || !f.device_id || !(f.kind === 'offline-request' ? f.secret_hash : f.kind === 'offline-release' && f.device_secret)) return showError('err_file');
+ req = f; license = null;
+ $('pick').hidden = true; $('work').hidden = false;
+ show(f.kind === 'offline-release' ? 'releaseForm' : 'mailForm');
+ fillTexts();
+ if (f.kind === 'offline-request') $('email').focus();
+}
+
+async function post(path, body, form) {
+ clearError();
+ const btns = [...form.querySelectorAll('button')];
+ btns.forEach(b => b.disabled = true);
+ try {
+ const r = await fetch(WORKER + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+ const d = await r.json();
+ if (d.ok) return d;
+ const key = 'err_' + d.reason;
+ showError(i18n.de[key] ? key : 'err_other', { reason: d.reason || r.status, n: d.attempts_left });
+ return { ok: false, reason: d.reason };
+ } catch (e) {
+ showError('err_network');
+ return { ok: false };
+ } finally { btns.forEach(b => b.disabled = false); }
+}
+
+$('mailForm').addEventListener('submit', async (e) => {
+ e.preventDefault();
+ const d = await post('/v2/signin/start', { email: $('email').value.trim(), product: req.product, device_id: req.device_id, purpose: 'offline', locale: currentLang }, e.target);
+ if (!d.ok) return;
+ $('code').value = '';
+ fillTexts(); show('codeForm'); $('code').focus();
+});
+$('codeForm').addEventListener('submit', async (e) => {
+ e.preventDefault();
+ const d = await post('/v2/offline/activate', { email: $('email').value.trim(), code: $('code').value.replace(/\D/g, ''), request: req }, e.target);
+ if (d.ok) { license = d; show('done'); fillTexts(); }
+ // Der Code ist verbraucht, sobald er stimmte: zurueck zur E-Mail, damit der naechste Versuch einen neuen holt.
+ else if (d.reason && !['invalid_code', 'rate_limited'].includes(d.reason)) show('mailForm');
+});
+$('releaseForm').addEventListener('submit', async (e) => {
+ e.preventDefault();
+ const d = await post('/v2/deactivate', { product: req.product, device_id: req.device_id, device_secret: req.device_secret }, e.target);
+ if (d.ok) { license = {}; show('done'); fillTexts(); }
+});
+$('btnMail').addEventListener('click', () => { clearError(); show('mailForm'); });
+$('btnOther').addEventListener('click', () => { clearError(); req = license = null; $('file').value = ''; $('work').hidden = true; $('pick').hidden = false; });
+$('btnSave').addEventListener('click', () => {
+ const a = document.createElement('a');
+ a.href = URL.createObjectURL(new Blob([JSON.stringify(license.file, null, 1) + '\n'], { type: 'application/octet-stream' }));
+ a.download = (req.device_name || 'Mac').replace(/[\/\\:*?"<>|\x00-\x1f]/g, '').trim() + '.voyzlicense';
+ a.click();
+ setTimeout(() => URL.revokeObjectURL(a.href), 10000);
+});
+$('file').addEventListener('change', (e) => { if (e.target.files[0]) readFile(e.target.files[0]); });
+for (const ev of ['dragover', 'dragleave', 'drop']) document.addEventListener(ev, (e) => {
+ e.preventDefault();
+ $('drop').classList.toggle('over', ev === 'dragover');
+ if (ev === 'drop' && e.dataTransfer.files[0] && !$('pick').hidden) readFile(e.dataTransfer.files[0]);
+});
+
+setLang('de');
+// Sprache aus der Auswahl im Menue, sonst aus dem Browser
+try {
+ const saved = localStorage.getItem('satk-lang');
+ if (saved ? saved !== 'de' : navigator.language && !navigator.language.startsWith('de')) setLang('en');
+} catch (e) {}
+</script>
+
+</body>
+</html>

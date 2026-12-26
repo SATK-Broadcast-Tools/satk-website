@@ -186,6 +186,7 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .card-btn-link:hover{color:var(--ac)}
 .card-legal{font-size:10px;color:var(--mu);line-height:1.6;margin-top:12px}
 .card-legal a{color:var(--ac)}
+.card-offline{font-size:12px;color:var(--mu);line-height:1.45;margin:0 0 12px}
 .card-claim{font-size:9px;color:var(--mu);letter-spacing:1px;text-transform:uppercase;margin-top:2px}
 .card-terms{font-size:10px;color:var(--mu);text-decoration:none;letter-spacing:.3px;margin-top:2px;transition:color .2s}
 .card-terms:hover{color:var(--ac)}
@@ -327,6 +328,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="card-price"><span id="odPrice">29,99</span> <span class="cur">€</span><span class="cur" id="odPer" data-i18n="od_per_month"> / mes</span></div>
  <div class="card-vat" id="odVat" data-i18n="od_vat_month">IVA incluido · cancelable mensualmente</div>
+ <div class="card-offline" data-i18n="od_offline">¿Ordenador sin Internet? Funciona con la suscripción anual, no con la mensual.</div>
  <div class="card-cta">
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.od)">Descargar – prueba gratis 7 días</button>
  <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="odBuy()">o cómpralo directamente</button>
@@ -636,6 +638,7 @@ const i18n = {'es': {
 "od_per_year": " / año",
 "od_vat_month": "IVA incluido · cancelable mensualmente",
 "od_vat_year": "IVA incluido · 2 meses gratis",
+"od_offline": "¿Ordenador sin Internet? Funciona con la suscripción anual, no con la mensual.",
 "nav_info": "Solicitud de soporte",
 "hero_sub": "Apps y plug-ins para producciones audiovisuales profesionales.",
 "bm_sub": "PPM · LUFS · True Peak · FFT · goniómetro · radar · inteligibilidad de la voz · previsión",

@@ -513,7 +513,7 @@ async function post(path, body, form) {
 
 $('mailForm').addEventListener('submit', async (e) => {
  e.preventDefault();
- const d = await post('/v2/signin/start', { email: $('email').value.trim(), product: req.product, device_id: req.device_id, purpose: 'offline', locale: currentLang }, e.target);
+ const d = await post('/v2/signin/start', { email: $('email').value.trim(), product: req.product, device_id: req.device_id, purpose: 'offline', locale: currentLang, terms_version: req.terms_version }, e.target);
  if (!d.ok) return;
  $('code').value = '';
  fillTexts(); show('codeForm'); $('code').focus();

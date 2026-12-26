@@ -248,6 +248,24 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
  <div class="release">
  <!-- Release-Datum am Tag pruefen. -->
+ <span class="release-version">2.4.0</span><span class="release-date">2026-12-28</span>
+ <div class="release-title" data-i18n="cl_od_240_t">Freischalten ohne Internet, Bild auf Videohardware, Podcast-Mischart überarbeitet</div>
+ <ul class="release-list">
+ <li data-i18n-html="cl_od_240_1">Rechner ohne Internet: Dauerlizenz und Jahresabo lassen sich per Datei freischalten. Die App schreibt eine Anfragedatei, auf <a href="/offline">pegelwerk.com/offline</a> bekommst du dafür die Lizenzdatei.</li>
+ <li data-i18n="cl_od_240_2">Videohardware: Das Bild läuft bildgenau über ein Gerät von Blackmagic Design an einen Monitor, wahlweise nur das Video oder die Kabinenansicht mit Prompter und Timecode. Geprüft mit dem UltraStudio Express Monitor 3G.</li>
+ <li data-i18n="cl_od_240_3">Podcast: Die Mischart lässt die Musik unter der Stimme präsenter, und das Lautheitsprofil Podcast stellt sie gleich mit um.</li>
+ <li data-i18n="cl_od_240_4">Menü Datei: Neu, Öffnen, Zuletzt verwendet, Speichern und Backups stehen jetzt auch in der Menüleiste.</li>
+ <li data-i18n="cl_od_240_5">Skript-Editor: Ein verschobener Satz nimmt Musikabsenkung, Automation, Marken und Kapitel mit. Einzelne Wörter verlieren keine Umlaute mehr, und „18.“ oder „z. B.“ gelten nicht mehr als Satzende.</li>
+ <li data-i18n="cl_od_240_6">Aufnahme: Scharfschalten und Eingang abhören während der Wiedergabe laufen ohne Lücke. Die Transkription wartet, bis die Aufnahme fertig ist.</li>
+ <li data-i18n="cl_od_240_7">Zeitleiste und Mixer: Gruppierte Regionen lassen sich gemeinsam duplizieren und dehnen, VCAs sind an der OSC-Konsole bedienbar, und Vorlagen übernehmen den von Hand eingestellten EQ.</li>
+ <li data-i18n="cl_od_240_8">Export: Untertitel und Textexport enthalten keinen Text stummer Spuren mehr. Ein leerer Sprecher-Stem und ein gescheiterter Textexport werden gemeldet.</li>
+ <li data-i18n="cl_od_240_9">Bild und Ton: Kabinenfenster, Videofenster und virtuelle Kamera folgen dem Ton genauer, auch bei geändertem Tempo. Tempowechsel und Sprünge klicken nicht mehr.</li>
+ <li data-i18n="cl_od_240_10">Sicherheit: gehärtete Leser für Audio- und Projektdateien.</li>
+ <li data-i18n="cl_od_240_11">Hinweis: Podcast-Projekte klingen nach dem nächsten AUTO MIX anders als in 2.3.0.</li>
+ </ul>
+ </div>
+
+ <div class="release">
  <span class="release-version">2.3.0</span><span class="release-date">2026-12-20</span>
  <div class="release-title" data-i18n="cl_od_230_t">Sprecher erkennen, Sätze im Text umstellen, Podcast-Export, Wiedergabetempo, Schnitt vorhören</div>
  <ul class="release-list">
@@ -258,7 +276,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <li data-i18n="cl_od_230_5">Abhören und Sammeln: Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe. Neun Ablagen nehmen Ausschnitte aus der Zeitleiste auf, Favoriten stehen in jedem Projekt bereit.</li>
  <li data-i18n="cl_od_230_6">Wörter überpiepen und Stimme verfremden, für eine Auswahl oder für alle Treffer eines Worts im Transkript. Die Originalaufnahme bleibt im Projektordner.</li>
  <li data-i18n="cl_od_230_7">Export: Mischung in Mono, Kapitelliste für YouTube, Sprechernamen und Zeitmarken im Textexport, Cart-Daten für die Sendeautomation (AES46) in der WAV der Mischung.</li>
- <li data-i18n="cl_od_230_15">Podcast: Ein neuer Podcast startet mit vier Spuren und -16 LUFS. Kapitel lassen sich über das Menü MARKER oder mit Shift+Cmd+Return am Abspielkopf setzen und stehen im Lineal. Das Export-Fenster zeigt, welche Titel und Kapitel in die Datei geschrieben werden.</li>
+ <li data-i18n="cl_od_230_17">Podcast: Ein neuer Podcast startet mit vier Spuren und -16 LUFS. Kapitel lassen sich über das Menü MARKER oder mit Shift+Cmd+Return am Abspielkopf setzen und stehen im Lineal. Das Export-Fenster zeigt, welche Titel und Kapitel in die Datei geschrieben werden.</li>
  <li data-i18n="cl_od_230_8">MXF: Material in XAVC-L trägt jetzt die richtige Bildreihenfolge im Index, und am Ende gehen keine Bilder mehr verloren.</li>
  <li data-i18n="cl_od_230_14">Import: Hindenburg-Projekte (.nhsx) kommen mit Spuren, Regionen, Blenden, Text samt Sprechern, Marken, Kapiteln, Ablage und Folgen-Angaben ins Projekt, Pegel auf Wunsch. Effekte werden nicht übernommen und im Bericht genannt. Kapitel aus MP3 und Marken aus WAV bleiben beim Import erhalten.</li>
  <li data-i18n="cl_od_230_9">AUTO MIX: Ohne Sprecherspur führt der O-Ton, und die Musik weicht ihm. Die Atmo sitzt dort, wo keine Musik läuft, näher an der Sprache. Mehrere Sprecherspuren werden gleichzeitig gerechnet. Mic Mix arbeitet auch auf O-Ton-Spuren.</li>
@@ -713,6 +731,18 @@ const i18n = {
  cl_lc_100_2: 'Two-Pass mit automatischem Refine: Pass 1 misst, Pass 2 korrigiert, Pass 3 verifiziert. Bei Residualwerten über 0,1 LU läuft die Korrektur automatisch nochmal mit getrimmter Verstärkung.',
  cl_lc_100_3: '3-Band LRA-Processor (Linkwitz-Riley 4. Ordnung mit perfekter Rekonstruktion) bringt jede LRA in den Sendekorridor, ohne Pumpen, ohne Phasen-Artefakte.',
  cl_lc_100_4: 'Mono bis 9.1.6 mit BS.1770-konformem LFE-Gewicht. DSP-Engine byte-identisch zum pegelWERK loudness METER PRO, Messen und Korrigieren mit derselben Wahrheit.',
+cl_od_240_t: 'Freischalten ohne Internet, Bild auf Videohardware, Podcast-Mischart überarbeitet',
+cl_od_240_1: 'Rechner ohne Internet: Dauerlizenz und Jahresabo lassen sich per Datei freischalten. Die App schreibt eine Anfragedatei, auf <a href="/offline">pegelwerk.com/offline</a> bekommst du dafür die Lizenzdatei.',
+cl_od_240_2: 'Videohardware: Das Bild läuft bildgenau über ein Gerät von Blackmagic Design an einen Monitor, wahlweise nur das Video oder die Kabinenansicht mit Prompter und Timecode. Geprüft mit dem UltraStudio Express Monitor 3G.',
+cl_od_240_3: 'Podcast: Die Mischart lässt die Musik unter der Stimme präsenter, und das Lautheitsprofil Podcast stellt sie gleich mit um.',
+cl_od_240_4: 'Menü Datei: Neu, Öffnen, Zuletzt verwendet, Speichern und Backups stehen jetzt auch in der Menüleiste.',
+cl_od_240_5: 'Skript-Editor: Ein verschobener Satz nimmt Musikabsenkung, Automation, Marken und Kapitel mit. Einzelne Wörter verlieren keine Umlaute mehr, und „18.“ oder „z. B.“ gelten nicht mehr als Satzende.',
+cl_od_240_6: 'Aufnahme: Scharfschalten und Eingang abhören während der Wiedergabe laufen ohne Lücke. Die Transkription wartet, bis die Aufnahme fertig ist.',
+cl_od_240_7: 'Zeitleiste und Mixer: Gruppierte Regionen lassen sich gemeinsam duplizieren und dehnen, VCAs sind an der OSC-Konsole bedienbar, und Vorlagen übernehmen den von Hand eingestellten EQ.',
+cl_od_240_8: 'Export: Untertitel und Textexport enthalten keinen Text stummer Spuren mehr. Ein leerer Sprecher-Stem und ein gescheiterter Textexport werden gemeldet.',
+cl_od_240_9: 'Bild und Ton: Kabinenfenster, Videofenster und virtuelle Kamera folgen dem Ton genauer, auch bei geändertem Tempo. Tempowechsel und Sprünge klicken nicht mehr.',
+cl_od_240_10: 'Sicherheit: gehärtete Leser für Audio- und Projektdateien.',
+cl_od_240_11: 'Hinweis: Podcast-Projekte klingen nach dem nächsten AUTO MIX anders als in 2.3.0.',
 cl_od_230_t: 'Sprecher erkennen, Sätze im Text umstellen, Podcast-Export, Wiedergabetempo, Schnitt vorhören',
 cl_od_230_1: 'Sprecher erkennen: Der Script Editor erkennt, wer spricht, schreibt die Namen neben den Text und legt auf Wunsch jeden Sprecher auf eine eigene Spur. Namen lassen sich ändern, Wörter von Hand zuordnen.',
 cl_od_230_2: 'Transkription: Auch O-Ton-Spuren erscheinen als Text. Das neue Sprachmodell hält mehr Füllwörter fest, und die Wortgrenzen sitzen genauer.',
@@ -721,7 +751,7 @@ cl_od_230_4: 'Zeitleiste: Im Modus Shuffle schließt sich die Lücke nur auf den
 cl_od_230_5: 'Abhören und Sammeln: Wiedergabetempo von 0,5- bis 3-fach bei gleicher Tonhöhe. Neun Ablagen nehmen Ausschnitte aus der Zeitleiste auf, Favoriten stehen in jedem Projekt bereit.',
 cl_od_230_6: 'Wörter überpiepen und Stimme verfremden, für eine Auswahl oder für alle Treffer eines Worts im Transkript. Die Originalaufnahme bleibt im Projektordner.',
 cl_od_230_7: 'Export: Mischung in Mono, Kapitelliste für YouTube, Sprechernamen und Zeitmarken im Textexport, Cart-Daten für die Sendeautomation (AES46) in der WAV der Mischung.',
-cl_od_230_15: 'Podcast: Ein neuer Podcast startet mit vier Spuren und -16 LUFS. Kapitel lassen sich über das Menü MARKER oder mit Shift+Cmd+Return am Abspielkopf setzen und stehen im Lineal. Das Export-Fenster zeigt, welche Titel und Kapitel in die Datei geschrieben werden.',
+cl_od_230_17: 'Podcast: Ein neuer Podcast startet mit vier Spuren und -16 LUFS. Kapitel lassen sich über das Menü MARKER oder mit Shift+Cmd+Return am Abspielkopf setzen und stehen im Lineal. Das Export-Fenster zeigt, welche Titel und Kapitel in die Datei geschrieben werden.',
 cl_od_230_8: 'MXF: Material in XAVC-L trägt jetzt die richtige Bildreihenfolge im Index, und am Ende gehen keine Bilder mehr verloren.',
 cl_od_230_14: 'Import: Hindenburg-Projekte (.nhsx) kommen mit Spuren, Regionen, Blenden, Text samt Sprechern, Marken, Kapiteln, Ablage und Folgen-Angaben ins Projekt, Pegel auf Wunsch. Effekte werden nicht übernommen und im Bericht genannt. Kapitel aus MP3 und Marken aus WAV bleiben beim Import erhalten.',
 cl_od_230_9: 'AUTO MIX: Ohne Sprecherspur führt der O-Ton, und die Musik weicht ihm. Die Atmo sitzt dort, wo keine Musik läuft, näher an der Sprache. Mehrere Sprecherspuren werden gleichzeitig gerechnet. Mic Mix arbeitet auch auf O-Ton-Spuren.',
@@ -957,6 +987,18 @@ cl_od_161_2: 'Behoben: ein gescheiterter Transkriptionslauf wurde als leeres Erg
  cl_lc_100_2: 'Two-pass with automatic refine: pass 1 measures, pass 2 corrects, pass 3 verifies. If the residual is above 0.1 LU, correction runs again with trimmed gain.',
  cl_lc_100_3: '3-band LRA processor (Linkwitz-Riley 4th order with perfect reconstruction) pulls every LRA into the broadcast corridor, no pumping, no phase artefacts.',
  cl_lc_100_4: 'Mono to 9.1.6 with BS.1770-compliant LFE weighting. DSP engine byte-identical to pegelWERK loudness METER PRO, measure and correct with the same truth.',
+cl_od_240_t: 'Activation without internet, picture on video hardware, revised podcast mix type',
+cl_od_240_1: 'Computers without internet: perpetual licences and yearly subscriptions can be activated with a file. The app writes a request file, and <a href="/offline">pegelwerk.com/offline</a> gives you the licence file for it.',
+cl_od_240_2: 'Video hardware: the picture goes to a monitor frame-accurately through a Blackmagic Design device, either just the video or the booth view with prompter and timecode. Tested with the UltraStudio Express Monitor 3G.',
+cl_od_240_3: 'Podcast: the mix type keeps the music more present under the voice, and the Podcast loudness profile switches to it as well.',
+cl_od_240_4: 'File menu: New, Open, Recent, Save and backups are now in the menu bar too.',
+cl_od_240_5: 'Script Editor: a moved sentence takes its music ducking, automation, markers and chapters along. Words no longer lose umlauts, and abbreviations or ordinal numbers no longer end a sentence.',
+cl_od_240_6: 'Recording: arming a track and monitoring the input during playback no longer cause a gap. Transcription waits until the recording is finished.',
+cl_od_240_7: 'Timeline and mixer: grouped regions can be duplicated and stretched together, VCAs work from the OSC console, and templates keep an EQ set by hand.',
+cl_od_240_8: 'Export: subtitles and text export no longer contain text from muted tracks. An empty voice stem and a failed text export are reported.',
+cl_od_240_9: 'Picture and sound: booth window, video window and virtual camera follow the sound more closely, also at changed speed. Speed changes and jumps no longer click.',
+cl_od_240_10: 'Security: hardened readers for audio and project files.',
+cl_od_240_11: 'Note: podcast projects sound different from 2.3.0 after the next AUTO MIX.',
 cl_od_230_t: 'Speaker detection, rearranging sentences in the text, podcast export, playback speed, cut preview',
 cl_od_230_1: 'Speaker detection: the Script Editor recognises who is speaking, writes the names next to the text and, on request, puts each speaker on a separate track. Names can be changed and words assigned by hand.',
 cl_od_230_2: 'Transcription: production-sound tracks appear as text too. The new speech model captures more filler words, and word boundaries are more accurate.',
@@ -965,7 +1007,7 @@ cl_od_230_4: 'Timeline: in shuffle mode the gap closes only on the tracks concer
 cl_od_230_5: 'Listening and collecting: playback speed from 0.5x to 3x at the same pitch. Nine bins hold excerpts from the timeline, and favourites are available in every project.',
 cl_od_230_6: 'Beep out words and disguise a voice, for a selection or for every match of a word in the transcript. The original recording stays in the project folder.',
 cl_od_230_7: 'Export: mono mix, chapter list for YouTube, speaker names and time marks in text export, cart data for radio automation (AES46) in the WAV file of the mix.',
-cl_od_230_15: 'Podcast: a new podcast starts with four tracks and -16 LUFS. Chapters can be set at the playhead from the MARKER menu or with Shift+Cmd+Return and appear in the ruler. The export window shows which title and chapters are written to the file.',
+cl_od_230_17: 'Podcast: a new podcast starts with four tracks and -16 LUFS. Chapters can be set at the playhead from the MARKER menu or with Shift+Cmd+Return and appear in the ruler. The export window shows which title and chapters are written to the file.',
 cl_od_230_8: 'MXF: XAVC-L material now carries the correct picture order in the index, and no frames are lost at the end any more.',
 cl_od_230_14: 'Import: Hindenburg projects (.nhsx) come in with tracks, regions, fades, text including speakers, markers, chapters, bins and episode details, and with levels if you choose. Effects are not imported and are listed in the report. Chapters from MP3 and markers from WAV are kept on import.',
 cl_od_230_9: 'AUTO MIX: without a narrator track, the production sound leads and the music gives way to it. Where no music plays, ambience sits closer to speech. Several narrator tracks are processed at the same time. Mic Mix also works on production-sound tracks.',

@@ -51,7 +51,15 @@ Spunta prima **Accetto il contratto di licenza**. Senza questa casella non parto
 
 Se hai una chiave di licenza, al primo avvio fai clic su **Oppure incolla la chiave di licenza dall'e-mail d'acquisto...** sotto **Hai già una licenza?** (il link nell'e-mail d'acquisto apre il campo da solo), incollala in **Chiave di licenza** oppure trascina il file `license.lic` sulla finestra, poi fai clic su **Attiva**.
 
-Il Mac verifica la licenza automaticamente online e per farlo ha bisogno di una connessione a Internet almeno una volta ogni 90 giorni. **Verifica online** avvia subito la verifica. **Disconnetti questo Mac** libera la licenza per un altro Mac. **Acquista licenza** porta al negozio online; con un abbonamento il pulsante si chiama **Gestisci abbonamento**.
+Il Mac verifica la licenza automaticamente online e per farlo ha bisogno di una connessione a Internet almeno una volta ogni 90 giorni. Con un abbonamento deve inoltre collegarsi una volta dopo ogni rinnovo, quindi circa una volta al mese con l'abbonamento mensile; senza connessione l'app continua a funzionare per altri tre giorni, poi viene bloccata solo l'esportazione. Registrare, montare e mixare non richiedono Internet. **Verifica online** avvia subito la verifica. **Disconnetti questo Mac** libera la licenza per un altro Mac. **Acquista licenza** porta al negozio online; con un abbonamento il pulsante si chiama **Gestisci abbonamento**.
+
+**Mac senza Internet:** con una licenza perpetua o un abbonamento annuale puoi attivare un Mac che non è mai collegato.
+
+1.  Nella finestra della licenza fai clic su **Questo Mac non ha accesso a Internet ...** e poi su **Salva richiesta...**.
+2.  Porta il file su un computer con Internet, apri [pegelwerk.com/offline](https://pegelwerk.com/offline), scegli il file e conferma con il codice che ricevi per e-mail. Poi salva il file di licenza.
+3.  Sul Mac senza Internet apri il file di licenza con **Apri licenza...** oppure trascinalo sulla finestra della licenza.
+
+Con una licenza perpetua il file di licenza non scade. Con un abbonamento annuale vale fino alla fine del periodo pagato; dopo ogni rinnovo procuratene uno nuovo allo stesso modo, l'app te lo ricorda. **Rilascia questo Mac...** libera la licenza per un altro Mac: senza Internet l'app salva un file di rilascio che carichi sulla stessa pagina web. L'abbonamento mensile e il periodo di prova richiedono Internet.
 
 Al termine del periodo di prova l'app continua ad aprire progetti, riprodurre e registrare; salvataggio ed esportazione sono bloccati finché non accedi o attivi una licenza. Lo stesso vale se il Mac non è riuscito a verificare la licenza online in tempo. Se un abbonamento è scaduto, è bloccata solo l'esportazione; il salvataggio resta possibile. La copia di ripristino continua in ogni caso, il tuo lavoro non va perso.
 
@@ -122,6 +130,14 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 | voyzSESSION PRO | Manuale                                                                                                     | Cmd+Shift+/         |
 | voyzSESSION PRO | Mostra il registro nel Finder                                                                |                     |
 | voyzSESSION PRO | Esci da pegelWERK voyzSESSION PRO                                                                           | Cmd+Q               |
+| File | Nuovo progetto vuoto | Cmd+N |
+| File | Nuovo progetto con traccia voce, Nuovo da modello ([capitolo 15](#k15)) |  |
+| File | Apri progetto... | Cmd+O |
+| File | Recenti |  |
+| File | Salva | Cmd+S |
+| File | Salva con nome... | Cmd+Shift+S |
+| File | Torna alla versione salvata, Torna a un backup ([capitolo 15](#k15)) |  |
+| File | Salva l'attuale come modello... ([capitolo 15](#k15)) |  |
 | File            | Importa AAF... ([sezione 3.5](#k3-5))                                                                       |                     |
 | File | Importa progetto Hindenburg... ([sezione 3.5](#k3-5)) | |
 | File            | Reconform... ([sezione 6.13](#k6-13))                                                                       |                     |
@@ -152,7 +168,7 @@ A sinistra inserisci **START**, **FINE** e **LUNGHEZZA** dell'intervallo. A dest
 
 Il menu Modifica è descritto nella [sezione 6.4](#k6-4).
 
-Nuovo progetto, Apri, Salva, Torna alla versione salvata, Backup e Modelli si trovano nel pulsante **FILE** della barra superiore, non nel menu File.
+Nuovo progetto, Apri, Salva, Torna alla versione salvata, Backup e Modelli si trovano nel pulsante **FILE** della barra superiore e nel menu File.
 
 ## 3 Primi passi
 

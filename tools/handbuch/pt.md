@@ -51,7 +51,15 @@ Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não começa a
 
 Se tiver uma chave de licença, no primeiro arranque clique em **Ou cole a chave de licença do e-mail de compra...** em **Já tem uma licença?** (a ligação do e-mail de compra abre o campo sozinha), cole-a em **Chave de licença** ou arraste o ficheiro `license.lic` para a janela e clique em **Ativar**.
 
-O Mac verifica a licença automaticamente online e precisa para isso de uma ligação à Internet pelo menos uma vez a cada 90 dias. **Verificar online** inicia a verificação de imediato. **Terminar sessão neste Mac** liberta a licença para outro Mac. **Comprar licença** leva à loja; numa subscrição, o botão chama-se **Gerir subscrição**.
+O Mac verifica a licença automaticamente online e precisa para isso de uma ligação à Internet pelo menos uma vez a cada 90 dias. Numa subscrição, tem ainda de ficar online uma vez após cada renovação, ou seja, cerca de uma vez por mês na subscrição mensal; sem ligação, a app continua a funcionar mais três dias e depois só a exportação fica bloqueada. Gravar, editar e misturar não precisam de Internet. **Verificar online** inicia a verificação de imediato. **Terminar sessão neste Mac** liberta a licença para outro Mac. **Comprar licença** leva à loja; numa subscrição, o botão chama-se **Gerir subscrição**.
+
+**Mac sem Internet:** com uma licença perpétua ou uma subscrição anual, pode ativar um Mac que nunca está ligado à Internet.
+
+1.  Na janela da licença, clique em **Este Mac não tem acesso à Internet ...** e depois em **Guardar pedido...**.
+2.  Leve o ficheiro para um computador com Internet, abra [pegelwerk.com/offline](https://pegelwerk.com/offline), escolha o ficheiro e confirme com o código que recebe por e-mail. Depois guarde o ficheiro de licença.
+3.  No Mac sem Internet, abra o ficheiro de licença com **Abrir licença...** ou arraste-o para a janela da licença.
+
+Com uma licença perpétua, o ficheiro de licença não expira. Com uma subscrição anual, é válido até ao fim do período pago; após cada renovação, obtenha um novo da mesma forma, a app avisa-o. **Libertar este Mac...** liberta a licença para outro Mac: sem Internet, a app guarda um ficheiro de libertação que envia na mesma página web. A subscrição mensal e o período de avaliação precisam de Internet.
 
 Depois de terminado o período de avaliação, a app continua a abrir projetos, reproduzir e gravar; guardar e exportar ficam bloqueados até iniciar sessão ou ativar uma licença. O mesmo acontece se o Mac não tiver conseguido verificar a licença online a tempo. Se uma subscrição tiver expirado, só a exportação fica bloqueada; guardar continua a ser possível. A cópia de recuperação continua em todos os casos, pelo que o seu trabalho não se perde.
 
@@ -122,6 +130,14 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 | voyzSESSION PRO | Manual                                                                                                                 | Cmd+Shift+/         |
 | voyzSESSION PRO | Mostrar o registo no Finder                                                                  |                     |
 | voyzSESSION PRO | Sair de pegelWERK voyzSESSION PRO                                                                                      | Cmd+Q               |
+| Ficheiro | Novo projeto vazio | Cmd+N |
+| Ficheiro | Novo projeto com faixa de voz, Novo a partir de modelo ([capítulo 15](#k15)) |  |
+| Ficheiro | Abrir projeto... | Cmd+O |
+| Ficheiro | Recentes |  |
+| Ficheiro | Guardar | Cmd+S |
+| Ficheiro | Guardar como... | Cmd+Shift+S |
+| Ficheiro | Reverter para a versão guardada, Reverter para uma cópia de segurança ([capítulo 15](#k15)) |  |
+| Ficheiro | Guardar atual como modelo... ([capítulo 15](#k15)) |  |
 | Ficheiro        | Importar AAF... ([secção 3.5](#k3-5))                                                                                  |                     |
 | Ficheiro | Importar projeto Hindenburg... ([secção 3.5](#k3-5)) | |
 | Ficheiro        | Reconform... ([secção 6.13](#k6-13))                                                                                   |                     |
@@ -152,7 +168,7 @@ A barra de navegação é mostrada e ocultada através de Visualização \> Barr
 
 O menu Editar é descrito na [secção 6.4](#k6-4).
 
-Novo projeto, Abrir, Guardar, Reverter para a versão guardada, cópias de segurança e Modelos estão no botão **FICHEIRO** da barra superior, não no menu Ficheiro.
+Novo projeto, Abrir, Guardar, Reverter para a versão guardada, cópias de segurança e Modelos estão no botão **FICHEIRO** da barra superior e no menu Ficheiro.
 
 ## 3 Primeiros passos
 

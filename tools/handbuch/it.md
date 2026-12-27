@@ -1232,7 +1232,7 @@ Automazione del mute: in **TOUCH** il tasto Mute funziona come un pulsante momen
 
 Nell'intestazione della traccia commuti la vista tra forma d'onda e Volume. Alt+clic commuta tutte le tracce. Nella vista Volume vedi la curva e puoi impostare, spostare ed eliminare punti (selezionali e premi Canc). Anche il ducking di AUTO MIX è visibile qui come curva.
 
-I gruppi, i bus AUX e il master possono mostrare ciascuno una propria corsia sotto le tracce. Per impostazione predefinita queste corsie sono nascoste. Il pulsante **ELENCO** sopra le intestazioni delle tracce apre un menu in cui mostri o nascondi ogni corsia singolarmente. La scelta viene salvata nel progetto. In modalità Manual nella corsia modifichi la curva del volume oppure, con **Scegli parametro ...**, un parametro di un plug-in sul bus. In modalità Assist la corsia mostra soltanto la curva del volume. Un asterisco dopo il nome indica che il bus contiene automazione. Una corsia nascosta continua ad agire. **Mostra tutto** le mostra tutte.
+I gruppi, i bus AUX e il master possono mostrare ciascuno una propria corsia sotto le tracce. Per impostazione predefinita queste corsie sono nascoste. Il pulsante **BUS** sopra le intestazioni delle tracce apre un menu in cui mostri o nascondi ogni corsia singolarmente. La scelta viene salvata nel progetto. In modalità Manual nella corsia modifichi la curva del volume oppure, con **Scegli parametro ...**, un parametro di un plug-in sul bus. In modalità Assist la corsia mostra soltanto la curva del volume. Un asterisco dopo il nome indica che il bus contiene automazione. Una corsia nascosta continua ad agire. **Mostra tutto** le mostra tutte.
 
 Le modalità di automazione vengono salvate con il progetto.
 
@@ -1426,7 +1426,7 @@ La traccia deve essere attiva e udibile, quindi non in mute, e il solo sulle alt
 
 ### 12.12 Andamento della loudness
 
-L'andamento della loudness mostra, come corsia propria “LOUDNESS” sotto le tracce e le corsie dei bus, quanto è forte nel tempo il mix renderizzato. Lo attivi e disattivi con Vista \> **Andamento della loudness** o nel menu del pulsante **ELENCO** della timeline. L'impostazione resta dopo un riavvio.
+L'andamento della loudness mostra, come corsia propria “LOUDNESS” sotto le tracce e le corsie dei bus, quanto è forte nel tempo il mix renderizzato. Lo attivi e disattivi con Vista \> **Andamento della loudness**; per impostazione predefinita è visibile. L'impostazione resta dopo un riavvio.
 
 - Viene misurato il mix che scrive l'esportazione, non l'ascolto in corso. Prima del primo **AUTO MIX** o della prima esportazione e dopo ogni modifica che rende superato il mix, la corsia è grigia e mostra “AUTO MIX o l'esportazione misurano il mix”.
 - La linea blu è la loudness momentanea (Momentary, 400 ms), quella bianca la loudness a breve termine (Short-Term, 3 s), misurate ogni 100 ms secondo EBU R128.

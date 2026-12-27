@@ -1232,7 +1232,7 @@ Automação de mute: em **TOUCH**, o botão Mute funciona como um botão moment�
 
 No cabeçalho da faixa alterna a visualização entre Forma de onda e Volume. Alt+clique alterna todas as faixas. Na visualização Volume vê a curva e pode criar, deslocar e eliminar pontos (selecionar e premir Delete). O ducking do AUTO MIX também está visível aqui como curva.
 
-Os grupos, os buses AUX e o master podem mostrar, por baixo das faixas, uma pista própria cada um. Por predefinição, estas pistas estão ocultas. O botão **LISTA**, por cima dos cabeçalhos das faixas, abre um menu onde mostra ou oculta cada pista individualmente. A escolha é guardada no projeto. No modo Manual, edita na pista a curva de volume ou, através de **Escolher parâmetro ...**, um parâmetro de um plug-in no bus. No modo Assist, a pista mostra apenas a curva de volume. Um asterisco a seguir ao nome indica que o bus tem automação. Uma pista oculta continua a atuar. **Mostrar tudo** mostra todas.
+Os grupos, os buses AUX e o master podem mostrar, por baixo das faixas, uma pista própria cada um. Por predefinição, estas pistas estão ocultas. O botão **BUS**, por cima dos cabeçalhos das faixas, abre um menu onde mostra ou oculta cada pista individualmente. A escolha é guardada no projeto. No modo Manual, edita na pista a curva de volume ou, através de **Escolher parâmetro ...**, um parâmetro de um plug-in no bus. No modo Assist, a pista mostra apenas a curva de volume. Um asterisco a seguir ao nome indica que o bus tem automação. Uma pista oculta continua a atuar. **Mostrar tudo** mostra todas.
 
 Os modos de automação são guardados com o projeto.
 
@@ -1426,7 +1426,7 @@ A faixa tem de estar ativa e audível, ou seja, não pode estar silenciada, e o 
 
 ### 12.12 Curva de loudness
 
-A curva de loudness mostra, como pista própria «LOUDNESS» por baixo das faixas e das pistas de bus, o volume da mistura renderizada ao longo do tempo. Liga-se e desliga-se em Visualização \> **Curva de loudness** ou no menu do botão **LISTA** da timeline. A definição mantém-se depois de reiniciar.
+A curva de loudness mostra, como pista própria «LOUDNESS» por baixo das faixas e das pistas de bus, o volume da mistura renderizada ao longo do tempo. Liga-se e desliga-se em Visualização \> **Curva de loudness**; por predefinição está visível. A definição mantém-se depois de reiniciar.
 
 - É medida a mistura que a exportação escreve, não a monitorização em curso. Antes do primeiro **AUTO MIX** ou exportação e depois de cada alteração que torne a mistura desatualizada, a pista fica cinzenta e mostra «Execute o AUTO MIX ou exporte para medir a mistura».
 - A linha azul é a loudness momentânea (Momentary, 400 ms), a branca a loudness de curto prazo (Short-Term, 3 s), medidas a cada 100 ms segundo a EBU R128.

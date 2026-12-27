@@ -1232,7 +1232,7 @@ Automatización de mute: en **TOUCH**, la tecla de mute funciona como un pulsado
 
 En la cabecera de pista cambias la vista entre forma de onda y volumen. Alt+clic cambia todas las pistas. En la vista de volumen ves la curva y puedes poner, mover y eliminar puntos (seleccionarlos y pulsar Supr). También el ducking de AUTO MIX se ve aquí como curva.
 
-Los grupos, los buses AUX y el máster pueden mostrar cada uno su propio carril bajo las pistas. De fábrica, estos carriles están ocultos. El botón **LISTA**, encima de las cabeceras de pista, abre un menú en el que muestras u ocultas cada carril por separado. Tu elección se guarda en el proyecto. En el modo Manual editas en el carril la curva de volumen o, con **Elegir parámetro ...**, un parámetro de un plug-in del bus. En el modo Assist, el carril solo muestra la curva de volumen. Una estrella detrás del nombre indica que el bus tiene automatización. Un carril oculto sigue actuando. **Mostrar todo** los muestra todos.
+Los grupos, los buses AUX y el máster pueden mostrar cada uno su propio carril bajo las pistas. De fábrica, estos carriles están ocultos. El botón **BUS**, encima de las cabeceras de pista, abre un menú en el que muestras u ocultas cada carril por separado. Tu elección se guarda en el proyecto. En el modo Manual editas en el carril la curva de volumen o, con **Elegir parámetro ...**, un parámetro de un plug-in del bus. En el modo Assist, el carril solo muestra la curva de volumen. Una estrella detrás del nombre indica que el bus tiene automatización. Un carril oculto sigue actuando. **Mostrar todo** los muestra todos.
 
 Los modos de automatización se guardan con el proyecto.
 
@@ -1426,7 +1426,7 @@ La pista tiene que estar activa y audible, es decir, no puede estar silenciada, 
 
 ### 12.12 Curva de sonoridad
 
-La curva de sonoridad muestra, como carril propio "SONORIDAD" bajo las pistas y los carriles de bus, lo fuerte que suena la mezcla renderizada a lo largo del tiempo. La activas y desactivas con Vista \> **Curva de sonoridad** o en el menú del botón **LISTA** de la línea de tiempo. El ajuste se mantiene tras reiniciar.
+La curva de sonoridad muestra, como carril propio "SONORIDAD" bajo las pistas y los carriles de bus, lo fuerte que suena la mezcla renderizada a lo largo del tiempo. La activas y desactivas con Vista \> **Curva de sonoridad**; de fábrica está visible. El ajuste se mantiene tras reiniciar.
 
 - Se mide la mezcla que escribe la exportación, no la escucha en curso. Antes del primer **AUTO MIX** o de la primera exportación, y tras cada cambio que deja la mezcla desactualizada, el carril aparece en gris y muestra "AUTO MIX o la exportación miden la mezcla".
 - La línea azul es la sonoridad momentánea (Momentary, 400 ms) y la blanca, la sonoridad a corto plazo (Short-Term, 3 s), medidas cada 100 ms según EBU R128.

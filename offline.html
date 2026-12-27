@@ -244,8 +244,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <form id="codeForm" hidden>
  <p class="card-p" id="codeSent"></p>
  <div class="form-row">
- <label class="form-label" for="code" data-i18n="label_code"></label>
- <input class="form-input code-in" type="text" id="code" required inputmode="numeric" autocomplete="one-time-code" maxlength="7">
+ <label class="form-label" for="digits" data-i18n="label_code"></label>
+ <!-- Nicht "one-time-code": Safari legt sonst staendig "Code aus Mail" unter das Feld und traegt einen alten Code ein (Nutzertest 27.12.2026). -->
+ <input class="form-input code-in" type="text" id="digits" name="digits" required inputmode="numeric" pattern="[0-9]{6}" autocomplete="off" autocorrect="off" spellcheck="false">
  </div>
  <div class="form-actions"><button class="btn btn-primary" type="submit" data-i18n="btn_license"></button>
  <button class="btn btn-secondary" type="button" id="btnMail" data-i18n="btn_mail"></button></div>
@@ -323,15 +324,15 @@ const i18n = {
  hero_eyebrow: "voyzSESSION PRO",
  hero_title: "Ohne Internet freischalten",
  hero_tagline: "Für Macs, die nicht am Netz hängen: Tausche hier die Anfragedatei gegen eine Lizenzdatei. Das geht an jedem Rechner mit Internet.",
- step1: "In voyzSESSION PRO auf dem Mac ohne Internet: Lizenzfenster öffnen, „Dieser Mac hat kein Internet“, „Anfragedatei sichern“.",
- step2: "Datei auf einem USB-Stick hierher bringen, auswählen und mit deiner E-Mail-Adresse bestätigen.",
- step3: "Lizenzdatei zurück auf den Mac bringen und im Lizenzfenster öffnen. Fertig.",
+ step1: "In voyzSESSION PRO auf dem Mac ohne Internet: Lizenzfenster öffnen, „Ohne Internet freischalten“, „Anfragedatei sichern“.",
+ step2: "Datei auf diesen Rechner übertragen, hier auswählen und mit der E-Mail-Adresse deiner Lizenz bestätigen.",
+ step3: "Lizenzdatei auf den Mac übertragen und im Lizenzfenster öffnen. Fertig.",
  drop_title: "Datei auswählen oder hierher ziehen",
  drop_hint: "Anfragedatei (.voyzrequest) oder Freigabedatei (.voyzrelease)",
  btn_other: "Andere Datei",
  sub_request: "Anfragedatei für eine Lizenz",
  sub_release: "Freigabedatei",
- label_email: "E-Mail-Adresse aus dem Kauf",
+ label_email: "E-Mail-Adresse deiner Lizenz",
  hint_email: "Wir schicken dir einen sechsstelligen Code.",
  btn_code: "Code senden",
  code_sent: "Wir haben einen Code an {email} geschickt. Er gilt 10 Minuten. Schau auch im Spam-Ordner nach.",
@@ -343,8 +344,8 @@ const i18n = {
  btn_save: "Lizenzdatei sichern",
  ok_forever: "Die Lizenzdatei für „{name}“ ist fertig. Sie läuft nicht ab.",
  ok_until: "Die Lizenzdatei für „{name}“ ist fertig. Sie gilt bis {date}.",
- next_forever: "Sichere die Datei auf einem USB-Stick und öffne sie auf dem Mac im Lizenzfenster von voyzSESSION PRO.",
- next_until: "Sichere die Datei auf einem USB-Stick und öffne sie auf dem Mac im Lizenzfenster von voyzSESSION PRO. Nach jeder Verlängerung holst du hier eine neue; die Anfragedatei kannst du dafür aufheben.",
+ next_forever: "Sichere die Datei, übertrage sie auf den Mac und öffne sie dort im Lizenzfenster von voyzSESSION PRO.",
+ next_until: "Sichere die Datei, übertrage sie auf den Mac und öffne sie dort im Lizenzfenster von voyzSESSION PRO. Nach jeder Verlängerung holst du hier eine neue; die Anfragedatei kannst du dafür aufheben.",
  ok_released: "„{name}“ ist freigegeben. Du kannst jetzt einen anderen Mac freischalten.",
  err_file: "Das ist keine Anfrage- oder Freigabedatei von voyzSESSION PRO.",
  err_is_license: "Das ist schon die Lizenzdatei. Öffne sie auf dem Mac im Lizenzfenster von voyzSESSION PRO.",
@@ -390,15 +391,15 @@ const i18n = {
  hero_eyebrow: "voyzSESSION PRO",
  hero_title: "Activate without internet",
  hero_tagline: "For Macs that are not connected: exchange the request file for a license file here, on any computer with internet.",
- step1: "In voyzSESSION PRO on the Mac without internet: open the license window, choose “This Mac has no internet access”, then “Save request file”.",
- step2: "Bring the file here on a USB stick, choose it and confirm with your e-mail address.",
- step3: "Take the license file back to the Mac and open it in the license window. Done.",
+ step1: "In voyzSESSION PRO on the Mac without internet: open the license window, choose “Activate without internet”, then “Save request file”.",
+ step2: "Transfer the file to this computer, choose it here and confirm with the e-mail address of your license.",
+ step3: "Transfer the license file to the Mac and open it in the license window. Done.",
  drop_title: "Choose a file or drop it here",
  drop_hint: "Request file (.voyzrequest) or release file (.voyzrelease)",
  btn_other: "Different file",
  sub_request: "Request file for a license",
  sub_release: "Release file",
- label_email: "E-mail address of your purchase",
+ label_email: "E-mail address of your license",
  hint_email: "We will send you a six-digit code.",
  btn_code: "Send code",
  code_sent: "We have sent a code to {email}. It is valid for 10 minutes. Please check your spam folder too.",
@@ -410,8 +411,8 @@ const i18n = {
  btn_save: "Save license file",
  ok_forever: "The license file for “{name}” is ready. It does not expire.",
  ok_until: "The license file for “{name}” is ready. It is valid until {date}.",
- next_forever: "Save the file to a USB stick and open it on the Mac in the license window of voyzSESSION PRO.",
- next_until: "Save the file to a USB stick and open it on the Mac in the license window of voyzSESSION PRO. After each renewal you get a new one here; you can keep the request file for that.",
+ next_forever: "Save the file, transfer it to the Mac and open it there in the license window of voyzSESSION PRO.",
+ next_until: "Save the file, transfer it to the Mac and open it there in the license window of voyzSESSION PRO. After each renewal you get a new one here; you can keep the request file for that.",
  ok_released: "“{name}” is released. You can now activate another Mac.",
  err_file: "This is not a request or release file from voyzSESSION PRO.",
  err_is_license: "This already is the license file. Open it on the Mac in the license window of voyzSESSION PRO.",
@@ -515,12 +516,12 @@ $('mailForm').addEventListener('submit', async (e) => {
  e.preventDefault();
  const d = await post('/v2/signin/start', { email: $('email').value.trim(), product: req.product, device_id: req.device_id, purpose: 'offline', locale: currentLang, terms_version: req.terms_version }, e.target);
  if (!d.ok) return;
- $('code').value = '';
- fillTexts(); show('codeForm'); $('code').focus();
+ $('digits').value = '';
+ fillTexts(); show('codeForm'); $('digits').focus();
 });
 $('codeForm').addEventListener('submit', async (e) => {
  e.preventDefault();
- const d = await post('/v2/offline/activate', { email: $('email').value.trim(), code: $('code').value.replace(/\D/g, ''), request: req }, e.target);
+ const d = await post('/v2/offline/activate', { email: $('email').value.trim(), code: $('digits').value, request: req }, e.target);
  if (d.ok) { license = d; show('done'); fillTexts(); }
  // Der Code ist verbraucht, sobald er stimmte: zurueck zur E-Mail, damit der naechste Versuch einen neuen holt.
  else if (d.reason && !['invalid_code', 'rate_limited'].includes(d.reason)) show('mailForm');
@@ -530,6 +531,7 @@ $('releaseForm').addEventListener('submit', async (e) => {
  const d = await post('/v2/deactivate', { product: req.product, device_id: req.device_id, device_secret: req.device_secret }, e.target);
  if (d.ok) { license = {}; show('done'); fillTexts(); }
 });
+$('digits').addEventListener('input', (e) => { const v = e.target.value.replace(/\D/g, '').slice(0, 6); if (v !== e.target.value) e.target.value = v; });
 $('btnMail').addEventListener('click', () => { clearError(); show('mailForm'); });
 $('btnOther').addEventListener('click', () => { clearError(); req = license = null; $('file').value = ''; $('work').hidden = true; $('pick').hidden = false; });
 $('btnSave').addEventListener('click', () => {

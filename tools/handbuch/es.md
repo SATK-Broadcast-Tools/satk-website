@@ -55,8 +55,8 @@ El Mac comprueba la licencia automáticamente en línea y para ello necesita una
 
 **Mac sin Internet:** con una licencia perpetua o una suscripción anual puedes activar un Mac que nunca está conectado.
 
-1.  En la ventana de licencia, haz clic en **Este Mac no tiene acceso a Internet ...** y después en **Guardar solicitud...**.
-2.  Lleva el archivo a un ordenador con Internet, abre [pegelwerk.com/offline](https://pegelwerk.com/offline), elige el archivo y confirma con el código que recibes por correo. Después guarda el archivo de licencia.
+1.  En la ventana de licencia, haz clic en **Activar sin Internet...** y después en **Guardar solicitud...**.
+2.  Pasa el archivo a un ordenador con Internet, abre [pegelwerk.com/offline](https://pegelwerk.com/offline), elige el archivo y confirma con el código que recibes por correo. Después guarda el archivo de licencia.
 3.  En el Mac sin Internet, abre el archivo de licencia con **Abrir licencia...** o arrástralo a la ventana de licencia.
 
 Con una licencia perpetua, el archivo de licencia no caduca. Con una suscripción anual es válido hasta el final del periodo pagado; después de cada renovación, obtén uno nuevo de la misma forma, la app te lo recuerda. **Liberar este Mac...** libera la licencia para otro Mac: sin Internet, la app guarda un archivo de liberación que subes a la misma página web. La suscripción mensual y el periodo de prueba necesitan Internet.

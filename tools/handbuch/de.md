@@ -55,8 +55,8 @@ Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 
 
 **Mac ohne Internet:** Mit einer Dauerlizenz oder einem Jahresabo schalten Sie einen Mac frei, der nie am Netz hängt.
 
-1.  Klicken Sie im Lizenzfenster auf **Dieser Mac hat kein Internet ...** und dann auf **Anfragedatei sichern...**.
-2.  Bringen Sie die Datei an einen Rechner mit Internet, öffnen Sie [pegelwerk.com/offline](https://pegelwerk.com/offline), wählen Sie die Datei aus und bestätigen Sie mit dem Code, den Sie per E-Mail bekommen. Sichern Sie dann die Lizenzdatei.
+1.  Klicken Sie im Lizenzfenster auf **Ohne Internet freischalten...** und dann auf **Anfragedatei sichern...**.
+2.  Übertragen Sie die Datei auf einen Rechner mit Internet, öffnen Sie [pegelwerk.com/offline](https://pegelwerk.com/offline), wählen Sie die Datei aus und bestätigen Sie mit dem Code, den Sie per E-Mail bekommen. Sichern Sie dann die Lizenzdatei.
 3.  Öffnen Sie die Lizenzdatei auf dem Mac ohne Internet mit **Lizenzdatei öffnen...**, oder ziehen Sie sie auf das Lizenzfenster.
 
 Bei einer Dauerlizenz läuft die Lizenzdatei nicht ab. Beim Jahresabo gilt sie bis zum Ende der bezahlten Laufzeit; holen Sie nach jeder Verlängerung auf demselben Weg eine neue, die App erinnert Sie daran. Mit **Diesen Mac freigeben...** wird die Lizenz für einen anderen Mac frei: Ohne Internet sichert die App dabei eine Freigabedatei, die Sie auf derselben Webseite hochladen. Das Monatsabo und die Testphase brauchen Internet.

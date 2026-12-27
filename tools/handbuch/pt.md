@@ -55,8 +55,8 @@ O Mac verifica a licença automaticamente online e precisa para isso de uma liga
 
 **Mac sem Internet:** com uma licença perpétua ou uma subscrição anual, pode ativar um Mac que nunca está ligado à Internet.
 
-1.  Na janela da licença, clique em **Este Mac não tem acesso à Internet ...** e depois em **Guardar pedido...**.
-2.  Leve o ficheiro para um computador com Internet, abra [pegelwerk.com/offline](https://pegelwerk.com/offline), escolha o ficheiro e confirme com o código que recebe por e-mail. Depois guarde o ficheiro de licença.
+1.  Na janela da licença, clique em **Ativar sem Internet...** e depois em **Guardar pedido...**.
+2.  Transfira o ficheiro para um computador com Internet, abra [pegelwerk.com/offline](https://pegelwerk.com/offline), escolha o ficheiro e confirme com o código que recebe por e-mail. Depois guarde o ficheiro de licença.
 3.  No Mac sem Internet, abra o ficheiro de licença com **Abrir licença...** ou arraste-o para a janela da licença.
 
 Com uma licença perpétua, o ficheiro de licença não expira. Com uma subscrição anual, é válido até ao fim do período pago; após cada renovação, obtenha um novo da mesma forma, a app avisa-o. **Libertar este Mac...** liberta a licença para outro Mac: sem Internet, a app guarda um ficheiro de libertação que envia na mesma página web. A subscrição mensal e o período de avaliação precisam de Internet.

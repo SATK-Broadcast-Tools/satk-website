@@ -75,6 +75,7 @@ Os elementos da esquerda para a direita:
 |----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
 | FICHEIRO                   | Novo projeto, Abrir, Recentes, Guardar, Guardar como, Modelos ([capítulo 15](#k15))                                                           |
 | PROJETO...                 | Definições do projeto: frequência de amostragem, taxa de fotogramas, timecode inicial, perfil, estilo de mistura                              |
+| Nome do projeto com seta   | As suas **sessões**: alternar entre vários projetos ([secção 15.4](#k15-4)) |
 | VÍDEO, PROMPTER, GUIÃO     | Mostrar ou ocultar o vídeo, o prompter e o editor de guião por cima da timeline ([secção 2.2](#k2-2))                                               |
 | MIXER                      | Colocar o mixer sobre a janela principal ([secção 2.2](#k2-2))                                                                                    |
 | MEDIA                      | Mostrar e ocultar o painel multimédia                                                                                                          |
@@ -835,6 +836,7 @@ A função determina que módulos estão ligados por predefinição no modo Assi
 
 - Com «Sem função» e «Pré-mistura IT», todos os módulos estão desligados. O AUTO MIX também não liga nenhum.
 - **DES** só está ligado nas faixas de voz e de som direto; **BRTH**, só nas faixas de voz.
+- O **de-esser** pode ser ligado em qualquer faixa. Fora da voz começa com ALLROUND, porque o SINGLE VOCAL só reage às sibilantes de uma voz ([secção 9.5](#k9-5)).
 - **NR** está desligado em todas as faixas.
 
 **Mudar a função:** quando uma faixa de reprodução recebe outra função, EQ, CMP e DES assumem no modo Assist a predefinição da nova função. Um botão que tenha sido mudado à mão fica como está. Ao passar de outra função para «Sem função» ou «Pré-mistura IT», EQ, TAME, DES e CMP são sempre desligados. No modo Manual, os botões ficam como estão quando a função muda. Quando uma faixa de reprodução passa a faixa de voz ou o contrário, os módulos começam com a predefinição nos dois modos; NR, REV, inserts e sends mantêm-se.
@@ -1569,6 +1571,7 @@ As alterações têm efeito imediato.
 - **Cópia de segurança automática:** quando há alterações, a app guarda a cada 30 segundos um estado de recuperação. Depois de uma falha, propõe-no no arranque seguinte. **Restaurar** abre esse estado, **Descartar** move-o para o lixo. **Mais tarde** ou Esc deixa-o onde está, e a app volta a perguntar no arranque seguinte.
 - **Gravação interrompida:** se uma gravação em curso tiver sido interrompida por uma falha, a app indica na abertura seguinte «Gravação interrompida encontrada». **Restaurar** cria-a como take, **Descartar** põe os ficheiros no Lixo. **Mais tarde**, Esc ou fechar a janela deixam-na como está, e a app pergunta de novo na abertura seguinte.
 - **Sair:** se houver alterações não guardadas, a app pergunta se devem ser guardadas, descartadas ou se a ação deve ser cancelada. A mesma pergunta aparece em Novo e Abrir.
+- **Sessões:** o campo com o nome do projeto na barra superior abre a lista das suas sessões. Cada projeto aberto é acrescentado automaticamente, até 100 projetos. Um clique noutro projeto guarda o que está aberto e muda; com Ctrl+Tab e Ctrl+Shift+Tab passa à sessão seguinte e à anterior. Ao lado de cada projeto vê-se se está exportado, alterado desde a exportação ou ainda não exportado. **Adicionar projeto às sessões...** acrescenta um projeto, **Remover das sessões** retira-o apenas da lista; os ficheiros ficam.
 
 ### 15.5 Definições > Comandos de teclado (Alt+K)
 

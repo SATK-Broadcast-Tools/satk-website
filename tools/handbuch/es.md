@@ -75,6 +75,7 @@ Los elementos, de izquierda a derecha:
 |---|---|
 | ARCHIVO | Proyecto nuevo, abrir, usados recientemente, guardar, guardar como, plantillas ([capítulo 15](#k15)) |
 | PROYECTO... | Ajustes del proyecto: frecuencia de muestreo, velocidad de fotogramas, código de tiempo inicial, perfil, estilo de mezcla |
+| Nombre del proyecto con flecha | Sus **sesiones**: cambiar entre varios proyectos ([sección 15.4](#k15-4)) |
 | VÍDEO, PROMPTER, GUION | Mostrar u ocultar el vídeo, el prompter y el editor de guion sobre la línea de tiempo ([sección 2.2](#k2-2)) |
 | MIXER | Superponer el mezclador a la ventana principal ([sección 2.2](#k2-2)) |
 | MEDIOS | Mostrar y ocultar la bandeja de medios |
@@ -835,6 +836,7 @@ El rol determina qué módulos están activados por defecto en el modo Assist:
 
 - Con "Sin rol" y "Premezcla IT" todos los módulos están desactivados. El AUTO MIX tampoco activa ninguno.
 - **DES** solo está activado en las pistas de voz y de sonido directo; **BRTH**, solo en las pistas de voz.
+- El **de-esser** se puede activar en cualquier pista. Fuera de la voz empieza con ALLROUND, porque SINGLE VOCAL solo reacciona a las sibilantes de una voz ([sección 9.5](#k9-5)).
 - **NR** está desactivado en todas las pistas.
 
 **Cambiar el rol:** cuando una pista de reproducción recibe otro rol, EQ, CMP y DES adoptan en el modo Assist el ajuste por defecto del nuevo rol. Un botón que hayas cambiado tú se queda como está. Si pasas de otro rol a "Sin rol" o "Premezcla IT", EQ, TAME, DES y CMP se desactivan siempre. En el modo Manual los botones se quedan como están al cambiar el rol. Cuando una pista de reproducción se convierte en pista de voz o al revés, los módulos empiezan con el ajuste por defecto en ambos modos; NR, REV, los inserts y los sends se conservan.
@@ -1569,6 +1571,7 @@ Los cambios se aplican de inmediato.
 - **Copia de seguridad automática:** cuando hay cambios, la app guarda cada 30 segundos un estado de recuperación. Tras un cierre inesperado, lo ofrece en el siguiente inicio. **Restaurar** abre ese estado, **Descartar** lo mueve a la papelera. **Más tarde** o Esc lo deja donde está, y la app vuelve a preguntar en el siguiente inicio.
 - **Grabación interrumpida:** si un cierre inesperado interrumpió una grabación en curso, la próxima vez que abras el proyecto la app muestra "Se encontró una grabación interrumpida". **Restaurar** la crea como toma, **Descartar** mueve los archivos a la papelera. **Más tarde**, Esc o cerrar la ventana la dejan como está, y la app vuelve a preguntar la próxima vez que lo abras.
 - **Salir:** si hay cambios sin guardar, la app pregunta si se deben guardar, descartar o cancelar. La misma pregunta aparece con Nuevo y Abrir.
+- **Sesiones:** el campo con el nombre del proyecto en la barra superior abre la lista de sus sesiones. Cada proyecto que abre se añade por sí solo, hasta 100 proyectos. Al hacer clic en otro proyecto, se guarda el abierto y se cambia; con Ctrl+Tab y Ctrl+Mayús+Tab se pasa a la sesión siguiente y a la anterior. Junto a cada proyecto se ve si está exportado, modificado desde la exportación o aún no exportado. **Añadir proyecto a las sesiones...** añade un proyecto; **Quitar de las sesiones** solo lo quita de la lista, los archivos se conservan.
 
 ### 15.5 Ajustes > Comandos de teclado (Alt+K)
 

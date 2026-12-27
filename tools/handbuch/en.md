@@ -75,6 +75,7 @@ The elements from left to right:
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | FILE                      | New project, Open, Recent, Save, Save as, Templates ([Chapter 15](#k15))                                                                  |
 | PROJECT...                | Project settings: sample rate, frame rate, start timecode, profile, mix style                                                            |
+| Project name with arrow   | Your **Sessions**: switch between several projects ([Section 15.4](#k15-4)) |
 | VIDEO, PROMPTER, SCRIPT   | Show or hide video, prompter and Script Editor above the timeline ([Section 2.2](#k2-2))                                                   |
 | MIXER                     | Lay the mixer over the main window ([Section 2.2](#k2-2))                                                                         |
 | MEDIA                     | Show and hide the media bin                                                                                                               |
@@ -835,6 +836,7 @@ The role determines which modules are switched on by default in Assist mode:
 
 - With "No role" and "IT premix" all modules are off. The AUTO MIX does not switch any of them on either.
 - **DES** is on only on voice and production sound tracks, **BRTH** only on voice tracks.
+- You can switch on the **de-esser** on any track. On anything but speech it starts with ALLROUND, because SINGLE VOCAL only reacts to the sibilants of a voice ([Section 9.5](#k9-5)).
 - **NR** is off on every track.
 
 **Changing the role:** When a playback track gets a different role, EQ, CMP and DES take on the default setting of the new role in Assist mode. A button you have switched yourself stays as it is. If you change from another role to "No role" or "IT premix", EQ, TAME, DES and CMP are always switched off. In Manual mode the buttons stay as they are when the role changes. When a playback track becomes a voice track or the other way round, the modules start with the default setting in both modes; NR, REV, inserts and sends are kept.
@@ -1569,6 +1571,7 @@ Changes take effect immediately.
 - **Automatic backup:** When there are changes, the app saves a recovery state every 30 seconds. After a crash, it offers this state at the next start. **Restore** opens it, **Discard** moves it to the Trash. **Later** or Esc leaves it in place, and the app asks again at the next start.
 - **Interrupted recording:** If a running recording was interrupted by a crash, the app reports "Interrupted recording found" the next time it opens. **Restore** creates a take from it, **Discard** moves the files to the Trash. **Later**, Esc or closing the window leave it unchanged, and the app asks again the next time it opens.
 - **Quitting:** If there are unsaved changes, the app asks whether to save, discard or cancel. The same question appears with New and Open.
+- **Sessions:** The field with the project name in the header bar opens the list of your sessions. Every project you open is added by itself, up to 100 projects. Clicking another project saves the open one and switches; Ctrl+Tab and Ctrl+Shift+Tab go to the next and previous session. Next to each project you see whether it has been exported, changed since the export or not exported yet. **Add project to Sessions...** adds a project, **Remove from Sessions** only takes it off the list; the files stay.
 
 ### 15.5 Settings > Key commands (Alt+K)
 

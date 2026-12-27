@@ -75,6 +75,7 @@ Les éléments de gauche à droite :
 |---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
 | FICHIER                   | Nouveau projet, Ouvrir, Récents, Enregistrer, Enregistrer sous, Modèles ([chapitre 15](#k15))                                          |
 | PROJET...                 | Réglages du projet : fréquence d'échantillonnage, fréquence d'images, timecode de début, profil, style de mixage                      |
+| Nom du projet avec flèche | Vos **sessions** : passer d'un projet à l'autre ([section 15.4](#k15-4)) |
 | VIDÉO, PROMPTEUR, SCRIPT  | Afficher ou masquer la vidéo, le prompteur et l'éditeur de script au-dessus de la timeline ([section 2.2](#k2-2))                      |
 | MIXER                     | Superposer la table de mixage à la fenêtre principale ([section 2.2](#k2-2))                                                       |
 | MÉDIAS                   | Afficher ou masquer le chutier de médias                                                                                                  |
@@ -835,6 +836,7 @@ Le rôle détermine les modules activés par défaut en mode Assist :
 
 - Avec « Aucun rôle » et « Prémix IT », tous les modules sont désactivés. L'AUTO MIX n'en active aucun non plus.
 - **DES** n'est activé que sur les pistes voix et son direct, **BRTH** uniquement sur les pistes voix.
+- Vous pouvez activer le **dé-esseur** sur n'importe quelle piste. En dehors de la voix, il démarre avec ALLROUND, car SINGLE VOCAL ne réagit qu'aux sifflantes d'une voix ([section 9.5](#k9-5)).
 - **NR** est désactivé sur chaque piste.
 
 **Changer de rôle :** lorsqu'une piste hors voix reçoit un autre rôle, EQ, CMP et DES prennent en mode Assist le réglage par défaut du nouveau rôle. Une touche que vous avez vous-même commutée reste telle quelle. Si vous passez d'un autre rôle à « Aucun rôle » ou « Prémix IT », EQ, TAME, DES et CMP sont toujours désactivés. En mode Manual, les touches restent telles quelles lors d'un changement de rôle. Lorsqu'une piste hors voix devient une piste voix ou inversement, les modules repartent du réglage par défaut dans les deux modes ; NR, REV, les inserts et les sends sont conservés.
@@ -1569,6 +1571,7 @@ Les modifications prennent effet immédiatement.
 - **Sauvegarde automatique :** en cas de modifications, l'app enregistre toutes les 30 secondes un état de restauration. Après un plantage, elle propose cet état au lancement suivant. **Restaurer** l'ouvre, **Abandonner** le place dans la corbeille. **Plus tard** ou Échap le laisse en place, et l'app redemande au lancement suivant.
 - **Enregistrement interrompu :** si un enregistrement en cours a été interrompu par un plantage, l'app affiche à l'ouverture suivante « Enregistrement interrompu trouvé ». **Restaurer** le crée sous forme de take, **Abandonner** place les fichiers dans la corbeille. **Plus tard**, Esc ou la fermeture de la fenêtre les laissent en l'état, et l'app pose de nouveau la question à l'ouverture suivante.
 - **Quitter :** en cas de modifications non enregistrées, l'app demande s'il faut enregistrer, rejeter ou annuler. La même question apparaît pour Nouveau et Ouvrir.
+- **Sessions :** le champ avec le nom du projet dans la barre d'en-tête ouvre la liste de vos sessions. Chaque projet ouvert s'y ajoute de lui-même, jusqu'à 100 projets. Un clic sur un autre projet enregistre celui qui est ouvert et change de projet ; Ctrl+Tab et Ctrl+Maj+Tab mènent à la session suivante et précédente. À côté de chaque projet, vous voyez s'il est exporté, modifié depuis l'export ou pas encore exporté. **Ajouter un projet aux sessions...** ajoute un projet, **Retirer des sessions** le retire seulement de la liste ; les fichiers restent.
 
 ### 15.5 Réglages > Raccourcis clavier (Alt+K)
 

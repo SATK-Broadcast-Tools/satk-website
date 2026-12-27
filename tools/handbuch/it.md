@@ -75,6 +75,7 @@ Gli elementi da sinistra a destra:
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | FILE                      | Nuovo progetto, Apri, Recenti, Salva, Salva con nome, Modelli ([capitolo 15](#k15))                                                      |
 | PROGETTO...               | Impostazioni del progetto: frequenza di campionamento, frame rate, timecode iniziale, profilo, stile di mix                               |
+| Nome del progetto con freccia | Le Sue **sessioni**: passare da un progetto all'altro ([sezione 15.4](#k15-4)) |
 | VIDEO, PROMPTER, SCRIPT   | Mostra o nascondi video, prompter ed editor dello script sopra la timeline ([sezione 2.2](#k2-2))                                         |
 | MIXER                     | Sovrappone il mixer alla finestra principale ([sezione 2.2](#k2-2))                                                                       |
 | MEDIA                     | Mostra e nasconde l'archivio media                                                                                                       |
@@ -835,6 +836,7 @@ Il ruolo determina quali moduli sono attivi nell'impostazione predefinita in mod
 
 - Con “Nessun ruolo” e “Premix IT” tutti i moduli sono disattivati. Neanche l'AUTO MIX ne attiva alcuno.
 - **DES** è attivo solo sulle tracce voce e presa diretta, **BRTH** solo sulle tracce voce.
+- Il **de-esser** si può attivare su qualsiasi traccia. Al di fuori della voce parte con ALLROUND, perché SINGLE VOCAL reagisce solo alle sibilanti di una voce ([sezione 9.5](#k9-5)).
 - **NR** è disattivato su ogni traccia.
 
 **Cambiare ruolo:** quando una traccia contributi riceve un altro ruolo, in modalità Assist EQ, CMP e DES assumono l'impostazione predefinita del nuovo ruolo. Un tasto che hai commutato tu resta com'è. Se passi da un altro ruolo a “Nessun ruolo” o “Premix IT”, EQ, TAME, DES e CMP vengono sempre disattivati. In modalità Manual i tasti restano come sono quando cambi ruolo. Quando una traccia contributi diventa una traccia voce o viceversa, i moduli ripartono dall'impostazione predefinita in entrambe le modalità; NR, REV, insert e send vengono mantenuti.
@@ -1569,6 +1571,7 @@ Le modifiche hanno effetto subito.
 - **Salvataggio automatico:** in caso di modifiche l'app salva ogni 30 secondi uno stato di ripristino. Dopo un crash lo propone al successivo avvio. **Ripristina** apre questo stato, **Scarta** lo sposta nel Cestino. **Più tardi** o Esc lo lascia al suo posto, e l'app lo chiede di nuovo al successivo avvio.
 - **Registrazione interrotta:** se una registrazione in corso è stata interrotta da un crash, alla successiva apertura l'app segnala “Trovata registrazione interrotta”. **Ripristina** la crea come take, **Scarta** sposta i file nel Cestino. **Più tardi**, Esc o la chiusura della finestra li lasciano invariati, e l'app chiede di nuovo alla successiva apertura.
 - **Uscire:** se ci sono modifiche non salvate, l'app chiede se salvare, scartare o annullare. La stessa domanda compare con Nuovo e Apri.
+- **Sessioni:** il campo con il nome del progetto nella barra superiore apre l'elenco delle sessioni. Ogni progetto aperto si aggiunge da solo, fino a 100 progetti. Un clic su un altro progetto salva quello aperto e passa all'altro; con Ctrl+Tab e Ctrl+Maiusc+Tab si va alla sessione successiva e precedente. Accanto a ogni progetto si vede se è esportato, modificato dopo l'esportazione o non ancora esportato. **Aggiungi progetto alle sessioni...** aggiunge un progetto, **Rimuovi dalle sessioni** lo toglie solo dall'elenco; i file restano.
 
 ### 15.5 Impostazioni > Comandi da tastiera (Alt+K)
 

@@ -75,6 +75,7 @@ Die Elemente von links nach rechts:
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | DATEI                     | Neues Projekt, Öffnen, Zuletzt verwendet, Speichern, Speichern unter, Vorlagen ([Kapitel 15](#k15))                                |
 | PROJEKT...                | Projekteinstellungen: Abtastrate, Bildrate, Startzeitcode, Profil, Mischart                                                                 |
+| Projektname mit Pfeil      | Ihre **Sessions**: zwischen mehreren Projekten wechseln ([Abschnitt 15.4](#k15-4)) |
 | VIDEO, PROMPTER, SKRIPT   | Video, Prompter und Skript-Editor über der Zeitleiste ein- und ausblenden ([Abschnitt 2.2](#k2-2))                                |
 | MIXER                     | Mixer über das Hauptfenster legen ([Abschnitt 2.2](#k2-2))                                                                     |
 | MEDIA                     | Medienablage ein- und ausblenden                                                                                                   |
@@ -835,6 +836,7 @@ Die Rolle bestimmt, welche Module im Assist-Modus in der Grundeinstellung einges
 
 - Mit „Keine Rolle“ und „IT-Vormischung“ sind alle Module aus. Auch der AUTO MIX schaltet dort keines ein.
 - **DES** ist nur auf Sprecher- und O-Ton-Spuren eingeschaltet, **BRTH** nur auf Sprecherspuren.
+- Den **De-Esser** können Sie auf jeder Spur einschalten. Außerhalb von Sprache beginnt er mit ALLROUND, denn SINGLE VOCAL reagiert nur auf die Zischlaute einer Stimme ([Abschnitt 9.5](#k9-5)).
 - **NR** ist auf jeder Spur aus.
 
 **Rolle wechseln:** Bekommt eine Zuspielspur eine andere Rolle, übernehmen EQ, CMP und DES im Assist-Modus die Grundeinstellung der neuen Rolle. Eine Taste, die Sie selbst umgeschaltet haben, bleibt so. Wechseln Sie von einer anderen Rolle zu „Keine Rolle“ oder „IT-Vormischung“, gehen EQ, TAME, DES und CMP immer aus. Im Manual-Modus bleiben die Tasten beim Rollenwechsel, wie sie sind. Wird eine Zuspielspur zur Sprecherspur oder umgekehrt, beginnen die Module in beiden Modi mit der Grundeinstellung; NR, REV, Inserts und Sends bleiben erhalten.
@@ -1569,6 +1571,7 @@ Das Fenster ist in die Gruppen **AUDIOGERÄT**, **VIDEOHARDWARE**, **ROUTING**, 
 - **Automatische Sicherung:** Die App speichert bei Änderungen alle 30 Sekunden einen Wiederherstellungsstand. Nach einem Absturz bietet sie ihn beim nächsten Start an. **Wiederherstellen** öffnet diesen Stand, **Verwerfen** legt ihn in den Papierkorb. **Später** oder Esc lässt ihn liegen, und die App fragt beim nächsten Start erneut.
 - **Unterbrochene Aufnahme:** Wurde eine laufende Aufnahme durch einen Absturz unterbrochen, meldet die App beim nächsten Öffnen „Unterbrochene Aufnahme gefunden“. **Wiederherstellen** legt sie als Take an, **Verwerfen** legt die Dateien in den Papierkorb. **Später**, Esc oder das Schließen des Fensters lassen sie unverändert liegen, und die App fragt beim nächsten Öffnen erneut.
 - **Beenden:** Bei ungespeicherten Änderungen fragt die App, ob gespeichert, verworfen oder abgebrochen werden soll. Dieselbe Frage erscheint bei Neu und Öffnen.
+- **Sessions:** Das Feld mit dem Projektnamen in der Kopfleiste öffnet die Liste Ihrer Sessions. Jedes geöffnete Projekt kommt von selbst dazu, bis zu 100 Projekte. Ein Klick auf ein anderes Projekt speichert das offene und wechselt; mit Ctrl+Tab und Ctrl+Umschalt+Tab geht es zur nächsten und vorherigen Session. Neben jedem Projekt steht, ob es exportiert, seit dem Export geändert oder noch nicht exportiert ist. **Projekt zu Sessions hinzufügen...** nimmt ein Projekt auf, **Aus Sessions entfernen** nimmt es nur aus der Liste, die Dateien bleiben.
 
 ### 15.5 Einstellungen > Tastaturbefehle (Alt+K)
 

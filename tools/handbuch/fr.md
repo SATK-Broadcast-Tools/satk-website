@@ -51,7 +51,7 @@ Cochez d'abord **J'accepte le contrat de licence**. Sans cette case, ni l'essai 
 
 Si vous avez une clé de licence, au premier lancement cliquez sous **Déjà une licence ?** sur **Ou collez la clé de licence de l'e-mail d'achat...** (le lien de l'e-mail d'achat ouvre le champ de lui-même), collez-la sous **Clé de licence** ou faites glisser le fichier `license.lic` sur la fenêtre, puis cliquez sur **Activer**.
 
-Le Mac vérifie la licence automatiquement en ligne et a besoin pour cela d'une connexion Internet au moins une fois tous les 90 jours. Avec un abonnement, il doit en outre être en ligne une fois après chaque renouvellement, donc environ une fois par mois pour l'abonnement mensuel ; sans connexion, l'app continue de fonctionner trois jours, ensuite seul l'export est bloqué. L'enregistrement, le montage et le mixage ne nécessitent pas d'Internet. **Vérifier en ligne** lance la vérification immédiatement. **Déconnecter ce Mac** libère la licence pour un autre Mac. **Acheter une licence** mène à la boutique ; pour un abonnement, le bouton s'appelle **Gérer l'abonnement**.
+Le Mac vérifie la licence automatiquement en ligne et a besoin pour cela d'une connexion Internet au moins une fois tous les 90 jours. Avec un abonnement, il doit en outre être en ligne une fois après chaque renouvellement, donc environ une fois par mois pour l'abonnement mensuel ; sans connexion, l'app continue de fonctionner trois jours, ensuite seul l'export est bloqué. L'enregistrement, le montage et le mixage ne nécessitent pas d'Internet. **Vérifier en ligne** lance la vérification immédiatement. **Déconnecter ce Mac** libère la licence pour un autre Mac. Le Mac a besoin d'une connexion Internet pour cela ; si le serveur de licences est injoignable, la session reste ouverte sur ce Mac. **Acheter une licence** mène à la boutique ; pour un abonnement, le bouton s'appelle **Gérer l'abonnement**.
 
 **Mac sans Internet :** avec une licence perpétuelle ou un abonnement annuel, vous pouvez activer un Mac qui n'est jamais connecté.
 
@@ -1477,6 +1477,7 @@ voyzSESSION PRO peut envoyer l'image par un appareil vidéo de Blackmagic Design
 **Activation :** ouvrez Réglages \> Audio/vidéo... et choisissez dans la section **MATÉRIEL VIDÉO**, sous **CONTENU**, ce que l'appareil affiche. Le même choix se trouve dans le menu sous Fenêtre \> Vidéo sur \> Matériel vidéo.
 
 - **Image seule :** la vidéo en plein écran, sans incrustation. Pendant le pre-roll, le streamer défile s'il est activé ([section 4.2](#k4-2)).
+- **Image et timecode :** la vidéo en grand, avec une bande affichant le timecode en dessous. Il devient rouge pendant le pre-roll et l'enregistrement.
 - **Cabine (prompteur, image, timecode) :** la vue de la fenêtre cabine, avec le prompteur à gauche, l'image et le timecode à droite, et un cadre rouge pendant l'enregistrement.
 - **FORMAT :** le format accepté par votre moniteur. Le 1080p50 convient aux images à 25 et à 50 images par seconde. Pour des images à 23,976 ou 24 images par seconde, choisissez le format de même fréquence, sinon des images se répètent de façon irrégulière.
 - **DÉCALAGE DE L'IMAGE :** de nombreux moniteurs affichent l'image avec un retard. Choisissez une valeur suivie de « plus tôt » jusqu'à ce que l'image et le son concordent.

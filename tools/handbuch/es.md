@@ -51,7 +51,7 @@ Marca primero **Acepto el contrato de licencia**. Sin esa casilla no se inician 
 
 Si tienes una clave de licencia, en el primer inicio haz clic en **O pega la clave de licencia del correo de compra...** bajo **¿Ya tienes una licencia?** (el enlace del correo de compra abre el campo solo), pégala en **Clave de licencia** o arrastra el archivo `license.lic` a la ventana y haz clic en **Activar**.
 
-El Mac comprueba la licencia automáticamente en línea y para ello necesita una conexión a Internet al menos una vez cada 90 días. Con una suscripción, además debe conectarse una vez después de cada renovación, es decir, aproximadamente una vez al mes con la suscripción mensual; sin conexión, la app sigue funcionando tres días más y después solo se bloquea la exportación. Grabar, editar y mezclar no requieren Internet. **Comprobar en línea** lanza la comprobación al momento. **Cerrar sesión en este Mac** libera la licencia para otro Mac. **Comprar licencia** lleva a la tienda; con una suscripción, el botón se llama **Gestionar suscripción**.
+El Mac comprueba la licencia automáticamente en línea y para ello necesita una conexión a Internet al menos una vez cada 90 días. Con una suscripción, además debe conectarse una vez después de cada renovación, es decir, aproximadamente una vez al mes con la suscripción mensual; sin conexión, la app sigue funcionando tres días más y después solo se bloquea la exportación. Grabar, editar y mezclar no requieren Internet. **Comprobar en línea** lanza la comprobación al momento. **Cerrar sesión en este Mac** libera la licencia para otro Mac. Para ello, el Mac necesita conexión a Internet; si no se puede contactar con el servidor de licencias, la sesión sigue iniciada. **Comprar licencia** lleva a la tienda; con una suscripción, el botón se llama **Gestionar suscripción**.
 
 **Mac sin Internet:** con una licencia perpetua o una suscripción anual puedes activar un Mac que nunca está conectado.
 
@@ -1477,6 +1477,7 @@ voyzSESSION PRO puede enviar la imagen por un dispositivo de vídeo de Blackmagi
 **Activación:** abre Ajustes \> Audio/vídeo... y elige en la sección **HARDWARE DE VÍDEO**, en **CONTENIDO**, qué muestra el dispositivo. La misma selección está en el menú Ventana \> Vídeo en \> Hardware de vídeo.
 
 - **Solo imagen:** el vídeo a pantalla completa, sin elementos superpuestos. Durante el pre-roll se ve el streamer si está activado ([sección 4.2](#k4-2)).
+- **Imagen y código de tiempo:** el vídeo en grande, con una franja debajo que muestra el código de tiempo. Se pone rojo durante el pre-roll y la grabación.
 - **Cabina (prompter, imagen, código de tiempo):** la vista de la ventana de cabina, con el prompter a la izquierda, la imagen con código de tiempo a la derecha y un marco rojo durante la grabación.
 - **FORMATO:** el formato que admite tu monitor. 1080p50 sirve para material de 25 y de 50 fotogramas por segundo. Con material de 23,976 o 24 fotogramas, elige el formato con la misma velocidad; de lo contrario, los fotogramas se repiten de forma irregular.
 - **DESFASE DE LA IMAGEN:** muchos monitores muestran la imagen con retardo. Elige un valor con la indicación "antes" hasta que imagen y sonido coincidan.

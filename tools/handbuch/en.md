@@ -51,7 +51,7 @@ First tick **I accept the license agreement**. Without it, neither the trial nor
 
 If you have a license key, on first launch click **Or paste the license key from your purchase e-mail ...** under **Already have a license?** (the link in the purchase email opens the field by itself), paste it under **License key** or drag the `license.lic` file onto the window, then click **Activate**.
 
-The Mac checks the license online automatically and needs an internet connection at least once every 90 days. With a subscription, it also has to go online once after each renewal, so about once a month with a monthly subscription; without a connection, the app keeps working for three more days, after that only the export is locked. Recording, editing and mixing need no internet. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
+The Mac checks the license online automatically and needs an internet connection at least once every 90 days. With a subscription, it also has to go online once after each renewal, so about once a month with a monthly subscription; without a connection, the app keeps working for three more days, after that only the export is locked. Recording, editing and mixing need no internet. **Check online** runs the check at once. **Sign out this Mac** frees the license for another Mac. The Mac needs an internet connection for this; if the license server cannot be reached, the Mac stays signed in. **Buy License** leads to the shop; with a subscription, the button is called **Manage subscription**.
 
 **Mac without internet:** With a perpetual license or a yearly subscription, you can activate a Mac that is never online.
 
@@ -829,7 +829,7 @@ Each channel strip has a grid of nine buttons. In reading order, it corresponds 
 - **Changing the order:** EQ, TAME, DES, CMP, BRTH and SAT can be dragged to another position like inserts. A blue asterisk indicates that the order has been changed. Right-click \> Standard order restores it. REPR and NR are fixed at the start, REV fixed at the end. These buttons carry a small dot.
 - A gray button with the hint "Manual mode only" only takes effect in Manual mode.
 
-Playback tracks (music, atmosphere, production sound and so on) have the same grid. All nine modules can be switched on on every track, also with the roles "No role" and "IT premix". On every track, SAT and REV only take effect in Manual mode. On playback tracks, REPR contains only De-Click, no De-Plosive.
+Playback tracks (music, atmosphere, production sound and so on) have the same grid. All nine modules can be used on every track, also with the roles "No role" and "IT premix". On every track, SAT and REV only take effect in Manual mode. On playback tracks, REPR contains only De-Click, no De-Plosive.
 
 The role determines which modules are switched on by default in Assist mode:
 
@@ -1127,7 +1127,7 @@ Chip bar: the sensitivity steps on with each click: **NORMAL**, **THOROUGH** (al
 
 In the **REDUCTION** group, **RANGE** sets how far each detected breath is lowered (0 to 24 dB, default 12 dB). A double-click on the control opens an input field. The **HELP** group summarizes the operation.
 
-De-breath acts where BRTH sits in the chain (standard: after the compressor). It acts during playback and export, but not during recording. The BRTH button is available on every track. In Assist mode it switches de-breath on and off; by default de-breath is on on voice tracks and off on playback tracks.
+De-breath acts where BRTH sits in the chain (standard: after the compressor). It acts during playback and export, but not during recording. The BRTH button is available on every track. In Assist mode it switches de-breath on and off; by default de-breath is switched on for voice tracks and off for playback tracks.
 
 ### 9.8 SAT: Saturate
 
@@ -1477,6 +1477,7 @@ voyzSESSION PRO can output the picture through a video device from Blackmagic De
 **Switching it on:** Open Settings \> Audio/Video... and, in the **VIDEO HARDWARE** section, choose under **CONTENT** what the device puts out. The same choice is in the menu under Window \> Video on \> Video hardware.
 
 - **Picture only:** the video filling the screen, without overlays. During the pre-roll the streamer runs along if it is switched on ([Section 4.2](#k4-2)).
+- **Picture and timecode:** the video large, with a strip showing the timecode below it. The timecode turns red during the pre-roll and while recording.
 - **Booth (prompter, picture, timecode):** the view of the booth window, with the prompter on the left, the picture with timecode on the right and a red frame during recording.
 - **FORMAT:** the format your monitor accepts. 1080p50 suits material with 25 and with 50 frames per second. For material with 23.976 or 24 frames, choose the format with the same frame rate, otherwise frames repeat unevenly.
 - **PICTURE OFFSET:** Many monitors show the picture with a delay. Choose a value marked "earlier" until picture and sound match.

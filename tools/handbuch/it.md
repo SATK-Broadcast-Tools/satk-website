@@ -51,7 +51,7 @@ Spunta prima **Accetto il contratto di licenza**. Senza questa casella non parto
 
 Se hai una chiave di licenza, al primo avvio fai clic su **Oppure incolla la chiave di licenza dall'e-mail d'acquisto...** sotto **Hai già una licenza?** (il link nell'e-mail d'acquisto apre il campo da solo), incollala in **Chiave di licenza** oppure trascina il file `license.lic` sulla finestra, poi fai clic su **Attiva**.
 
-Il Mac verifica la licenza automaticamente online e per farlo ha bisogno di una connessione a Internet almeno una volta ogni 90 giorni. Con un abbonamento deve inoltre collegarsi una volta dopo ogni rinnovo, quindi circa una volta al mese con l'abbonamento mensile; senza connessione l'app continua a funzionare per altri tre giorni, poi viene bloccata solo l'esportazione. Registrare, montare e mixare non richiedono Internet. **Verifica online** avvia subito la verifica. **Disconnetti questo Mac** libera la licenza per un altro Mac. **Acquista licenza** porta al negozio online; con un abbonamento il pulsante si chiama **Gestisci abbonamento**.
+Il Mac verifica la licenza automaticamente online e per farlo ha bisogno di una connessione a Internet almeno una volta ogni 90 giorni. Con un abbonamento deve inoltre collegarsi una volta dopo ogni rinnovo, quindi circa una volta al mese con l'abbonamento mensile; senza connessione l'app continua a funzionare per altri tre giorni, poi viene bloccata solo l'esportazione. Registrare, montare e mixare non richiedono Internet. **Verifica online** avvia subito la verifica. **Disconnetti questo Mac** libera la licenza per un altro Mac. Per farlo il Mac ha bisogno di una connessione a Internet; se il server delle licenze non è raggiungibile, l'accesso su questo Mac resta attivo. **Acquista licenza** porta al negozio online; con un abbonamento il pulsante si chiama **Gestisci abbonamento**.
 
 **Mac senza Internet:** con una licenza perpetua o un abbonamento annuale puoi attivare un Mac che non è mai collegato.
 
@@ -1477,6 +1477,7 @@ voyzSESSION PRO può inviare l'immagine tramite un dispositivo video di Blackmag
 **Attivazione:** apri Impostazioni \> Audio/video... e scegli nella sezione **HARDWARE VIDEO**, in **CONTENUTO**, che cosa mostra il dispositivo. La stessa scelta si trova nel menu Finestra \> Video su \> Hardware video.
 
 - **Solo immagine:** il video a schermo pieno, senza sovrimpressioni. Durante il pre-roll scorre lo streamer, se è attivato ([sezione 4.2](#k4-2)).
+- **Immagine e timecode:** il video in grande, con sotto una striscia che mostra il timecode. Diventa rosso durante il pre-roll e la registrazione.
 - **Cabina (prompter, immagine, timecode):** la vista della finestra cabina, con il prompter a sinistra, l'immagine con il timecode a destra e una cornice rossa durante la registrazione.
 - **FORMATO:** il formato accettato dal tuo monitor. 1080p50 va bene per materiale a 25 e a 50 fotogrammi al secondo. Con materiale a 23,976 o 24 fotogrammi scegli il formato con lo stesso frame rate, altrimenti i fotogrammi si ripetono in modo irregolare.
 - **SFASAMENTO DELL'IMMAGINE:** molti monitor mostrano l'immagine in ritardo. Scegli un valore con l'indicazione “prima” finché immagine e suono coincidono.

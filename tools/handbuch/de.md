@@ -51,7 +51,7 @@ Setzen Sie zuerst den Haken **Ich stimme dem Lizenzvertrag zu**. Ohne ihn starte
 
 Haben Sie einen Lizenzschlüssel, klicken Sie beim ersten Start unter **Schon eine Lizenz?** auf **Oder Lizenzschlüssel aus der Kaufmail einfügen...** (der Link in der Kaufmail öffnet das Feld von selbst), fügen Sie ihn unter **Lizenzschlüssel** ein oder ziehen Sie die Datei `license.lic` auf das Fenster, und klicken Sie auf **Aktivieren**.
 
-Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. Bei einem Abo muss er außerdem nach jeder Verlängerung einmal online sein, beim Monatsabo also etwa einmal im Monat; ohne Verbindung läuft die App noch drei Tage weiter, danach ist nur der Export gesperrt. Aufnehmen, Schneiden und Mischen brauchen kein Internet. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
+Der Mac prüft die Lizenz automatisch online und braucht dafür mindestens alle 90 Tage einmal eine Internetverbindung. Bei einem Abo muss er außerdem nach jeder Verlängerung einmal online sein, beim Monatsabo also etwa einmal im Monat; ohne Verbindung läuft die App noch drei Tage weiter, danach ist nur der Export gesperrt. Aufnehmen, Schneiden und Mischen brauchen kein Internet. **Online prüfen** stößt die Prüfung sofort an. **Diesen Mac abmelden** gibt die Lizenz für einen anderen Mac frei. Dafür braucht der Mac eine Internetverbindung; ist der Lizenzserver nicht erreichbar, bleibt der Mac angemeldet. **Lizenz kaufen** führt zum Shop; bei einem Abo heißt der Knopf **Abo verwalten**.
 
 **Mac ohne Internet:** Mit einer Dauerlizenz oder einem Jahresabo schalten Sie einen Mac frei, der nie am Netz hängt.
 
@@ -1477,6 +1477,7 @@ voyzSESSION PRO kann das Bild über ein Videogerät von Blackmagic Design ausgeb
 **Einschalten:** Öffnen Sie Einstellungen \> Audio/Video... und wählen Sie im Abschnitt **VIDEOHARDWARE** unter **INHALT**, was das Gerät ausgibt. Dieselbe Auswahl steht im Menü unter Fenster \> Video auf \> Videohardware.
 
 - **Nur Bild:** das Video bildfüllend, ohne Einblendungen. Im Vorlauf läuft der Streamer mit, wenn er eingeschaltet ist ([Abschnitt 4.2](#k4-2)).
+- **Bild und Timecode:** das Video groß, darunter ein Streifen mit dem Timecode. Er wird im Vorlauf und während der Aufnahme rot.
 - **Kabine (Prompter, Bild, Timecode):** die Ansicht des Kabinenfensters, links der Prompter, rechts das Bild mit Timecode, während der Aufnahme mit rotem Rahmen.
 - **FORMAT:** das Format, das Ihr Monitor annimmt. 1080p50 passt für Material mit 25 und mit 50 Bildern je Sekunde. Wählen Sie bei Material mit 23,976 oder 24 Bildern das Format mit derselben Bildrate, sonst wiederholen sich Bilder ungleichmäßig.
 - **BILDVERSATZ:** Viele Monitore zeigen das Bild verzögert. Wählen Sie einen Wert mit dem Zusatz „früher“, bis Bild und Ton zusammenpassen.

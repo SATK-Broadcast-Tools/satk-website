@@ -51,7 +51,7 @@ Marque primeiro **Aceito o contrato de licença**. Sem esta caixa não começa a
 
 Se tiver uma chave de licença, no primeiro arranque clique em **Ou cole a chave de licença do e-mail de compra...** em **Já tem uma licença?** (a ligação do e-mail de compra abre o campo sozinha), cole-a em **Chave de licença** ou arraste o ficheiro `license.lic` para a janela e clique em **Ativar**.
 
-O Mac verifica a licença automaticamente online e precisa para isso de uma ligação à Internet pelo menos uma vez a cada 90 dias. Numa subscrição, tem ainda de ficar online uma vez após cada renovação, ou seja, cerca de uma vez por mês na subscrição mensal; sem ligação, a app continua a funcionar mais três dias e depois só a exportação fica bloqueada. Gravar, editar e misturar não precisam de Internet. **Verificar online** inicia a verificação de imediato. **Terminar sessão neste Mac** liberta a licença para outro Mac. **Comprar licença** leva à loja; numa subscrição, o botão chama-se **Gerir subscrição**.
+O Mac verifica a licença automaticamente online e precisa para isso de uma ligação à Internet pelo menos uma vez a cada 90 dias. Numa subscrição, tem ainda de ficar online uma vez após cada renovação, ou seja, cerca de uma vez por mês na subscrição mensal; sem ligação, a app continua a funcionar mais três dias e depois só a exportação fica bloqueada. Gravar, editar e misturar não precisam de Internet. **Verificar online** inicia a verificação de imediato. **Terminar sessão neste Mac** liberta a licença para outro Mac. Para isso, o Mac precisa de uma ligação à Internet; se o servidor de licenças não estiver acessível, a sessão mantém-se iniciada. **Comprar licença** leva à loja; numa subscrição, o botão chama-se **Gerir subscrição**.
 
 **Mac sem Internet:** com uma licença perpétua ou uma subscrição anual, pode ativar um Mac que nunca está ligado à Internet.
 
@@ -1477,6 +1477,7 @@ O voyzSESSION PRO pode enviar a imagem através de um dispositivo de vídeo da B
 **Ativação:** abra Definições \> Áudio/vídeo... e escolha na secção **HARDWARE DE VÍDEO**, em **CONTEÚDO**, o que o dispositivo mostra. A mesma escolha está no menu Janela \> Vídeo em \> Hardware de vídeo.
 
 - **Só imagem:** o vídeo a preencher o ecrã, sem sobreposições. No pre-roll, o streamer também aparece, se estiver ligado ([secção 4.2](#k4-2)).
+- **Imagem e timecode:** o vídeo em grande, com uma tira por baixo que mostra o timecode. Fica vermelho durante o pre-roll e a gravação.
 - **Cabina (prompter, imagem, timecode):** a vista da janela da cabine, com o prompter à esquerda, a imagem com timecode à direita e uma moldura vermelha durante a gravação.
 - **FORMATO:** o formato que o seu monitor aceita. 1080p50 serve para material com 25 e com 50 fotogramas por segundo. Com material de 23,976 ou 24 fotogramas, escolha o formato com a mesma taxa; caso contrário, os fotogramas repetem-se de forma irregular.
 - **DESFASAMENTO DA IMAGEM:** muitos monitores mostram a imagem com atraso. Escolha um valor com a indicação «mais cedo» até a imagem e o som coincidirem.

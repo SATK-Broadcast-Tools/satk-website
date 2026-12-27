@@ -576,7 +576,7 @@ Ausblenden und Spurhöhe ändern nur die Ansicht und sind keine Undo-Schritte. A
 | Zum Anfang, zum Ende    | Return, Ende                                                                |
 | Spulen                  | Komma, Punkt (je 1 Sekunde)                                                 |
 
-Unter den Spuren lässt sich die Bahn **Lautheitsverlauf** einblenden, die zeigt, wie laut die fertige Mischung über die Zeit ist ([Abschnitt 12.12](#k12-12)).
+Unter den Spuren steht ab Werk die Bahn **Lautheitsverlauf**, die zeigt, wie laut die fertige Mischung über die Zeit ist ([Abschnitt 12.12](#k12-12)).
 
 ### 6.11 Medienablage
 
@@ -1232,7 +1232,7 @@ Mute-Automation: In **TOUCH** wirkt die Mute-Taste wie ein Taster und schaltet s
 
 Im Spurkopf schalten Sie die Ansicht zwischen Wellenform und Volume um. Alt+Klick schaltet alle Spuren um. In der Ansicht Volume sehen Sie die Kurve und können Punkte setzen, verschieben und löschen (auswählen und Entf drücken). Auch das Ducking des AUTO MIX ist hier als Kurve zu sehen.
 
-Im Manual-Modus haben die Gruppen, die AUX-Busse und der Master unter den Spuren je eine eigene Bahn. Dort bearbeiten Sie die Lautstärke-Kurve oder über **Parameter wählen ...** einen Parameter eines Plugins auf dem Bus. Der Knopf **BUS** über den Spurköpfen öffnet die Liste **Bus-Bahnen**, in der Sie jede Bahn ein- oder ausblenden. Ein Stern hinter dem Namen zeigt, dass der Bus Automation trägt. Eine ausgeblendete Bahn wirkt weiter. **Alle Bus-Bahnen einblenden** zeigt alle wieder an.
+Die Gruppen, die AUX-Busse und der Master können unter den Spuren je eine eigene Bahn zeigen. Ab Werk sind diese Bahnen ausgeblendet. Der Knopf **BUS** über den Spurköpfen öffnet die Liste **Bus-Bahnen**, in der Sie jede Bahn einzeln ein- oder ausblenden. Die Auswahl wird im Projekt gespeichert. Im Manual-Modus bearbeiten Sie in der Bahn die Lautstärke-Kurve oder über **Parameter wählen ...** einen Parameter eines Plugins auf dem Bus. Im Assist-Modus zeigt sie die Lautstärke-Kurve nur an. Ein Stern hinter dem Namen zeigt, dass der Bus Automation trägt. Eine ausgeblendete Bahn wirkt weiter. **Alle Bus-Bahnen einblenden** zeigt alle an.
 
 Die Automationsmodi werden mit dem Projekt gespeichert.
 

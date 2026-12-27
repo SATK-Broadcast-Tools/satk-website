@@ -576,7 +576,7 @@ Hiding and track height only change the view and are not undo steps. All four se
 | To the start, to the end| Return, End                                                                 |
 | Wind                    | Comma, period (1 second each)                                               |
 
-Below the tracks you can show the **Loudness lane**, which shows how loud the finished mix is over time ([Section 12.12](#k12-12)).
+By default the **Loudness lane** appears below the tracks. It shows how loud the finished mix is over time ([Section 12.12](#k12-12)).
 
 ### 6.11 Media bin
 
@@ -1232,7 +1232,7 @@ Mute automation: in **TOUCH** the mute button acts like a momentary button and m
 
 In the track header you switch the view between Waveform and Volume. Alt-click switches all tracks. In the Volume view you see the curve and can set, move and delete points (select and press Delete). The AUTO MIX ducking is also visible here as a curve.
 
-In Manual mode the groups, the AUX buses and the master each have a lane of their own below the tracks. There you edit the volume curve or, via **Choose parameter ...**, a parameter of a plugin on the bus. The **BUS** button above the track headers opens the **Bus lanes** list, in which you show or hide each lane. An asterisk after the name shows that the bus carries automation. A hidden lane keeps working. **Show all bus lanes** shows all of them again.
+The groups, the AUX buses and the master can each show a lane of their own below the tracks. These lanes are hidden by default. The **BUS** button above the track headers opens the **Bus lanes** list, in which you show or hide each lane individually. Your choice is saved in the project. In Manual mode you use the lane to edit the volume curve or, via **Choose parameter ...**, a parameter of a plugin on the bus. In Assist mode the lane only displays the volume curve. An asterisk after the name shows that the bus carries automation. A hidden lane keeps working. **Show all bus lanes** shows all of them.
 
 The automation modes are saved with the project.
 

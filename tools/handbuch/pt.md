@@ -576,7 +576,7 @@ Ocultar e a altura da faixa só alteram a visualização e não são passos de d
 | Para o início, para o fim    | Return, End                                                                           |
 | Bobinar                      | Vírgula, ponto (1 segundo cada)                                                       |
 
-Por baixo das faixas pode mostrar-se a pista **Curva de loudness**, que indica o volume da mistura final ao longo do tempo ([secção 12.12](#k12-12)).
+Por baixo das faixas encontra-se, por predefinição, a pista **Curva de loudness**, que indica o volume da mistura final ao longo do tempo ([secção 12.12](#k12-12)).
 
 ### 6.11 Painel multimédia
 
@@ -1232,7 +1232,7 @@ Automação de mute: em **TOUCH**, o botão Mute funciona como um botão moment�
 
 No cabeçalho da faixa alterna a visualização entre Forma de onda e Volume. Alt+clique alterna todas as faixas. Na visualização Volume vê a curva e pode criar, deslocar e eliminar pontos (selecionar e premir Delete). O ducking do AUTO MIX também está visível aqui como curva.
 
-No modo Manual, os grupos, os buses AUX e o master têm, por baixo das faixas, uma pista própria cada um. Aí edita a curva de volume ou, através de **Escolher parâmetro ...**, um parâmetro de um plug-in no bus. O botão **BUS**, por cima dos cabeçalhos das faixas, abre a lista **Pistas de bus**, onde mostra ou oculta cada pista. Um asterisco a seguir ao nome indica que o bus tem automação. Uma pista oculta continua a atuar. **Mostrar todas as pistas de bus** volta a mostrar todas.
+Os grupos, os buses AUX e o master podem mostrar, por baixo das faixas, uma pista própria cada um. Por predefinição, estas pistas estão ocultas. O botão **BUS**, por cima dos cabeçalhos das faixas, abre a lista **Pistas de bus**, onde mostra ou oculta cada pista individualmente. A escolha é guardada no projeto. No modo Manual, edita na pista a curva de volume ou, através de **Escolher parâmetro ...**, um parâmetro de um plug-in no bus. No modo Assist, a pista mostra apenas a curva de volume. Um asterisco a seguir ao nome indica que o bus tem automação. Uma pista oculta continua a atuar. **Mostrar todas as pistas de bus** mostra todas.
 
 Os modos de automação são guardados com o projeto.
 

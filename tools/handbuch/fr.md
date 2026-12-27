@@ -576,7 +576,7 @@ Masquer et la hauteur de piste ne modifient que l'affichage et ne sont pas des �
 | Au début, à la fin        | Retour, Fin                                                                              |
 | Défiler                   | Virgule, point (1 seconde chacun)                                                        |
 
-Sous les pistes, vous pouvez afficher la piste **Courbe de loudness**, qui montre l'intensité du mix final au fil du temps ([section 12.12](#k12-12)).
+Sous les pistes se trouve par défaut la piste **Courbe de loudness**, qui montre l'intensité du mix final au fil du temps ([section 12.12](#k12-12)).
 
 ### 6.11 Chutier de médias
 
@@ -1232,7 +1232,7 @@ Automation du mute : en **TOUCH**, la touche Mute agit comme un bouton poussoir 
 
 Dans l'en-tête de piste, vous basculez l'affichage entre Forme d'onde et Volume. Alt+clic bascule toutes les pistes. Dans l'affichage Volume, vous voyez la courbe et pouvez poser, déplacer et supprimer des points (sélectionner et appuyer sur Suppr). Le ducking de l'AUTO MIX y apparaît aussi sous forme de courbe.
 
-En mode Manual, les groupes, les bus AUX et le master ont chacun leur propre piste sous les pistes. Vous y modifiez la courbe de volume ou, via **Choisir un paramètre ...**, un paramètre d'un plug-in du bus. Le bouton **BUS** au-dessus des en-têtes de piste ouvre la liste **Pistes de bus**, dans laquelle vous affichez ou masquez chaque piste. Une étoile après le nom indique que le bus porte de l'automation. Une piste masquée continue d'agir. **Afficher toutes les pistes de bus** les affiche toutes à nouveau.
+Les groupes, les bus AUX et le master peuvent chacun afficher leur propre piste sous les pistes. Par défaut, ces pistes sont masquées. Le bouton **BUS** au-dessus des en-têtes de piste ouvre la liste **Pistes de bus**, dans laquelle vous affichez ou masquez chaque piste séparément. Votre choix est enregistré dans le projet. En mode Manual, vous y modifiez la courbe de volume ou, via **Choisir un paramètre ...**, un paramètre d'un plug-in du bus. En mode Assist, la piste affiche seulement la courbe de volume. Une étoile après le nom indique que le bus porte de l'automation. Une piste masquée continue d'agir. **Afficher toutes les pistes de bus** les affiche toutes.
 
 Les modes d'automation sont enregistrés avec le projet.
 

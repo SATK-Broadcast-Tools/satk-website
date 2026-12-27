@@ -576,7 +576,7 @@ Nascondere e cambiare l'altezza modificano solo la vista e non sono passi di ann
 | All'inizio, alla fine       | Return, Fine                                                                         |
 | Avvolgere                   | Virgola, punto (1 secondo ciascuno)                                                  |
 
-Sotto le tracce puoi mostrare la corsia **Andamento della loudness**, che indica quanto è forte il mix finito nel corso del tempo ([sezione 12.12](#k12-12)).
+Sotto le tracce si trova per impostazione predefinita la corsia **Andamento della loudness**, che indica quanto è forte il mix finito nel corso del tempo ([sezione 12.12](#k12-12)).
 
 ### 6.11 Archivio media
 
@@ -1232,7 +1232,7 @@ Automazione del mute: in **TOUCH** il tasto Mute funziona come un pulsante momen
 
 Nell'intestazione della traccia commuti la vista tra forma d'onda e Volume. Alt+clic commuta tutte le tracce. Nella vista Volume vedi la curva e puoi impostare, spostare ed eliminare punti (selezionali e premi Canc). Anche il ducking di AUTO MIX è visibile qui come curva.
 
-In modalità Manual i gruppi, i bus AUX e il master hanno ciascuno una propria corsia sotto le tracce. Lì modifichi la curva del volume oppure, con **Scegli parametro ...**, un parametro di un plug-in sul bus. Il pulsante **BUS** sopra le intestazioni delle tracce apre l'elenco **Corsie bus**, in cui mostri o nascondi ogni corsia. Un asterisco dopo il nome indica che il bus contiene automazione. Una corsia nascosta continua ad agire. **Mostra tutte le corsie bus** le mostra di nuovo tutte.
+I gruppi, i bus AUX e il master possono mostrare ciascuno una propria corsia sotto le tracce. Per impostazione predefinita queste corsie sono nascoste. Il pulsante **BUS** sopra le intestazioni delle tracce apre l'elenco **Corsie bus**, in cui mostri o nascondi ogni corsia singolarmente. La scelta viene salvata nel progetto. In modalità Manual nella corsia modifichi la curva del volume oppure, con **Scegli parametro ...**, un parametro di un plug-in sul bus. In modalità Assist la corsia mostra soltanto la curva del volume. Un asterisco dopo il nome indica che il bus contiene automazione. Una corsia nascosta continua ad agire. **Mostra tutte le corsie bus** le mostra tutte.
 
 Le modalità di automazione vengono salvate con il progetto.
 

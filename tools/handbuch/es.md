@@ -576,7 +576,7 @@ Ocultar y la altura de pista solo cambian la vista y no son pasos de deshacer. L
 | Al principio, al final | Return, Fin |
 | Bobinar | Coma, punto (1 segundo cada vez) |
 
-Bajo las pistas se puede mostrar el carril **Curva de sonoridad**, que muestra lo fuerte que suena la mezcla terminada a lo largo del tiempo ([sección 12.12](#k12-12)).
+Bajo las pistas aparece de fábrica el carril **Curva de sonoridad**, que muestra lo fuerte que suena la mezcla terminada a lo largo del tiempo ([sección 12.12](#k12-12)).
 
 ### 6.11 Bandeja de medios
 
@@ -1232,7 +1232,7 @@ Automatización de mute: en **TOUCH**, la tecla de mute funciona como un pulsado
 
 En la cabecera de pista cambias la vista entre forma de onda y volumen. Alt+clic cambia todas las pistas. En la vista de volumen ves la curva y puedes poner, mover y eliminar puntos (seleccionarlos y pulsar Supr). También el ducking de AUTO MIX se ve aquí como curva.
 
-En el modo Manual, los grupos, los buses AUX y el máster tienen cada uno su propio carril bajo las pistas. Allí editas la curva de volumen o, con **Elegir parámetro ...**, un parámetro de un plug-in del bus. El botón **BUS**, encima de las cabeceras de pista, abre la lista **Carriles de bus**, en la que muestras u ocultas cada carril. Una estrella detrás del nombre indica que el bus tiene automatización. Un carril oculto sigue actuando. **Mostrar todos los carriles de bus** vuelve a mostrarlos todos.
+Los grupos, los buses AUX y el máster pueden mostrar cada uno su propio carril bajo las pistas. De fábrica, estos carriles están ocultos. El botón **BUS**, encima de las cabeceras de pista, abre la lista **Carriles de bus**, en la que muestras u ocultas cada carril por separado. Tu elección se guarda en el proyecto. En el modo Manual editas en el carril la curva de volumen o, con **Elegir parámetro ...**, un parámetro de un plug-in del bus. En el modo Assist, el carril solo muestra la curva de volumen. Una estrella detrás del nombre indica que el bus tiene automatización. Un carril oculto sigue actuando. **Mostrar todos los carriles de bus** los muestra todos.
 
 Los modos de automatización se guardan con el proyecto.
 

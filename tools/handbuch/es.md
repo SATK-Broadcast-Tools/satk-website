@@ -713,8 +713,8 @@ Además, cada pista necesita un rol. El rol indica al automatismo qué hay en la
 | Efectos | FX | 4 LU más bajo | Se bajan |
 | Ambiente | AMB | 14 LU más bajo | Se baja |
 | Estadio | EST | 5 LU más bajo | Se compensan los saltos de nivel, pero la pista nunca se baja |
-| Premezcla IT | IT | sin cambios | Para una premezcla terminada procedente del montaje; se comporta como "Sin rol" |
-| Sin rol | ROL | sin cambios | Sin procesamiento |
+| Premezcla IT | IT | unos 2 LU más bajo | Para una premezcla terminada procedente del montaje; se comporta como "Sin rol" |
+| Sin rol | ROL | unos 2 LU más bajo | Se baja por debajo de la voz y el sonido directo, sin procesamiento del sonido |
 
 Las pistas nuevas tienen el rol Voz. Una pista de reproducción mono se convierte en pista de voz con la opción de menú "Voz - convertir en pista de voz". Sin pista de voz, manda el sonido directo: la música y el ambiente bajan entonces por debajo de él. Donde no suena música, el ambiente queda un poco más alto.
 
@@ -829,7 +829,15 @@ Cada channel strip tiene una cuadrícula de nueve botones. Leída en el orden de
 - **Cambiar el orden:** EQ, TAME, DES, CMP, BRTH y SAT se pueden arrastrar a otra posición como los inserts. Un asterisco azul indica que el orden se ha cambiado. Clic derecho \> Orden estándar lo restablece. REPR y NR están fijos al principio, REV fijo al final. Estos botones llevan un pequeño punto.
 - Un botón gris con el aviso "Solo en Manual" solo actúa en el modo Manual.
 
-Las pistas de reproducción (música, ambiente, sonido directo, etc.) tienen la misma cuadrícula. Con el rol "Sin rol", REPR, EQ, TAME, DES, CMP y SAT están bloqueados hasta que se elige un rol. El aviso dice "Asigna primero un rol - sin rol la pista no tiene channel strip". **NR** existe en todas las pistas, en ambos modos y también sin rol. Por defecto, NR está desactivado. BRTH todavía no existe en las pistas de reproducción. El de-esser solo actúa sobre el habla (roles Sonido directo y Voz). En las pistas de reproducción, REPR solo contiene De-Click, no De-Plosive.
+Las pistas de reproducción (música, ambiente, sonido directo, etc.) tienen la misma cuadrícula. Los nueve módulos se pueden activar en todas las pistas, también con los roles "Sin rol" y "Premezcla IT". En todas las pistas, SAT y REV solo actúan en el modo Manual. En las pistas de reproducción, REPR solo contiene De-Click, no De-Plosive.
+
+El rol determina qué módulos están activados por defecto en el modo Assist:
+
+- Con "Sin rol" y "Premezcla IT" todos los módulos están desactivados. El AUTO MIX tampoco activa ninguno.
+- **DES** solo está activado en las pistas de voz y de sonido directo; **BRTH**, solo en las pistas de voz.
+- **NR** está desactivado en todas las pistas.
+
+**Cambiar el rol:** cuando una pista de reproducción recibe otro rol, EQ, CMP y DES adoptan en el modo Assist el ajuste por defecto del nuevo rol. Un botón que hayas cambiado tú se queda como está. Si pasas de otro rol a "Sin rol" o "Premezcla IT", EQ, TAME, DES y CMP se desactivan siempre. En el modo Manual los botones se quedan como están al cambiar el rol. Cuando una pista de reproducción se convierte en pista de voz o al revés, los módulos empiezan con el ajuste por defecto en ambos modos; NR, REV, los inserts y los sends se conservan.
 
 ### 8.4 Grupos y salidas
 
@@ -1073,7 +1081,7 @@ El gráfico tiene dos partes. A la izquierda, **DETECTOR BAND** muestra la zona 
 | LOW-PASS | 2 a 20 kHz | Límite superior de la banda del detector |
 | LOOKAHEAD | 0 a 15 ms, ON u OFF | Actúa ya un instante antes de la ese |
 
-Los grupos se llaman LEVEL, DETECTOR y TIME. **TRIGGER** y **REMOVED**, arriba en el gráfico de la izquierda, reproducen la señal a la que reacciona el de-esser o lo eliminado. Durante la escucha aparece el aviso correspondiente en el gráfico. La línea de información indica la latencia vigente. En el modo Assist, RANGE se rige por la voz medida. Hay ocho presets de fábrica en las categorías Voz y Mezcla, por ejemplo "Voz masculina - banda ancha".
+Los grupos se llaman LEVEL, DETECTOR y TIME. **TRIGGER** y **REMOVED**, arriba en el gráfico de la izquierda, reproducen la señal a la que reacciona el de-esser o lo eliminado. Durante la escucha aparece el aviso correspondiente en el gráfico. La línea de información indica la latencia vigente. En el modo Assist, RANGE se rige por la voz medida en las pistas de voz y de sonido directo; en todas las demás pistas, RANGE está fijo en 2 dB. Por defecto, el de-esser solo está activado en ese modo en las pistas de voz y de sonido directo. Hay ocho presets de fábrica en las categorías Voz y Mezcla, por ejemplo "Voz masculina - banda ancha".
 
 ### 9.6 CMP: compresor
 
@@ -1119,7 +1127,7 @@ Barra de chips: la sensibilidad avanza con cada clic: **NORMAL**, **THOROUGH** (
 
 En el grupo **REDUCTION**, **RANGE** ajusta cuánto se atenúa cada respiración detectada (0 a 24 dB, valor por defecto 12 dB). Un doble clic en el control abre un campo de entrada. El grupo **HELP** resume el manejo.
 
-De-Breath actúa donde está BRTH en la cadena (estándar: detrás del compresor). Actúa en la reproducción y en la exportación, pero no durante la grabación, y solo en las pistas de voz. En el modo Assist, De-Breath está activado por defecto y se activa y desactiva con el botón BRTH.
+De-Breath actúa donde está BRTH en la cadena (estándar: detrás del compresor). Actúa en la reproducción y en la exportación, pero no durante la grabación. El botón BRTH existe en todas las pistas. En el modo Assist activa y desactiva De-Breath; por defecto está activado en las pistas de voz y desactivado en las pistas de reproducción.
 
 ### 9.8 SAT: Saturate
 

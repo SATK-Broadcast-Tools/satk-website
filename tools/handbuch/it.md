@@ -713,8 +713,8 @@ Ogni traccia ha inoltre bisogno di un ruolo. Il ruolo comunica all'automatismo c
 | Effetti                   | FX    | 4 LU più bassi             | Vengono abbassati                                                                       |
 | Ambiente                  | AMB   | 14 LU più basso            | Viene abbassato                                                                         |
 | Stadio                    | STAD  | 5 LU più basso             | I salti di livello vengono compensati, ma la traccia non viene mai abbassata            |
-| Premix IT                 | IT    | invariato                  | Per un premix già pronto proveniente dal montaggio, si comporta come “Nessun ruolo”                 |
-| Nessun ruolo              | RUOLO | invariato                  | Nessuna elaborazione                                                                    |
+| Premix IT                 | IT    | circa 2 LU più basso       | Per un premix già pronto proveniente dal montaggio, si comporta come “Nessun ruolo”                 |
+| Nessun ruolo              | RUOLO | circa 2 LU più basso       | Viene abbassata sotto la voce e la presa diretta, senza elaborazione del suono       |
 
 Le nuove tracce hanno il ruolo Voce. Una traccia contributi mono diventa traccia voce con la voce di menu “Voce - rendi questa una traccia voce”. Senza traccia voce guida la presa diretta: musica e ambiente vengono allora abbassati sotto di essa. Dove non c'è musica, l'ambiente sta un po' più alto.
 
@@ -829,7 +829,15 @@ Ogni channel strip ha una griglia di nove tasti. Nel senso di lettura corrispond
 - **Cambiare l'ordine:** EQ, TAME, DES, CMP, BRTH e SAT si possono trascinare in un'altra posizione come gli insert. Un asterisco blu indica che l'ordine è stato modificato. Clic destro \> Ordine standard lo ripristina. REPR e NR stanno fissi all'inizio, REV fisso alla fine. Questi tasti portano un piccolo punto.
 - Un tasto grigio con l'avviso “Solo in modalità Manual” agisce solo in modalità Manual.
 
-Le tracce contributi (musica, ambiente, presa diretta ecc.) hanno la stessa griglia. Con il ruolo “Nessun ruolo” REPR, EQ, TAME, DES, CMP e SAT sono bloccati finché non scegli un ruolo. L'avviso dice “Imposta prima un ruolo - senza ruolo la traccia non ha un channel strip”. **NR** esiste su ogni traccia, in entrambe le modalità e anche senza ruolo. Nell'impostazione predefinita NR è disattivato. BRTH non esiste ancora sulle tracce contributi. Il de-esser agisce solo sul parlato (ruoli presa diretta e voce). Sulle tracce contributi REPR contiene solo De-Click, non De-Plosive.
+Le tracce contributi (musica, ambiente, presa diretta ecc.) hanno la stessa griglia. Tutti e nove i moduli si possono attivare su ogni traccia, anche con i ruoli “Nessun ruolo” e “Premix IT”. Su ogni traccia SAT e REV agiscono solo in modalità Manual. Sulle tracce contributi REPR contiene solo De-Click, non De-Plosive.
+
+Il ruolo determina quali moduli sono attivi nell'impostazione predefinita in modalità Assist:
+
+- Con “Nessun ruolo” e “Premix IT” tutti i moduli sono disattivati. Neanche l'AUTO MIX ne attiva alcuno.
+- **DES** è attivo solo sulle tracce voce e presa diretta, **BRTH** solo sulle tracce voce.
+- **NR** è disattivato su ogni traccia.
+
+**Cambiare ruolo:** quando una traccia contributi riceve un altro ruolo, in modalità Assist EQ, CMP e DES assumono l'impostazione predefinita del nuovo ruolo. Un tasto che hai commutato tu resta com'è. Se passi da un altro ruolo a “Nessun ruolo” o “Premix IT”, EQ, TAME, DES e CMP vengono sempre disattivati. In modalità Manual i tasti restano come sono quando cambi ruolo. Quando una traccia contributi diventa una traccia voce o viceversa, i moduli ripartono dall'impostazione predefinita in entrambe le modalità; NR, REV, insert e send vengono mantenuti.
 
 ### 8.4 Gruppi e uscite
 
@@ -1073,7 +1081,7 @@ Il grafico ha due parti. A sinistra **DETECTOR BAND** mostra la gamma di frequen
 | LOW-PASS  | da 2 a 20 kHz             | Limite superiore della banda del rilevatore  |
 | LOOKAHEAD | da 0 a 15 ms, ON o OFF    | Interviene già poco prima della S            |
 
-I gruppi si chiamano LEVEL, DETECTOR e TIME. **TRIGGER** e **REMOVED** in alto nel grafico di sinistra riproducono il segnale a cui reagisce il de-esser o ciò che è stato rimosso. Durante l'ascolto il relativo avviso compare nel grafico. La riga informativa indica la latenza attuale. In modalità Assist RANGE si regola in base alla voce misurata. Ci sono otto preset di fabbrica nelle categorie Voce e Mix, per esempio “Voce maschile - banda larga”.
+I gruppi si chiamano LEVEL, DETECTOR e TIME. **TRIGGER** e **REMOVED** in alto nel grafico di sinistra riproducono il segnale a cui reagisce il de-esser o ciò che è stato rimosso. Durante l'ascolto il relativo avviso compare nel grafico. La riga informativa indica la latenza attuale. In modalità Assist RANGE si regola in base alla voce misurata sulle tracce voce e presa diretta; su tutte le altre tracce RANGE è fisso a 2 dB. Nell'impostazione predefinita in questa modalità il de-esser è attivo solo sulle tracce voce e presa diretta. Ci sono otto preset di fabbrica nelle categorie Voce e Mix, per esempio “Voce maschile - banda larga”.
 
 ### 9.6 CMP: Compressore
 
@@ -1119,7 +1127,7 @@ Barra dei chip: la sensibilità cambia a ogni clic: **NORMAL**, **THOROUGH** (pr
 
 Nel gruppo **REDUCTION** il controllo **RANGE** imposta di quanto viene abbassato ogni respiro rilevato (da 0 a 24 dB, impostazione predefinita 12 dB). Un doppio clic sul controllo apre un campo di inserimento. Il gruppo **HELP** riassume l'uso.
 
-De-Breath agisce nel punto della catena in cui si trova BRTH (standard: dopo il compressore). Agisce in riproduzione ed esportazione, ma non durante la registrazione, e solo sulle tracce voce. In modalità Assist De-Breath è attivo nell'impostazione predefinita e si attiva e disattiva con il tasto BRTH.
+De-Breath agisce nel punto della catena in cui si trova BRTH (standard: dopo il compressore). Agisce in riproduzione ed esportazione, ma non durante la registrazione. Il tasto BRTH esiste su ogni traccia. In modalità Assist attiva e disattiva De-Breath; nell'impostazione predefinita è attivo sulle tracce voce e disattivato sulle tracce contributi.
 
 ### 9.8 SAT: Saturate
 

@@ -713,8 +713,8 @@ Chaque piste a en outre besoin d'un rôle. Il indique à l'automatisme ce qui se
 | Effets             | FX          | 4 LU plus bas                | Abaissés                                                                              |
 | Ambiance           | AMB         | 14 LU plus bas               | Abaissée                                                                              |
 | Stade              | STADE       | 5 LU plus bas                | Les sauts de niveau sont compensés, mais la piste n'est jamais abaissée               |
-| Prémix IT          | IT          | inchangé                     | Pour un prémix déjà prêt issu du montage, se comporte comme « Aucun rôle »               |
-| Aucun rôle         | ROLE        | inchangé                     | Aucun traitement                                                                      |
+| Prémix IT          | IT          | environ 2 LU plus bas        | Pour un prémix déjà prêt issu du montage, se comporte comme « Aucun rôle »               |
+| Aucun rôle         | ROLE        | environ 2 LU plus bas        | Abaissée sous la voix et le son direct, sans traitement du son              |
 
 Les nouvelles pistes ont le rôle Voix. Une piste hors voix mono devient une piste voix avec la commande « Voix - en faire une piste voix ». Sans piste voix, c'est le son direct qui mène : la musique et l'ambiance sont alors abaissées sous lui. Là où aucune musique ne joue, l'ambiance se place un peu plus haut.
 
@@ -829,7 +829,15 @@ Chaque tranche comporte une grille de neuf touches. Dans le sens de la lecture, 
 - **Changer l'ordre :** EQ, TAME, DES, CMP, BRTH et SAT peuvent être déplacés à un autre emplacement, comme des inserts. Un astérisque bleu indique que l'ordre a été modifié. Clic droit \> Ordre standard le rétablit. REPR et NR sont fixes au début, REV est fixe à la fin. Ces touches portent un petit point.
 - Une touche grise portant la mention « Mode Manual uniquement » n'agit qu'en mode Manual.
 
-Les pistes hors voix (musique, ambiance, son direct, etc.) ont la même grille. Avec le rôle « Aucun rôle », REPR, EQ, TAME, DES, CMP et SAT sont verrouillés jusqu'au choix d'un rôle. Le message est « Définissez d'abord un rôle - sans rôle, la piste n'a pas de tranche ». **NR** existe sur chaque piste, dans les deux modes et même sans rôle. Par défaut, NR est désactivé. BRTH n'est pas encore disponible sur les pistes hors voix. Le De-Esser n'agit que sur la parole (rôles son direct et voix). Sur les pistes hors voix, REPR ne contient que le De-Click, pas le De-Plosive.
+Les pistes hors voix (musique, ambiance, son direct, etc.) ont la même grille. Les neuf modules peuvent être activés sur chaque piste, même avec les rôles « Aucun rôle » et « Prémix IT ». Sur toutes les pistes, SAT et REV n'agissent qu'en mode Manual. Sur les pistes hors voix, REPR ne contient que le De-Click, pas le De-Plosive.
+
+Le rôle détermine les modules activés par défaut en mode Assist :
+
+- Avec « Aucun rôle » et « Prémix IT », tous les modules sont désactivés. L'AUTO MIX n'en active aucun non plus.
+- **DES** n'est activé que sur les pistes voix et son direct, **BRTH** uniquement sur les pistes voix.
+- **NR** est désactivé sur chaque piste.
+
+**Changer de rôle :** lorsqu'une piste hors voix reçoit un autre rôle, EQ, CMP et DES prennent en mode Assist le réglage par défaut du nouveau rôle. Une touche que vous avez vous-même commutée reste telle quelle. Si vous passez d'un autre rôle à « Aucun rôle » ou « Prémix IT », EQ, TAME, DES et CMP sont toujours désactivés. En mode Manual, les touches restent telles quelles lors d'un changement de rôle. Lorsqu'une piste hors voix devient une piste voix ou inversement, les modules repartent du réglage par défaut dans les deux modes ; NR, REV, les inserts et les sends sont conservés.
 
 ### 8.4 Groupes et sorties
 
@@ -1073,7 +1081,7 @@ Le graphique comporte deux parties. À gauche, **DETECTOR BAND** montre la plage
 | LOW-PASS  | 2 à 20 kHz               | Limite supérieure de la bande du détecteur |
 | LOOKAHEAD | 0 à 15 ms, ON ou OFF     | Agit déjà juste avant le son S |
 
-Les groupes s'appellent LEVEL, DETECTOR et TIME. **TRIGGER** et **REMOVED** en haut du graphique de gauche lisent respectivement le signal auquel le De-Esser réagit et ce qui est retiré. Pendant l'écoute, l'indication correspondante figure dans le graphique. La ligne d'information indique la latence en vigueur. En mode Assist, RANGE s'adapte à la voix mesurée. Il existe huit presets d'usine dans les catégories Voix et Mix, par exemple « Voix masculine - large bande ».
+Les groupes s'appellent LEVEL, DETECTOR et TIME. **TRIGGER** et **REMOVED** en haut du graphique de gauche lisent respectivement le signal auquel le De-Esser réagit et ce qui est retiré. Pendant l'écoute, l'indication correspondante figure dans le graphique. La ligne d'information indique la latence en vigueur. En mode Assist, RANGE s'adapte à la voix mesurée sur les pistes voix et son direct ; sur toutes les autres pistes, RANGE est fixé à 2 dB. Par défaut, le De-Esser n'est activé dans ce mode que sur les pistes voix et son direct. Il existe huit presets d'usine dans les catégories Voix et Mix, par exemple « Voix masculine - large bande ».
 
 ### 9.6 CMP : Compresseur
 
@@ -1119,7 +1127,7 @@ Barre de puces : la sensibilité passe à la valeur suivante à chaque clic : **
 
 Dans le groupe **REDUCTION**, **RANGE** règle de combien chaque respiration détectée est abaissée (0 à 24 dB, réglage par défaut 12 dB). Un double-clic sur le réglage ouvre un champ de saisie. Le groupe **HELP** résume l'utilisation.
 
-Le De-Breath agit là où BRTH se trouve dans la chaîne (par défaut : après le compresseur). Il agit à la lecture et à l'export, mais pas pendant l'enregistrement, et uniquement sur les pistes voix. En mode Assist, le De-Breath est activé par défaut et s'active ou se désactive avec la touche BRTH.
+Le De-Breath agit là où BRTH se trouve dans la chaîne (par défaut : après le compresseur). Il agit à la lecture et à l'export, mais pas pendant l'enregistrement. La touche BRTH existe sur chaque piste. En mode Assist, elle active ou désactive le De-Breath ; par défaut, il est activé sur les pistes voix et désactivé sur les pistes hors voix.
 
 ### 9.8 SAT : Saturate
 

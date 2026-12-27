@@ -713,8 +713,8 @@ Each track also needs a role. It tells the automatic mix what is on the track. Y
 | Effects                  | FX           | 4 LU quieter                     | Lowered                                                                            |
 | Atmosphere               | ATMO         | 14 LU quieter                    | Lowered                                                                            |
 | Stadium                  | STAD         | 5 LU quieter                     | Level jumps are evened out, but the track is never lowered                         |
-| IT premix                | IT           | unchanged                        | For a finished premix from the edit, behaves like "No role"                        |
-| No role                  | ROLE         | unchanged                        | No processing                                                                      |
+| IT premix                | IT           | about 2 LU quieter               | For a finished premix from the edit, behaves like "No role"                        |
+| No role                  | ROLE         | about 2 LU quieter               | Lowered under voice and production sound, without sound processing                      |
 
 New tracks have the role Voice. A mono playback track becomes a voice track with the menu item "Voice - make this a voice track". Without a voice track, the production sound leads: music and atmosphere are then lowered under it. Where no music plays, the atmosphere sits slightly higher.
 
@@ -829,7 +829,15 @@ Each channel strip has a grid of nine buttons. In reading order, it corresponds 
 - **Changing the order:** EQ, TAME, DES, CMP, BRTH and SAT can be dragged to another position like inserts. A blue asterisk indicates that the order has been changed. Right-click \> Standard order restores it. REPR and NR are fixed at the start, REV fixed at the end. These buttons carry a small dot.
 - A gray button with the hint "Manual mode only" only takes effect in Manual mode.
 
-Playback tracks (music, atmosphere, production sound and so on) have the same grid. With the role "No role", REPR, EQ, TAME, DES, CMP and SAT are locked until a role is chosen. The hint reads "Set a role first - without a role the track has no channel strip". **NR** is available on every track, in both modes and also without a role. By default NR is off. BRTH is not yet available on playback tracks. The de-esser only acts on speech (roles production sound and voice). On playback tracks, REPR contains only De-Click, no De-Plosive.
+Playback tracks (music, atmosphere, production sound and so on) have the same grid. All nine modules can be switched on on every track, also with the roles "No role" and "IT premix". On every track, SAT and REV only take effect in Manual mode. On playback tracks, REPR contains only De-Click, no De-Plosive.
+
+The role determines which modules are switched on by default in Assist mode:
+
+- With "No role" and "IT premix" all modules are off. The AUTO MIX does not switch any of them on either.
+- **DES** is on only on voice and production sound tracks, **BRTH** only on voice tracks.
+- **NR** is off on every track.
+
+**Changing the role:** When a playback track gets a different role, EQ, CMP and DES take on the default setting of the new role in Assist mode. A button you have switched yourself stays as it is. If you change from another role to "No role" or "IT premix", EQ, TAME, DES and CMP are always switched off. In Manual mode the buttons stay as they are when the role changes. When a playback track becomes a voice track or the other way round, the modules start with the default setting in both modes; NR, REV, inserts and sends are kept.
 
 ### 8.4 Groups and outputs
 
@@ -1073,7 +1081,7 @@ The graphic has two parts. On the left, **DETECTOR BAND** shows the frequency ra
 | LOW-PASS  | 2 to 20 kHz              | Upper limit of the detector band   |
 | LOOKAHEAD | 0 to 15 ms, ON or OFF    | Acts slightly before the S sound   |
 
-The groups are called LEVEL, DETECTOR and TIME. **TRIGGER** and **REMOVED** at the top of the left graphic play the signal the de-esser reacts to, or what is removed. While you listen, the corresponding hint appears in the graphic. The info line names the latency currently in effect. In Assist mode RANGE follows the measured voice. There are eight factory presets in the categories Voice and Mix, for example "Male voice - wide band".
+The groups are called LEVEL, DETECTOR and TIME. **TRIGGER** and **REMOVED** at the top of the left graphic play the signal the de-esser reacts to, or what is removed. While you listen, the corresponding hint appears in the graphic. The info line names the latency currently in effect. In Assist mode RANGE follows the measured voice on voice and production sound tracks; on all other tracks RANGE is fixed at 2 dB. By default the de-esser is switched on in this mode only on voice and production sound tracks. There are eight factory presets in the categories Voice and Mix, for example "Male voice - wide band".
 
 ### 9.6 CMP: Compressor
 
@@ -1119,7 +1127,7 @@ Chip bar: the sensitivity steps on with each click: **NORMAL**, **THOROUGH** (al
 
 In the **REDUCTION** group, **RANGE** sets how far each detected breath is lowered (0 to 24 dB, default 12 dB). A double-click on the control opens an input field. The **HELP** group summarizes the operation.
 
-De-breath acts where BRTH sits in the chain (standard: after the compressor). It acts during playback and export, but not during recording, and only on voice tracks. In Assist mode de-breath is switched on by default and is switched on and off with the BRTH button.
+De-breath acts where BRTH sits in the chain (standard: after the compressor). It acts during playback and export, but not during recording. The BRTH button is available on every track. In Assist mode it switches de-breath on and off; by default de-breath is on on voice tracks and off on playback tracks.
 
 ### 9.8 SAT: Saturate
 

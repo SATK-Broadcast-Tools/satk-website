@@ -713,8 +713,8 @@ Cada faixa precisa ainda de uma função. Esta indica ao automatismo o que está
 | Efeitos                      | FX          | 4 LU mais baixo             | São baixados                                                                            |
 | Ambiente                     | AMB         | 14 LU mais baixo            | É baixado                                                                            |
 | Estádio                      | EST         | 5 LU mais baixo             | Os saltos de nível são equilibrados, mas a faixa nunca é baixada                     |
-| Pré-mistura IT               | IT          | inalterado                  | Para uma pré-mistura já pronta vinda da edição, comporta-se como «Sem função»                 |
-| Sem função                   | FUNC        | inalterado                  | Sem tratamento                                                                       |
+| Pré-mistura IT               | IT          | cerca de 2 LU mais baixo    | Para uma pré-mistura já pronta vinda da edição, comporta-se como «Sem função»                 |
+| Sem função                   | FUNC        | cerca de 2 LU mais baixo    | É baixada quando há voz ou som direto, sem tratamento do som             |
 
 As faixas novas têm a função Voz. Uma faixa de reprodução mono passa a faixa de voz através do item de menu «Voz - converter em faixa de voz». Sem faixa de voz, é o som direto que serve de referência: a música e o ambiente são então baixados quando ele se ouve. Onde não há música, o ambiente fica um pouco mais alto.
 
@@ -829,7 +829,15 @@ Cada channel strip tem uma grelha de nove botões. No sentido de leitura, corres
 - **Alterar a ordem:** EQ, TAME, DES, CMP, BRTH e SAT podem ser arrastados para outra posição, tal como os inserts. Um asterisco azul indica que a ordem foi alterada. Clique com o botão direito \> Ordem padrão repõe-na. REPR e NR ficam fixos no início, REV fixo no fim. Estes botões têm um pequeno ponto.
 - Um botão cinzento com a indicação «Só no Manual» só atua no modo Manual.
 
-As faixas de reprodução (música, ambiente, som direto, etc.) têm a mesma grelha. Com a função «Sem função», REPR, EQ, TAME, DES, CMP e SAT ficam bloqueados até ser escolhida uma função. A indicação diz «Defina primeiro uma função - sem função a faixa não tem channel strip». **NR** existe em todas as faixas, nos dois modos e também sem função. Por predefinição, o NR está desligado. BRTH ainda não existe nas faixas de reprodução. O de-esser só atua sobre fala (funções Som direto e Voz). Nas faixas de reprodução, REPR contém apenas De-Click, sem De-Plosive.
+As faixas de reprodução (música, ambiente, som direto, etc.) têm a mesma grelha. Os nove módulos podem ser ligados em todas as faixas, também com as funções «Sem função» e «Pré-mistura IT». Em todas as faixas, SAT e REV só atuam no modo Manual. Nas faixas de reprodução, REPR contém apenas De-Click, sem De-Plosive.
+
+A função determina que módulos estão ligados por predefinição no modo Assist:
+
+- Com «Sem função» e «Pré-mistura IT», todos os módulos estão desligados. O AUTO MIX também não liga nenhum.
+- **DES** só está ligado nas faixas de voz e de som direto; **BRTH**, só nas faixas de voz.
+- **NR** está desligado em todas as faixas.
+
+**Mudar a função:** quando uma faixa de reprodução recebe outra função, EQ, CMP e DES assumem no modo Assist a predefinição da nova função. Um botão que tenha sido mudado à mão fica como está. Ao passar de outra função para «Sem função» ou «Pré-mistura IT», EQ, TAME, DES e CMP são sempre desligados. No modo Manual, os botões ficam como estão quando a função muda. Quando uma faixa de reprodução passa a faixa de voz ou o contrário, os módulos começam com a predefinição nos dois modos; NR, REV, inserts e sends mantêm-se.
 
 ### 8.4 Grupos e saídas
 
@@ -1073,7 +1081,7 @@ O gráfico tem duas partes. À esquerda, **DETECTOR BAND** mostra a gama de freq
 | LOW-PASS  | 2 a 20 kHz                 | Limite superior da banda do detetor   |
 | LOOKAHEAD | 0 a 15 ms, ON ou OFF       | Atua já pouco antes do som de S       |
 
-Os grupos chamam-se LEVEL, DETECTOR e TIME. **TRIGGER** e **REMOVED**, em cima no gráfico da esquerda, reproduzem o sinal a que o de-esser reage ou o que foi removido. Durante a escuta, a indicação correspondente aparece no gráfico. A linha de informação indica a latência em vigor. No modo Assist, o RANGE orienta-se pela voz medida. Há oito presets de fábrica nas categorias Voz e Mistura, por exemplo «Voz masculina - banda larga».
+Os grupos chamam-se LEVEL, DETECTOR e TIME. **TRIGGER** e **REMOVED**, em cima no gráfico da esquerda, reproduzem o sinal a que o de-esser reage ou o que foi removido. Durante a escuta, a indicação correspondente aparece no gráfico. A linha de informação indica a latência em vigor. No modo Assist, o RANGE orienta-se pela voz medida nas faixas de voz e de som direto; em todas as outras faixas, o RANGE está fixo em 2 dB. Por predefinição, o de-esser só está ligado nesse modo nas faixas de voz e de som direto. Há oito presets de fábrica nas categorias Voz e Mistura, por exemplo «Voz masculina - banda larga».
 
 ### 9.6 CMP: Compressor
 
@@ -1119,7 +1127,7 @@ Barra de chips: a sensibilidade avança a cada clique: **NORMAL**, **THOROUGH** 
 
 No grupo **REDUCTION**, **RANGE** define quanto cada respiração detetada é baixada (0 a 24 dB, predefinição 12 dB). Um duplo clique no controlo abre um campo de introdução. O grupo **HELP** resume a utilização.
 
-O de-breath atua onde o BRTH está na cadeia (padrão: depois do compressor). Atua na reprodução e na exportação, mas não durante a gravação, e só em faixas de voz. No modo Assist, o de-breath está ligado na predefinição e é ligado e desligado com o botão BRTH.
+O de-breath atua onde o BRTH está na cadeia (padrão: depois do compressor). Atua na reprodução e na exportação, mas não durante a gravação. O botão BRTH existe em todas as faixas. No modo Assist, liga e desliga o de-breath; por predefinição, está ligado nas faixas de voz e desligado nas faixas de reprodução.
 
 ### 9.8 SAT: Saturate
 

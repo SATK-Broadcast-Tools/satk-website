@@ -713,8 +713,8 @@ Jede Spur braucht außerdem eine Rolle. Sie teilt der Automatik mit, was auf der
 | Effekte                  | FX     | 4 LU leiser                      | Wird abgesenkt                                                                     |
 | Atmo                     | ATMO   | 14 LU leiser                     | Wird abgesenkt                                                                     |
 | Stadion                  | STAD   | 5 LU leiser                      | Pegelsprünge werden ausgeglichen, die Spur wird aber nie abgesenkt                 |
-| IT-Vormischung           | IT     | unverändert                      | Für eine fertige Vormischung aus dem Schnitt, verhält sich wie „Keine Rolle“ |
-| Keine Rolle              | ROLLE  | unverändert                      | Keine Bearbeitung                                                                  |
+| IT-Vormischung           | IT     | etwa 2 LU leiser                 | Für eine fertige Vormischung aus dem Schnitt, verhält sich wie „Keine Rolle“ |
+| Keine Rolle              | ROLLE  | etwa 2 LU leiser                 | Wird unter Sprecher und O-Ton abgesenkt, ohne Klangbearbeitung                      |
 
 Neue Spuren haben die Rolle Sprecher. Eine Mono-Zuspielspur wird über den Menüpunkt „Sprecher - zur Sprecherspur machen“ zur Sprecherspur. Ohne Sprecherspur führt der O-Ton: Musik und Atmo werden dann unter ihm abgesenkt. Wo keine Musik spielt, liegt die Atmo etwas höher.
 
@@ -829,7 +829,15 @@ Jeder Kanalzug hat ein Raster aus neun Tasten. In Leserichtung entspricht es der
 - **Reihenfolge ändern:** EQ, TAME, DES, CMP, BRTH und SAT lassen sich wie Inserts an einen anderen Platz ziehen. Ein blaues Sternchen zeigt an, dass die Reihenfolge geändert wurde. Rechtsklick \> Standardreihenfolge stellt sie wieder her. REPR und NR stehen fest am Anfang, REV fest am Ende. Diese Tasten tragen einen kleinen Punkt.
 - Eine graue Taste mit dem Hinweis „Nur im Manual“ wirkt nur im Manual-Modus.
 
-Zuspielspuren (Musik, Atmo, O-Ton usw.) haben dasselbe Raster. Bei der Rolle „Keine Rolle“ sind REPR, EQ, TAME, DES, CMP und SAT gesperrt, bis eine Rolle gewählt ist. Der Hinweis lautet „Erst eine Rolle setzen - ohne Rolle hat die Spur keinen Kanalzug“. **NR** gibt es auf jeder Spur, in beiden Modi und auch ohne Rolle. In der Grundeinstellung ist NR aus. BRTH gibt es auf Zuspielspuren noch nicht. Der De-Esser wirkt nur auf Sprache (Rollen O-Ton und Sprecher). REPR enthält auf Zuspielspuren nur De-Click, kein De-Plosive.
+Zuspielspuren (Musik, Atmo, O-Ton usw.) haben dasselbe Raster. Alle neun Module lassen sich auf jeder Spur einschalten, auch mit den Rollen „Keine Rolle“ und „IT-Vormischung“. SAT und REV wirken auf jeder Spur nur im Manual-Modus. REPR enthält auf Zuspielspuren nur De-Click, kein De-Plosive.
+
+Die Rolle bestimmt, welche Module im Assist-Modus in der Grundeinstellung eingeschaltet sind:
+
+- Mit „Keine Rolle“ und „IT-Vormischung“ sind alle Module aus. Auch der AUTO MIX schaltet dort keines ein.
+- **DES** ist nur auf Sprecher- und O-Ton-Spuren eingeschaltet, **BRTH** nur auf Sprecherspuren.
+- **NR** ist auf jeder Spur aus.
+
+**Rolle wechseln:** Bekommt eine Zuspielspur eine andere Rolle, übernehmen EQ, CMP und DES im Assist-Modus die Grundeinstellung der neuen Rolle. Eine Taste, die Sie selbst umgeschaltet haben, bleibt so. Wechseln Sie von einer anderen Rolle zu „Keine Rolle“ oder „IT-Vormischung“, gehen EQ, TAME, DES und CMP immer aus. Im Manual-Modus bleiben die Tasten beim Rollenwechsel, wie sie sind. Wird eine Zuspielspur zur Sprecherspur oder umgekehrt, beginnen die Module in beiden Modi mit der Grundeinstellung; NR, REV, Inserts und Sends bleiben erhalten.
 
 ### 8.4 Gruppen und Ausgänge
 
@@ -1073,7 +1081,7 @@ Die Grafik hat zwei Teile. Links zeigt **DETECTOR BAND** den Frequenzbereich, au
 | LOW-PASS  | 2 bis 20 kHz             | Obere Grenze des Detektorbands     |
 | LOOKAHEAD | 0 bis 15 ms, ON oder OFF | Greift bereits kurz vor dem S-Laut |
 
-Die Gruppen heißen LEVEL, DETECTOR und TIME. **TRIGGER** und **REMOVED** oben in der linken Grafik spielen das Signal ab, auf das der De-Esser reagiert, bzw. das Entfernte. Während des Abhörens steht der jeweilige Hinweis in der Grafik. Die Infozeile nennt die Latenz, die gerade gilt. Im Assist-Modus richtet sich RANGE nach der gemessenen Stimme. Es gibt acht Werks-Presets in den Kategorien Stimme und Mischung, zum Beispiel „Männerstimme - Breitband“.
+Die Gruppen heißen LEVEL, DETECTOR und TIME. **TRIGGER** und **REMOVED** oben in der linken Grafik spielen das Signal ab, auf das der De-Esser reagiert, bzw. das Entfernte. Während des Abhörens steht der jeweilige Hinweis in der Grafik. Die Infozeile nennt die Latenz, die gerade gilt. Im Assist-Modus richtet sich RANGE auf Sprecher- und O-Ton-Spuren nach der gemessenen Stimme, auf allen anderen Spuren steht RANGE fest auf 2 dB. In der Grundeinstellung ist der De-Esser in diesem Modus nur auf Sprecher- und O-Ton-Spuren eingeschaltet. Es gibt acht Werks-Presets in den Kategorien Stimme und Mischung, zum Beispiel „Männerstimme - Breitband“.
 
 ### 9.6 CMP: Kompressor
 
@@ -1119,7 +1127,7 @@ Chipleiste: Die Empfindlichkeit schaltet mit jedem Klick weiter: **NORMAL**, **T
 
 In der Gruppe **REDUCTION** stellt **RANGE** ein, wie weit jeder erkannte Atmer abgesenkt wird (0 bis 24 dB, Grundeinstellung 12 dB). Ein Doppelklick auf den Regler öffnet ein Eingabefeld. Die Gruppe **HELP** fasst die Bedienung zusammen.
 
-De-Breath wirkt dort, wo BRTH in der Kette steht (Standard: hinter dem Kompressor). Es wirkt bei Wiedergabe und Export, aber nicht während der Aufnahme, und nur auf Sprecherspuren. Im Assist-Modus ist De-Breath in der Grundeinstellung eingeschaltet und wird mit der Taste BRTH ein- und ausgeschaltet.
+De-Breath wirkt dort, wo BRTH in der Kette steht (Standard: hinter dem Kompressor). Es wirkt bei Wiedergabe und Export, aber nicht während der Aufnahme. Die Taste BRTH gibt es auf jeder Spur. Im Assist-Modus schaltet sie De-Breath ein und aus; in der Grundeinstellung ist es auf Sprecherspuren eingeschaltet und auf Zuspielspuren ausgeschaltet.
 
 ### 9.8 SAT: Saturate
 

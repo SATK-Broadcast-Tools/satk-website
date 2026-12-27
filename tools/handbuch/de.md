@@ -1232,7 +1232,7 @@ Mute-Automation: In **TOUCH** wirkt die Mute-Taste wie ein Taster und schaltet s
 
 Im Spurkopf schalten Sie die Ansicht zwischen Wellenform und Volume um. Alt+Klick schaltet alle Spuren um. In der Ansicht Volume sehen Sie die Kurve und können Punkte setzen, verschieben und löschen (auswählen und Entf drücken). Auch das Ducking des AUTO MIX ist hier als Kurve zu sehen.
 
-Die Gruppen, die AUX-Busse und der Master können unter den Spuren je eine eigene Bahn zeigen. Ab Werk sind diese Bahnen ausgeblendet. Der Knopf **BUS** über den Spurköpfen öffnet die Liste **Bus-Bahnen**, in der Sie jede Bahn einzeln ein- oder ausblenden. Die Auswahl wird im Projekt gespeichert. Im Manual-Modus bearbeiten Sie in der Bahn die Lautstärke-Kurve oder über **Parameter wählen ...** einen Parameter eines Plugins auf dem Bus. Im Assist-Modus zeigt sie die Lautstärke-Kurve nur an. Ein Stern hinter dem Namen zeigt, dass der Bus Automation trägt. Eine ausgeblendete Bahn wirkt weiter. **Alle Bus-Bahnen einblenden** zeigt alle an.
+Die Gruppen, die AUX-Busse und der Master können unter den Spuren je eine eigene Bahn zeigen. Ab Werk sind diese Bahnen ausgeblendet. Der Knopf **LISTE** über den Spurköpfen öffnet ein Menü, in dem Sie jede Bahn einzeln ein- oder ausblenden. Die Auswahl wird im Projekt gespeichert. Im Manual-Modus bearbeiten Sie in der Bahn die Lautstärke-Kurve oder über **Parameter wählen ...** einen Parameter eines Plugins auf dem Bus. Im Assist-Modus zeigt sie die Lautstärke-Kurve nur an. Ein Stern hinter dem Namen zeigt, dass der Bus Automation trägt. Eine ausgeblendete Bahn wirkt weiter. **Alle einblenden** zeigt alle an.
 
 Die Automationsmodi werden mit dem Projekt gespeichert.
 
@@ -1426,7 +1426,7 @@ Die Spur muss aktiv und hörbar sein, darf also nicht stumm sein, und Solo auf a
 
 ### 12.12 Lautheitsverlauf
 
-Der Lautheitsverlauf zeigt als eigene Bahn „LAUTHEIT“ unter den Spuren und Bus-Bahnen, wie laut die gerenderte Mischung über die Zeit ist. Sie schalten ihn über Ansicht \> **Lautheitsverlauf** oder im Menü des Knopfs **BUS** der Zeitleiste ein und aus. Die Einstellung bleibt über einen Neustart erhalten.
+Der Lautheitsverlauf zeigt als eigene Bahn „LAUTHEIT“ unter den Spuren und Bus-Bahnen, wie laut die gerenderte Mischung über die Zeit ist. Sie schalten ihn über Ansicht \> **Lautheitsverlauf** oder im Menü des Knopfs **LISTE** der Zeitleiste ein und aus. Die Einstellung bleibt über einen Neustart erhalten.
 
 - Gemessen wird die Mischung, die der Export schreibt, nicht die laufende Abhöre. Vor dem ersten **AUTO MIX** oder Export und nach jeder Änderung, die die Mischung veraltet, ist die Bahn grau und zeigt „AUTO MIX oder Export misst die Mischung“.
 - Die blaue Linie ist die Momentan-Lautheit (Momentary, 400 ms), die weiße die Kurzzeit-Lautheit (Short-Term, 3 s), gemessen alle 100 ms nach EBU R128.

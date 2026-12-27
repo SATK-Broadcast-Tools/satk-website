@@ -1232,7 +1232,7 @@ Automation du mute : en **TOUCH**, la touche Mute agit comme un bouton poussoir 
 
 Dans l'en-tête de piste, vous basculez l'affichage entre Forme d'onde et Volume. Alt+clic bascule toutes les pistes. Dans l'affichage Volume, vous voyez la courbe et pouvez poser, déplacer et supprimer des points (sélectionner et appuyer sur Suppr). Le ducking de l'AUTO MIX y apparaît aussi sous forme de courbe.
 
-Les groupes, les bus AUX et le master peuvent chacun afficher leur propre piste sous les pistes. Par défaut, ces pistes sont masquées. Le bouton **BUS** au-dessus des en-têtes de piste ouvre la liste **Pistes de bus**, dans laquelle vous affichez ou masquez chaque piste séparément. Votre choix est enregistré dans le projet. En mode Manual, vous y modifiez la courbe de volume ou, via **Choisir un paramètre ...**, un paramètre d'un plug-in du bus. En mode Assist, la piste affiche seulement la courbe de volume. Une étoile après le nom indique que le bus porte de l'automation. Une piste masquée continue d'agir. **Afficher toutes les pistes de bus** les affiche toutes.
+Les groupes, les bus AUX et le master peuvent chacun afficher leur propre piste sous les pistes. Par défaut, ces pistes sont masquées. Le bouton **LISTE** au-dessus des en-têtes de piste ouvre un menu dans lequel vous affichez ou masquez chaque piste séparément. Votre choix est enregistré dans le projet. En mode Manual, vous y modifiez la courbe de volume ou, via **Choisir un paramètre ...**, un paramètre d'un plug-in du bus. En mode Assist, la piste affiche seulement la courbe de volume. Une étoile après le nom indique que le bus porte de l'automation. Une piste masquée continue d'agir. **Tout afficher** les affiche toutes.
 
 Les modes d'automation sont enregistrés avec le projet.
 
@@ -1426,7 +1426,7 @@ La piste doit être active et audible, donc pas en mute, et le solo doit être d
 
 ### 12.12 Courbe de loudness
 
-La courbe de loudness montre, sur une piste propre « LOUDNESS » sous les pistes et pistes de bus, l'intensité du mix rendu au fil du temps. Vous l'activez et la désactivez via Affichage \> **Courbe de loudness** ou dans le menu du bouton **BUS** de la timeline. Le réglage est conservé après un redémarrage.
+La courbe de loudness montre, sur une piste propre « LOUDNESS » sous les pistes et pistes de bus, l'intensité du mix rendu au fil du temps. Vous l'activez et la désactivez via Affichage \> **Courbe de loudness** ou dans le menu du bouton **LISTE** de la timeline. Le réglage est conservé après un redémarrage.
 
 - C'est le mix que l'export écrit qui est mesuré, pas l'écoute en cours. Avant le premier **AUTO MIX** ou export et après chaque modification qui rend le mix obsolète, la piste est grise et affiche « AUTO MIX ou l'export mesure le mix ».
 - La ligne bleue est le loudness momentané (Momentary, 400 ms), la ligne blanche le loudness à court terme (Short-Term, 3 s), mesurés toutes les 100 ms selon EBU R128.

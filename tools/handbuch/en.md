@@ -1232,7 +1232,7 @@ Mute automation: in **TOUCH** the mute button acts like a momentary button and m
 
 In the track header you switch the view between Waveform and Volume. Alt-click switches all tracks. In the Volume view you see the curve and can set, move and delete points (select and press Delete). The AUTO MIX ducking is also visible here as a curve.
 
-The groups, the AUX buses and the master can each show a lane of their own below the tracks. These lanes are hidden by default. The **BUS** button above the track headers opens the **Bus lanes** list, in which you show or hide each lane individually. Your choice is saved in the project. In Manual mode you use the lane to edit the volume curve or, via **Choose parameter ...**, a parameter of a plugin on the bus. In Assist mode the lane only displays the volume curve. An asterisk after the name shows that the bus carries automation. A hidden lane keeps working. **Show all bus lanes** shows all of them.
+The groups, the AUX buses and the master can each show a lane of their own below the tracks. These lanes are hidden by default. The **LIST** button above the track headers opens a menu in which you show or hide each lane individually. Your choice is saved in the project. In Manual mode you use the lane to edit the volume curve or, via **Choose parameter ...**, a parameter of a plugin on the bus. In Assist mode the lane only displays the volume curve. An asterisk after the name shows that the bus carries automation. A hidden lane keeps working. **Show all lanes** shows all of them.
 
 The automation modes are saved with the project.
 
@@ -1426,7 +1426,7 @@ The track must be active and audible, so it must not be muted, and solo on other
 
 ### 12.12 Loudness lane
 
-The loudness lane shows, as a lane of its own labeled "LOUDNESS" below the tracks and bus lanes, how loud the rendered mix is over time. You switch it on and off via View \> **Loudness lane** or in the menu of the timeline's **BUS** button. The setting is kept across a restart.
+The loudness lane shows, as a lane of its own labeled "LOUDNESS" below the tracks and bus lanes, how loud the rendered mix is over time. You switch it on and off via View \> **Loudness lane** or in the menu of the timeline's **LIST** button. The setting is kept across a restart.
 
 - What is measured is the mix that the export writes, not the running monitoring. Before the first **AUTO MIX** or export and after every change that makes the mix outdated, the lane is gray and shows "Run AUTO MIX or export to measure the mix".
 - The blue line is the momentary loudness (400 ms), the white one the short-term loudness (3 s), measured every 100 ms according to EBU R128.

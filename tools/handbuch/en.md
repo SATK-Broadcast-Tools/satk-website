@@ -25,7 +25,7 @@ Manual mode takes what the AUTO MIX calculated in Assist mode as its starting po
 | Storage         | SSD                                              | 5 GB free, plus space for the project material|
 | Audio           | Audio interface with microphone and headphones   | Built-in microphone or USB microphone         |
 
-On Intel Macs and with less than 16 GB of memory, the app shows a one-time hardware notice at first launch. The audio driver for remote recording requires macOS 13, the virtual camera macOS 12.3. macOS 14 meets both. On Intel Macs the app needs a processor with AVX2 and FMA. All Intel Macs for which Apple offers macOS 14 have them; on other processors the app shows a notice and does not start.
+On Intel Macs and with less than 16 GB of memory, the app shows a one-time hardware notice at first launch. The audio driver for remote recording requires macOS 13, the virtual camera macOS 12.3. macOS 14 meets both. On Intel Macs the app needs a processor with AVX2 and FMA. All Intel Macs for which Apple offers macOS 14 have them; on other processors the app shows a notice and does not start. Transcription in the Script Editor takes considerably longer on Intel Macs than on Macs with Apple silicon.
 
 ### 1.3 Installation
 
@@ -378,7 +378,7 @@ The prompter shows the script during recording and follows the voice. The Script
 
 With **LOAD SCRIPT** you open a text file in .txt, .rtf or .pdf format (PDF only with a text layer). You can also drag the file into the window or paste the text with Cmd+V.
 
-While you speak, macOS speech recognition listens and keeps the current line in step. If you scroll with the mouse wheel, following pauses for 8 seconds. If the prompter cannot follow the voice, for example because dictation is missing, it shows a notice.
+While you speak, macOS speech recognition listens and keeps the current line in step. If you scroll with the mouse wheel, following pauses for 8 seconds. If the prompter cannot follow the voice, for example because dictation is missing, it shows a notice. If dictation is switched off in macOS, macOS sends the microphone audio to Apple's servers for recognition, and the prompter follows with a delay. If it is switched on, the Mac recognizes the speech itself.
 
 | Operation                             | Function                                                                                                |
 |---------------------------------------|---------------------------------------------------------------------------------------------------------|

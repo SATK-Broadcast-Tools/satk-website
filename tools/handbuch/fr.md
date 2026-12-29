@@ -25,7 +25,7 @@ Ce que l'AUTO MIX calcule en mode Assist, le mode Manual le reprend comme point 
 | Stockage               | SSD                                                     | 5 Go libres, plus l'espace pour les fichiers du projet |
 | Audio                  | Interface audio avec micro et casque                    | Micro intégré ou micro USB                          |
 
-Sur les Mac Intel et avec moins de 16 Go de mémoire vive, l'app affiche une seule fois, au premier lancement, une remarque sur le matériel. Le pilote audio pour l'enregistrement à distance nécessite macOS 13, la caméra virtuelle macOS 12.3. Ces deux conditions sont remplies avec macOS 14. Sur les Mac Intel, l'app nécessite un processeur avec AVX2 et FMA. Tous les Mac Intel pour lesquels Apple propose macOS 14 en disposent ; sur les autres processeurs, l'app affiche un avertissement et ne démarre pas.
+Sur les Mac Intel et avec moins de 16 Go de mémoire vive, l'app affiche une seule fois, au premier lancement, une remarque sur le matériel. Le pilote audio pour l'enregistrement à distance nécessite macOS 13, la caméra virtuelle macOS 12.3. Ces deux conditions sont remplies avec macOS 14. Sur les Mac Intel, l'app nécessite un processeur avec AVX2 et FMA. Tous les Mac Intel pour lesquels Apple propose macOS 14 en disposent ; sur les autres processeurs, l'app affiche un avertissement et ne démarre pas. La transcription dans l'éditeur de script prend nettement plus de temps sur les Mac Intel que sur les Mac dotés d'une puce Apple.
 
 ### 1.3 Installation
 
@@ -378,7 +378,7 @@ Le prompteur affiche le texte à dire pendant l'enregistrement et suit la voix. 
 
 Avec **CHARGER SCRIPT**, vous ouvrez un fichier texte au format .txt, .rtf ou .pdf (PDF uniquement avec couche texte). Vous pouvez aussi faire glisser le fichier dans la fenêtre ou coller le texte avec Cmd+V.
 
-Pendant que vous parlez, la reconnaissance vocale de macOS écoute et fait suivre la ligne en cours. Si vous faites défiler avec la molette de la souris, le suivi s'interrompt pendant 8 secondes. Si le prompteur ne peut pas suivre la voix, par exemple parce que la fonction de dictée manque, il affiche une remarque.
+Pendant que vous parlez, la reconnaissance vocale de macOS écoute et fait suivre la ligne en cours. Si vous faites défiler avec la molette de la souris, le suivi s'interrompt pendant 8 secondes. Si le prompteur ne peut pas suivre la voix, par exemple parce que la fonction de dictée manque, il affiche une remarque. Si la dictée est désactivée dans macOS, macOS envoie le son du micro aux serveurs d'Apple pour la reconnaissance, et le prompteur suit avec un retard. Si elle est activée, le Mac reconnaît lui-même la parole.
 
 | Commande                              | Fonction                                                                                                  |
 |---------------------------------------|-----------------------------------------------------------------------------------------------------------|

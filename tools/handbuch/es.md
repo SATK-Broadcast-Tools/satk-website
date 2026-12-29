@@ -25,7 +25,7 @@ Lo que AUTO MIX calcula en el modo Assist, el modo Manual lo adopta como punto d
 | Almacenamiento | SSD | 5 GB libres, más espacio para el material del proyecto |
 | Audio | Interfaz de audio con micrófono y auriculares | Micrófono integrado o micrófono USB |
 
-En los Mac con Intel y con menos de 16 GB de memoria, la app muestra una sola vez, en el primer inicio, un aviso sobre el hardware. El controlador de audio para la grabación remota necesita macOS 13, y la cámara virtual, macOS 12.3. Con macOS 14 se cumplen ambos requisitos. En los Mac con Intel, la app necesita un procesador con AVX2 y FMA. Todos los Mac con Intel para los que Apple ofrece macOS 14 los tienen; con otros procesadores la app muestra un aviso y no se inicia.
+En los Mac con Intel y con menos de 16 GB de memoria, la app muestra una sola vez, en el primer inicio, un aviso sobre el hardware. El controlador de audio para la grabación remota necesita macOS 13, y la cámara virtual, macOS 12.3. Con macOS 14 se cumplen ambos requisitos. En los Mac con Intel, la app necesita un procesador con AVX2 y FMA. Todos los Mac con Intel para los que Apple ofrece macOS 14 los tienen; con otros procesadores la app muestra un aviso y no se inicia. La transcripción en el editor de guion tarda bastante más en los Mac con Intel que en los Mac con procesador de Apple.
 
 ### 1.3 Instalación
 
@@ -378,7 +378,7 @@ El prompter muestra el texto durante la grabación y sigue la voz. El editor de 
 
 Con **CARGAR GUION** abres un archivo de texto en formato .txt, .rtf o .pdf (PDF solo con capa de texto). También puedes arrastrar el archivo a la ventana o pegar el texto con Cmd+V.
 
-Mientras hablas, el reconocimiento de voz de macOS escucha y hace avanzar la línea actual. Si te desplazas con la rueda del ratón, el seguimiento se detiene durante 8 segundos. Si el prompter no puede seguir la voz, por ejemplo porque falta la función de dictado, muestra un aviso.
+Mientras hablas, el reconocimiento de voz de macOS escucha y hace avanzar la línea actual. Si te desplazas con la rueda del ratón, el seguimiento se detiene durante 8 segundos. Si el prompter no puede seguir la voz, por ejemplo porque falta la función de dictado, muestra un aviso. Si el dictado está desactivado en macOS, macOS envía el audio del micrófono a los servidores de Apple para reconocerlo, y el prompter sigue con retraso. Si está activado, el propio Mac reconoce la voz.
 
 | Manejo | Función |
 |---|---|

@@ -25,7 +25,7 @@ Was der AUTO MIX im Assist-Modus berechnet, übernimmt der Manual-Modus als Ausg
 | Speicherplatz   | SSD                                              | 5 GB frei, dazu Platz für das Projektmaterial |
 | Audio           | Audio-Interface mit Mikrofon und Kopfhörer       | Eingebautes Mikrofon oder USB-Mikrofon        |
 
-Auf Intel-Macs und bei weniger als 16 GB Arbeitsspeicher zeigt die App beim ersten Start einmalig einen Hinweis zur Hardware. Der Audiotreiber für die Fernvertonung braucht macOS 13, die virtuelle Kamera macOS 12.3. Beides ist mit macOS 14 erfüllt. Auf Intel-Macs braucht die App einen Prozessor mit AVX2 und FMA. Das haben alle Intel-Macs, für die Apple macOS 14 anbietet; auf anderen Prozessoren startet sie mit einem Hinweis nicht.
+Auf Intel-Macs und bei weniger als 16 GB Arbeitsspeicher zeigt die App beim ersten Start einmalig einen Hinweis zur Hardware. Der Audiotreiber für die Fernvertonung braucht macOS 13, die virtuelle Kamera macOS 12.3. Beides ist mit macOS 14 erfüllt. Auf Intel-Macs braucht die App einen Prozessor mit AVX2 und FMA. Das haben alle Intel-Macs, für die Apple macOS 14 anbietet; auf anderen Prozessoren startet sie mit einem Hinweis nicht. Die Transkription im Skript-Editor dauert auf Intel-Macs deutlich länger als auf Macs mit Apple-Prozessor.
 
 ### 1.3 Installation
 
@@ -378,7 +378,7 @@ Der Prompter zeigt während der Aufnahme den Sprechtext an und folgt der Stimme.
 
 Mit **SKRIPT LADEN** öffnen Sie eine Textdatei im Format .txt, .rtf oder .pdf (PDF nur mit Textebene). Sie können die Datei auch in das Fenster ziehen oder den Text mit Cmd+V einfügen.
 
-Während Sie sprechen, hört die Spracherkennung von macOS mit und führt die aktuelle Zeile nach. Wenn Sie mit dem Mausrad scrollen, setzt das Mitlaufen für 8 Sekunden aus. Kann der Prompter der Stimme nicht folgen, etwa weil die Diktierfunktion fehlt, zeigt er einen Hinweis an.
+Während Sie sprechen, hört die Spracherkennung von macOS mit und führt die aktuelle Zeile nach. Wenn Sie mit dem Mausrad scrollen, setzt das Mitlaufen für 8 Sekunden aus. Kann der Prompter der Stimme nicht folgen, etwa weil die Diktierfunktion fehlt, zeigt er einen Hinweis an. Ist die Diktierfunktion in macOS ausgeschaltet, sendet macOS den Mikrofonton zur Erkennung an die Server von Apple, und der Prompter folgt verzögert. Ist sie eingeschaltet, erkennt der Mac die Sprache selbst.
 
 | Bedienung                             | Funktion                                                                                                |
 |---------------------------------------|---------------------------------------------------------------------------------------------------------|

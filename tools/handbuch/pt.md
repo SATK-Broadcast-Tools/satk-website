@@ -25,7 +25,7 @@ O que o AUTO MIX calcula no modo Assist é assumido pelo modo Manual como ponto 
 | Espaço em disco     | SSD                                                    | 5 GB livres, mais espaço para o material do projeto |
 | Áudio               | Interface de áudio com microfone e auscultadores       | Microfone integrado ou microfone USB                |
 
-Em Macs com Intel e com menos de 16 GB de memória, a app mostra uma única vez, no primeiro arranque, uma indicação sobre o hardware. O controlador de áudio para a gravação remota precisa do macOS 13, a câmara virtual do macOS 12.3. Ambos os requisitos são cumpridos com o macOS 14. Nos Mac com Intel, a app precisa de um processador com AVX2 e FMA. Todos os Mac com Intel para os quais a Apple oferece o macOS 14 os têm; noutros processadores a app mostra um aviso e não arranca.
+Em Macs com Intel e com menos de 16 GB de memória, a app mostra uma única vez, no primeiro arranque, uma indicação sobre o hardware. O controlador de áudio para a gravação remota precisa do macOS 13, a câmara virtual do macOS 12.3. Ambos os requisitos são cumpridos com o macOS 14. Nos Mac com Intel, a app precisa de um processador com AVX2 e FMA. Todos os Mac com Intel para os quais a Apple oferece o macOS 14 os têm; noutros processadores a app mostra um aviso e não arranca. A transcrição no editor de guião demora bastante mais nos Mac com Intel do que nos Mac com processador Apple.
 
 ### 1.3 Instalação
 
@@ -378,7 +378,7 @@ O prompter mostra o texto a ler durante a gravação e segue a voz. O editor de 
 
 Com **CARREGAR GUIÃO** abre um ficheiro de texto no formato .txt, .rtf ou .pdf (PDF só com camada de texto). Também pode arrastar o ficheiro para a janela ou colar o texto com Cmd+V.
 
-Enquanto fala, o reconhecimento de fala do macOS acompanha e faz avançar a linha atual. Se fizer scroll com a roda do rato, o acompanhamento é suspenso durante 8 segundos. Se o prompter não conseguir seguir a voz, por exemplo porque falta a função de ditado, mostra uma indicação.
+Enquanto fala, o reconhecimento de fala do macOS acompanha e faz avançar a linha atual. Se fizer scroll com a roda do rato, o acompanhamento é suspenso durante 8 segundos. Se o prompter não conseguir seguir a voz, por exemplo porque falta a função de ditado, mostra uma indicação. Se o ditado estiver desligado no macOS, o macOS envia o áudio do microfone para os servidores da Apple para o reconhecimento, e o prompter segue com atraso. Se estiver ligado, o próprio Mac reconhece a fala.
 
 | Operação                              | Função                                                                                                         |
 |---------------------------------------|----------------------------------------------------------------------------------------------------------------|

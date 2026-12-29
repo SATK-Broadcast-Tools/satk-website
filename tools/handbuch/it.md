@@ -25,7 +25,7 @@ Ciò che AUTO MIX calcola in modalità Assist viene ripreso dalla modalità Manu
 | Spazio su disco   | SSD                                                | 5 GB liberi, più lo spazio per il materiale del progetto |
 | Audio             | Interfaccia audio con microfono e cuffie           | Microfono integrato o microfono USB                     |
 
-Sui Mac Intel e con meno di 16 GB di memoria l'app mostra una sola volta, al primo avvio, un avviso sull'hardware. Il driver audio per la registrazione remota richiede macOS 13, la videocamera virtuale macOS 12.3. Con macOS 14 entrambi i requisiti sono soddisfatti. Sui Mac Intel l'app richiede un processore con AVX2 e FMA. Li hanno tutti i Mac Intel per cui Apple offre macOS 14; con altri processori l'app mostra un avviso e non si avvia.
+Sui Mac Intel e con meno di 16 GB di memoria l'app mostra una sola volta, al primo avvio, un avviso sull'hardware. Il driver audio per la registrazione remota richiede macOS 13, la videocamera virtuale macOS 12.3. Con macOS 14 entrambi i requisiti sono soddisfatti. Sui Mac Intel l'app richiede un processore con AVX2 e FMA. Li hanno tutti i Mac Intel per cui Apple offre macOS 14; con altri processori l'app mostra un avviso e non si avvia. La trascrizione nell'editor dello script richiede molto più tempo sui Mac Intel che sui Mac con processore Apple.
 
 ### 1.3 Installazione
 
@@ -378,7 +378,7 @@ Durante la registrazione il prompter mostra il testo da leggere e segue la voce.
 
 Con **CARICA SCRIPT** apri un file di testo in formato .txt, .rtf o .pdf (PDF solo con livello di testo). Puoi anche trascinare il file nella finestra o incollare il testo con Cmd+V.
 
-Mentre parli, il riconoscimento vocale di macOS ascolta e fa avanzare la riga corrente. Se scorri con la rotella del mouse, l'inseguimento si sospende per 8 secondi. Se il prompter non riesce a seguire la voce, per esempio perché manca la funzione di dettatura, mostra un avviso.
+Mentre parli, il riconoscimento vocale di macOS ascolta e fa avanzare la riga corrente. Se scorri con la rotella del mouse, l'inseguimento si sospende per 8 secondi. Se il prompter non riesce a seguire la voce, per esempio perché manca la funzione di dettatura, mostra un avviso. Se la dettatura è disattivata in macOS, macOS invia l'audio del microfono ai server di Apple per il riconoscimento e il prompter segue con ritardo. Se è attivata, il Mac riconosce la voce da solo.
 
 | Comando                               | Funzione                                                                                                     |
 |---------------------------------------|--------------------------------------------------------------------------------------------------------------|

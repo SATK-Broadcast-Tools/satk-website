@@ -1441,7 +1441,7 @@ En la grabación remota, el locutor está en otro lugar y se conecta a través d
 
 ### 13.1 Configuración inicial
 
-1.  **Instalar el controlador de audio:** en Ajustes \> Audio/vídeo..., en el dispositivo de audio virtual, haz clic en **Instalar**. Después reinicia la app. Se crean dos dispositivos: voyzSESSION Send (salida de la app) y voyzSESSION Return (entrada a la app). Para quitarlo, haz clic en **Quitar** en el mismo lugar.
+1.  **Instalar el controlador de audio:** en Ajustes \> Audio/vídeo..., en el dispositivo de audio virtual, haz clic en **Instalar**. Si falta el botón aunque el controlador aún no esté instalado, macOS no ha permitido la configuración. Mueve la app a la carpeta Aplicaciones e iníciala desde allí. Después permite voyzSESSION en segundo plano en Ajustes del Sistema \> General \> Ítems de inicio y extensiones y vuelve a abrir la ventana Audio/vídeo... Puede hacer falta un administrador. Después reinicia la app. Se crean dos dispositivos: voyzSESSION Send (salida de la app) y voyzSESSION Return (entrada a la app). Para quitarlo, haz clic en **Quitar** en el mismo lugar.
 2.  **Instalar la cámara:** en el menú de la app, elige **Instalar cámara virtual...**. Para ello la app debe estar en la carpeta Aplicaciones. macOS pide una autorización en Ajustes del Sistema \> General \> Ítems de inicio y extensiones \> Extensiones de cámara. Puede que sea necesario reiniciar. **Estado de la cámara virtual...** indica si la cámara está activa. Para eliminarla: **Eliminar cámara virtual...** en el menú de la app.
 3.  En los ajustes de A/V, activa **Cámara virtual (vídeo a navegadores)**.
 

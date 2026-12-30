@@ -1441,7 +1441,7 @@ In remote recording, the voice artist is at another location and connected via a
 
 ### 13.1 One-time setup
 
-1.  **Installing the audio driver:** Settings \> Audio/Video..., there click **Install** at the virtual audio device. Then restart the app. Two devices are created: voyzSESSION Send (output from the app) and voyzSESSION Return (input into the app). To remove it again, click **Remove** in the same place.
+1.  **Installing the audio driver:** Settings \> Audio/Video..., there click **Install** at the virtual audio device. If the button is missing although the driver is not installed yet, macOS has not allowed the setup. Move the app to the Applications folder and start it from there. Then allow voyzSESSION to run in the background under System Settings \> General \> Login Items & Extensions and open the Audio/Video... window again. This may need an administrator. Then restart the app. Two devices are created: voyzSESSION Send (output from the app) and voyzSESSION Return (input into the app). To remove it again, click **Remove** in the same place.
 2.  **Installing the camera:** In the app menu, choose **Install virtual camera...**. The app must be in the Applications folder for this. macOS requires approval under System Settings \> General \> Login Items & Extensions \> Camera Extensions. A restart may be necessary. **Virtual camera status...** shows whether the camera is active. To remove it: **Remove virtual camera...** in the app menu.
 3.  In the A/V settings, switch on **Virtual camera (video to browsers)**.
 

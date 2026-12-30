@@ -1441,7 +1441,7 @@ Lors d'un enregistrement à distance, le comédien se trouve à un autre endroit
 
 ### 13.1 Configuration unique
 
-1.  **Installer le pilote audio :** Réglages \> Audio/vidéo..., puis, pour le périphérique audio virtuel, cliquer sur **Installer**. Redémarrer ensuite l'app. Deux périphériques sont créés : voyzSESSION Send (sortie de l'app) et voyzSESSION Return (entrée dans l'app). Pour le retirer, cliquer au même endroit sur **Retirer**.
+1.  **Installer le pilote audio :** Réglages \> Audio/vidéo..., puis, pour le périphérique audio virtuel, cliquer sur **Installer**. Si le bouton n'apparaît pas alors que le pilote n'est pas encore installé, macOS n'a pas autorisé la configuration. Placer l'app dans le dossier Applications et la lancer depuis cet emplacement. Autoriser ensuite voyzSESSION en arrière-plan dans Réglages Système \> Général \> Ouverture et extensions, puis rouvrir la fenêtre Audio/vidéo... Un administrateur peut être nécessaire. Redémarrer ensuite l'app. Deux périphériques sont créés : voyzSESSION Send (sortie de l'app) et voyzSESSION Return (entrée dans l'app). Pour le retirer, cliquer au même endroit sur **Retirer**.
 2.  **Installer la caméra :** dans le menu de l'app, choisir **Installer la caméra virtuelle...**. L'app doit pour cela se trouver dans le dossier Applications. macOS demande une autorisation sous Réglages Système \> Général \> Ouverture et extensions \> Extensions de caméra. Un redémarrage peut être nécessaire. **État de la caméra virtuelle...** indique si la caméra est active. Pour la supprimer : **Supprimer la caméra virtuelle...** dans le menu de l'app.
 3.  Dans les réglages A/V, activer **Caméra virtuelle (vidéo vers navigateurs)**.
 

@@ -1441,7 +1441,7 @@ Nella registrazione remota lo speaker si trova in un altro luogo ed è collegato
 
 ### 13.1 Configurazione una tantum
 
-1.  **Installare il driver audio:** Impostazioni \> Audio/video..., lì nel dispositivo audio virtuale fai clic su **Installa**. Poi riavvia l'app. Si creano due dispositivi: voyzSESSION Send (uscita dall'app) e voyzSESSION Return (ingresso nell'app). Per rimuoverlo, fai clic su **Rimuovi** nello stesso punto.
+1.  **Installare il driver audio:** Impostazioni \> Audio/video..., lì nel dispositivo audio virtuale fai clic su **Installa**. Se il pulsante manca anche se il driver non è ancora installato, macOS non ha consentito la configurazione. Sposta l'app nella cartella Applicazioni e avviala da lì. Poi consenti voyzSESSION in background in Impostazioni di Sistema \> Generali \> Elementi login ed estensioni e riapri la finestra Audio/video... Può servire un amministratore. Poi riavvia l'app. Si creano due dispositivi: voyzSESSION Send (uscita dall'app) e voyzSESSION Return (ingresso nell'app). Per rimuoverlo, fai clic su **Rimuovi** nello stesso punto.
 2.  **Installare la videocamera:** nel menu dell'app scegli **Installa videocamera virtuale...**. L'app deve trovarsi nella cartella Applicazioni. macOS richiede un'autorizzazione in Impostazioni di Sistema \> Generali \> Elementi login ed estensioni \> Estensioni per fotocamere. In alcuni casi è necessario un riavvio. **Stato videocamera virtuale...** indica se la videocamera è attiva. Per rimuoverla: **Rimuovi videocamera virtuale...** nel menu dell'app.
 3.  Nelle impostazioni A/V attiva **Videocamera virtuale (video ai browser)**.
 

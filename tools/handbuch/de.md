@@ -1441,7 +1441,7 @@ Bei der Fernvertonung sitzt der Sprecher an einem anderen Ort und ist über eine
 
 ### 13.1 Einmalige Einrichtung
 
-1.  **Audiotreiber installieren:** Einstellungen \> Audio/Video..., dort beim virtuellen Audiogerät auf **Installieren** klicken. Danach die App neu starten. Es entstehen zwei Geräte: voyzSESSION Send (Ausgang aus der App) und voyzSESSION Return (Eingang in die App). Wieder entfernen lässt er sich an derselben Stelle mit **Entfernen**.
+1.  **Audiotreiber installieren:** Einstellungen \> Audio/Video..., dort beim virtuellen Audiogerät auf **Installieren** klicken. Fehlt der Knopf, obwohl der Treiber noch nicht installiert ist, hat macOS die Einrichtung noch nicht erlaubt. Legen Sie die App in den Ordner Programme und starten Sie sie von dort. Schalten Sie dann voyzSESSION unter Systemeinstellungen \> Allgemein \> Anmeldeobjekte & Erweiterungen im Hintergrund frei und öffnen Sie das Fenster Audio/Video... erneut. Dafür kann ein Administrator nötig sein. Danach die App neu starten. Es entstehen zwei Geräte: voyzSESSION Send (Ausgang aus der App) und voyzSESSION Return (Eingang in die App). Wieder entfernen lässt er sich an derselben Stelle mit **Entfernen**.
 2.  **Kamera installieren:** Im App-Menü **Virtuelle Kamera installieren...** wählen. Die App muss dazu im Ordner Programme liegen. macOS verlangt eine Freigabe unter Systemeinstellungen \> Allgemein \> Anmeldeobjekte & Erweiterungen \> Kameraerweiterungen. Unter Umständen ist ein Neustart nötig. **Virtuelle Kamera: Zustand...** zeigt an, ob die Kamera aktiv ist. Wieder entfernen: **Virtuelle Kamera entfernen...** im App-Menü.
 3.  In den A/V-Einstellungen **Virtuelle Kamera (Video an Browser)** einschalten.
 

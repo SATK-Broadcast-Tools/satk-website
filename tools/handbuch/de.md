@@ -2,7 +2,7 @@
 
 voyzSESSION PRO ist eine Aufnahme- und Mischsoftware (DAW) für Sprachproduktionen: Voice-over und Off-Kommentar zum Bild, Synchron, Radiobeiträge, Podcasts und Hörbücher.
 
-Bei Produktionen zum Bild laden Sie ein Video, nehmen den Text synchron dazu auf und exportieren die fertige Mischung als Audiodatei oder direkt im Video bzw. im MXF. Reine Audioproduktionen wie Podcast, Hörbuch oder Radiobeitrag kommen ohne Video aus. Dafür gibt es den Skript-Editor, Lautheitsprofile für Radio, Podcast und Hörbuch sowie Exportformate wie MP2, MP3, FLAC und Opus.
+Bei Produktionen zum Bild laden Sie ein Video, nehmen den Text synchron dazu auf {{und exportieren die fertige Mischung als Audiodatei oder direkt im Video bzw. im MXF.}{und exportieren die fertige Mischung als Audiodatei oder direkt im Video.}} Reine Audioproduktionen wie Podcast, Hörbuch oder Radiobeitrag kommen ohne Video aus. Dafür gibt es den Skript-Editor, Lautheitsprofile für Radio, Podcast und Hörbuch sowie {{Exportformate wie MP2, MP3, FLAC und Opus.}{Exportformate wie WAV, AAC und FLAC. Ein Projekt, das Sie auf dem iPad begonnen haben, übergeben Sie auf Wunsch an voyzSESSION PRO auf dem Mac ([Abschnitt 15.9](#k15-9)).}}
 
 ### 1.1 Assist-Modus und Manual-Modus
 
@@ -11,13 +11,13 @@ Bei Produktionen zum Bild laden Sie ein Video, nehmen den Text synchron dazu auf
 | Gedacht für       | Sprecher, Redakteure und Cutter ohne Tontechnik-Kenntnisse | Tonmeister und Toningenieure                        |
 | Wer mischt        | Die Automatik (AUTO MIX)                                   | Sie selbst, mit dem vollen Funktionsumfang einer professionellen DAW             |
 | Typischer Einsatz | Aufnahme und schnelle Lieferung                            | Schnitt und Feinmischung                            |
-| Ergebnis          | Mischung nach der gewählten Lautheitsnorm per Knopfdruck   | Volle Kontrolle über Regler, Plugins und Automation |
+| Ergebnis          | Mischung nach der gewählten Lautheitsnorm per Knopfdruck   | {{Volle Kontrolle über Regler, Plugins und Automation}{Volle Kontrolle über Regler, Klangmodule und Automation}} |
 
 Was der AUTO MIX im Assist-Modus berechnet, übernimmt der Manual-Modus als Ausgangspunkt. Aufnehmen können Sie in beiden Modi.
 
 ### 1.2 Systemvoraussetzungen
 
-|                 | Empfohlen                                        | Mindestens                                    |
+{{|                 | Empfohlen                                        | Mindestens                                    |
 |-----------------|--------------------------------------------------|-----------------------------------------------|
 | Mac             | Apple-Prozessor (M1 oder neuer)                  | Intel-Mac mit AVX2 und FMA (lauffähig, nicht empfohlen)   |
 | Betriebssystem  | macOS 14 Sonoma oder neuer                       | macOS 14 Sonoma                               |
@@ -27,7 +27,16 @@ Was der AUTO MIX im Assist-Modus berechnet, übernimmt der Manual-Modus als Ausg
 
 Auf Intel-Macs und bei weniger als 16 GB Arbeitsspeicher zeigt die App beim ersten Start einmalig einen Hinweis zur Hardware. Der Audiotreiber für die Fernvertonung braucht macOS 13, die virtuelle Kamera macOS 12.3. Beides ist mit macOS 14 erfüllt. Auf Intel-Macs braucht die App einen Prozessor mit AVX2 und FMA. Das haben alle Intel-Macs, für die Apple macOS 14 anbietet; auf anderen Prozessoren startet sie mit einem Hinweis nicht. Die Transkription im Skript-Editor dauert auf Intel-Macs deutlich länger als auf Macs mit Apple-Prozessor.
 
-### 1.3 Installation
+}{|                | Empfohlen                                  | Mindestens                               |
+|----------------|--------------------------------------------|------------------------------------------|
+| iPad           | iPad mit M-Prozessor                       | jedes iPad, auf dem iPadOS 26 läuft      |
+| Betriebssystem | iPadOS 26 oder neuer                       | iPadOS 26                                |
+| Speicherplatz  | 5 GB frei                                  | Platz für das Projektmaterial, dazu etwa 720 MB für das Sprachmodell |
+| Audio          | Audio-Interface mit Mikrofon und Kopfhörer | Eingebautes Mikrofon oder USB-Mikrofon   |
+
+Das Sprachmodell braucht nur, wer transkribiert ([Abschnitt 5.2](#k5-2)). Die App läuft im Vollbild und in einem kleineren Fenster, quer und hochkant. Ist das Fenster klein, wird die ganze Oberfläche mit verkleinert. Am bequemsten arbeiten Sie im Querformat und im Vollbild.
+
+}}{{### 1.3 Installation
 
 1.  Laden Sie die aktuelle Fassung (`voyzsession-<Version>.dmg`) von pegelwerk.com herunter.
 2.  Öffnen Sie die DMG und ziehen Sie voyzSESSION PRO in den Ordner Programme. Die virtuelle Kamera funktioniert nur, wenn die App dort liegt.
@@ -36,7 +45,15 @@ Auf Intel-Macs und bei weniger als 16 GB Arbeitsspeicher zeigt die App beim erst
 
 Neue Versionen meldet die App mit dem Schild UPDATE in der Kopfleiste.
 
-### 1.4 Lizenz und Testphase
+}{### 1.3 Installation
+
+1.  Laden Sie voyzSESSION PRO im App Store.
+2.  Öffnen Sie die App. iPadOS fragt nach dem Zugriff auf das Mikrofon. Erlauben Sie ihn, sonst ist keine Aufnahme möglich.
+3.  Beim ersten Öffnen des Prompters fragt iPadOS nach der Spracherkennung. Erlauben Sie auch diese, damit der Text Ihrer Stimme folgen kann.
+
+Neue Versionen kommen über den App Store.
+
+}}{{### 1.4 Lizenz und Testphase
 
 Beim ersten Start öffnet sich das Fenster „voyzSESSION PRO - Lizenz“. Es zeigt zwei Wege nebeneinander: links **7 Tage kostenlos testen**, rechts **Schon eine Lizenz?** für die Anmeldung. Darunter steht der Haken zum Lizenzvertrag. Über **Lizenz...** im App-Menü oder über das Lizenzschild in der Kopfleiste öffnen Sie es jederzeit wieder.
 
@@ -63,19 +80,56 @@ Bei einer Dauerlizenz läuft die Lizenzdatei nicht ab. Beim Jahresabo gilt sie b
 
 Nach Ablauf der Testphase öffnet die App weiter Projekte, spielt ab und nimmt auf; Speichern und Export sind gesperrt, bis Sie sich anmelden oder eine Lizenz aktivieren. Dasselbe gilt, wenn der Mac die Lizenz nicht rechtzeitig online prüfen konnte. Ist ein Abo abgelaufen, ist nur der Export gesperrt, Speichern geht weiter. Die Wiederherstellungs-Kopie läuft in jedem Fall weiter, Ihre Arbeit geht nicht verloren.
 
-## 2 Die Oberfläche
+}{### 1.4 Abo und kostenlose Funktionen
+
+Aufnehmen und schneiden können Sie ohne Abo, ohne zeitliche Grenze. Für die Mischung und ihren Export brauchen Sie ein Abo.
+
+| Ohne Abo | Mit Abo |
+|----------|---------|
+| Aufnehmen, auch mehrspurig und mit Interface | **AUTO MIX** |
+| Video laden, Prompter | **MIXER** mit allen Klangmodulen, auch der Rauschunterdrückung |
+| Abspielen und Abhören | Export der Mischung als Audiodatei oder Video |
+| Alle Schnittfunktionen, auch der Skript-Editor mit Transkription | Export von Stems und bearbeiteten Spuren |
+| Geschnittene Spuren und einzelne Regionen als Datei, ohne Klangbearbeitung | |
+| Übergabe des Projekts an den Mac | |
+
+Die Tasten **AUTO MIX**, **MIXER** und **EXPORT** sind immer zu sehen. Ohne Abo öffnet sich die Seite **Abo**, danach läuft weiter, was Sie angetippt haben. Dort wählen Sie ein Jahres- oder ein Monatsabo. Bezahlt wird über Ihren Apple-Account. Bietet der App Store eine Probezeit an, steht sie auf dieser Seite.
+
+- **Ohne Abo exportieren:** Tippen Sie auf **EXPORT** und dann auf **Geschnittene Spuren ohne Bearbeitung exportieren**. Sie bekommen je Spur eine WAV-Datei mit Ihren Schnitten, Blenden und Ihrer Clip-Gain-Korrektur.
+- **Abo verwalten:** Einstellungen \> **Abo...** zeigt den Stand Ihres Abos und führt zur Verwaltung. **Käufe wiederherstellen** holt ein vorhandenes Abo auf ein neues iPad.
+- **Endet das Abo,** bleiben alle Projekte erhalten. Sie öffnen sie weiter, spielen sie ab und schneiden, auch Projekte mit fertiger Mischung.
+
+}}## 2 Die Oberfläche
 
 Das Hauptfenster besteht aus drei festen Bereichen: oben die Kopfleiste, in der Mitte die Arbeitsfläche und unten die Transportleiste mit den Knöpfen für Wiedergabe und Aufnahme. Die Arbeitsfläche zeigt immer die Zeitleiste, darüber blenden Sie Video, Prompter und Skript-Editor nach Bedarf ein. Zwischen Arbeitsfläche und Transportleiste kann die Navigationszeile eingeblendet werden.
 
-### 2.1 Kopfleiste
+{{}{### 2.9 Bedienung mit dem Finger
+
+| Geste | Wirkung |
+|-------|---------|
+| Tippen | Auswählen, Taste drücken, Abspielkopf setzen |
+| Lange tippen (etwa eine halbe Sekunde) | Öffnet das Kontextmenü, zum Beispiel an Regionen, Spurköpfen, Marken, Klangmodulen und Tasten wie **REC** und **PRE** |
+| Doppeltippen | Wert eingeben oder zurücksetzen, Marke löschen |
+| Ziehen mit einem Finger | Region verschieben, Zeitbereich aufziehen, Regler bewegen |
+| Zwei Finger verschieben | Zeitleiste scrollen |
+| Zwei Finger auf- und zuziehen | Zoomen: waagerecht die Zeit, senkrecht die Spurhöhe |
+
+Eine gesperrte Taste nennt beim Antippen den Grund.
+
+**Regionen in der Zeitleiste:** Ziehen verschiebt eine Region, egal wo Sie sie anfassen. Tippen Sie eine Region an, erscheinen ihre Griffe ([Abschnitt 6.1](#k6-1)).
+
+**Mit Tastatur, Maus oder Trackpad:** Schließen Sie eine Tastatur an, gelten die Tastenkombinationen in diesem Handbuch ([Anhang A](#anhang-a)). Mit Maus oder Trackpad entspricht der Rechtsklick dem langen Tippen.
+
+}}### 2.1 Kopfleiste
 
 Die Elemente von links nach rechts:
 
 | Element                   | Funktion                                                                                                                           |
 |---------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| DATEI                     | Neues Projekt, Öffnen, Zuletzt verwendet, Speichern, Speichern unter, Vorlagen ([Kapitel 15](#k15))                                |
+{{| DATEI                     | Neues Projekt, Öffnen, Zuletzt verwendet, Speichern, Speichern unter, Vorlagen ([Kapitel 15](#k15))                                |}{| Drei Striche              | Hauptmenü mit Bearbeiten, Ansicht, Einstellungen und den Angaben zur App ([Abschnitt 2.5](#k2-5)) |
+| DATEI                     | Neues Projekt, Öffnen, Zuletzt verwendet, Speichern, Speichern unter, Vorlagen, Übergabe an den Mac ([Kapitel 15](#k15)) |}}
 | PROJEKT...                | Projekteinstellungen: Abtastrate, Bildrate, Startzeitcode, Profil, Mischart                                                                 |
-| Projektname mit Pfeil      | Ihre **Sessions**: zwischen mehreren Projekten wechseln ([Abschnitt 15.4](#k15-4)) |
+{{| Projektname mit Pfeil      | Ihre}{| Listensymbol mit Pfeil    | Ihre}} **Sessions**: zwischen mehreren Projekten wechseln ([Abschnitt 15.4](#k15-4)) |
 | VIDEO, PROMPTER, SKRIPT   | Video, Prompter und Skript-Editor über der Zeitleiste ein- und ausblenden ([Abschnitt 2.2](#k2-2))                                |
 | MIXER                     | Mixer über das Hauptfenster legen ([Abschnitt 2.2](#k2-2))                                                                     |
 | MEDIA                     | Medienablage ein- und ausblenden                                                                                                   |
@@ -83,11 +137,13 @@ Die Elemente von links nach rechts:
 | PEGEL                     | Pegel-Check für das Mikrofon                                                                                                       |
 | A/V...                    | Audio- und Videoeinstellungen (Interface, Ein- und Ausgang)                                                                        |
 
-Das Benutzerhandbuch öffnen Sie über das App-Menü: voyzSESSION PRO \> Benutzerhandbuch (Cmd+Shift+/). Es liegt in der App und funktioniert ohne Internetverbindung.
+{{Das Benutzerhandbuch öffnen Sie über das App-Menü: voyzSESSION PRO \> Benutzerhandbuch (Cmd+Shift+/). Es liegt in der App und funktioniert ohne Internetverbindung.
 
 Während der Testphase zeigt ein Schild mit der Aufschrift TEST die verbleibenden Tage. Gibt es eine neue Version, erscheint ein Schild UPDATE, das zur Downloadseite führt.
 
-### 2.2 Video, Prompter und Skript-Editor
+}{Dieses Handbuch öffnen Sie im Hauptmenü mit **Benutzerhandbuch**. Es liegt in der App und funktioniert ohne Internetverbindung.
+
+}}### 2.2 Video, Prompter und Skript-Editor
 
 Über der Zeitleiste stehen bis zu drei Bereiche. Jeden blenden Sie einzeln ein und aus: mit **VIDEO**, **PROMPTER** und **SKRIPT** in der Kopfleiste oder im Menü Ansicht (Cmd+1, Cmd+2, Cmd+3). Eine blaue Taste zeigt, dass der Bereich eingeblendet ist. Die Zeitleiste ist immer zu sehen.
 
@@ -107,31 +163,38 @@ Während der Testphase zeigt ein Schild mit der Aufschrift TEST die verbleibende
 
 ### 2.3 Transportleiste
 
-- **Links:** Widerrufen und Wiederholen, ein Wippschalter für den Zoom der Zeitachse und einer für die Spurhöhe.
-- **Mitte:** \|\<\< (zum Anfang), Zurückspulen, **PLAY/STOP**, **REC**, **LOOP**, Vorspulen, \>\>\| (zum Ende). Ein kurzer Druck auf eine Spultaste springt 1 Sekunde, gedrückt halten spult mit zunehmender Geschwindigkeit bis zum 32-fachen Tempo.
-- **Positionszähler:** zeigt die aktuelle Position, rot bei Aufnahme, grün bei Wiedergabe. Nach einem Klick können Sie eine Zeit eingeben. Per Rechtsklick wählen Sie die Anzeige in Timecode, Minuten:Sekunden oder Samples.
-- **Aufnahmegruppe:** **V-PUNCH** (Punch per Spracherkennung), **PRE** (Vorlauf vor der Aufnahme, 0 bis 10 Sekunden) und **POST** (Nachlauf nach dem Punch-Out).
-- **Rechts:** der Umschalter **ASSIST \| MANUAL**, die Taste für die Mischart (sie zeigt die aktive, zum Beispiel **BEITRAG** oder **TRAILER**, [Abschnitt 7.1](#k7-1)), der Knopf **AUTO MIX** (nur im Assist-Modus) und **EXPORT**.
+{{- **Links:** Widerrufen und Wiederholen, ein Wippschalter für den Zoom der Zeitachse und einer für die Spurhöhe.
+- **Mitte:** }{Die Transportleiste hat zwei Reihen. Die obere gehört dem Aufnehmen und Abspielen, die untere dem Bearbeiten und Ausgeben.
 
-Unter den Knöpfen liegt eine Hinweiszeile, in der die App den aktuellen Vorgang meldet, etwa „Mischung wird gerechnet...“. Erfolgsmeldungen erscheinen in Grün. Leuchtet **AUTO MIX** blau, passt die gespeicherte Mischung nicht mehr zum Projekt und sollte neu berechnet werden.
+- **Oben links:** }}\|\<\< (zum Anfang), Zurückspulen, **PLAY/STOP**, **REC**, **LOOP**, Vorspulen, \>\>\| (zum Ende). Ein kurzer Druck auf eine Spultaste springt 1 Sekunde, gedrückt halten spult mit zunehmender Geschwindigkeit bis zum 32-fachen Tempo.
+- {{**Positionszähler:**}{**Oben in der Mitte, Positionszähler:**}} zeigt die aktuelle Position, rot bei Aufnahme, grün bei Wiedergabe. Nach einem Klick können Sie eine Zeit eingeben. Per Rechtsklick wählen Sie die Anzeige in Timecode, Minuten:Sekunden oder Samples.
+- {{**Aufnahmegruppe:**}{**Oben rechts, Aufnahmegruppe:**}} **V-PUNCH** (Punch per Spracherkennung), **PRE** (Vorlauf vor der Aufnahme, 0 bis 10 Sekunden) und **POST** (Nachlauf nach dem Punch-Out).
+{{- **Rechts:** der Umschalter}{- **Unten links:** Widerrufen und Wiederholen, das Raster ([Abschnitt 6.5](#k6-5)), **SHUFFLE** ([Abschnitt 6.3](#k6-3)) und das Wiedergabetempo.
+- **Unten rechts:** der Umschalter}} **ASSIST \| MANUAL**, die Taste für die Mischart (sie zeigt die aktive, zum Beispiel **BEITRAG** oder **TRAILER**, [Abschnitt 7.1](#k7-1)), der Knopf **AUTO MIX** (nur im Assist-Modus) und **EXPORT**.
 
-**Wiedergabetempo:** Der Knopf rechts neben **SHUFFLE** zeigt das Tempo der Wiedergabe, ab Werk **1x**. Ein Klick öffnet die Stufen von **0.5x** bis **3x**, dieselben stehen unter Ansicht \> **Wiedergabetempo**. Die Tonhöhe bleibt gleich. So hören Sie lange Interviews schneller durch oder prüfen eine Stelle langsamer. Das Tempo wirkt nur auf die Wiedergabe: Export, Bounce und Aufnahme laufen immer im normalen Tempo. Während einer Aufnahme, bei einer scharf geschalteten Spur, beim Mithören eines Eingangs und wenn der Rechner nicht mitkommt (dann bis zum Stopp, mit Hinweis), spielt die Wiedergabe mit 1x; der Knopf wird dann grau. Die Rauschunterdrückung läuft im Tempo mit. Zähler, Abspielkopf und Bild zeigen die Stelle, die gerade zu hören ist. Das Tempo wird mit dem Projekt gespeichert.
+{{Unter den Knöpfen liegt eine Hinweiszeile, in der die App}{In der unteren Reihe liegt zwischen den Tasten eine Hinweiszeile, in der die App}} den aktuellen Vorgang meldet, etwa „Mischung wird gerechnet...“. Erfolgsmeldungen erscheinen in Grün. Leuchtet **AUTO MIX** blau, passt die gespeicherte Mischung nicht mehr zum Projekt und sollte neu berechnet werden.
+
+**Wiedergabetempo:** Der Knopf rechts neben **SHUFFLE** zeigt das Tempo der Wiedergabe, ab Werk **1x**. Ein Klick öffnet die Stufen von **0.5x** bis **3x**, dieselben stehen unter Ansicht \> **Wiedergabetempo**. Die Tonhöhe bleibt gleich. So hören Sie lange Interviews schneller durch oder prüfen eine Stelle langsamer. Das Tempo wirkt nur auf die Wiedergabe: Export, Bounce und Aufnahme laufen immer im normalen Tempo. Während einer Aufnahme, bei einer scharf geschalteten Spur, beim Mithören eines Eingangs {{und wenn der Rechner nicht mitkommt}{und wenn das iPad nicht mitkommt}} (dann bis zum Stopp, mit Hinweis), spielt die Wiedergabe mit 1x; der Knopf wird dann grau. Die Rauschunterdrückung läuft im Tempo mit. Zähler, Abspielkopf und Bild zeigen die Stelle, die gerade zu hören ist. Das Tempo wird mit dem Projekt gespeichert.
 
 ### 2.4 Navigationszeile
 
-Die Navigationszeile blenden Sie über Ansicht \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Ein Rahmen markiert den sichtbaren Ausschnitt der Zeitleiste, den Sie mit der Maus verschieben können.
+Die Navigationszeile blenden Sie über Ansicht \> Navigationszeile ein und aus. Sie zeigt das ganze Projekt als Wellenform. Ein Klick springt an die gewählte Stelle. Ein Rahmen markiert den sichtbaren Ausschnitt der Zeitleiste, {{den Sie mit der Maus verschieben können}{den Sie mit dem Finger verschieben können}}.
 
 Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts liegen die Knöpfe für Marken: **MK +** setzt eine Marke, die Knöpfe **MK** mit Pfeil springen zur vorigen oder nächsten Marke, **MARKER** zeigt alle Marken und Kapitel zum Anspringen und setzt am Abspielkopf ein Kapitel ([Abschnitt 12.5](#k12-5)). Ein Projekt kann bis zu 999 Marken enthalten.
 
-### 2.5 Menüleiste
+{{### 2.5 Menüleiste}{### 2.5 Hauptmenü und Menü Datei
+
+Das Hauptmenü (drei Striche links oben) enthält die Menüs Bearbeiten, Ansicht und Einstellungen. Das Menü Datei öffnen Sie mit **DATEI**. Die Tastenkombinationen gelten mit angeschlossener Tastatur.}}
 
 | Menü            | Eintrag                                                                                      | Tastenkombination   |
 |-----------------|----------------------------------------------------------------------------------------------|---------------------|
-| voyzSESSION PRO | Über pegelWERK voyzSESSION PRO..., Stream Deck: Plugin installieren..., Stream Deck: Belegung laden | |
+{{| voyzSESSION PRO | Über pegelWERK voyzSESSION PRO..., Stream Deck: Plugin installieren..., Stream Deck: Belegung laden | |
 | voyzSESSION PRO | Benutzerhandbuch                                                                             | Cmd+Shift+/         |
 | voyzSESSION PRO | Protokoll im Finder zeigen                                                                   |                     |
 | voyzSESSION PRO | pegelWERK voyzSESSION PRO beenden                                                            | Cmd+Q               |
-| Datei | Neues leeres Projekt | Cmd+N |
+}{| Hauptmenü       | Benutzerhandbuch                                                                             | Cmd+Shift+/         |
+| Hauptmenü       | Über pegelWERK voyzSESSION PRO...                                                            |                     |
+}}| Datei | Neues leeres Projekt | Cmd+N |
 | Datei | Neues Projekt mit Sprecherspur, Neu aus Vorlage ([Kapitel 15](#k15)) |  |
 | Datei | Projekt öffnen... | Cmd+O |
 | Datei | Zuletzt verwendet |  |
@@ -139,8 +202,9 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Datei | Speichern unter... | Cmd+Shift+S |
 | Datei | Zurück zur gespeicherten Fassung, Zurück zu Backup ([Kapitel 15](#k15)) |  |
 | Datei | Aktuelles als Vorlage speichern... ([Kapitel 15](#k15)) |  |
-| Datei           | AAF importieren... ([Abschnitt 3.5](#k3-5))                                                 |                     |
-| Datei           | Hindenburg-Projekt importieren... ([Abschnitt 3.5](#k3-5))                                  |                     |
+{{}{| Datei | An den Mac übergeben... ([Abschnitt 15.9](#k15-9)) |  |
+}}{{| Datei           | AAF importieren... ([Abschnitt 3.5](#k3-5))                                                 |                     |
+}{}}| Datei           | Hindenburg-Projekt importieren... ([Abschnitt 3.5](#k3-5))                                  |                     |
 | Datei           | Reconform... ([Abschnitt 6.13](#k6-13))                                                      |                     |
 | Datei           | Export-Warteschlange... ([Abschnitt 12.9](#k12-9))                                           |                     |
 | Bearbeiten      | Widerrufen, Wiederholen                                                                      | Cmd+Z, Cmd+Shift+Z  |
@@ -155,21 +219,23 @@ Links geben Sie **START**, **ENDE** und **LÄNGE** des Bereichs ein. Rechts lieg
 | Ansicht         | Video, Prompter, Skript-Editor (je ein/aus) ([Abschnitt 2.2](#k2-2))                         | Cmd+1, Cmd+2, Cmd+3 |
 | Ansicht         | Navigationszeile (ein/aus) ([Abschnitt 2.4](#k2-4))                                          |                     |
 | Ansicht         | Lautheitsverlauf (ein/aus) ([Abschnitt 12.12](#k12-12))                                      |                     |
-| Ansicht         | Zoom: Einzoomen, Auszoomen                                                                   | Cmd+=, Cmd+Minus    |
+{{}{| Ansicht         | Kapitel ([Abschnitt 12.5](#k12-5))                                                          | Cmd+Shift+K         |
+}}| Ansicht         | Zoom: Einzoomen, Auszoomen                                                                   | Cmd+=, Cmd+Minus    |
 | Ansicht         | Zoom: Auf Auswahl zoomen, Ganzes Projekt zeigen                                              | Z, 0                |
 | Ansicht | Wiedergabetempo: 0.5x bis 3x ([Abschnitt 2.3](#k2-3)) | |
 | Einstellungen   | Allgemein...                                                                                 | Cmd+,               |
 | Einstellungen   | Audio/Video...                                                                               |                     |
 | Einstellungen   | Tastaturbefehle... ([Abschnitt 15.5](#k15-5))                                                | Alt+K               |
 | Einstellungen   | Crossfade bei Überlappung (ein/aus)                                                          |                     |
-| Fenster         | Kabinenfenster                                                                               | Cmd+Shift+B         |
+{{| Fenster         | Kabinenfenster                                                                               | Cmd+Shift+B         |
 | Fenster         | Kapitel                                                                                      | Cmd+Shift+K         |
 | Fenster         | Videofenster                                                                                 | Cmd+9               |
 | Fenster         | Video auf: Automatisch, ein externer Bildschirm, Als Fenster, Timecode einblenden ([Abschnitt 13.4](#k13-4)), Videohardware ([Abschnitt 13.5](#k13-5)) |                     |
-
+}{| Einstellungen   | Abo... ([Abschnitt 1.4](#k1-4))                                                              |                     |
+}}
 Das Menü Bearbeiten beschreibt [Abschnitt 6.4](#k6-4).
 
-Neues Projekt, Öffnen, Speichern, Zurück zur gespeicherten Fassung, Backups und Vorlagen finden Sie im Knopf **DATEI** in der Kopfleiste und im Menü Datei der Menüleiste.
+Neues Projekt, Öffnen, Speichern, Zurück zur gespeicherten Fassung, Backups und {{Vorlagen finden Sie im Knopf **DATEI** in der Kopfleiste und im Menü Datei der Menüleiste.}{Vorlagen finden Sie im Menü **DATEI** in der Kopfleiste.}}
 
 ## 3 Erste Schritte
 
@@ -178,7 +244,7 @@ Dieses Kapitel führt vom leeren Projekt bis zur ersten Aufnahme.
 ### 3.1 Projekt anlegen und speichern
 
 1.  Wählen Sie **DATEI** \> **Neues leeres Projekt** (Cmd+N). Für eine reine Sprecheraufnahme gibt es **Neues Projekt mit Sprecherspur**, für einen Podcast **Neu aus Vorlage** \> **Podcast (4 Spuren, -16 LUFS)**. Ein vorhandenes Projekt öffnen Sie mit Cmd+O.
-2.  Speichern Sie das Projekt sofort mit **DATEI** \> **Speichern...** (Cmd+S), am besten auf einer SSD mit ausreichend Platz.
+2.  Speichern Sie das Projekt sofort mit **DATEI** \> **Speichern...** (Cmd+S){{, am besten auf einer SSD mit ausreichend Platz.}{. Geben Sie ihm einen Namen. Projekte liegen auf dem iPad immer im Ordner `Projects` der App; in der App Dateien finden Sie ihn unter **Auf meinem iPad** \> **voyzSESSION PRO**.}}
 
 Die App schreibt Aufnahmen direkt in den Projektordner. Bei einem noch nicht gespeicherten Projekt erscheint beim ersten Druck auf **REC** die Meldung „Aufnahme braucht einen Projektordner“.
 
@@ -187,8 +253,8 @@ Wenn Sie häufig mit derselben Spuraufteilung arbeiten, legen Sie neue Projekte 
 ### 3.2 Audiogerät einrichten
 
 1.  Klicken Sie in der Kopfleiste auf **A/V...**.
-2.  Wählen Sie unter **AUSGANG** Ihren Kopfhörerausgang bzw. Ihr Interface und unter **EINGANG** Ihr Mikrofon.
-3.  Wenn Sie sich direkt über das Interface abhören (Direct Monitor am Gerät), lassen Sie **Direktes Hardware-Monitoring (Software-Monitor stumm)** eingeschaltet. Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die Software.
+2.  {{Wählen Sie unter **AUSGANG** Ihren Kopfhörerausgang bzw. Ihr Interface und unter **EINGANG** Ihr Mikrofon.}{Das Gerät bestimmt iPadOS: Schließen Sie ein Interface oder ein USB-Mikrofon an, benutzt die App es von selbst. Bei einem Interface mit mehreren Eingängen wählen Sie den Eingang im Spurkopf ([Abschnitt 4.1](#k4-1)).}}
+3.  Wenn Sie sich direkt über das Interface abhören (Direct Monitor am Gerät), lassen Sie **Direktes Hardware-Monitoring (Software-Monitor stumm)** eingeschaltet. {{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die Software.}{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die App. Tun Sie das nur mit Kopfhörer am Kabel: Über den Lautsprecher pfeift es, und Bluetooth verzögert den Ton.}}
 
 Nehmen Sie immer mit Kopfhörer auf. Bei Wiedergabe über Lautsprecher gelangt der Ton des Videos in das Mikrofon.
 
@@ -196,8 +262,9 @@ Nehmen Sie immer mit Kopfhörer auf. Bei Wiedergabe über Lautsprecher gelangt d
 
 Den Pegel-Check öffnen Sie über **PEGEL** in der Kopfleiste. In der Grundeinstellung erscheint er beim Start nicht von selbst.
 
-1.  Wählen Sie oben das Mikrofon.
-2.  Sprechen Sie einige Sätze in der Lautstärke, in der Sie später aufnehmen.
+{{1.  Wählen Sie oben das Mikrofon.
+}{1.  Prüfen Sie oben den Eingang.
+}}2.  Sprechen Sie einige Sätze in der Lautstärke, in der Sie später aufnehmen.
 3.  Stellen Sie die Vorverstärkung (Gain) am Interface so ein, dass die Anzeige „Optimaler Pegel“ meldet.
 
 | Anzeige         | Spitzenpegel    | Maßnahme                                          |
@@ -211,11 +278,14 @@ Im selben Fenster wählen Sie das Lautheitsprofil, also die Norm, für die Sie l
 
 ### 3.4 Video laden
 
-1.  Klicken Sie auf **VIDEO LADEN** oder ziehen Sie die Datei in das Fenster.
+{{1.  Klicken Sie auf **VIDEO LADEN** oder ziehen Sie die Datei in das Fenster.
 2.  Unterstützt werden MP4, MOV, M4V und MXF. WebM wird nicht unterstützt.
 3.  Bei MXF erstellt die App zunächst eine Abspielkopie (Proxy). Ein Fortschrittsbalken zeigt den Vorgang an. Beim nächsten Öffnen wird die Kopie wiederverwendet.
-
-Hat das Video mehr als zwei Tonspuren, was bei MXF häufig vorkommt, erscheint das Fenster „Welche Tonspuren sollen ins Projekt?“:
+}{1.  Tippen Sie auf **VIDEO LADEN** und wählen Sie die Datei, zum Beispiel aus iCloud Drive oder von einem USB-Stick.
+2.  Unterstützt werden MP4, MOV und M4V. MXF öffnet nur die Mac-Fassung.
+3.  Die App kopiert das Video in ihren eigenen Ordner. Bei großen Dateien dauert das einen Moment.
+}}
+{{Hat das Video mehr als zwei Tonspuren, was bei MXF häufig vorkommt, erscheint}{Hat das Video mehr als zwei Tonspuren, erscheint}} das Fenster „Welche Tonspuren sollen ins Projekt?“:
 
 - Setzen Sie bei jeder benötigten Spur einen Haken. In der Grundeinstellung ist keine Spur ausgewählt.
 - Mit der Klammer neben einem Paar (1+2, 3+4 usw.) legen Sie zwei Monospuren als eine Stereospur an.
@@ -226,9 +296,9 @@ Videos mit einer oder zwei Tonspuren werden ohne Rückfrage ohne Rolle übernomm
 
 **Mit einer Vorlage:** Enthält das Projekt leere Zuspielspuren aus einer Vorlage ([Abschnitt 15.4](#k15-4)), landet der Ton des Videos auf diesen Spuren. Das Fenster ist dann vorbelegt, Haken und Rollen stehen wie in der Vorlage. Ein Hinweis nennt, wie viele Spuren auf die vorhandenen Spuren der Vorlage kommen. Sie bestätigen mit **Importieren**, damit Sie eine abweichende Spurzahl im neuen Material sehen, bevor sie wirkt. Bei Videos mit einer oder zwei Tonspuren ordnet die App ohne Rückfrage zu. Vorbelegt wird nur, wenn Spurnummer und Format (mono oder stereo) zur Vorlage passen, sonst entstehen wie bisher neue Spuren.
 
-Eine Sequenz aus dem Videoschnitt übernehmen Sie über eine AAF-Datei ([Abschnitt 3.5](#k3-5)).
+{{Eine Sequenz aus dem Videoschnitt übernehmen Sie über eine AAF-Datei ([Abschnitt 3.5](#k3-5)).
 
-### 3.5 Sequenz aus dem Schnitt importieren (AAF)
+}{}}{{### 3.5 Sequenz aus dem Schnitt importieren (AAF)
 
 Mit Datei \> **AAF importieren...** holen Sie die Tonspuren einer Sequenz aus dem Videoschnitt in das offene Projekt, zum Beispiel aus Avid Media Composer, Adobe Premiere Pro oder DaVinci Resolve. Die Spuren werden hinzugefügt, jeder Clip liegt an seiner Timecode-Position.
 
@@ -248,10 +318,12 @@ Die Medien dürfen im AAF eingebettet oder als eigene Dateien verknüpft sein, a
 
 Nach dem Import fasst ein Bericht zusammen, was übernommen wurde und was nicht. Nicht übernommen werden unter anderem Clip- und Spureffekte, Zeitverzerrungen (die Clips laufen in Originalgeschwindigkeit), Pan an einzelnen Clips und besondere Blendenformen, die durch die Standardform ersetzt werden. Bei Clips mit mehr als zwei Kanälen werden Kanal 1 und 2 übernommen. Der Import ist während einer Aufnahme oder beim Speichern nicht möglich.
 
-**Hindenburg-Projekt übernehmen:** Mit Datei \> **Hindenburg-Projekt importieren...** kommt ein Projekt aus Hindenburg (Datei `.nhsx`) auf demselben Weg in das offene Projekt. Sie können die Datei auch in das Fenster ziehen.
+}{### 3.5 Hindenburg-Projekt importieren
+
+}}{{**Hindenburg-Projekt übernehmen:** }{}}Mit Datei \> **Hindenburg-Projekt importieren...** kommt ein Projekt aus Hindenburg (Datei `.nhsx`) auf demselben Weg in das offene Projekt.{{ Sie können die Datei auch in das Fenster ziehen.}{}}
 
 - Übernommen werden Spuren, Regionen mit Position, Länge und Namen, Blenden, stummgeschaltete Regionen und Spuren, Panorama, Regionsgruppen, der vorhandene Text mit Sprechern und die Ablage.
-- **Regionspegel und Spurlautstärke übernehmen** ist in der Grundeinstellung aus, wie beim AAF. Eingeschaltet kommen Regionspegel, Pegelverläufe und die Spurlautstärke mit.
+- **Regionspegel und Spurlautstärke übernehmen** ist in der Grundeinstellung{{ aus, wie beim AAF.}{ aus.}} Eingeschaltet kommen Regionspegel, Pegelverläufe und die Spurlautstärke mit.
 - In ein leeres Projekt kommen auch Kapitel, Marken und die Angaben zur Folge. Enthält das Projekt schon Material, werden die Kapitel zu Marken.
 - Die Spuren Speak, Interview, Ambience und Music bekommen ihre Rolle aus dem Namen.
 - Nicht übernommen werden Effekte und Solo. Der Bericht nach dem Import nennt sie.
@@ -260,9 +332,12 @@ Nach dem Import fasst ein Bericht zusammen, was übernommen wurde und was nicht.
 ### 3.6 Erste Aufnahme
 
 1.  Klicken Sie im Spurkopf der Sprecherspur auf **R**, um die Spur scharf zu schalten. Die Taste leuchtet rot.
-2.  Drücken Sie **REC** oder die Taste R. Nach dem Vorlauf (**PRE**, Grundeinstellung 4 Sekunden) beginnt die Aufnahme.
-3.  Beenden Sie Aufnahme und Wiedergabe mit der Leertaste. **STOP REC** oder die Taste R beendet nur die Aufnahme, die Wiedergabe läuft weiter.
-4.  Mit der Leertaste spielen Sie die Aufnahme ab.
+2.  Drücken Sie **REC**{{ oder die Taste R}{}}. Nach dem Vorlauf (**PRE**, Grundeinstellung 4 Sekunden) beginnt die Aufnahme.
+{{3.  Beenden Sie Aufnahme und Wiedergabe mit der Leertaste. **STOP REC** oder die Taste R beendet nur die Aufnahme, die Wiedergabe läuft weiter.
+4.  Mit der Leertaste spielen Sie die Aufnahme ab.}{3.  Beenden Sie Aufnahme und Wiedergabe mit **PLAY/STOP**. **STOP REC** beendet nur die Aufnahme, die Wiedergabe läuft weiter.
+4.  Mit **PLAY/STOP** spielen Sie die Aufnahme ab.
+
+Die Aufnahme läuft weiter, wenn Sie zu einer anderen App wechseln oder das iPad sperren. Solange die App aufnimmt oder abspielt, schaltet sich der Bildschirm nicht von selbst aus. Ein Anruf beendet die Aufnahme; was bis dahin aufgenommen wurde, bleibt erhalten.}}
 
 [Kapitel 4](#k4) beschreibt die Aufnahme ausführlich, [Kapitel 7](#k7) die automatische Mischung und [Kapitel 12](#k12) den Export.
 
@@ -274,7 +349,7 @@ Aufgenommen wird auf jede Spur, die scharf geschaltet ist. Es können mehrere Sp
 
 | Taste   | Name                         | Funktion                                                                                                                                  |
 |---------|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| R       | Scharf schalten              | REC nimmt auf dieser Spur auf. Alt+Klick wirkt auf alle Spuren.                                                                           |
+| R       | Scharf schalten              | REC nimmt auf dieser Spur auf.{{ Alt+Klick wirkt auf alle Spuren.}{}}                                                                           |
 | I       | Eingang abhören (INPUT ONLY) | Ein: Der Eingang ist immer hörbar, auch bei der Wiedergabe und ohne R. Aus (Auto Input): Bei scharf geschalteter Spur ist der Eingang nur im Stillstand und während der Aufnahme hörbar. Aufgenommen wird nur mit R. |
 | M       | Stumm                        | Spur stummschalten                                                                                                                        |
 | S       | Solo                         | Nur diese Spur hören                                                                                                                      |
@@ -283,9 +358,9 @@ Aufgenommen wird auf jede Spur, die scharf geschaltet ist. Es können mehrere Sp
 | IMPORT  | Import                       | Audiodatei auf diese Spur holen                                                                                                           |
 | Eingang | Eingangswahl                 | Eingang des Interfaces, der auf die Spur geht                                                                                             |
 
-Die Taste I erscheint, wenn das Hardware-Monitoring ausgeschaltet ist, und bei Spuren mit dem Eingang voyzSESSION Return immer. **R** und **I** können Sie auch während der Wiedergabe umschalten; der Ton läuft dabei ohne Unterbrechung weiter.
+{{Die Taste I erscheint, wenn das Hardware-Monitoring ausgeschaltet ist, und bei Spuren mit dem Eingang voyzSESSION Return immer.}{Die Taste I erscheint, wenn das Hardware-Monitoring ausgeschaltet ist ([Abschnitt 15.2](#k15-2)).}} **R** und **I** können Sie auch während der Wiedergabe umschalten; der Ton läuft dabei ohne Unterbrechung weiter.
 
-Die Taste MM erscheint auf Sprecher- und O-Ton-Spuren. Alle Spuren mit MM bilden eine gemeinsame Gruppe, Sprecher und O-Ton zusammen. Sie wirkt ab zwei Spuren, in der Abhöre wie im Export. MM2 und MM3 geben einer Spur Vorrang vor Spuren mit MM1. Bei einer Stereospur zählen beide Kanäle. Der Cue zum Sprecher bekommt die Spuren ohne diese Absenkung. Lässt sich MM nicht einschalten, hängt die Sidechain der Spur von ihrer eigenen Gruppe ab ([Abschnitt 8.6](#k8-6)); die App meldet das.
+Die Taste MM erscheint auf Sprecher- und O-Ton-Spuren. Alle Spuren mit MM bilden eine gemeinsame Gruppe, Sprecher und O-Ton zusammen. Sie wirkt ab zwei Spuren, in der Abhöre wie im Export. MM2 und MM3 geben einer Spur Vorrang vor Spuren mit MM1. Bei einer Stereospur zählen beide Kanäle.{{ Der Cue zum Sprecher bekommt die Spuren ohne diese Absenkung.}{}} Lässt sich MM nicht einschalten, hängt die Sidechain der Spur von ihrer eigenen Gruppe ab ([Abschnitt 8.6](#k8-6)); die App meldet das.
 
 Neue Spuren legen Sie mit **+ Spuren** über den Spurköpfen an. Im Fenster **Neue Spuren** wählen Sie **Anzahl** (1 bis 16), **Format** (Mono oder Stereo), **Rolle** und **Ausgang** und klicken auf **Anlegen**. Sprecherspuren sind immer mono. Der Ausgang steht in der Grundeinstellung auf **Gruppe der Rolle**: Sprecherspuren laufen in die Gruppe VOICE, Spuren mit jeder anderen Rolle in die Gruppe IT. Fehlt diese Gruppe, läuft die neue Spur auf den Master. Einen anderen Ausgang wählen Sie hier nur im Manual-Modus ([Abschnitt 8.4](#k8-4)). Jede neue Spur bekommt den nächsten freien Eingang des Interfaces. Ein Projekt hat höchstens 32 Spuren.
 
@@ -298,13 +373,13 @@ Per Rechtsklick auf den Spurkopf oder über das Zahnrad erreichen Sie weitere Be
 - **Render in Place...** (nur im Manual-Modus, [Abschnitt 12.11](#k12-11))
 - **Spur löschen**
 
-Spuren lassen sich auch durch Ziehen am Spurkopf verschieben. Mit Cmd- oder Shift-Klick wählen Sie mehrere Spuren aus. Die letzte Sprecherspur kann nicht gelöscht werden. Die Farbe einer Spur ändern Sie im Mixer per Doppelklick auf den Spurnamen.
+{{Spuren lassen sich auch durch Ziehen am Spurkopf verschieben. Mit Cmd- oder Shift-Klick wählen Sie mehrere Spuren aus.}{Spuren lassen sich auch durch Ziehen am Spurkopf verschieben. Mehrere Spuren wählen Sie mit angeschlossener Tastatur aus: Cmd oder Shift halten und die Spurköpfe antippen.}} Die letzte Sprecherspur kann nicht gelöscht werden. Die Farbe einer Spur ändern Sie im Mixer per Doppelklick auf den Spurnamen.
 
 ### 4.2 Vorlauf, Vorzähler und Nachlauf
 
 - **PRE** (Pre-Roll) bestimmt, wie lange das Video vor dem Aufnahmepunkt anläuft. Einstellbar sind 0 bis 10 Sekunden, die Grundeinstellung ist 4 Sekunden. Per Doppelklick auf die Zahl geben Sie einen Wert ein.
 - **POST** (Post-Roll) bestimmt, wie lange die Wiedergabe nach dem Ende einer Bereichsaufnahme weiterläuft.
-- Während des Vorlaufs zählt der Knopf herunter (zum Beispiel „**PRE** 3.2s“), danach zeigt er **STOP REC**. Ein Druck während des Vorlaufs bricht ab. Während der Aufnahme beendet er nur die Aufnahme, die Wiedergabe läuft weiter: So steigen Sie in einem Durchgang mehrmals ein und aus. Die Leertaste hält beides an.
+- Während des Vorlaufs zählt der Knopf herunter (zum Beispiel „**PRE** 3.2s“), danach zeigt er **STOP REC**.{{ Ein Druck während des Vorlaufs bricht ab. Während der Aufnahme beendet er nur die Aufnahme, die Wiedergabe läuft weiter: So steigen Sie in einem Durchgang mehrmals ein und aus. Die Leertaste hält beides an.}{ Ein Druck während des Vorlaufs bricht ab. Während der Aufnahme beendet er nur die Aufnahme, die Wiedergabe läuft weiter: So steigen Sie in einem Durchgang mehrmals ein und aus. **PLAY/STOP** hält beides an.}}
 - **REC während der Wiedergabe** nimmt sofort am Abspielkopf auf, ohne Sprung und ohne Vorlauf (Punch-In im Lauf). Der Vorlauf gilt nur beim Start aus dem Stillstand.
 - Wird über einen vorhandenen Take aufgenommen, ersetzt die neue Aufnahme den überlappten Teil. Was davor und dahinter liegt, bleibt erhalten. Ein Take, den die neue Aufnahme ganz überdeckt, wird nicht verworfen. Er kommt in die Take-Liste ([Abschnitt 4.6](#k4-6)).
 
@@ -317,14 +392,14 @@ Spuren lassen sich auch durch Ziehen am Spurkopf verschieben. Mit Cmd- oder Shif
 | Kein Vorzähler      | Kein Ton im Vorlauf                                                                                                                                          |
 | Streamer im Bild    | Ein weißer Balken läuft während des Vorlaufs von links nach rechts und erreicht den rechten Rand genau am Einsatz                                            |
 
-Der Vorzähler ist auch im Cue zu hören, also in der Kabine und bei der Gegenstelle der Fernvertonung. Den Streamer zeigen das Kabinenfenster und das Videofenster über dem Bild. Im Hauptfenster läuft er im Zeitcode-Streifen unter dem Video. Die Wahl gilt für alle Projekte, wie die Länge des Vorlaufs.
+{{Der Vorzähler ist auch im Cue zu hören, also in der Kabine und bei der Gegenstelle der Fernvertonung. Den Streamer zeigen das Kabinenfenster und das Videofenster über dem Bild. Im Hauptfenster läuft er im Zeitcode-Streifen unter dem Video.}{Der Streamer läuft im Zeitcode-Streifen unter dem Video.}} Die Wahl gilt für alle Projekte, wie die Länge des Vorlaufs.
 
 ### 4.3 Bereich, Loop und Punch
 
 Oben im Lineal liegt eine Leiste für einen Bereich. Dieser Bereich gilt sowohl für den Loop als auch für die Aufnahme im Bereich.
 
 - **Bereich anlegen:** In der leeren Leiste ziehen. Ziehen an einer Kante ändert die Länge, Ziehen in der Mitte verschiebt den Bereich, ein Doppelklick löscht ihn. Start, Ende und Länge lassen sich auch in der Navigationszeile eingeben.
-- **LOOP** oder die Taste L wiederholt den Bereich. Ist kein Bereich gesetzt, verwendet die App den sichtbaren Ausschnitt.
+- {{**LOOP** oder die Taste L wiederholt}{**LOOP** wiederholt}} den Bereich. Ist kein Bereich gesetzt, verwendet die App den sichtbaren Ausschnitt.
 - **Aufnahme nur im Bereich (Punch):** Ein Rechtsklick auf **REC** schaltet zwischen „Aufnahme bis STOP“ und „Aufnahme im Bereich“ um. Im zweiten Fall wird der Bereich orange dargestellt, und die Aufnahme beginnt und endet genau an seinen Kanten. Drücken Sie REC während der Wiedergabe vor dem Bereich, wartet die Aufnahme auf seinen Anfang. Der Knopf zeigt bis dahin die Wartezeit (zum Beispiel „**PUNCH** 2.5s“). Innerhalb des Bereichs beginnt die Aufnahme sofort. Liegt der Abspielkopf hinter dem Bereich oder knapp vor seinem Ende, hält die Wiedergabe an, und die Aufnahme startet wie aus dem Stillstand mit Vorlauf.
 
 ### 4.4 Voice Punch
@@ -335,18 +410,18 @@ Mit **V-PUNCH** setzen Sie nach einem Versprecher den Einstiegspunkt per Sprache
 2.  Sprechen Sie die letzten fehlerfreien Worte vor dem Versprecher.
 3.  Die App sucht diese Stelle, setzt den Einstieg in die Pause danach, spielt den Vorlauf ab und startet die Aufnahme. Ab dort sprechen Sie neu.
 
-Mit Shift+Klick auf **V-PUNCH** sprechen Sie zusätzlich die ersten Worte nach dem Fehler. Dann wird nur der fehlerhafte Teil ersetzt, und das Original läuft danach weiter.
+{{Mit Shift+Klick auf **V-PUNCH** sprechen Sie zusätzlich}{Mit angeschlossener Tastatur geht mehr: Halten Sie Shift und tippen Sie auf **V-PUNCH**, sprechen Sie zusätzlich}} die ersten Worte nach dem Fehler. Dann wird nur der fehlerhafte Teil ersetzt, und das Original läuft danach weiter.
 
-Voraussetzungen: Das Projekt ist gespeichert, der Prompter ist eingeblendet, der Transport steht, eine Sprecherspur ist scharf geschaltet, die Spracherkennung von macOS ist erlaubt und der Take ist bereits transkribiert.
+Voraussetzungen: Das Projekt ist gespeichert, der Prompter ist eingeblendet, der Transport steht, eine Sprecherspur ist scharf geschaltet, die Spracherkennung von {{macOS}{iPadOS}} ist erlaubt und der Take ist bereits transkribiert.
 
 ### 4.5 Marken
 
 | Bedienung                    | Funktion                                     |
 |------------------------------|----------------------------------------------|
-| Alt+M oder MK +              | Marke am Abspielkopf setzen          |
-| 1 bis 9                      | Marke auf Platz 1 bis 9 setzen               |
-| Shift+1 bis 9                | Zu Marke 1 bis 9 springen                    |
-| Alt+Komma, Alt+Punkt         | Zur vorigen bzw. nächsten Marke              |
+{{| Alt+M oder MK +              |}{| MK + (Tastatur: Alt+M)       |}} Marke am Abspielkopf setzen          |
+{{| 1 bis 9                      | Marke auf}{| Tastatur: 1 bis 9            | Marke auf}} Platz 1 bis 9 setzen               |
+{{| Shift+1 bis 9                | Zu}{| Tastatur: Shift+1 bis 9      | Zu}} Marke 1 bis 9 springen                    |
+{{| Alt+Komma, Alt+Punkt         | Zur}{| MK mit Pfeil (Tastatur: Alt+Komma, Alt+Punkt) | Zur}} vorigen bzw. nächsten Marke              |
 | Fähnchen ziehen              | Marke verschieben                            |
 | Klick auf die Beschriftung   | Marke benennen                               |
 | Doppelklick auf das Fähnchen | Marke löschen (lässt sich rückgängig machen) |
@@ -370,15 +445,15 @@ Jede dieser Aktionen lässt sich rückgängig machen. Die Take-Liste wird mit de
 
 Wurde ein kürzerer Take gegen einen längeren getauscht, kann hinter ihm eine Lücke bleiben, weil der längere Take die frühere Aufnahme dort schon geschnitten hatte.
 
-## 5 Prompter, Skript-Editor und Kabinenfenster
+{{## 5 Prompter, Skript-Editor und Kabinenfenster}{## 5 Prompter und Skript-Editor}}
 
 Der Prompter zeigt während der Aufnahme den Sprechtext an und folgt der Stimme. Der Skript-Editor zeigt das Gesprochene als Text an. Dort können Sie Audio schneiden, indem Sie Wörter markieren und löschen.
 
 ### 5.1 Prompter
 
-Mit **SKRIPT LADEN** öffnen Sie eine Textdatei im Format .txt, .rtf oder .pdf (PDF nur mit Textebene). Sie können die Datei auch in das Fenster ziehen oder den Text mit Cmd+V einfügen.
+Mit **SKRIPT LADEN** öffnen Sie eine Textdatei im Format .txt, .rtf oder .pdf (PDF nur mit Textebene). {{Sie können die Datei auch in das Fenster ziehen oder den Text mit Cmd+V einfügen.}{Oder Sie tippen auf **EDIT** und fügen den Text ein.}}
 
-Während Sie sprechen, hört die Spracherkennung von macOS mit und führt die aktuelle Zeile nach. Wenn Sie mit dem Mausrad scrollen, setzt das Mitlaufen für 8 Sekunden aus. Kann der Prompter der Stimme nicht folgen, etwa weil die Diktierfunktion fehlt, zeigt er einen Hinweis an. Ist die Diktierfunktion in macOS ausgeschaltet, sendet macOS den Mikrofonton zur Erkennung an die Server von Apple, und der Prompter folgt verzögert. Ist sie eingeschaltet, erkennt der Mac die Sprache selbst.
+Während Sie sprechen, {{hört die Spracherkennung von macOS mit}{hört die Spracherkennung von iPadOS mit}} und führt die aktuelle Zeile nach. {{Wenn Sie mit dem Mausrad scrollen, setzt das Mitlaufen für 8 Sekunden aus.}{Wenn Sie den Text mit zwei Fingern verschieben, setzt das Mitlaufen für 8 Sekunden aus.}} Kann der Prompter der Stimme nicht folgen, etwa weil die Diktierfunktion fehlt, zeigt er einen Hinweis an. {{Ist die Diktierfunktion in macOS ausgeschaltet, sendet macOS den}{Ist die Diktierfunktion in iPadOS ausgeschaltet, sendet iPadOS den}} Mikrofonton zur Erkennung an die Server von Apple, und der Prompter folgt verzögert. {{Ist sie eingeschaltet, erkennt der Mac die Sprache selbst.}{Ist sie eingeschaltet, erkennt das iPad die Sprache selbst.}}
 
 | Bedienung                             | Funktion                                                                                                |
 |---------------------------------------|---------------------------------------------------------------------------------------------------------|
@@ -393,16 +468,18 @@ Während Sie sprechen, hört die Spracherkennung von macOS mit und führt die ak
 
 ### 5.2 Skript-Editor
 
-Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Spur in ihrer Farbe. Die Transkription läuft auf dem Mac selbst. Sie startet, sobald der Skript-Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **AUS TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist. Bringt ein importiertes Projekt schon ein Transkript mit ([Abschnitt 3.5](#k3-5)), öffnet sich der Skript-Editor von selbst.
+Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Spur in ihrer Farbe. {{Die Transkription läuft auf dem Mac selbst.}{Die Transkription läuft auf dem iPad selbst, Ihre Aufnahmen werden nirgendwohin geschickt.}} Sie startet, sobald der Skript-Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **AUS TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist. Bringt ein importiertes Projekt schon ein Transkript mit ([Abschnitt 3.5](#k3-5)), öffnet sich der Skript-Editor von selbst.
 
-**Importierte Interviews:** Eine importierte Audiodatei hat zunächst „Keine Rolle“, außer ihr Name enthält ein Kürzel wie „OT“. Ohne Rolle bekommt sie keinen Text. Wählen Sie an der Rollentaste im Spurkopf **O-Ton**, dann wird die Spur transkribiert ([Abschnitt 7.1](#k7-1)). Spuren mit anderen Rollen, etwa Musik, Effekte oder Atmo, bekommen keinen Text.
+{{}{**Sprachmodell laden:** Zum Transkribieren braucht die App ein Sprachmodell. Beim ersten Mal fragt sie „Sprachmodell laden?“. **Laden** holt etwa 720 MB aus dem Internet, einmalig. Sie können dabei weiterarbeiten, und das Laden läuft auch weiter, wenn Sie die App wechseln. Danach arbeitet die Transkription ohne Internet.
+
+}}**Importierte Interviews:** Eine importierte Audiodatei hat zunächst „Keine Rolle“, außer ihr Name enthält ein Kürzel wie „OT“. Ohne Rolle bekommt sie keinen Text. Wählen Sie an der Rollentaste im Spurkopf **O-Ton**, dann wird die Spur transkribiert ([Abschnitt 7.1](#k7-1)). Spuren mit anderen Rollen, etwa Musik, Effekte oder Atmo, bekommen keinen Text.
 
 - **Transkribieren** erscheint, solange noch kein Text vorhanden ist. Fehlt der Text nur bei einzelnen Takes, heißt der Knopf **Fehlende transkribieren**.
 - Ein Klick auf ein Wort setzt den Abspielkopf in die Pause davor.
-- **Audio schneiden:** Wörter durch Ziehen markieren und Entf drücken. Die App schneidet das Audio heraus, legt die Schnitte in die nächsten Pausen und schließt die Lücke. Der Vorgang lässt sich in einem Schritt rückgängig machen. Geschnitten wird nur auf den Sprachspuren (Sprecher, O-Ton), auch bei **Füllwörter entfernen**. Musik, Atmo und Effekte laufen ohne Schnitt durch; ihre Automation mit den Ducks des AUTO MIX, die Gruppen- und AUX-Kurven, Marken und Kapitel rücken mit dem Gesprochenen. In einem Projekt mit Video bleibt die Lücke stehen, damit der Ton beim Bild bleibt.
-- **Sätze verschieben:** Wörter markieren und Cmd+X drücken (Cmd+C kopiert nur). Dann auf das Wort klicken, vor dem sie stehen sollen, und Cmd+V drücken. Text und Ton wandern zusammen, die Sprachspuren schaffen an dieser Stelle Platz, Musik und Atmo laufen ohne Schnitt durch. Mit dem Satz wandern auch die Absenkung der Musik, die Automation und die Marken und Kapitel an dieser Stelle. In einem Projekt mit Video ist Einfügen im Text gesperrt; fügen Sie dort in der Zeitleiste ein.
+- **Audio schneiden:** {{Wörter durch Ziehen markieren und Entf drücken.}{Wörter durch Ziehen markieren, lange auf die Markierung tippen und **Löschen** wählen.}} Die App schneidet das Audio heraus, legt die Schnitte in die nächsten Pausen und schließt die Lücke. Der Vorgang lässt sich in einem Schritt rückgängig machen. Geschnitten wird nur auf den Sprachspuren (Sprecher, O-Ton), auch bei **Füllwörter entfernen**. Musik, Atmo und Effekte laufen ohne Schnitt durch; ihre Automation mit den Ducks des AUTO MIX, die Gruppen- und AUX-Kurven, Marken und Kapitel rücken mit dem Gesprochenen. In einem Projekt mit Video bleibt die Lücke stehen, damit der Ton beim Bild bleibt.
+- **Sätze verschieben:** {{Wörter markieren und Cmd+X drücken (Cmd+C kopiert nur). Dann auf das Wort klicken, vor dem sie stehen sollen, und Cmd+V drücken.}{Wörter markieren, lange darauf tippen und **Ausschneiden** wählen (**Kopieren** lässt sie stehen). Dann lange auf das Wort tippen, vor dem sie stehen sollen, und **Einfügen** wählen.}} Text und Ton wandern zusammen, die Sprachspuren schaffen an dieser Stelle Platz, Musik und Atmo laufen ohne Schnitt durch. Mit dem Satz wandern auch die Absenkung der Musik, die Automation und die Marken und Kapitel an dieser Stelle. In einem Projekt mit Video ist Einfügen im Text gesperrt; fügen Sie dort in der Zeitleiste ein.
 - **Wort korrigieren:** Doppelklick auf das Wort, Text ändern, Return drücken. Dabei ändert sich nur der Text, nicht das Audio.
-- **Sprecher erkennen:** Sind auf einer Spur mehrere Personen zu hören, klicken Sie auf **Sprecher** und wählen **Sprecher erkennen**, dann die Anzahl von 2 bis 6 oder **Anzahl unbekannt**. Bei mehreren Spuren mit Text wählen Sie zuerst die Spur. Die Erkennung läuft auf dem Mac selbst. Danach steht am Text, wer spricht, zum Beispiel „Sprecher 1“. Klingen zwei Stimmen ähnlich, geben Sie die genaue Anzahl an.
+- **Sprecher erkennen:** Sind auf einer Spur mehrere Personen zu hören, klicken Sie auf **Sprecher** und wählen **Sprecher erkennen**, dann die Anzahl von 2 bis 6 oder **Anzahl unbekannt**. Bei mehreren Spuren mit Text wählen Sie zuerst die Spur. {{Die Erkennung läuft auf dem Mac selbst.}{Die Erkennung läuft auf dem iPad selbst.}} Danach steht am Text, wer spricht, zum Beispiel „Sprecher 1“. Klingen zwei Stimmen ähnlich, geben Sie die genaue Anzahl an.
 - **Namen ändern:** Auf den Namen klicken, den neuen Namen eintippen, Return drücken. Der Name ändert sich überall im Projekt. Zwei Sprecher mit demselben Namen gelten als eine Person.
 - **Sprecher zuordnen:** Wörter markieren, per Rechtsklick **Sprecher zuordnen** und dann einen Namen oder **Neuer Sprecher** wählen. So berichtigen Sie Stellen, an denen die Erkennung falsch lag.
 - **Jeden Sprecher auf eine eigene Spur legen** (Taste **Sprecher**) teilt die Spur nach Personen auf. Die neuen Spuren heißen wie die Sprecher und übernehmen die Einstellungen der Spur. An der Position in der Zeitleiste ändert sich nichts. **Sprechernamen entfernen** nimmt die Namen auf dieser Spur wieder weg.
@@ -413,17 +490,17 @@ Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Sp
 
 Die Wortzeiten eignen sich zur Orientierung. Für sehr genaue Schnitte sollten Sie das Ergebnis abhören.
 
-### 5.3 Kabinenfenster
+{{### 5.3 Kabinenfenster
 
 Das Kabinenfenster (Fenster \> Kabinenfenster, Cmd+Shift+B) ist für einen Monitor in der Sprecherkabine gedacht, der per HDMI angeschlossen ist. Es zeigt links den Prompter und rechts das Bild mit Timecode. Während der Aufnahme erscheint ein roter Rahmen, im Vorlauf wird der Timecode rot. Der Prompter im Kabinenfenster läuft synchron zum Prompter im Hauptfenster. Ist ein zweiter Bildschirm angeschlossen, öffnet sich das Fenster dort im Vollbild.
 
-## 6 Bearbeiten in der Zeitleiste
+}{}}## 6 Bearbeiten in der Zeitleiste
 
 Die Zeitleiste zeigt alle Spuren und ist im Hauptfenster immer zu sehen. Mehr Platz bekommt sie, wenn Sie die Bereiche darüber ausblenden oder den Trenner nach oben ziehen ([Abschnitt 2.2](#k2-2)). Hier schneiden, verschieben und blenden Sie die Takes.
 
 ### 6.1 Takes bearbeiten
 
-Die obere und die untere Hälfte eines Takes reagieren unterschiedlich:
+{{Die obere und die untere Hälfte eines Takes reagieren unterschiedlich:
 
 | Bereich                  | Ziehen bewirkt                                              |
 |--------------------------|-------------------------------------------------------------|
@@ -434,15 +511,33 @@ Die obere und die untere Hälfte eines Takes reagieren unterschiedlich:
 | Freie Fläche einer Spur  | Zeitbereich über Spuren aufziehen ([Abschnitt 6.3](#k6-3)) |
 
 - Cmd+Klick fügt Takes zur Auswahl hinzu, Cmd+A wählt alle Takes.
-- Mit gedrückter Control- oder Shift-Taste wechselt ein gezogener Take nur die Spur, die Zeitposition bleibt unverändert. Im Lineal erscheint dabei „ZEIT GESPERRT“.
+}{**Ziehen** verschiebt einen Take, egal wo Sie ihn anfassen, auch auf eine andere Spur. **Antippen** wählt ihn aus und zeigt seine Griffe:
+
+| Griff am angetippten Take | Wirkung |
+|---------------------------|---------|
+| Balken an der linken oder rechten Kante ziehen | Take kürzen oder verlängern (Trimmen) |
+| Runder Punkt neben der Kante ziehen | Ein- oder Ausblendung einstellen |
+| Taste mit der dB-Zahl antippen | Clip-Gain einstellen ([Abschnitt 6.8](#k6-8)) |
+| **M** antippen | Take stummschalten |
+| **X** antippen | Take löschen |
+| In der oberen Hälfte ziehen | Gelben Auswahlbereich im Take markieren |
+
+Ist ein Take sehr flach oder schmal, passen nicht alle Tasten hinein. Zoomen Sie dann mit zwei Fingern auf, oder tippen Sie lange auf den Take: Das Menü enthält alle Befehle. Ein Zug auf der freien Fläche einer Spur zieht einen Zeitbereich auf ([Abschnitt 6.3](#k6-3)).
+
+- Mehrere Takes wählen Sie mit angeschlossener Tastatur aus: Cmd halten und die Takes antippen. Bearbeiten \> **Alles auswählen** wählt alle Takes.
+}}- Mit gedrückter Control- oder Shift-Taste wechselt ein gezogener Take nur die Spur, die Zeitposition bleibt unverändert. Im Lineal erscheint dabei „ZEIT GESPERRT“.
 - Beim Ziehen rastet der Take am Raster ein ([Abschnitt 6.5](#k6-5)). Mit gedrückter Alt-Taste wird nicht eingerastet.
 - Cmd+Pfeil nach oben oder unten verschiebt den Take auf die Nachbarspur, mit Shift entsteht eine Kopie.
 - Pfeil links oder rechts verschiebt die Auswahl um ein Bild, mit Shift um eine Sekunde.
 - Ein Take mit gesperrter Position lässt sich nicht verschieben ([Abschnitt 6.6](#k6-6)).
 
-### 6.2 Schneiden, Löschen, Kopieren
+{{### 6.2 Schneiden, Löschen, Kopieren
 
-| Befehl                                                    | Tastenkombination   |
+}{### 6.2 Schneiden, Löschen, Kopieren
+
+Mit dem Finger tippen Sie lange auf einen Take: **Hier teilen** teilt an dieser Stelle, dazu kommen Löschen, Stummschalten und die übrigen Befehle. Ausschneiden, Kopieren, Einfügen und Löschen stehen auch im Hauptmenü unter **Bearbeiten**. Mit angeschlossener Tastatur gelten diese Tasten:
+
+}}| Befehl                                                    | Tastenkombination   |
 |-----------------------------------------------------------|---------------------|
 | Am Abspielkopf teilen oder Auswahlbereich herausschneiden | Cmd+E               |
 | Ausschneiden                                              | Cmd+X               |
@@ -456,27 +551,27 @@ Die obere und die untere Hälfte eines Takes reagieren unterschiedlich:
 | Widerrufen, Wiederholen                                   | Cmd+Z, Cmd+Shift+Z  |
 
 - **Kopieren** und **Ausschneiden** wirken auf einen Zeitbereich, wenn einer gewählt ist, sonst auf alle ausgewählten Takes. Von einem Zeitbereich wird nur das Stück im Bereich übernommen. Mehrere Takes behalten ihre Lage zueinander, auch über mehrere Spuren.
-- **Ausschneiden** und **Löschen** entfernen das Stück im Zeitbereich. Die Lücke bleibt stehen, nichts rückt nach. Ist kein Zeitbereich gewählt, löscht Entf die ausgewählten Takes.
+- **Ausschneiden** und **Löschen** entfernen das Stück im Zeitbereich. Die Lücke bleibt stehen, nichts rückt nach. Ist kein Zeitbereich gewählt, {{löscht Entf die ausgewählten Takes.}{löscht der Befehl die ausgewählten Takes.}}
 - **Einfügen** setzt den Inhalt am Anfang des gewählten Zeitbereichs ein, sonst am Abspielkopf. Zielspur ist die oberste Spur des Zeitbereichs, sonst die ausgewählte Spur, sonst die Spur des ausgewählten Takes. Inhalte von mehreren Spuren belegen die sichtbaren Spuren darunter in derselben Reihenfolge. Eingefügtes überschreibt, was darunter liegt. Reichen die Spuren nicht aus, meldet die App „Unter der Zielspur sind nicht genug Spuren zum Einfügen“.
 - **Q** kürzt den Take vom Anfang bis zum Abspielkopf, **W** vom Abspielkopf bis zum Ende. Beide wirken auf ausgewählte Takes unter dem Abspielkopf, sonst auf den Take unter dem Abspielkopf in jeder ausgewählten Spur. Ohne Shuffle bleibt die Lücke, mit Shuffle rückt die Spur nach ([Abschnitt 6.3](#k6-3)).
 
 Geteilte Stücke erhalten fortlaufende Namen, zum Beispiel „Take 3-01“ und „Take 3-02“.
 
-Der Rechtsklick auf einen Take bietet unter anderem: **Umbenennen ...**, **Audio ersetzen...**, **Region als Datei exportieren...** ([Abschnitt 12.10](#k12-10)), **Stummschalten**, **Stille entfernen (AutoCut)**, **Auswahl entfernen**, **Nur Auswahl behalten**, **Blende / Crossfade (F)**, **Hier teilen**, **Dehnen scharf schalten - dann Kante ziehen**, die Clip-Gain-Befehle ([Abschnitt 6.8](#k6-8)), **Beep** und **Stimme verfremden** ([Abschnitt 6.14](#k6-14)), **Takes** ([Abschnitt 4.6](#k4-6)), **Spot...**, **Zur Originalzeit verschieben**, **Feldrekorder-Kanäle suchen...**, **Position sperren**, **Sync-Punkt hier setzen**, die Blendenformen, **Take verschieben**, **Take kopieren** und **Löschen**. Ein Rechtsklick auf eine leere Stelle bietet „Audio hier einfügen ...“.
+{{Der Rechtsklick auf einen Take bietet unter anderem:}{Langes Tippen auf einen Take bietet unter anderem:}} **Umbenennen ...**, **Audio ersetzen...**, **Region als Datei exportieren...** ([Abschnitt 12.10](#k12-10)), **Stummschalten**, **Stille entfernen (AutoCut)**, **Auswahl entfernen**, **Nur Auswahl behalten**, **Blende / Crossfade (F)**, **Hier teilen**, **Dehnen scharf schalten - dann Kante ziehen**, die Clip-Gain-Befehle ([Abschnitt 6.8](#k6-8)), **Beep** und **Stimme verfremden** ([Abschnitt 6.14](#k6-14)), **Takes** ([Abschnitt 4.6](#k4-6)), **Spot...**, **Zur Originalzeit verschieben**, **Feldrekorder-Kanäle suchen...**, **Position sperren**, **Sync-Punkt hier setzen**, die Blendenformen, **Take verschieben**, **Take kopieren** und **Löschen**. Ein Rechtsklick auf eine leere Stelle bietet „Audio hier einfügen ...“.
 
 ### 6.3 Zeitbereich über mehrere Spuren
 
 Ziehen Sie auf einer freien Stelle einer Spur, entsteht ein Zeitbereich. Ziehen Sie dabei nach oben oder unten über weitere Spuren, gilt der Bereich für alle diese Spuren. Den gelben Auswahlbereich in einem Take können Sie ebenfalls über andere Spuren ziehen. Er wird dann zum Zeitbereich über Spuren. Der Bereich erscheint gelb über die ganze Spurhöhe.
 
 - Ein kurzer Klick ohne Ziehen setzt nur den Abspielkopf.
-- Shift+Klick erweitert den Bereich bis zur angeklickten Stelle und Spur.
-- Jeder andere Klick hebt den Bereich auf.
+{{- Shift+Klick erweitert den Bereich bis zur angeklickten Stelle und Spur.
+}{}}- Jeder andere Klick hebt den Bereich auf.
 - Ausgeblendete Spuren gehören nicht zum Bereich.
 - Anfang und Ende rasten am Raster ein, mit Alt nicht.
 
 Ein Rechtsklick in den Bereich öffnet ein Menü mit **Ausschneiden**, **Kopieren**, **Löschen**, **Löschen und nachrücken** und **Zeit einfügen**. Dieselben Befehle stehen im Menü Bearbeiten.
 
-**Löschen und nachrücken** entfernt den Zeitbereich aus dem ganzen Projekt. Alles dahinter rückt nach vorn, auf allen Spuren, auch wenn der Bereich nur über einige Spuren gezogen wurde. Mit verschoben werden Takes, Automationskurven von Spuren, Gruppen, AUX-Bussen, Master und VCAs, Plugin-Automation, Marken und Kapitel. Eine Marke innerhalb des entfernten Bereichs wandert an seinen Anfang.
+**Löschen und nachrücken** entfernt den Zeitbereich aus dem ganzen Projekt. Alles dahinter rückt nach vorn, auf allen Spuren, auch wenn der Bereich nur über einige Spuren gezogen wurde. Mit verschoben werden Takes, Automationskurven von Spuren, Gruppen, AUX-Bussen, Master und VCAs{{, Plugin-Automation,}{,}} Marken und Kapitel. Eine Marke innerhalb des entfernten Bereichs wandert an seinen Anfang.
 
 **Zeit einfügen** ist das Gegenstück. An der Anfangskante des Bereichs wird Stille in der Länge des Bereichs eingefügt, ebenfalls für das ganze Projekt. Takes, die über die Anfangskante reichen, werden dort geteilt, der rechte Teil rückt nach hinten. Automation, Marken, Kapitel und die Takes der Take-Liste rücken mit.
 
@@ -486,7 +581,7 @@ Beide Befehle sind je ein Undo-Schritt. Das Video rückt nicht mit, darauf weist
 
 ### 6.4 Menü Bearbeiten und Undo-Verlauf
 
-Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die Tasten. Menü und Tasten lösen dieselbe Funktion aus.
+{{Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die Tasten. Menü und Tasten lösen dieselbe Funktion aus.}{Das Menü **Bearbeiten** öffnen Sie im Hauptmenü (drei Striche links oben).}}
 
 - **Widerrufen** und **Wiederholen** nennen den Schritt, um den es geht, zum Beispiel „Widerrufen: Region verschieben“. Schritte ohne eigenen Namen heißen „Bearbeitung“.
 - **Undo-Verlauf** listet die Schritte nummeriert auf, den neuesten oben. Ein Klick auf einen Eintrag nimmt alle Schritte bis einschließlich diesem zurück. Darunter stehen unter „Widerrufen - Klick wiederholt“ die zurückgenommenen Schritte. Ein Klick stellt sie bis zu diesem Eintrag wieder her.
@@ -502,7 +597,7 @@ Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die T
 
 ### 6.5 Raster und Einrasten
 
-In der Transportleiste hinter den Zoom-Wippschaltern sitzt der Rasterknopf. Er zeigt den Rasterwert: **FRM** für ein Bild, **SEC** für eine Sekunde, **10 S** für zehn Sekunden, **MIN** für eine Minute. Ist das Raster eingeschaltet, ist die Schrift blau, sonst grau. Ein Klick öffnet das Menü:
+{{In der Transportleiste hinter den Zoom-Wippschaltern sitzt der Rasterknopf.}{In der unteren Reihe der Transportleiste sitzt der Rasterknopf.}} Er zeigt den Rasterwert: **FRM** für ein Bild, **SEC** für eine Sekunde, **10 S** für zehn Sekunden, **MIN** für eine Minute. Ist das Raster eingeschaltet, ist die Schrift blau, sonst grau. Ein Klick öffnet das Menü:
 
 | Eintrag                                           | Wirkung |
 |---------------------------------------------------|---------|
@@ -531,16 +626,17 @@ Spot, Sperren und Sync-Punkt lassen sich rückgängig machen und werden mit dem 
 
 ### 6.7 Blenden und Crossfades
 
-- **Taste F:** Markieren Sie am Anfang oder Ende eines Takes einen Bereich und drücken Sie F. Es entsteht eine Blende. Liegt die Markierung über der Grenze zweier Takes, entsteht ein Crossfade.
+{{- **Taste F:** Markieren Sie am Anfang oder Ende eines Takes einen Bereich und drücken Sie F. Es entsteht eine Blende. Liegt die Markierung über der Grenze zweier Takes, entsteht ein Crossfade.}{- **Am Take:** Tippen Sie den Take an und ziehen Sie den runden Punkt neben der Kante nach innen. Es entsteht eine Blende.
+- **Aus einer Markierung:** Markieren Sie am Anfang oder Ende eines Takes einen Bereich, tippen Sie lange darauf und wählen Sie **Blende / Crossfade (F)**. Liegt die Markierung über der Grenze zweier Takes, entsteht ein Crossfade.}}
 - **Überlappen:** Wird ein Take über einen anderen gezogen, entsteht über der Überlappung automatisch ein Crossfade. Liegt er vollständig innerhalb eines anderen Takes, erhalten beide Kanten einen Crossfade von 50 ms. Diese Funktion schalten Sie unter Einstellungen \> Crossfade bei Überlappung ab. Der gezogene Take überschreibt dann den darunterliegenden.
-- Die Länge eines Crossfades ändern Sie durch Ziehen an den Kanten des Crossfade-Kästchens.
+{{- Die Länge eines Crossfades ändern Sie durch Ziehen an den Kanten des Crossfade-Kästchens.}{- Die Länge eines Crossfades ändern Sie, indem Sie einen der beiden Takes antippen und dann an den Kanten des Crossfade-Kästchens ziehen.}}
 - **Blendenform:** Hat ein Take eine Blende, wählen Sie per Rechtsklick unter **Form der Einblendung** bzw. **Form der Ausblendung** die Kurve: **Standard**, **Linear**, **Konstante Leistung**, **Exponentiell** oder **Logarithmisch**. Bei einem Crossfade gilt die Form für beide Seiten. Wiedergabe und Export verwenden dieselbe Form, und die Zeitleiste zeichnet sie so.
 
 ### 6.8 Clip-Gain
 
-Unten links in jedem Take sitzt ein kleiner Regler. Ziehen nach oben oder unten macht den ganzen Take lauter oder leiser, mit Shift in feinen Schritten. Ein Doppelklick setzt die Korrektur zurück.
+{{Unten links in jedem Take sitzt ein kleiner Regler. Ziehen nach oben oder unten macht den ganzen Take lauter oder leiser, mit Shift in feinen Schritten. Ein Doppelklick setzt die Korrektur zurück.}{Tippen Sie den Take an und dann auf die Taste mit der dB-Zahl. Im Fenster, das sich öffnet, machen Sie den ganzen Take lauter oder leiser oder setzen die Korrektur zurück.}}
 
-Auf der Clip-Gain-Linie im Take setzen Sie per Klick Punkte, ziehen sie auf den gewünschten Pegel und löschen sie per Doppelklick. So lassen sich einzelne Wörter lauter oder leiser machen. Die Linie des AUTO MIX und Ihre eigene Korrektur liegen als zwei Ebenen übereinander. Per Rechtsklick auf den Take setzt **Clip-Gain-Korrektur zurücksetzen** Ihre eigene Korrektur zurück, **Clip-Gain des AUTO MIX entfernen** entfernt die Ebene des AUTO MIX.
+{{Auf der Clip-Gain-Linie im Take setzen Sie per Klick Punkte,}{Mit **Linie bearbeiten** im selben Fenster geben Sie die Clip-Gain-Linie frei: Sie setzen durch Antippen Punkte,}} ziehen sie auf den gewünschten Pegel und löschen sie per Doppelklick. So lassen sich einzelne Wörter lauter oder leiser machen. Die Linie des AUTO MIX und Ihre eigene Korrektur liegen als zwei Ebenen übereinander. Per Rechtsklick auf den Take setzt **Clip-Gain-Korrektur zurücksetzen** Ihre eigene Korrektur zurück, **Clip-Gain des AUTO MIX entfernen** entfernt die Ebene des AUTO MIX.
 
 **Clip-Gain normalisieren:** Per Rechtsklick und **Clip-Gain normalisieren...** bringen Sie einen Take auf einen Zielwert.
 
@@ -558,7 +654,7 @@ Das Menü erscheint nur in der Wellenform-Ansicht der Spur. In der Ansicht Volum
 Die folgenden Befehle finden Sie per Rechtsklick auf den Spurkopf.
 
 - **Spur duplizieren** legt direkt unter der Spur eine Kopie mit allen Einstellungen und allen Takes an. Die Kopie heißt wie das Original mit „.dup“ am Ende. Die Take-Liste wird nicht mitkopiert.
-- **Inaktiv schalten** macht die Spur stumm, bei der Wiedergabe, im Export und im AUTO MIX. Sie wird abgedunkelt und trägt die Aufschrift „INAKTIV“. Eine inaktive Spur kann nicht scharf geschaltet werden. **Aktiv schalten** macht das rückgängig. Beides lässt sich auch mit Cmd+Z zurücknehmen.
+- **Inaktiv schalten** macht die Spur stumm, bei der Wiedergabe, im Export und im AUTO MIX. Sie wird abgedunkelt und trägt die Aufschrift „INAKTIV“. Eine inaktive Spur kann nicht scharf geschaltet werden. **Aktiv schalten** macht das rückgängig. Beides lässt sich auch {{mit Cmd+Z}{mit Widerrufen}} zurücknehmen.
 - **Spur ausblenden** nimmt die Spur aus der Zeitleiste. Sie klingt weiter. Unter der Spur davor zeigt eine blaue Linie, dass dort eine Spur ausgeblendet ist. **Alle Spuren zeigen** blendet sie wieder ein. In Klammern steht, wie viele Spuren ausgeblendet sind.
 - **Spurhöhe** stellt die Höhe dieser einen Spur ein: **Klein**, **Mittel**, **Groß** oder **Sehr groß**. **Gemeinsame Höhe** folgt wieder der Höhe aller Spuren ([Abschnitt 6.10](#k6-10)).
 
@@ -568,7 +664,7 @@ Ausblenden und Spurhöhe ändern nur die Ansicht und sind keine Undo-Schritte. A
 
 | Funktion                | Bedienung                                                                   |
 |-------------------------|-----------------------------------------------------------------------------|
-| Zeitachse zoomen        | Wippschalter links in der Transportleiste, Cmd+= und Cmd+Minus, Cmd+Mausrad |
+{{| Zeitachse zoomen        | Wippschalter links in der Transportleiste, Cmd+= und Cmd+Minus, Cmd+Mausrad |
 | Ganzes Projekt anzeigen | Taste 0                                                                     |
 | Auf die Auswahl zoomen  | Taste Z                                                                     |
 | Spurhöhe aller Spuren   | Zweiter Wippschalter, Control+Alt+Pfeil nach oben/unten, Alt+Mausrad        |
@@ -577,21 +673,31 @@ Ausblenden und Spurhöhe ändern nur die Ansicht und sind keine Undo-Schritte. A
 | Zum Anfang, zum Ende    | Return, Ende                                                                |
 | Spulen                  | Komma, Punkt (je 1 Sekunde)                                                 |
 
-Unter den Spuren steht ab Werk die Bahn **Lautheitsverlauf**, die zeigt, wie laut die fertige Mischung über die Zeit ist ([Abschnitt 12.12](#k12-12)).
+}{| Zeitachse zoomen        | Zwei Finger waagerecht auf- oder zuziehen (Tastatur: Cmd+= und Cmd+Minus)   |
+| Ganzes Projekt anzeigen | Ansicht \> Ganzes Projekt zeigen (Tastatur: 0)                              |
+| Auf die Auswahl zoomen  | Ansicht \> Auf Auswahl zoomen (Tastatur: Z)                                 |
+| Spurhöhe aller Spuren   | Zwei Finger senkrecht auf- oder zuziehen                                    |
+| Höhe einer Spur         | Lange auf den Spurkopf tippen, Spurhöhe                                     |
+| Scrollen                | Mit zwei Fingern verschieben                                                |
+| Zum Anfang, zum Ende    | Tasten \|\<\< und \>\>\| in der Transportleiste                              |
+
+**Mehr Spuren auf einen Blick:** Ziehen Sie den Trenner über der Zeitleiste ganz nach unten, werden die Spuren flacher, statt aus dem Bild zu fallen.
+
+}}Unter den Spuren steht ab Werk die Bahn **Lautheitsverlauf**, die zeigt, wie laut die fertige Mischung über die Zeit ist ([Abschnitt 12.12](#k12-12)).
 
 ### 6.11 Medienablage
 
 **MEDIA** in der Kopfleiste öffnet die Medienablage (Medienliste). Sie enthält das gesamte Material des Projekts in den Gruppen IMPORTIERT, VIDEOTON, AUFNAHMEN und UNBENUTZT.
 
-- **IMPORT** holt Dateien in die Ablage, aber noch nicht auf eine Spur. Mögliche Formate sind WAV, BWF, AIFF, FLAC, OGG, MP3, M4A, AAC und CAF. Importierte Dateien behalten ihren Originalnamen.
-- **Vorhören:** Mauszeiger kurz auf einer Zeile ruhen lassen oder die Pfeiltasten benutzen. Die Leertaste startet und stoppt, Esc beendet.
+- **IMPORT** {{holt Dateien in die Ablage}{holt eine Datei in die Ablage}}, aber noch nicht auf eine Spur. Mögliche Formate sind WAV, BWF, AIFF, FLAC, OGG, MP3, M4A, AAC und CAF. Importierte Dateien behalten ihren Originalnamen.
+{{- **Vorhören:** Mauszeiger kurz auf einer Zeile ruhen lassen oder die Pfeiltasten benutzen. Die Leertaste startet und stoppt, Esc beendet.}{- **Vorhören:** Eine Zeile antippen. Noch einmal antippen hält an.}}
 - **Platzieren:** Ein Doppelklick legt die Datei am Abspielkopf auf die ausgewählte Spur. Alternativ ziehen Sie die Datei in die Zeitleiste.
 - Regionen stehen eingerückt unter ihrer Datei. Ein Klick zeigt die Region in der Zeitleiste, beim Ziehen wird nur diese Region abgelegt.
-- **Per Rechtsklick:** Auf die ausgewählte Spur importieren, Im Finder zeigen, Aus der Medienliste entfernen, Unbenutzte entfernen.
+- **Per Rechtsklick:** Auf die ausgewählte Spur importieren{{, Im Finder zeigen,}{,}} Aus der Medienliste entfernen, Unbenutzte entfernen.
 
-**Ablage 1 bis 9 und Favoriten:** Cmd+Alt+1 bis 9 (auch Bearbeiten \> **Auswahl in die Ablage legen**) legt die Auswahl der Zeitleiste als Kopie in die Ablage 1 bis 9, genau wie Kopieren: eine Region, mehrere Regionen oder einen Zeitbereich über mehrere Spuren. Das Original bleibt, die Zwischenablage auch. Die Ablagen stehen oben in der Medienablage. Ein Doppelklick fügt den Eintrag am Abspielkopf ab der ausgewählten Spur ein und folgt dabei dem Schalter **SHUFFLE** wie Einfügen; Widerrufen nimmt es in einem Schritt zurück. Per Rechtsklick: Am Abspielkopf einfügen, Umbenennen, Zu den Favoriten, Aus der Ablage entfernen. Ein Rechtsklick auf die Überschrift benennt die Gruppe um. Gespeichert wird nur der Ausschnitt, mit Name, Pegel, Blenden, Clip-Gain-Korrektur und Text, und zwar im Projekt. **FAVORITEN** stehen in jedem Projekt zur Verfügung; ein entfernter Favorit nimmt seine Dateien mit. Ablage-Einträge lassen sich nicht in die Zeitleiste ziehen.
+**Ablage 1 bis 9 und Favoriten:** {{Cmd+Alt+1 bis 9 (auch Bearbeiten \> **Auswahl in die Ablage legen**) legt die Auswahl}{Bearbeiten \> **Auswahl in die Ablage legen** (Tastatur: Cmd+Alt+1 bis 9) legt die Auswahl}} der Zeitleiste als Kopie in die Ablage 1 bis 9, genau wie Kopieren: eine Region, mehrere Regionen oder einen Zeitbereich über mehrere Spuren. Das Original bleibt, die Zwischenablage auch. Die Ablagen stehen oben in der Medienablage. Ein Doppelklick fügt den Eintrag am Abspielkopf ab der ausgewählten Spur ein und folgt dabei dem Schalter **SHUFFLE** wie Einfügen; Widerrufen nimmt es in einem Schritt zurück. Per Rechtsklick: Am Abspielkopf einfügen, Umbenennen, Zu den Favoriten, Aus der Ablage entfernen. Ein Rechtsklick auf die Überschrift benennt die Gruppe um. Gespeichert wird nur der Ausschnitt, mit Name, Pegel, Blenden, Clip-Gain-Korrektur und Text, und zwar im Projekt. **FAVORITEN** stehen in jedem Projekt zur Verfügung; ein entfernter Favorit nimmt seine Dateien mit. Ablage-Einträge lassen sich nicht in die Zeitleiste ziehen.
 
-Ohne die Ablage geht es auch so: Spur auswählen und die Taste I drücken. Die gewählte Datei wird am Abspielkopf eingefügt.
+{{Ohne die Ablage geht es auch so: Spur auswählen und die Taste I drücken. Die gewählte Datei wird am Abspielkopf eingefügt.}{Ohne die Ablage geht es auch so: Im Spurkopf auf **IMPORT** tippen. Die gewählte Datei kommt am Abspielkopf auf diese Spur.}}
 
 ### 6.12 Feldrekorder-Kanäle suchen
 
@@ -623,11 +729,11 @@ Zugeordnet wird über das Quellmaterial: Band, Clipname und Quell-Timecode. Gek�
 
 Danach meldet die App, wie viele Regionen verschoben, geteilt und entfernt wurden und wie viele Marken neu sind. Reconform ist ein einziger Undo-Schritt.
 
-Voraussetzungen: Startzeitcode und Bildrate des Projekts passen zur EDL (Knopf **PROJEKT...**). Passen die Zeiten nicht, meldet die App „Die Zeiten der EDL passen nicht zum Startzeitcode des Projekts - bitte im Projektfenster prüfen“. Liegen Takes mit gesperrter Position im Weg, bricht Reconform mit einer Meldung ab. Während einer Aufnahme oder beim Speichern ist Reconform nicht möglich. Eine AAF-Datei als Eingang wird noch nicht unterstützt.
+Voraussetzungen: Startzeitcode und Bildrate des Projekts passen zur EDL (Knopf **PROJEKT...**). Passen die Zeiten nicht, meldet die App „Die Zeiten der EDL passen nicht zum Startzeitcode des Projekts - bitte im Projektfenster prüfen“. Liegen Takes mit gesperrter Position im Weg, bricht Reconform mit einer Meldung ab. Während einer Aufnahme oder beim Speichern ist Reconform nicht möglich.{{ Eine AAF-Datei als Eingang wird noch nicht unterstützt.}{}}
 
 ### 6.14 Beep setzen und Stimme verfremden
 
-Einzelne Wörter oder ganze Abschnitte lassen sich durch einen Piepton ersetzen oder mit verfremdeter Stimme wiedergeben. Die App schneidet die Stelle aus und setzt eine neue Region an ihren Platz. Länge und Zeitlage bleiben gleich. Cmd+Z macht den Schritt rückgängig.
+Einzelne Wörter oder ganze Abschnitte lassen sich durch einen Piepton ersetzen oder mit verfremdeter Stimme wiedergeben. Die App schneidet die Stelle aus und setzt eine neue Region an ihren Platz. Länge und Zeitlage bleiben gleich. {{Cmd+Z macht den Schritt rückgängig.}{Widerrufen macht den Schritt rückgängig.}}
 
 1.  Wählen Sie die Stelle: Wörter im Skript-Editor, einen Zeitbereich oder einen oder mehrere Takes in der Zeitleiste.
 2.  Wählen Sie per Rechtsklick **Beep** oder **Stimme verfremden**. Für die Auswahl in der Zeitleiste stehen dieselben Befehle im Menü **Bearbeiten**.
@@ -636,7 +742,7 @@ Einzelne Wörter oder ganze Abschnitte lassen sich durch einen Piepton ersetzen 
 
 **Wörter durch Beep ersetzen ...** sucht Wörter im Transkript. Geben Sie eines oder mehrere ein, durch Kommas getrennt. Die Liste zeigt alle Fundstellen mit Zeit und Umgebung, ein Klick auf eine Zeile springt dorthin. Ganze Wörter sind angehakt, Wortteile nicht. Erst der Knopf unten rechts ersetzt die angehakten Stellen. Der Befehl braucht ein Transkript ([Abschnitt 5.2](#k5-2)).
 
-Im Transkript steht an der ersetzten Stelle `[Beep]`, auch in exportierten Untertiteln und Texten. In AAF und AES31 ist die ersetzte Stelle in der mitgelieferten Tondatei still.
+Im Transkript steht an der ersetzten Stelle `[Beep]`, auch in exportierten Untertiteln und Texten.{{ In AAF und AES31 ist die ersetzte Stelle}{ Beim Export für andere Programme (AES31) ist die ersetzte Stelle}} in der mitgelieferten Tondatei still.
 
 Beachten Sie zwei Punkte, wenn eine Stelle geheim bleiben soll:
 
@@ -645,9 +751,9 @@ Beachten Sie zwei Punkte, wenn eine Stelle geheim bleiben soll:
 
 ### 6.15 Schnitt vorhören und Regionen gruppieren
 
-**Schnitt vorhören:** Wählen Sie den Bereich aus, den Sie herausschneiden möchten: einen Zeitbereich über die Spuren oder eine oder mehrere Regionen. Drücken Sie **Alt+Leertaste** oder wählen Sie Bearbeiten \> **Schnitt vorhören**. Die Wiedergabe beginnt um den PRE-Wert vor dem Bereich ([Abschnitt 4.2](#k4-2)), springt über den Bereich und spielt danach weiter, bis Sie stoppen. Alle Spuren springen mit. So hören Sie, wie der Schnitt klingt, bevor Sie ihn ausführen. Am Projekt ändert sich nichts. Läuft die Wiedergabe schon, beginnt sie neu vor dem Bereich.
+**Schnitt vorhören:** Wählen Sie den Bereich aus, den Sie herausschneiden möchten: einen Zeitbereich über die Spuren oder eine oder mehrere Regionen. {{Drücken Sie **Alt+Leertaste** oder wählen Sie Bearbeiten \> **Schnitt vorhören**.}{Wählen Sie Bearbeiten \> **Schnitt vorhören** (Tastatur: Alt+Leertaste).}} Die Wiedergabe beginnt um den PRE-Wert vor dem Bereich ([Abschnitt 4.2](#k4-2)), springt über den Bereich und spielt danach weiter, bis Sie stoppen. Alle Spuren springen mit. So hören Sie, wie der Schnitt klingt, bevor Sie ihn ausführen. Am Projekt ändert sich nichts. Läuft die Wiedergabe schon, beginnt sie neu vor dem Bereich.
 
-**Regionen gruppieren:** Wählen Sie mindestens zwei Regionen aus, auch auf verschiedenen Spuren (Cmd+Klick), und drücken Sie **Cmd+G** oder wählen Sie Bearbeiten \> **Regionen gruppieren**. Vor dem Namen jeder Region der Gruppe erscheinen zwei Kettenglieder. Ein Klick auf eine Region der Gruppe wählt die ganze Gruppe aus. Auf alle Regionen der Gruppe wirken dann:
+**Regionen gruppieren:** Wählen Sie mindestens zwei Regionen aus, {{auch auf verschiedenen Spuren (Cmd+Klick), und drücken Sie **Cmd+G** oder wählen Sie Bearbeiten \> **Regionen gruppieren**.}{auch auf verschiedenen Spuren (mit angeschlossener Tastatur: Cmd halten und antippen), und wählen Sie Bearbeiten \> **Regionen gruppieren** (Tastatur: Cmd+G).}} Vor dem Namen jeder Region der Gruppe erscheinen zwei Kettenglieder. Ein Klick auf eine Region der Gruppe wählt die ganze Gruppe aus. Auf alle Regionen der Gruppe wirken dann:
 
 - Verschieben, Schieben, Kopieren, Einfügen, Duplizieren (Cmd+D), Löschen und Platzieren per Spot
 - Kürzen und Verlängern an der Kante, Blenden: alle Regionen ändern sich um denselben Betrag
@@ -655,11 +761,11 @@ Beachten Sie zwei Punkte, wenn eine Stelle geheim bleiben soll:
 - Teilen (Cmd+E): alle Regionen unter dem Abspielkopf werden geteilt. Was rechts vom Schnitt liegt, bildet eine eigene Gruppe.
 - Position sperren und Stummschalten (M)
 
-Eine eingefügte oder duplizierte Kopie einer Gruppe ist wieder eine Gruppe. **Cmd+Shift+G** oder Bearbeiten \> **Gruppe auflösen** löst die Gruppe der Auswahl wieder auf. Gruppieren und Auflösen lassen sich rückgängig machen und werden mit dem Projekt gespeichert.
+Eine eingefügte oder duplizierte Kopie einer Gruppe ist wieder eine Gruppe. {{**Cmd+Shift+G** oder Bearbeiten \> **Gruppe auflösen**}{Bearbeiten \> **Gruppe auflösen** (Tastatur: Cmd+Shift+G)}} löst die Gruppe der Auswahl wieder auf. Gruppieren und Auflösen lassen sich rückgängig machen und werden mit dem Projekt gespeichert.
 
 ## 7 Assist-Modus und AUTO MIX
 
-Im Assist-Modus übernimmt die App die Mischung. **AUTO MIX** (oder Cmd+M) bearbeitet die Stimme, senkt Musik und Atmo unter der Sprache ab und bringt die Mischung auf die Lautheit des gewählten Profils. Nach dem Start ist der Assist-Modus aktiv.
+Im Assist-Modus übernimmt die App die Mischung. {{**AUTO MIX** (oder Cmd+M) bearbeitet}{**AUTO MIX** bearbeitet}} die Stimme, senkt Musik und Atmo unter der Sprache ab und bringt die Mischung auf die Lautheit des gewählten Profils. Nach dem Start ist der Assist-Modus aktiv.
 
 ### 7.1 Vorbereitung: Profil, Mischart und Rollen
 
@@ -700,7 +806,7 @@ Bei **Beitrag / Magazin**, **Podcast / Talk** und **Trailer / Promo** senkt der 
 
 Im Assist-Modus gehen die Fader danach um diesen Wert zurück, meist auf 0: Der Anteil steckt jetzt in der Mischart, und der AUTO MIX rechnet ihn ein. Im Manual-Modus bleiben die Fader stehen; die eigene Mischart wirkt beim nächsten AUTO MIX im Assist-Modus.
 
-Eigene Mischarten stehen unter **Eigene Mischarten** in der Liste der Taste neben **AUTO MIX** und unter **PROJEKT...** in der Zeile **Mischart**. Die Taste zeigt dann ihren Namen. Das Projekt speichert eine Kopie der Werte und klingt deshalb auch auf einem anderen Rechner gleich. **Eigene Mischarten im Finder zeigen** öffnet den Ordner mit den Dateien; von dort können Sie sie an einen anderen Rechner weitergeben oder löschen. Speichern Sie unter einem vorhandenen Namen, fragt die App, ob sie ihn ersetzen soll.
+Eigene Mischarten stehen unter **Eigene Mischarten** in der Liste der Taste neben **AUTO MIX** und unter **PROJEKT...** in der Zeile **Mischart**. Die Taste zeigt dann ihren Namen. Das Projekt speichert eine Kopie der Werte und klingt deshalb auch {{auf einem anderen Rechner gleich}{auf einem anderen Gerät gleich}}.{{ **Eigene Mischarten im Finder zeigen** öffnet den Ordner mit den Dateien; von dort können Sie sie an einen anderen Rechner weitergeben oder löschen.}{}} Speichern Sie unter einem vorhandenen Namen, fragt die App, ob sie ihn ersetzen soll.
 
 Projekte, die mit den früheren Profilen Trailer, Doku, Sport, Podcast oder Hörbuch gespeichert wurden, öffnen mit dem passenden Lautheitsprofil und der passenden Mischart.
 
@@ -722,7 +828,7 @@ Neue Spuren haben die Rolle Sprecher. Eine Mono-Zuspielspur wird über den Menü
 ### 7.2 AUTO MIX starten
 
 1.  Es muss mindestens eine Aufnahme vorhanden sein, und Solo darf nicht aktiv sein.
-2.  Drücken Sie **AUTO MIX** rechts in der Transportleiste oder Cmd+M.
+{{2.  Drücken Sie **AUTO MIX** rechts in der Transportleiste oder Cmd+M.}{2.  Tippen Sie auf **AUTO MIX** rechts in der Transportleiste. Ohne Abo öffnet sich die Seite **Abo** ([Abschnitt 1.4](#k1-4)).}}
 3.  Ein Fortschrittsfenster zeigt die einzelnen Schritte: vorbereiten, Stimme aufbereiten, Kompression und Pegel, Klang, Bett und Ducking, Lautheit. Mit **Abbrechen** beenden Sie den Vorgang jederzeit.
 4.  Danach spielen Sie mit **PLAY** die fertige Mischung ab.
 
@@ -748,8 +854,8 @@ Nach einem Update der App kann **AUTO MIX** auch bei einem unveränderten Projek
 
 - Die Fader der Spuren lassen sich bewegen. Die Fader der Gruppe VOICE und des Masters sind im Assist-Modus fest eingestellt (Anzeige **FIXED**).
 - Die Tasten im Kanalzug schalten Module nur ein und aus. Die Einstellung der Module übernimmt die Automatik.
-- Insert-Slots für Plugins sind sichtbar, aber erst im Manual-Modus aktiv.
-- Ausgänge, Sends, Gruppen und AUX-Busse können Sie ansehen, aber nur im Manual-Modus ändern.
+{{- Insert-Slots für Plugins sind sichtbar, aber erst im Manual-Modus aktiv.
+}{}}- Ausgänge, Sends, Gruppen und AUX-Busse können Sie ansehen, aber nur im Manual-Modus ändern.
 
 Wer selbst mischen möchte, wechselt mit **MANUAL** in den Manual-Modus. Die Mischung des AUTO MIX wird dabei vollständig als Ausgangspunkt übernommen ([Kapitel 8](#k8)).
 
@@ -767,11 +873,11 @@ Klicken Sie in der Transportleiste auf **MANUAL**. Der Wechsel funktioniert auch
 |-------------------------------|----------------------------|-------------------------------------------------|
 | Knopf AUTO MIX                | sichtbar                   | ausgeblendet                                    |
 | Tasten im Kanalzug            | nur ein/aus                | ein/aus, öffnet das Modul zur Bearbeitung       |
-| Insert-Slots (Plugins)        | sichtbar, inaktiv          | aktiv                                           |
-| Automation                    | aus (Anzeige AUTO in Grau) | Read, Touch, Latch, Write, Trim                 |
+{{| Insert-Slots (Plugins)        | sichtbar, inaktiv          | aktiv                                           |
+}{}}| Automation                    | aus (Anzeige AUTO in Grau) | Read, Touch, Latch, Write, Trim                 |
 | Fader VOICE und Master        | fest (Anzeige FIXED)       | frei                                            |
 | Ausgänge, Sends, Gruppen, AUX | ansehen                    | bearbeiten                                      |
-| Polarität (Ø) und BYP         | sichtbar, nicht bedienbar  | bedienbar                                       |
+{{| Polarität (Ø) und BYP         |}{| Polarität (Ø)                 |}} sichtbar, nicht bedienbar  | bedienbar                                       |
 | Saturate und Hall             | nicht hörbar               | hörbar                                          |
 | Normalisierung                | immer, durch den AUTO MIX  | nur mit Haken „Normalisieren“ im Export-Fenster |
 
@@ -779,15 +885,18 @@ Klicken Sie in der Transportleiste auf **MANUAL**. Der Wechsel funktioniert auch
 
 ### 8.2 Mixer
 
-Den Mixer öffnen Sie mit **MIXER** in der Kopfleiste. Von links nach rechts stehen die Spuren, die Gruppen (zuerst VOICE und IT, dann Ihre eigenen), die AUX-Busse und die VCAs. Dieser Bereich lässt sich seitlich verschieben. Rechts stehen fest der Master und der Kanalzug CUE.
+{{Den Mixer öffnen Sie mit **MIXER** in der Kopfleiste. Von links}{Den Mixer öffnen Sie mit **MIXER** in der Kopfleiste. Er gehört zum Abo ([Abschnitt 1.4](#k1-4)). Von links}} nach rechts stehen die Spuren, die Gruppen (zuerst VOICE und IT, dann Ihre eigenen), die AUX-Busse und die VCAs. Dieser Bereich lässt sich seitlich verschieben. {{Rechts stehen fest der Master und der Kanalzug CUE.}{Rechts steht fest der Master.
+
+Über den Kanalzügen liegen Schalter für ihre Bereiche: **DSP**, **SENDS**, **EIN-/AUSGANG**, **AUTOMATION**, **PAN** und **LINK / VCA**. Ab Werk sind Ein-/Ausgang und Link / VCA ausgeblendet. Je weniger Bereiche Sie zeigen, desto größer werden die Kanalzüge.}}
 
 Jede Spur hat einen Kanalzug mit folgenden Bereichen, von oben nach unten:
 
 1.  **DSP-Tasten:** die neun eingebauten Klangmodule ([Kapitel 9](#k9))
 2.  **EINGANG:** Eingang des Interfaces. Rechts in der Überschrift liegt die Taste **Ø** für die Polarität.
-3.  **INSERTS:** fünf Plätze für Plugins ([Kapitel 10](#k10)). Rechts in der Überschrift liegt die Taste **BYP**.
+{{3.  **INSERTS:** fünf Plätze für Plugins ([Kapitel 10](#k10)). Rechts in der Überschrift liegt die Taste **BYP**.
 4.  **SENDS:** fünf Plätze für Sends auf AUX-Busse ([Abschnitt 8.5](#k8-5))
-5.  **AUSGANG:** Ziel der Spur, per Klick wählbar ([Abschnitt 8.4](#k8-4))
+5.  **AUSGANG:**}{3.  **SENDS:** drei Plätze für Sends auf AUX-Busse ([Abschnitt 8.5](#k8-5))
+4.  **AUSGANG:**}} Ziel der Spur, per Klick wählbar ([Abschnitt 8.4](#k8-4))
 6.  Automationsmodus ([Kapitel 11](#k11))
 7.  **PAN:** Position im Stereobild, bei Stereospuren **BAL**
 8.  **LINK** und **VCA** ([Abschnitt 8.7](#k8-7))
@@ -795,21 +904,22 @@ Jede Spur hat einen Kanalzug mit folgenden Bereichen, von oben nach unten:
 10. **S**, **M**, Aufnahmetaste und **I:** Solo, Stummschaltung, Aufnahmebereitschaft, Eingang abhören
 11. Rolle und Name
 
-Der Fader wirkt in beiden Modi hinter den Klangmodulen und Plugins der Spur.
+Der Fader wirkt in beiden Modi {{hinter den Klangmodulen und Plugins der Spur.}{hinter den Klangmodulen der Spur.}}
 
 - **Ø** dreht die Polarität der Spur. Sie ist die erste Stufe des Kanalzugs, noch vor der Rauschunterdrückung. Umschalten lässt sie sich nur im Manual-Modus.
-- **BYP** umgeht alle Plugins des Kanalzugs auf einmal. Ein weiterer Klick schaltet sie wieder ein. Die Taste ist nur im Manual-Modus bedienbar und nur, wenn ein Plugin geladen ist.
-- **I** entspricht der Taste I im Spurkopf ([Abschnitt 4.1](#k4-1)). Alt+Klick wirkt auf alle Spuren.
-- **Solo Safe:** Cmd+Klick auf **S**. Andere Solos schalten diese Spur dann nicht stumm. Die Taste zeigt (S).
-- **Record Safe:** Cmd+Klick auf die Aufnahmetaste. Die Spur lässt sich dann nicht scharf schalten, auch nicht per Alt+Klick, über den Spurkopf oder am Bedienpult. Die Taste zeigt ihr Symbol in Klammern.
+{{- **BYP** umgeht alle Plugins des Kanalzugs auf einmal. Ein weiterer Klick schaltet sie wieder ein. Die Taste ist nur im Manual-Modus bedienbar und nur, wenn ein Plugin geladen ist.
+}{}}- **I** entspricht der Taste I im Spurkopf ([Abschnitt 4.1](#k4-1)).{{ Alt+Klick wirkt auf alle Spuren.
+- **Solo Safe:** Cmd+Klick auf **S**.}{
+- **Solo Safe** (mit angeschlossener Tastatur): Cmd halten und **S** antippen.}} Andere Solos schalten diese Spur dann nicht stumm. Die Taste zeigt (S).
+{{- **Record Safe:** Cmd+Klick auf die Aufnahmetaste. Die Spur lässt sich dann nicht scharf schalten, auch nicht per Alt+Klick, über den Spurkopf oder am Bedienpult.}{- **Record Safe** (mit angeschlossener Tastatur): Cmd halten und die Aufnahmetaste antippen. Die Spur lässt sich dann nicht scharf schalten, auch nicht über den Spurkopf.}} Die Taste zeigt ihr Symbol in Klammern.
 - **Rolle:** Ein Klick auf die Rolle unten im Kanalzug ändert sie, wie im Spurkopf.
 
 Polarität, Solo Safe und Record Safe lassen sich rückgängig machen und werden mit dem Projekt gespeichert.
 
 Per Rechtsklick auf einen Kanalzug oder auf eine freie Stelle des Mixers erreichen Sie:
 
-- **Kanalzug-Ansicht:** blendet Bereiche in allen Kanalzügen ein oder aus. Zur Wahl stehen DSP-Tasten, Inserts, Sends, Ein-/Ausgang, Automationsmodus, Pan sowie Link / VCA.
-- **Zugarten zeigen:** blendet Spuren, Gruppen, AUX, VCA sowie Master und Cue einzeln ein oder aus. **Alle zeigen** blendet alles wieder ein. Ausgeblendete Kanalzüge wirken weiter.
+- **Kanalzug-Ansicht:** blendet Bereiche in allen Kanalzügen ein oder aus. {{Zur Wahl stehen DSP-Tasten, Inserts, Sends,}{Zur Wahl stehen DSP-Tasten, Sends,}} Ein-/Ausgang, Automationsmodus, Pan sowie Link / VCA.
+- **Zugarten zeigen:** blendet Spuren, Gruppen, {{AUX, VCA sowie Master und Cue einzeln}{AUX, VCA und Master einzeln}} ein oder aus. **Alle zeigen** blendet alles wieder ein. Ausgeblendete Kanalzüge wirken weiter.
 - **VCA-Mitglieder folgen dem VCA** ([Abschnitt 8.7](#k8-7))
 
 Diese Einstellungen merkt sich die App für alle Projekte. Im Kontextmenü eines Kanalzugs legen Sie auch zwei Monospuren zu einer Stereospur zusammen oder trennen sie wieder.
@@ -827,7 +937,7 @@ Jeder Kanalzug hat ein Raster aus neun Tasten. In Leserichtung entspricht es der
 | BRTH De-Breath | SAT Saturate   | REV Hall       |
 
 - Einschalten öffnet das Modul, Ausschalten schließt es. Ist ein Modul bereits eingeschaltet, öffnet der erste Klick nur das Fenster.
-- **Reihenfolge ändern:** EQ, TAME, DES, CMP, BRTH und SAT lassen sich wie Inserts an einen anderen Platz ziehen. Ein blaues Sternchen zeigt an, dass die Reihenfolge geändert wurde. Rechtsklick \> Standardreihenfolge stellt sie wieder her. REPR und NR stehen fest am Anfang, REV fest am Ende. Diese Tasten tragen einen kleinen Punkt.
+- **Reihenfolge ändern:** EQ, TAME, DES, CMP, BRTH und SAT {{lassen sich wie Inserts an einen anderen Platz ziehen.}{lassen sich an einen anderen Platz ziehen.}} Ein blaues Sternchen zeigt an, dass die Reihenfolge geändert wurde. Rechtsklick \> Standardreihenfolge stellt sie wieder her. REPR und NR stehen fest am Anfang, REV fest am Ende. Diese Tasten tragen einen kleinen Punkt.
 - Eine graue Taste mit dem Hinweis „Nur im Manual“ wirkt nur im Manual-Modus.
 
 Zuspielspuren (Musik, Atmo, O-Ton usw.) haben dasselbe Raster. Alle neun Module lassen sich auf jeder Spur einschalten, auch mit den Rollen „Keine Rolle“ und „IT-Vormischung“. SAT und REV wirken auf jeder Spur nur im Manual-Modus. REPR enthält auf Zuspielspuren nur De-Click, kein De-Plosive.
@@ -839,11 +949,11 @@ Die Rolle bestimmt, welche Module im Assist-Modus in der Grundeinstellung einges
 - Den **De-Esser** können Sie auf jeder Spur einschalten. Außerhalb von Sprache beginnt er mit ALLROUND, denn SINGLE VOCAL reagiert nur auf die Zischlaute einer Stimme ([Abschnitt 9.5](#k9-5)).
 - **NR** ist auf jeder Spur aus.
 
-**Rolle wechseln:** Bekommt eine Zuspielspur eine andere Rolle, übernehmen EQ, CMP und DES im Assist-Modus die Grundeinstellung der neuen Rolle. Eine Taste, die Sie selbst umgeschaltet haben, bleibt so. Wechseln Sie von einer anderen Rolle zu „Keine Rolle“ oder „IT-Vormischung“, gehen EQ, TAME, DES und CMP immer aus. Im Manual-Modus bleiben die Tasten beim Rollenwechsel, wie sie sind. Wird eine Zuspielspur zur Sprecherspur oder umgekehrt, beginnen die Module in beiden Modi mit der Grundeinstellung; NR, REV, Inserts und Sends bleiben erhalten.
+**Rolle wechseln:** Bekommt eine Zuspielspur eine andere Rolle, übernehmen EQ, CMP und DES im Assist-Modus die Grundeinstellung der neuen Rolle. Eine Taste, die Sie selbst umgeschaltet haben, bleibt so. Wechseln Sie von einer anderen Rolle zu „Keine Rolle“ oder „IT-Vormischung“, gehen EQ, TAME, DES und CMP immer aus. Im Manual-Modus bleiben die Tasten beim Rollenwechsel, wie sie sind. Wird eine Zuspielspur zur Sprecherspur oder umgekehrt, beginnen die Module in beiden Modi mit der Grundeinstellung; {{NR, REV, Inserts und Sends bleiben erhalten.}{NR, REV und Sends bleiben erhalten.}}
 
 ### 8.4 Gruppen und Ausgänge
 
-Jede Spur, jede Gruppe und jeder AUX-Bus hat einen Ausgang. Eine Gruppe sammelt die Spuren, deren Ausgang auf sie zeigt. Ein AUX-Bus wird über Sends gespeist ([Abschnitt 8.5](#k8-5)). Gruppen und AUX-Busse haben denselben Kanalzug: Fader, Automationsmodus, **S** und **M**, fünf Insert-Plätze, Sends, Ausgang, das Feld **VCA** und ein Raster mit **EQ**, **TAME**, **CMP** und **REV**, das nur im Manual-Modus aktiv ist.
+Jede Spur, jede Gruppe und jeder AUX-Bus hat einen Ausgang. Eine Gruppe sammelt die Spuren, deren Ausgang auf sie zeigt. Ein AUX-Bus wird über Sends gespeist ([Abschnitt 8.5](#k8-5)). Gruppen und AUX-Busse haben denselben Kanalzug: Fader, Automationsmodus, {{**S** und **M**, fünf Insert-Plätze, Sends, Ausgang,}{**S** und **M**, Sends, Ausgang,}} das Feld **VCA** und ein Raster mit **EQ**, **TAME**, **CMP** und **REV**, das nur im Manual-Modus aktiv ist.
 
 **VOICE und IT:** Ein neues Projekt hat zwei Gruppen. In VOICE laufen die Sprecherspuren, in IT alle anderen Spuren, also der Internationale Ton ohne Sprecher. Beide sind gewöhnliche Gruppen: Sie lassen sich umleiten und löschen wie jede andere. Im Assist-Modus ist der Fader von VOICE fest eingestellt (Anzeige **FIXED**).
 
@@ -868,11 +978,11 @@ Ein Projekt kann bis zu 32 eigene Gruppen und AUX-Busse haben. VOICE und IT zäh
 
 ### 8.5 AUX-Busse und Sends
 
-Ein Send zweigt einen Teil des Signals einer Spur auf einen AUX-Bus ab, zusätzlich zum Ausgang. Ein typisches Beispiel ist ein gemeinsamer Hall: Mehrere Spuren schicken einen Anteil an einen AUX-Bus, auf dem der Hall sitzt, als **REV** oder als Plugin.
+Ein Send zweigt einen Teil des Signals einer Spur auf einen AUX-Bus ab, zusätzlich zum Ausgang. Ein typisches Beispiel ist ein gemeinsamer Hall: Mehrere Spuren schicken einen Anteil an einen AUX-Bus, {{auf dem der Hall sitzt, als **REV** oder als Plugin.}{auf dem der Hall **REV** eingeschaltet ist.}}
 
 **Send anlegen:** Klicken Sie im Bereich **SENDS** auf einen leeren Platz. Das Menü zeigt die AUX-Busse und Ihre eigenen Gruppen sowie **Neuer AUX**. Ein neuer AUX-Bus heißt „AUX 1“, „AUX 2“ usw. und läuft auf den Master. Danach öffnet sich das Send-Fenster. Ein neuer Send beginnt bei -inf, damit sich am Klang nichts ändert, bis Sie ihn aufziehen.
 
-**Bedienung am Platz:** Der Platz zeigt Ziel und Pegel. Ein vorangestelltes P steht für Pre-Fader. Ziehen nach oben oder unten ändert den Pegel. Unter -60 dB springt der Send auf -inf. Alt+Klick setzt ihn auf 0 dB, ein Klick öffnet das Send-Fenster.
+**Bedienung am Platz:** Der Platz zeigt Ziel und Pegel. Ein vorangestelltes P steht für Pre-Fader. Ziehen nach oben oder unten ändert den Pegel. Unter -60 dB springt der Send auf -inf.{{ Alt+Klick setzt ihn auf 0 dB, ein Klick öffnet das Send-Fenster.}{ Antippen öffnet das Send-Fenster.}}
 
 | Element            | Funktion                                                                        |
 |--------------------|---------------------------------------------------------------------------------|
@@ -886,21 +996,21 @@ Ein Send zweigt einen Teil des Signals einer Spur auf einen AUX-Bus ab, zusätzl
 
 Auch ein Pre-Fader-Send verstummt, wenn die Spur stummgeschaltet ist. Im Assist-Modus zeigt das Fenster die Werte gesperrt, mit dem Knopf **Im Manual bearbeiten**. Änderungen an Sends lassen sich rückgängig machen.
 
-**Sends auf Bussen:** Gruppen und AUX-Busse haben ebenfalls fünf Send-Plätze. Ihr Ziel kann jede andere Gruppe und jeder andere AUX-Bus sein, auch VOICE und IT.
+**Sends auf Bussen:** Gruppen und AUX-Busse {{haben ebenfalls fünf Send-Plätze.}{haben ebenfalls Send-Plätze.}} Ihr Ziel kann jede andere Gruppe und jeder andere AUX-Bus sein, auch VOICE und IT.
 
 ### 8.6 Sidechain
 
-Über eine Sidechain reagiert ein Plugin oder ein EQ-Band auf ein anderes Signal als das eigene. Ein Beispiel: Die Musik weicht nur zurück, wenn gesprochen wird. Quelle ist immer das Signal, das in einen AUX-Bus oder eine eigene Gruppe hineinläuft. Ein typischer Ablauf:
+{{Über eine Sidechain reagiert ein Plugin oder ein EQ-Band auf}{Über eine Sidechain reagiert ein EQ-Band auf}} ein anderes Signal als das eigene. Ein Beispiel: Die Musik weicht nur zurück, wenn gesprochen wird. Quelle ist immer das Signal, das in einen AUX-Bus oder eine eigene Gruppe hineinläuft. Ein typischer Ablauf:
 
 1.  Legen Sie auf der Sprecherspur einen Send mit **Neuer AUX** an und ziehen Sie ihn auf.
 2.  Stellen Sie den Ausgang des neuen AUX-Busses auf **Kein Ausgang**. Dann klingt er nicht mit und dient nur als Quelle.
-3.  Wählen Sie im Plugin oder im EQ-Band der Musikspur diesen AUX-Bus als Sidechain.
+{{3.  Wählen Sie im Plugin oder im EQ-Band der Musikspur}{3.  Wählen Sie im EQ-Band der Musikspur}} diesen AUX-Bus als Sidechain.
 
-**Plugins:** Im Fenster eines Plugins auf einer Spur steht oben die Zeile **Sidechain**. Dort wählen Sie **Keine Sidechain** oder einen Bus. Hat das Plugin keinen Sidechain-Eingang, ist die Auswahl gesperrt. Busse, die eine Rückkopplung ergeben würden, sind gesperrt und tragen den Zusatz „(würde eine Rückkopplung ergeben)“. Die Wahl lässt sich rückgängig machen.
+{{**Plugins:** Im Fenster eines Plugins auf einer Spur steht oben die Zeile **Sidechain**. Dort wählen Sie **Keine Sidechain** oder einen Bus. Hat das Plugin keinen Sidechain-Eingang, ist die Auswahl gesperrt. Busse, die eine Rückkopplung ergeben würden, sind gesperrt und tragen den Zusatz „(würde eine Rückkopplung ergeben)“. Die Wahl lässt sich rückgängig machen.
 
-**EQ-Bänder:** Bell- und Shelf-Bänder im EQ-Modul einer Spur haben die Taste **SC**. Sie wählt, worauf der Detektor des Bandes hört: **Eigenes Bandsignal** oder einen Bus. Die Sidechain wirkt zusammen mit **DYN** ([Abschnitt 9.3](#k9-3)). Im Menü **ANALYZER** blendet der Eintrag **SC** das Spektrum der Sidechain als gestrichelte Linie in der Farbe des Bandes ein, auf derselben Skala wie der Threshold. **SC** stellen Sie nur im Manual-Modus ein. Auf Gruppen, AUX-Bussen und Master gibt es die Taste nicht.
+}{}}**EQ-Bänder:** Bell- und Shelf-Bänder im EQ-Modul einer Spur haben die Taste **SC**. Sie wählt, worauf der Detektor des Bandes hört: **Eigenes Bandsignal** oder einen Bus. Die Sidechain wirkt zusammen mit **DYN** ([Abschnitt 9.3](#k9-3)). Im Menü **ANALYZER** blendet der Eintrag **SC** das Spektrum der Sidechain als gestrichelte Linie in der Farbe des Bandes ein, auf derselben Skala wie der Threshold. **SC** stellen Sie nur im Manual-Modus ein. Auf Gruppen, AUX-Bussen und Master gibt es die Taste nicht.
 
-Wird ein Bus gelöscht, verlieren alle Plugins und EQ-Bänder, die auf ihn hören, ihre Sidechain. Bei EQ-Bändern schaltet sich dabei auch **DYN** aus.
+Wird ein Bus gelöscht, {{verlieren alle Plugins und EQ-Bänder, die auf ihn hören, ihre Sidechain. Bei EQ-Bändern schaltet sich dabei auch **DYN** aus.}{verlieren alle EQ-Bänder, die auf ihn hören, ihre Sidechain. Dabei schaltet sich auch **DYN** aus.}}
 
 **Sprecher-Key des AUTO MIX:** Mit den Mischarten **Beitrag / Magazin**, **Podcast / Talk** und **Trailer / Promo** legt der AUTO MIX den AUX-Bus „Sprecher-Key“ ohne Ausgang an, wenn das Projekt Musik oder Atmo enthält. Alle Sprecher- und O-Ton-Spuren speisen ihn über einen Pre-Fader-Send mit 0 dB. Auf Musik- und Atmo-Spuren belegt der AUTO MIX im EQ-Modul vier dynamische Bell-Bänder bei 500 Hz, 1 kHz, 2 kHz und 4 kHz, die auf diesen Bus hören. Die Bänder ergänzen das Ducking in der Volume-Automation ([Abschnitt 7.1](#k7-1)). Effekt-Spuren bekommen keine solchen Bänder, ebenso wenig Spuren, deren Automation Sie mit **Eigene behalten** stehen lassen. Im Assist-Modus sehen Sie die Bänder per Rechtsklick auf **EQ** \> **Ansehen...**, im Manual-Modus können Sie sie ändern. Mit einer anderen Mischart entfernt der nächste AUTO MIX die Bänder. Der AUX-Bus bleibt bestehen, bis Sie ihn löschen.
 
@@ -917,8 +1027,8 @@ Wird ein Bus gelöscht, verlieren alle Plugins und EQ-Bänder, die auf ihn höre
 **Links:** Ein Link verbindet Spuren, sodass Lautstärke, Mute, Solo und Aufnahmebereitschaft gemeinsam reagieren. Klicken Sie im Kanalzug einer Spur auf das Feld **LINK** und wählen Sie **Kein Link**, einen vorhandenen Link oder **Neuer Link**. Ein neuer Link heißt „Link 1“, „Link 2“ usw. Ein Projekt hat bis zu 16 Links. Im Untermenü **Einstellungen von ...** finden Sie **Link aktiv**, **Lautstärke verknüpfen**, **Mute verknüpfen**, **Solo verknüpfen**, **Aufnahme verknüpfen**, **Link umbenennen...** und **Link löschen**.
 
 - Die Fader bewegen sich relativ: Jedes Mitglied ändert sich um denselben dB-Wert.
-- Halten Sie Control gedrückt, um den Link bei einer einzelnen Bedienung auszusetzen. **Alle Links aussetzen (Kupplung)** schaltet alle Links vorübergehend ab. Die Kupplung wird nicht gespeichert.
-- Links wirken im Mixer, im Spurkopf und am MCU-Pult. Eine Spur mit Record Safe wird auch über einen Link nicht scharf geschaltet.
+{{- Halten Sie Control gedrückt, um den Link bei einer einzelnen Bedienung auszusetzen. **Alle Links}{- **Alle Links}} aussetzen (Kupplung)** schaltet alle Links vorübergehend ab. Die Kupplung wird nicht gespeichert.
+{{- Links wirken im Mixer, im Spurkopf und am MCU-Pult.}{- Links wirken im Mixer und im Spurkopf.}} Eine Spur mit Record Safe wird auch über einen Link nicht scharf geschaltet.
 
 ### 8.8 Master
 
@@ -932,9 +1042,9 @@ Der Master ist die Summe, die exportiert wird.
 - **CLIP**-Anzeige: leuchtet nach einer Übersteuerung. Ein Klick auf den Kanalzug setzt sie zurück.
 - **MONO** und **DIM** unten im Master-Kanalzug: **MONO** gibt die Mischung über die Lautsprecher in Mono wieder (L+R), **DIM** senkt die Lautsprecher um 20 dB ab. Beide wirken nur auf die Lautsprecher, nicht auf Export und Pegelanzeigen, und werden nicht gespeichert.
 
-Der eigene Kanalzug **CUE** speist den Kopfhörerweg (**KOPFHÖRER**) und hat einen Insert-Platz.
+{{Der eigene Kanalzug **CUE** speist den Kopfhörerweg (**KOPFHÖRER**) und hat einen Insert-Platz.
 
-## 9 Die Klangmodule
+}{}}## 9 Die Klangmodule
 
 Jedes der neun Klangmodule hat ein eigenes Fenster. Alle Fenster sind gleich aufgebaut, damit Sie sich in jedem Modul sofort zurechtfinden. Die Anzeige beruht auf denselben Werten, mit denen auch Abhöre und Export rechnen.
 
@@ -961,11 +1071,11 @@ Die Beschriftungen der Regler, Schalter, Reiter und Gruppen sind in jeder Sprach
 
 - Regler verstellen Sie durch senkrechtes Ziehen. In EQ, COMP, DE-ESS, TAME und SATURATE öffnet ein Klick ohne Ziehen ein Feld, in das Sie den Wert eintippen.
 - Die Fenster bleiben vor dem Hauptfenster, auch während der Wiedergabe. Ihre Größe lässt sich ändern, nur das Hall-Fenster hat eine feste Größe.
-- Cmd+Z, Cmd+Shift+Z, Cmd+S und die Leertaste funktionieren auch, wenn ein Modulfenster im Vordergrund ist.
+{{- Cmd+Z, Cmd+Shift+Z, Cmd+S und die Leertaste}{- Mit angeschlossener Tastatur: Cmd+Z, Cmd+Shift+Z, Cmd+S und die Leertaste}} funktionieren auch, wenn ein Modulfenster im Vordergrund ist.
 
 **Im Assist-Modus** öffnet Rechtsklick auf die Taste im Kanalzug \> **Ansehen...** das Modul gesperrt. Die Regler sind abgedunkelt und zeigen die Werte, mit denen die Abhöre rechnet. Unter dem Modul steht „Vom **AUTO MIX** eingestellt“ und „Assist: nur ansehen“. Der Knopf **Im Manual bearbeiten** wechselt in den Manual-Modus und gibt das Modul frei. Für EQ und COMP auf Gruppen und Master lautet der Hinweis „Gruppen und Master: wirkt nur im Manual“.
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR und REVERB): Der Knopf zeigt den Namen des Presets, dem die Einstellung entspricht. Nach einer Änderung steht ein Sternchen dahinter. Das Menü enthält die Werks-Presets nach Kategorien, außerdem „Eigene“, „Preset speichern...“ und „Preset-Ordner zeigen“. Eigene Presets liegen unter `~/Library/Application Support/voyzSESSION/Presets/`. Im Assist-Modus lassen sich Presets nicht laden. Der Kompressor hat ein eigenes Preset-Menü (siehe [9.6](#k9-6)), NR und DE-BREATH haben keine Presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR und REVERB): Der Knopf zeigt den Namen des Presets, dem die Einstellung entspricht. Nach einer Änderung steht ein Sternchen dahinter. Das Menü enthält die Werks-Presets nach Kategorien, {{außerdem „Eigene“, „Preset speichern...“ und „Preset-Ordner zeigen“. Eigene Presets liegen unter `~/Library/Application Support/voyzSESSION/Presets/`.}{außerdem „Eigene“ und „Preset speichern...“.}} Im Assist-Modus lassen sich Presets nicht laden. Der Kompressor hat ein eigenes Preset-Menü (siehe [9.6](#k9-6)), NR und DE-BREATH haben keine Presets.
 
 ### 9.1 REPR: Restauration (De-Click und De-Plosive)
 
@@ -983,7 +1093,7 @@ Die Reglerleiste hat zwei Gruppen, jede mit einem eigenen Ein/Aus-Knopf in der �
 | FREQUENCY SKEW | -10 bis +10 | 0                | Verschiebt Erkennung und Reparatur zu tieferen oder höheren Frequenzen |
 | CLICK WIDENING | 0 bis 10 ms | 4 ms             | Verlängert die Reparatur um jeden Klick, für Klicks mit Ausklang       |
 
-Ein Doppelklick setzt einen Regler auf die Grundeinstellung zurück, mit gedrückter Shift-Taste ziehen Sie fein. **CLICKS ONLY** spielt nur ab, was De-Click entfernt. Das wirkt nur beim Abspielen und nie im Export. De-Plosive arbeitet live und ohne Latenz mit festen Einstellungen. Es wirkt nur auf Sprecherspuren.
+Ein Doppelklick setzt einen Regler auf die Grundeinstellung zurück{{, mit gedrückter Shift-Taste ziehen Sie fein.}{.}} **CLICKS ONLY** spielt nur ab, was De-Click entfernt. Das wirkt nur beim Abspielen und nie im Export. De-Plosive arbeitet live und ohne Latenz mit festen Einstellungen. Es wirkt nur auf Sprecherspuren.
 
 REPAIR hat keine Werks-Presets, eigene Presets lassen sich speichern. Im Assist-Modus arbeitet De-Click auf Sprecherspuren nicht. Der Zustand lautet dort „Assist: feste Einstellung, schalten mit REPR“. Im Manual-Modus schalten Sie De-Click und De-Plosive im Modul.
 
@@ -997,7 +1107,7 @@ Der Ein/Aus-Knopf steht wie bei allen Modulen links in der Kopfzeile. Der Zustan
 
 Die Grafik zeigt während der Wiedergabe das Spektrum: den Eingang als Linie, den Ausgang als Fläche und das Entfernte in Cyan. Ohne Wiedergabe steht dort „Wiedergabe starten, um den Pegel zu sehen“.
 
-Die Gruppe **REDUCTION** hat einen einzigen Regler, **AMOUNT** (0 bis 100, Grundeinstellung 100). Ein Doppelklick setzt ihn auf 100, mit gedrückter Shift-Taste ziehen Sie fein. Die Änderung wirkt sofort in der Abhöre.
+Die Gruppe **REDUCTION** hat einen einzigen Regler, **AMOUNT** (0 bis 100, Grundeinstellung 100). Ein Doppelklick setzt ihn auf 100{{, mit gedrückter Shift-Taste ziehen Sie fein.}{.}} Die Änderung wirkt sofort in der Abhöre.
 
 NR steht auf allen Spuren zur Verfügung, auf Sprecherspuren und auf allen Zuspielspuren. Es ist in der Grundeinstellung ausgeschaltet, und auch der AUTO MIX schaltet es nicht ein. Im Assist-Modus schaltet die Taste NR nur ein und aus, im Manual-Modus öffnet sie das Modul.
 
@@ -1007,7 +1117,7 @@ Der EQ verändert den Klang einer Spur, zum Beispiel um eine Stimme heller oder 
 
 [[IMG:eq.png|Das EQ-Modul mit Analyzer, Bändern und Dynamik-Reglern]]
 
-In der Kopfzeile stehen außer den üblichen Elementen das Preset-Menü und der Knopf **ANALYZER**. Unter der Grafik stehen neun Bandknöpfe mit Frequenz und Verstärkung: Low cut (Hochpass, 20 Hz bis 1 kHz, 12 dB/oct), Bell 1 bis Bell 5, High shelf, High cut (Tiefpass, 1 bis 20 kHz, 12 dB/oct, in der Grundeinstellung aus) und Air (Regal, 8 kHz, in der Grundeinstellung aus). Ein „D“ am Bandknopf zeigt ein dynamisches Band, ein „S“ ein vorgehörtes Band. Bandpunkte lassen sich in der Grafik ziehen. Das Mausrad über einem Punkt ändert die Güte. Die Grafik zeichnet jede Bandkurve dünn und die Gesamtkurve hell. Rechts zeigen IN und OUT den Pegel vor und nach dem EQ.
+In der Kopfzeile stehen außer den üblichen Elementen das Preset-Menü und der Knopf **ANALYZER**. Unter der Grafik stehen neun Bandknöpfe mit Frequenz und Verstärkung: Low cut (Hochpass, 20 Hz bis 1 kHz, 12 dB/oct), Bell 1 bis Bell 5, High shelf, High cut (Tiefpass, 1 bis 20 kHz, 12 dB/oct, in der Grundeinstellung aus) und Air (Regal, 8 kHz, in der Grundeinstellung aus). Ein „D“ am Bandknopf zeigt ein dynamisches Band, ein „S“ ein vorgehörtes Band. Bandpunkte lassen sich in der Grafik ziehen.{{ Das Mausrad über einem Punkt ändert die Güte.}{}} Die Grafik zeichnet jede Bandkurve dünn und die Gesamtkurve hell. Rechts zeigen IN und OUT den Pegel vor und nach dem EQ.
 
 Die Reglerleiste gilt für das gewählte Band. Gruppe **BAND**:
 
@@ -1017,11 +1127,11 @@ Die Reglerleiste gilt für das gewählte Band. Gruppe **BAND**:
 | GAIN (dB) | -18 bis +18 dB                                            |
 | Q         | Bell 0,15 bis 14, Shelf 0,1 bis 10, Low Cut und High Cut 0,3 bis 4 |
 
-Dazu kommen der Ein/Aus-Knopf des Bandes und **SOLO**. SOLO (oder Alt+Klick auf einen Bandpunkt, solange gehalten) spielt nur den Frequenzbereich dieses Bandes ab. Das funktioniert auch im Assist-Modus und wirkt sich nie auf den Export aus.
+Dazu kommen der Ein/Aus-Knopf des Bandes und **SOLO**. {{SOLO (oder Alt+Klick auf einen Bandpunkt, solange gehalten) spielt}{SOLO spielt}} nur den Frequenzbereich dieses Bandes ab. Das funktioniert auch im Assist-Modus und wirkt sich nie auf den Export aus.
 
 Gruppe **DYNAMICS**: Bell- und Shelf-Bänder lassen sich mit **DYN** dynamisch schalten. Das Band reagiert dann auf den Pegel und senkt eine Frequenz zum Beispiel nur ab, wenn sie zu laut wird. Regler: **RANGE** (-24 bis +24 dB), **THRESHOLD** (-80 bis 0 dB), **ATTACK** (0,1 bis 500 ms), **RELEASE** (5 ms bis 5 s). Mit **AUTO** passt sich die Rücklaufzeit dem Material an, der Regler RELEASE ruht dann.
 
-**Sidechain:** Mit **SC** hört das dynamische Band auf einen AUX-Bus statt auf das eigene Signal. Das Menü bietet „Eigenes Bandsignal“ und die vorhandenen AUX-Busse. Ein Bus, der eine Rückkopplung ergeben würde, ist gesperrt und trägt den Zusatz „(würde eine Rückkopplung ergeben)“. Ohne AUX-Bus steht dort „Kein AUX-Bus“. SC wirkt zusammen mit DYN. Die Zeile neben den Reglern lautet dann zum Beispiel „Detektor hört ... (Sidechain)“. Im Analyzer erscheint der Pegel der Sidechain als gestrichelte Linie in der Farbe des Bandes, beschriftet mit SC. Sidechain gibt es auf Spuren, nicht auf Gruppen und Master. Wie Sie einen AUX-Bus anlegen, steht in Kapitel 8.
+**Sidechain:** Mit **SC** hört das dynamische Band auf einen AUX-Bus statt auf das eigene Signal. Das Menü bietet „Eigenes Bandsignal“ und die vorhandenen AUX-Busse. Ein Bus, der eine Rückkopplung ergeben würde, ist gesperrt und trägt den Zusatz „(würde eine Rückkopplung ergeben)“. Ohne AUX-Bus steht dort „Kein AUX-Bus“. SC wirkt zusammen mit DYN. Die Zeile neben den Reglern lautet dann zum Beispiel „Detektor hört ... (Sidechain)“. Im Analyzer erscheint der Pegel der Sidechain als gestrichelte Linie in der Farbe des Bandes, beschriftet mit SC. Sidechain gibt es auf Spuren, nicht auf Gruppen und Master. Wie Sie einen AUX-Bus anlegen, steht in {{Kapitel 8}{[Abschnitt 8.5](#k8-5)}}.
 
 **Analyzer:** Er zeigt Sechstel-Oktav-Bandpegel. Das Menü **ANALYZER** bietet:
 
@@ -1046,7 +1156,7 @@ Die Grafik zeigt das Eingangsspektrum als Fläche (Frequenzachse oben). Die Abse
 
 - Doppelklick auf eine freie Stelle legt ein Band an (am linken Rand Low cut, am rechten High cut, sonst Bell). Doppelklick auf einen Bandpunkt schaltet das Band ein oder aus.
 - Rechtsklick auf eine freie Stelle: „... hinzufügen“ mit der Form. Rechtsklick auf einen Bandpunkt: Form wählen, „Band umgehen“ bzw. „Band einschalten“, „Band löschen“.
-- Für das gewählte Band erscheint in der Grafik ein Bandfeld: Ein/Aus, die acht Formen, **FREQ**, **DEPTH** und je nach Form **Q** oder **SLOPE**, dazu ein Papierkorb. Das Mausrad über einem Punkt ändert Q bzw. SLOPE.
+- Für das gewählte Band erscheint in der Grafik ein Bandfeld: Ein/Aus, die acht Formen, **FREQ**, **DEPTH** und je nach Form **Q** oder **SLOPE**, dazu ein Papierkorb.{{ Das Mausrad über einem Punkt ändert Q bzw. SLOPE.}{}}
 
 | Regler          | Bereich        | Funktion                                                          |
 |-----------------|----------------|-------------------------------------------------------------------|
@@ -1121,9 +1231,9 @@ Die Grafik zeigt oben die ganze Spur und darunter eine Lupe um den Abspielkopf m
 
 - Ein Klick auf einen erkannten Atmer entfernt ihn aus der Bearbeitung, ein weiterer Klick nimmt ihn wieder auf.
 - Ein Klick auf einen unsicheren Atmer senkt ihn ab.
-- Mit gedrückter Alt-Taste ziehen Sie über einen Atmer und markieren ihn von Hand.
+{{- Mit gedrückter Alt-Taste ziehen Sie über einen Atmer und markieren ihn von Hand.
 
-Fährt die Maus über einen Atmer, nennt ein Hinweis seinen Zustand und was ein Klick bewirkt.
+Fährt die Maus über einen Atmer, nennt ein Hinweis seinen Zustand und was ein Klick bewirkt.}{- Mit angeschlossener Tastatur: Halten Sie Alt und ziehen Sie über einen Atmer, um ihn von Hand zu markieren.}}
 
 Chipleiste: Die Empfindlichkeit schaltet mit jedem Klick weiter: **NORMAL**, **THOROUGH** (nimmt auch kurze und leise Atmer), **CAREFUL** (senkt nur eindeutige Atmer ab). Im Assist-Modus steht sie fest auf NORMAL. **BREATHS ONLY** spielt nur die Atmer ab, nur in der Abhöre und nie im Export. Die Infozeile nennt die Latenz (0 ms) und zum Beispiel „12 Atmer gefunden, 2 von Hand, 1 unsicher“.
 
@@ -1173,7 +1283,7 @@ Die Grafik zeigt das Spektrum des Ausgangs und die Kurven der Bänder. Mit den R
 
 Die Gruppen heißen ROOM (DISTANCE, BRIGHTNESS, CHARACTER), DECAY (SPACE, DECAY RATE) und OUTPUT (STEREO WIDTH, MIX). Unten stehen INPUT und OUTPUT (-60 bis +12 dB) mit je einem PAN. Es gibt 29 Werks-Presets in den Gruppen Ambience, Small, Medium, Large, Very Large und Voice, zum Beispiel Vocal Booth, Narrator Polish und Radio Studio.
 
-## 10 Plugins und Insert-Slots
+{{## 10 Plugins und Insert-Slots
 
 In die Insert-Slots laden Sie Plugins anderer Hersteller in den Formaten Audio Unit (AU, auch AUv3) und VST3. Instrumente werden nicht angeboten. Plugins sind nur im Manual-Modus aktiv. Im Assist-Modus sind die Slots zwar sichtbar, aber ohne Wirkung.
 
@@ -1203,7 +1313,7 @@ Beim Start prüft die App die installierten Plugins. Jedes Plugin wird dabei in 
 
 Die Verzögerung (Latenz) von Plugins wird automatisch ausgeglichen, auch auf Gruppen, AUX-Bussen und Master und über alle Wege, die Ausgänge und Sends bilden.
 
-## 11 Automation
+}{}}## 11 Automation
 
 Automation zeichnet Reglerbewegungen auf und spielt sie bei jeder Wiedergabe ab. So wird zum Beispiel eine Stelle automatisch leiser und eine andere lauter. Automation steht im Manual-Modus zur Verfügung. Im Assist-Modus zeigt die Taste AUTO in Grau.
 
@@ -1212,10 +1322,10 @@ Automation zeichnet Reglerbewegungen auf und spielt sie bei jeder Wiedergabe ab.
 - Lautstärke (Fader) auf Spuren, Gruppen, AUX-Bussen, VCAs und Master
 - Pan
 - Mute
-- **Plugin-Parameter:** jeder Regler eines Plugins, den Sie während der Aufzeichnung bewegen, auf Spuren ebenso wie auf Gruppen, AUX-Bussen und Master
+{{- **Plugin-Parameter:** jeder Regler eines Plugins, den Sie während der Aufzeichnung bewegen, auf Spuren ebenso wie auf Gruppen, AUX-Bussen und Master
 
 Der CUE-Kanalzug hat keine Automation.
-
+}{}}
 ### 11.2 Automationsmodi
 
 Den Modus wählen Sie über die Automationstaste im Kanalzug. Bezeichnungen und Verhalten entsprechen den gängigen DAWs:
@@ -1232,31 +1342,33 @@ Mute-Automation: In **TOUCH** wirkt die Mute-Taste wie ein Taster und schaltet s
 
 ### 11.3 Automation in der Zeitleiste
 
-Im Spurkopf schalten Sie die Ansicht zwischen Wellenform und Volume um. Alt+Klick schaltet alle Spuren um. In der Ansicht Volume sehen Sie die Kurve und können Punkte setzen, verschieben und löschen (auswählen und Entf drücken). Auch das Ducking des AUTO MIX ist hier als Kurve zu sehen.
+Im Spurkopf schalten Sie die Ansicht zwischen Wellenform und Volume um.{{ Alt+Klick schaltet alle Spuren um.}{}} In der Ansicht Volume sehen Sie die Kurve und können Punkte setzen, verschieben und {{löschen (auswählen und Entf drücken).}{durch Doppeltippen löschen.}} Auch das Ducking des AUTO MIX ist hier als Kurve zu sehen.
 
-Die Gruppen, die AUX-Busse und der Master können unter den Spuren je eine eigene Bahn zeigen. Ab Werk sind diese Bahnen ausgeblendet. Der Knopf **BUS** über den Spurköpfen öffnet ein Menü, in dem Sie jede Bahn einzeln ein- oder ausblenden. Die Auswahl wird im Projekt gespeichert. Im Manual-Modus bearbeiten Sie in der Bahn die Lautstärke-Kurve oder über **Parameter wählen ...** einen Parameter eines Plugins auf dem Bus. Im Assist-Modus zeigt sie die Lautstärke-Kurve nur an. Ein Stern hinter dem Namen zeigt, dass der Bus Automation trägt. Eine ausgeblendete Bahn wirkt weiter. **Alle einblenden** zeigt alle an.
+Die Gruppen, die AUX-Busse und der Master können unter den Spuren je eine eigene Bahn zeigen. Ab Werk sind diese Bahnen ausgeblendet. Der Knopf **BUS** über den Spurköpfen öffnet ein Menü, in dem Sie jede Bahn einzeln ein- oder ausblenden. Die Auswahl wird im Projekt gespeichert. Im Manual-Modus {{bearbeiten Sie in der Bahn die Lautstärke-Kurve oder über **Parameter wählen ...** einen Parameter eines Plugins auf dem Bus.}{bearbeiten Sie in der Bahn die Lautstärke-Kurve.}} Im Assist-Modus zeigt sie die Lautstärke-Kurve nur an. Ein Stern hinter dem Namen zeigt, dass der Bus Automation trägt. Eine ausgeblendete Bahn wirkt weiter. **Alle einblenden** zeigt alle an.
 
 Die Automationsmodi werden mit dem Projekt gespeichert.
 
 ## 12 Export
 
-Mit **EXPORT** in der Transportleiste erzeugen Sie die Lieferdateien: die fertige Mischung, auf Wunsch die Stimme als eigene Datei, das Video mit neuem Ton oder ein MXF für den Sendebetrieb. Alle Dateien landen in einem eigenen Lieferordner, vorhandene Dateien werden nicht überschrieben.
+Mit **EXPORT** in der Transportleiste erzeugen Sie die Lieferdateien: die fertige Mischung, {{auf Wunsch die Stimme als eigene Datei, das Video mit neuem Ton oder ein MXF für den Sendebetrieb.}{auf Wunsch die Stimme als eigene Datei oder das Video mit neuem Ton.}} Alle Dateien landen in einem eigenen Lieferordner, vorhandene Dateien werden nicht überschrieben.
 
 ### 12.1 Ablauf
 
 1.  Im Assist-Modus **AUTO MIX** ausführen ([Kapitel 7](#k7)), im Manual-Modus die Mischung fertigstellen.
-2.  **EXPORT** drücken. Das Export-Fenster öffnet sich.
+{{2.  **EXPORT** drücken. Das Export-Fenster öffnet sich.}{2.  **EXPORT** antippen. Das Export-Fenster öffnet sich. Ohne Abo öffnet sich die Seite **Abo**; dort exportieren Sie die geschnittenen Spuren ohne Bearbeitung ([Abschnitt 1.4](#k1-4)).}}
 3.  Im Feld **Name** einen Namen für die Lieferung eintragen. Bleibt es leer, wird der Projektname verwendet. Darunter zeigt die Zeile „Ordner und Dateien:“, wie der Lieferordner und die Dateien heißen werden.
 4.  Auswählen, welche Dateien entstehen sollen ([Abschnitte 12.2](#k12-2), [12.4](#k12-4) und [12.8](#k12-8)). Soll nur ein Teil des Projekts geliefert werden, setzen Sie den Haken in der Gruppe **BEREICH** ([Abschnitt 12.7](#k12-7)).
-5.  **EXPORT** klicken oder Return drücken. Steht **Ziel** auf „Bei jedem Export fragen“, wählen Sie jetzt den Zielordner, sonst schreibt die App direkt in das gewählte Ziel.
+{{5.  **EXPORT** klicken oder Return drücken.}{5.  **EXPORT** antippen.}} Steht **Ziel** auf „Bei jedem Export fragen“, wählen Sie jetzt den Zielordner, sonst schreibt die App direkt in das gewählte Ziel.
 
 Statt sofort zu exportieren, können Sie mit **Zur Warteschlange** mehrere Exporte sammeln und nacheinander ausführen lassen ([Abschnitt 12.9](#k12-9)).
 
-Das Export-Fenster ist in Gruppen gegliedert: **NAME UND ZIEL**, **BEREICH**, **VIDEO**, **AUDIO**, **FÜR ANDERE PROGRAMME** und **LAUTHEIT**. Ist ein Haken gesperrt, steht der Grund daneben, zum Beispiel „Kein Video im Projekt“, „Bereich gesetzt - nur Ton“ oder „Nur bei MXF-Quelle“.
+Das Export-Fenster ist in Gruppen gegliedert: **NAME UND ZIEL**, **BEREICH**, **VIDEO**, **AUDIO**, **FÜR ANDERE PROGRAMME** und **LAUTHEIT**. Ist ein Haken gesperrt, steht der Grund daneben, zum Beispiel {{„Kein Video im Projekt“, „Bereich gesetzt - nur Ton“ oder „Nur bei MXF-Quelle“.}{„Kein Video im Projekt“ oder „Bereich gesetzt - nur Ton“.}}
 
-**Ziel:** In der Zeile **Ziel** des Export-Fensters wählen Sie „Bei jedem Export fragen“, eines der zuletzt benutzten Ziele oder **Ordner wählen ...**, zum Beispiel einen Ordner auf einem Server. Das Ziel wird im Projekt gespeichert und damit auch in Vorlagen. Ist es beim Export nicht erreichbar, etwa weil das Server-Laufwerk nicht verbunden ist, oder fehlen Schreibrechte, bricht der Export mit einer Meldung ab, statt die Dateien an einem anderen Ort abzulegen. Im Fenster steht dann „Ziel nicht erreichbar - ist der Server verbunden?“.
+{{**Ziel:** In der Zeile **Ziel** des Export-Fensters wählen Sie „Bei jedem Export fragen“, eines der zuletzt benutzten Ziele oder **Ordner wählen ...**, zum Beispiel einen Ordner auf einem Server. Das Ziel wird im Projekt gespeichert und damit auch in Vorlagen. Ist es beim Export nicht erreichbar, etwa weil das Server-Laufwerk nicht verbunden ist, oder fehlen Schreibrechte, bricht der Export mit einer Meldung ab, statt die Dateien an einem anderen Ort abzulegen. Im Fenster steht dann „Ziel nicht erreichbar - ist der Server verbunden?“.
 
-Im Zielordner entsteht ein Unterordner mit dem Liefernamen. Die Dateien heißen zum Beispiel `Beitrag_2026-11-19_v1_mix.wav` und `Beitrag_2026-11-19_v1_voice.wav`. Bei jedem weiteren Export steigt die Versionsnummer (v2, v3 usw.).
+}{**Ziel:** In der Zeile **Ziel** des Export-Fensters wählen Sie „Bei jedem Export fragen“ oder **Ordner wählen ...**, zum Beispiel einen Ordner in iCloud Drive, auf einem USB-Stick oder im Ordner der App. iPadOS erlaubt den Zugriff auf einen Ordner außerhalb der App nur, bis Sie die App beenden. Danach steht im Fenster, dass das Ziel nicht erreichbar ist; wählen Sie den Ordner dann neu. Mit „Bei jedem Export fragen“ passiert das nicht. Das Ziel wird im Projekt gespeichert.
+
+}}Im Zielordner entsteht ein Unterordner mit dem Liefernamen. Die Dateien heißen zum Beispiel `Beitrag_2026-11-19_v1_mix.wav` und `Beitrag_2026-11-19_v1_voice.wav`. Bei jedem weiteren Export steigt die Versionsnummer (v2, v3 usw.).
 
 ### 12.2 Audio
 
@@ -1266,15 +1378,15 @@ Im Zielordner entsteht ein Unterordner mit dem Liefernamen. Die Dateien heißen 
 | Sprecher-Stem                              | Nur die Stimme bzw. Stimmen, zum Beispiel für eine spätere Neumischung                                 | aus              |
 | Jede Spur einzeln (eine Datei je Spur, vor Gruppen und Master) | Eine Datei je Spur mit Fader, Pan und Automation der Spur, aber ohne Gruppen, Master und Normalisierung. Format wie beim Sprecher-Stem | aus |
 
-Verfügbare Formate: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC und Opus.
+{{Verfügbare Formate: WAV, AIFF, AAC (.m4a), MP3, MP2 (.mp2), MP2 (.wav), FLAC und Opus.}{Verfügbare Formate: WAV, AIFF, AAC (.m4a) und FLAC. MP3, MP2 und Opus schreibt nur die Mac-Fassung; dafür übergeben Sie das Projekt an den Mac ([Abschnitt 15.9](#k15-9)).}}
 
 | Einstellung                   | Auswahl                                 | Einschränkung                                   |
 |-------------------------------|-----------------------------------------|-------------------------------------------------|
-| Abtastrate                    | Projekt, 44,1, 48, 88,2 oder 96 kHz     | MP2 und MP3 höchstens 48 kHz, Opus immer 48 kHz |
+{{| Abtastrate                    | Projekt, 44,1, 48, 88,2 oder 96 kHz     | MP2 und MP3 höchstens 48 kHz, Opus immer 48 kHz |}{| Abtastrate                    | Projekt, 44,1, 48, 88,2 oder 96 kHz     |                                                 |}}
 | Bittiefe (WAV, AIFF, FLAC)    | 16 Bit mit Dither, 24 Bit, 32 Bit Float | FLAC höchstens 24 Bit                           |
-| Bitrate (MP3, AAC, MP2, Opus) | 128, 192, 256 oder 320 kbit/s           | 384 kbit/s nur bei MP2                          |
+{{| Bitrate (MP3, AAC, MP2, Opus) | 128, 192, 256 oder 320 kbit/s           | 384 kbit/s nur bei MP2                          |}{| Bitrate (AAC)                 | 128, 192, 256 oder 320 kbit/s           | Mono höchstens 256 kbit/s                       |}}
 
-**Mono:** In der Zeile **Audio-Mix** wählen Sie rechts neben dem Format **Stereo** oder **Mono**. Die Mono-Datei hat einen Kanal und enthält den Mittelwert aus linkem und rechtem Kanal der fertigen Mischung. Was in der Mitte steht, etwa die Stimme, klingt auf zwei Lautsprechern so laut wie in der Stereomischung. Ein Messgerät, das die Datei allein misst, zeigt 3 LU weniger als das Ziel. Die Meldung nach dem Export sagt das dazu. Breite Stereoanteile verlieren in Mono an Pegel. Ab 1 LU Unterschied meldet die App, um wie viel die Mono-Mischung leiser ist als die Stereomischung. Für Mono gelten kleinere Bitraten: MP2 höchstens 192 kbit/s, AAC und Opus höchstens 256 kbit/s. Apple Podcasts nimmt Mono-Dateien laut eigenen Vorgaben nur als MP3 an.
+**Mono:** In der Zeile **Audio-Mix** wählen Sie rechts neben dem Format **Stereo** oder **Mono**. Die Mono-Datei hat einen Kanal und enthält den Mittelwert aus linkem und rechtem Kanal der fertigen Mischung. Was in der Mitte steht, etwa die Stimme, klingt auf zwei Lautsprechern so laut wie in der Stereomischung. Ein Messgerät, das die Datei allein misst, zeigt 3 LU weniger als das Ziel. Die Meldung nach dem Export sagt das dazu. Breite Stereoanteile verlieren in Mono an Pegel. Ab 1 LU Unterschied meldet die App, um wie viel die Mono-Mischung leiser ist als die Stereomischung.{{ Für Mono gelten kleinere Bitraten: MP2 höchstens 192 kbit/s, AAC und Opus höchstens 256 kbit/s. Apple Podcasts nimmt Mono-Dateien laut eigenen Vorgaben nur als MP3 an.}{}}
 
 WAV-Dateien erhalten einen Zeitstempel nach dem BWF-Standard, ausgehend vom Startzeitcode des Projekts.
 
@@ -1291,7 +1403,7 @@ Der Haken „Auf -23 LUFS (...) normalisieren“ bringt die Datei auf die Ziel-L
 - Der Haken gilt jeweils nur für den aktuellen Export.
 - Zusätzlich können Sie „Lautheitsumfang begrenzen (LRA auf 6 LU, Mehrband)“ wählen. Diese Option verringert große Lautstärkeschwankungen.
 
-### 12.4 Video und MXF
+{{### 12.4 Video und MXF
 
 In der Gruppe **VIDEO** wählen Sie **Video (MOV/MP4)** oder **MXF (Broadcast)**. Aktiv ist jeweils die Option, die zum geladenen Video passt. Das Bild wird unverändert übernommen und der neue Ton eingesetzt. Ist ein Bereich gewählt ([Abschnitt 12.7](#k12-7)), sind beide Optionen gesperrt. Das Einbetten des Videos lässt sich im Fortschrittsfenster mit **Abbrechen** stoppen: Die angefangene Videodatei wird entfernt, die schon geschriebenen Tondateien bleiben.
 
@@ -1306,15 +1418,19 @@ Mit **Belegung als Preset speichern...** in der Liste der Presets speichern Sie 
 
 Neben dem MXF entsteht automatisch ein Belegungsblatt (`<Name>_tracks.txt`), das die tatsächliche Tonspurbelegung beschreibt.
 
-### 12.5 Podcast: Kapitel und Folgen-Angaben
+}{### 12.4 Video
+
+In der Gruppe **VIDEO** wählen Sie **Video (MOV/MP4)**. Das Bild wird unverändert übernommen und der neue Ton eingesetzt. Ist ein Bereich gewählt ([Abschnitt 12.7](#k12-7)), ist die Option gesperrt. Das Einbetten des Videos lässt sich im Fortschrittsfenster mit **Abbrechen** stoppen: Die angefangene Videodatei wird entfernt, die schon geschriebenen Tondateien bleiben. Ein MXF für den Sendebetrieb schreibt nur die Mac-Fassung.
+
+}}### 12.5 Podcast: Kapitel und Folgen-Angaben
 
 Einen neuen Podcast beginnen Sie mit **DATEI** \> **Neu aus Vorlage** \> **Podcast (4 Spuren, -16 LUFS)**. Das Projekt hat dann je eine Spur für Sprecher, O-Ton, Atmo und Musik, das Lautheitsprofil Podcast und die Mischart Podcast / Talk. Der Skript-Editor ist eingeblendet, Video und Prompter sind ausgeblendet.
 
-1.  Abspielkopf an den Anfang des Kapitels setzen und im Menü **MARKER** unter der Zeitleiste **Kapitel am Abspielkopf setzen** wählen (Cmd+Shift+Return). Das geht auch während der Wiedergabe.
-2.  Titel eintragen: Das Kapitel erscheint als violettes Lesezeichen im Lineal. Ein Klick auf die Beschriftung öffnet das Titelfeld, Ziehen am Lesezeichen verschiebt das Kapitel, ein Doppelklick darauf löscht es. Kapitel ohne Titel werden nicht exportiert. Bild und Link tragen Sie im Fenster Kapitel ein (**MARKER** \> **Kapitel bearbeiten...**, Cmd+Shift+K).
+1.  Abspielkopf an den Anfang des Kapitels setzen und im Menü **MARKER** unter der Zeitleiste {{**Kapitel am Abspielkopf setzen** wählen (Cmd+Shift+Return).}{**Kapitel am Abspielkopf setzen** wählen.}} Das geht auch während der Wiedergabe.
+2.  Titel eintragen: Das Kapitel erscheint als violettes Lesezeichen im Lineal. Ein Klick auf die Beschriftung öffnet das Titelfeld, Ziehen am Lesezeichen verschiebt das Kapitel, ein Doppelklick darauf löscht es. Kapitel ohne Titel werden nicht exportiert. Bild und Link tragen Sie im Fenster Kapitel ein {{(**MARKER** \> **Kapitel bearbeiten...**, Cmd+Shift+K)}{(**MARKER** \> **Kapitel bearbeiten...**)}}.
 3.  Unter **PROJEKT...** \> FOLGE Titel, Autor, Sendung, Kommentar und Titelbild eintragen. Das Titelbild muss quadratisch sein und 1400 bis 3000 Pixel groß, Kapitelbilder mindestens 600 Pixel.
 
-Das Export-Fenster zeigt unter FOLGE den Titel und die Zahl der Kapitel und sagt, wohin sie geschrieben werden. Titel, Titelbild und Kapitel trägt nur das Format MP3. Solange das Projekt noch nicht gespeichert ist, schlägt das Fenster den Titel der Folge als Dateinamen vor. Beim Export erhält die Mischung ID3-Angaben und Kapitel. Zusätzlich entsteht eine Kapiteldatei `<Name>-chapters.json` nach dem Standard Podcasting 2.0 samt Kapitelbildern. Ab drei Kapiteln entsteht außerdem `<Name>-youtube-chapters.txt` mit Zeitmarken und Titeln zum Einfügen in die Videobeschreibung bei YouTube. Das erste Kapitel steht dort auf 00:00. YouTube verlangt mindestens drei Kapitel von je mindestens 10 Sekunden. Ist ein Kapitel kürzer, entsteht die Datei nicht, und die Meldung nach dem Export nennt den Grund. Kapitel, Kapiteldatei und YouTube-Liste entstehen nur, wenn der **Audio-Mix** exportiert wird.
+Das Export-Fenster zeigt unter FOLGE den Titel und die Zahl der Kapitel {{und sagt, wohin sie geschrieben werden. Titel, Titelbild und Kapitel trägt nur das Format MP3.}{und sagt, wohin sie geschrieben werden.}} Solange das Projekt noch nicht gespeichert ist, schlägt das Fenster den Titel der Folge als Dateinamen vor. {{Beim Export erhält die Mischung ID3-Angaben und Kapitel. Zusätzlich entsteht eine Kapiteldatei}{In der Tondatei selbst stehen Titel, Titelbild und Kapitel nur beim Format MP3, das die Mac-Fassung schreibt. Beim Export entsteht aber eine Kapiteldatei}} `<Name>-chapters.json` nach dem Standard Podcasting 2.0 samt Kapitelbildern. Ab drei Kapiteln entsteht außerdem `<Name>-youtube-chapters.txt` mit Zeitmarken und Titeln zum Einfügen in die Videobeschreibung bei YouTube. Das erste Kapitel steht dort auf 00:00. YouTube verlangt mindestens drei Kapitel von je mindestens 10 Sekunden. Ist ein Kapitel kürzer, entsteht die Datei nicht, und die Meldung nach dem Export nennt den Grund. Kapitel, Kapiteldatei und YouTube-Liste entstehen nur, wenn der **Audio-Mix** exportiert wird.
 
 **Kapitel aus einer MP3:** Importieren Sie eine MP3 mit Kapiteln als erstes Material in ein leeres Projekt, übernimmt die App die Kapitel mit Titel, Bild und Link, dazu Titel, Autor und Sendung. So lässt sich eine fertige Folge weiterbearbeiten. Enthält das Projekt schon Material, werden die Kapitel zu Marken.
 
@@ -1332,15 +1448,15 @@ Statt des ganzen Projekts können Sie den Bereich im Lineal exportieren ([Abschn
 
 Ist kein Bereich gesetzt, lautet der Haken „Nur ein Bereich (zuerst einen Bereich im Lineal setzen)“ und lässt sich nicht wählen.
 
-- Ein Bereich liefert nur Ton. Video, MXF, Schnittliste und AAF sind dann gesperrt, weil sie das ganze Projekt beschreiben.
+- Ein Bereich liefert nur Ton. {{Video, MXF, Schnittliste und AAF sind dann gesperrt,}{Video und Schnittliste sind dann gesperrt,}} weil sie das ganze Projekt beschreiben.
 - Geschnitten wird die fertige Mischung, also genau das, was Sie an dieser Stelle hören, einschließlich eines Nachhalls, der vor dem Bereich beginnt. Über das Bereichsende hinaus klingt nichts aus.
 - Die Lautheit und das Normalisieren beziehen sich auf das ganze Programm, nicht auf den Ausschnitt. Die Meldung nach dem Export weist darauf hin.
 - Der Name von Mischung und Sprecher-Stem enthält den Bereich, zum Beispiel `_range-10h00m05s-10h00m35s`. So sieht eine Teillieferung nie wie die vollständige aus.
 - **Jede Spur einzeln** und die Musikmeldung berücksichtigen nur den Bereich.
 
-Ein Export über Stream Deck oder OSC liefert immer das ganze Projekt, auch wenn im Lineal ein Bereich gesetzt ist.
+{{Ein Export über Stream Deck oder OSC liefert immer das ganze Projekt, auch wenn im Lineal ein Bereich gesetzt ist.
 
-### 12.8 Für andere Programme: Schnittliste, AAF und Musikmeldung
+}{}}{{### 12.8 Für andere Programme: Schnittliste, AAF und Musikmeldung}{### 12.8 Für andere Programme: Schnittliste und Musikmeldung}}
 
 In der Gruppe **FÜR ANDERE PROGRAMME** wählen Sie Beilagen zur Lieferung.
 
@@ -1348,10 +1464,10 @@ In der Gruppe **FÜR ANDERE PROGRAMME** wählen Sie Beilagen zur Lieferung.
 |------------------------------------------------|------------------------------------------------------------------------------------|-----------------------------------|
 | Schnittliste für andere DAWs (AES31, .adl)     | Schnittliste zum Öffnen des Projekts in einer anderen DAW                          | Projekt gespeichert, kein Bereich |
 | Musikmeldung (CSV und PDF)                     | Liste aller Musikstellen als Tabelle (CSV) und als PDF                             | mindestens eine Musikstelle       |
-| Projekt für andere DAWs mit Medien (AAF, .aaf) | AAF-Datei mit allen Spuren und Regionen samt einem Ordner mit Kopien der Audiodateien | Projekt gespeichert, kein Bereich |
-| Cart-Daten für die Sendeautomation (in der WAV der Mischung) | Cart-Daten in der WAV-Datei der Mischung | **Audio-Mix** als WAV oder MP2 (.wav) |
+{{| Projekt für andere DAWs mit Medien (AAF, .aaf) | AAF-Datei mit allen Spuren und Regionen samt einem Ordner mit Kopien der Audiodateien | Projekt gespeichert, kein Bereich |
+}{}}| Cart-Daten für die Sendeautomation (in der WAV der Mischung) | Cart-Daten in der WAV-Datei der Mischung {{| **Audio-Mix** als WAV oder MP2 (.wav) |}{| **Audio-Mix** als WAV |}}
 
-**Projekt mit Medien (AAF):** Es entstehen die Datei `<Name>.aaf` und daneben der Ordner `<Name>_AAF_Media` mit Kopien der verwendeten Audiodateien. Das AAF verweist auf diese Kopien, der Lieferordner ist also vollständig.
+{{**Projekt mit Medien (AAF):** Es entstehen die Datei `<Name>.aaf` und daneben der Ordner `<Name>_AAF_Media` mit Kopien der verwendeten Audiodateien. Das AAF verweist auf diese Kopien, der Lieferordner ist also vollständig.
 
 Das AAF enthält:
 
@@ -1364,7 +1480,7 @@ Stereospuren werden als zwei Monospuren (links und rechts) geschrieben. Blendenf
 
 Nicht im AAF sind Fader, Pan, Automation, Plugins und die eingebaute Bearbeitung (Klangmodule). Gemischt wird im empfangenden Programm. Stummgeschaltete Regionen und Regionen mit einer anderen Abtastrate als das Projekt fehlen. Was ausgelassen oder angepasst wurde, nennt die Meldung nach dem Export, zum Beispiel „AAF geschrieben - 2 Regionen ausgelassen (stumm, ungespeichert oder andere Abtastrate)“. Ist das Projekt noch nicht gespeichert, erscheint „Bitte zuerst das Projekt speichern - das AAF verweist auf seine Audiodateien.“
 
-**Musikmeldung:** Sie listet jede Musikstelle in zeitlicher Reihenfolge, etwa für die Meldung an eine Verwertungsgesellschaft. Gezählt wird jede Region auf einer Spur mit der Rolle Musik. Stumme oder inaktive Spuren und stumme Regionen fallen heraus. Stummschaltungen durch Automation, Solo anderer Spuren und von anderen Regionen überdeckte Stellen werden nicht berücksichtigt. Die Liste kann deshalb im Zweifel eine Stelle mehr enthalten, als zu hören ist.
+}{}}**Musikmeldung:** Sie listet jede Musikstelle in zeitlicher Reihenfolge, etwa für die Meldung an eine Verwertungsgesellschaft. Gezählt wird jede Region auf einer Spur mit der Rolle Musik. Stumme oder inaktive Spuren und stumme Regionen fallen heraus. Stummschaltungen durch Automation, Solo anderer Spuren und von anderen Regionen überdeckte Stellen werden nicht berücksichtigt. Die Liste kann deshalb im Zweifel eine Stelle mehr enthalten, als zu hören ist.
 
 | Spalte                                                      | Inhalt                                                                 |
 |-------------------------------------------------------------|------------------------------------------------------------------------|
@@ -1375,7 +1491,7 @@ Nicht im AAF sind Fader, Pan, Automation, Plugins und die eingebaute Bearbeitung
 | Beginn, Ende                                                 | Zeitcode ab dem Startzeitcode des Projekts                             |
 | Dauer                                                       | Minuten:Sekunden                                                       |
 
-Die Angaben liest die App beim Import einer Audiodatei und beim AAF-Import aus der Datei, zum Beispiel aus den ID3-Angaben einer MP3 oder den Angaben einer M4A-, AIFF- oder WAV-Datei. Sie bleiben an der Region, auch wenn die Datei im Projekt in ein anderes Format umgewandelt wurde. Spätere Änderungen an der Originaldatei erreichen das Projekt nicht.
+Die Angaben {{liest die App beim Import einer Audiodatei und beim AAF-Import aus der Datei,}{liest die App beim Import einer Audiodatei aus der Datei,}} zum Beispiel aus den ID3-Angaben einer MP3 oder den Angaben einer M4A-, AIFF- oder WAV-Datei. Sie bleiben an der Region, auch wenn die Datei im Projekt in ein anderes Format umgewandelt wurde. Spätere Änderungen an der Originaldatei erreichen das Projekt nicht.
 
 Es entstehen `<Name>_music_report.csv` und `<Name>_music_report.pdf`. Die CSV-Datei verwendet Semikolons und öffnet sich in gängigen Tabellenprogrammen mit korrekten Umlauten. Das PDF im Querformat A4 nennt oben die Zahl der Musikstellen und ihre Gesamtdauer, zum Beispiel „Musikstellen: 4, zusammen 3:12“. Die Musikmeldung braucht kein gespeichertes Projekt. Bei einem Bereich ([Abschnitt 12.7](#k12-7)) enthält sie nur die Stellen im Bereich, auf den Bereich gekürzt. Enthält das Projekt keine Musik, wird keine Datei geschrieben, und die Meldung nach dem Export sagt das.
 
@@ -1383,7 +1499,7 @@ Es entstehen `<Name>_music_report.csv` und `<Name>_music_report.pdf`. Die CSV-Da
 
 ### 12.9 Export-Warteschlange
 
-Mit der Warteschlange legen Sie mehrere Exporte mit unterschiedlichen Einstellungen an und lassen sie nacheinander ausführen, zum Beispiel eine Mischung als WAV, eine als MP3 und ein MXF.
+Mit der Warteschlange legen Sie mehrere Exporte mit unterschiedlichen Einstellungen an und lassen sie nacheinander ausführen, {{zum Beispiel eine Mischung als WAV, eine als MP3 und ein MXF.}{zum Beispiel eine Mischung als WAV und eine als AAC.}}
 
 1.  Im Export-Fenster die Einstellungen für den ersten Export wählen und **Zur Warteschlange** klicken. Das Fenster **Export-Warteschlange** öffnet sich, das Export-Fenster bleibt offen.
 2.  Einstellungen für den nächsten Export ändern und wieder **Zur Warteschlange** klicken.
@@ -1397,7 +1513,7 @@ Das Fenster öffnen Sie jederzeit über Datei \> **Export-Warteschlange...**. Je
 
 ### 12.10 Region als Datei exportieren
 
-Ein Rechtsklick auf eine Region und **Region als Datei exportieren...** speichert den Ton dieser Region als eigene Datei. Den Dateinamen und den Ordner wählen Sie im folgenden Dialog. Vorgeschlagen werden der Name der Region und der zuletzt benutzte Exportordner.
+{{Ein Rechtsklick auf eine Region und **Region als Datei exportieren...** speichert den Ton dieser Region als eigene Datei. Den Dateinamen und den Ordner wählen Sie im folgenden Dialog. Vorgeschlagen werden der Name der Region und der zuletzt benutzte Exportordner.}{Lange auf eine Region tippen und **Region als Datei exportieren...** wählen. Die App sichert den Ton dieser Region als eigene Datei. Den Ordner wählen Sie im folgenden Dialog, die Datei heißt wie die Region. Das geht auch ohne Abo.}}
 
 - Exportiert wird der Ton, der in der Region zu hören ist, also innerhalb ihrer Grenzen in der Zeitleiste.
 - Format: WAV 24 Bit in der Abtastrate der Region. Eine Mono-Region bleibt mono.
@@ -1406,7 +1522,7 @@ Ein Rechtsklick auf eine Region und **Region als Datei exportieren...** speicher
 
 ### 12.11 Render in Place
 
-Render in Place rechnet eine Spur samt Kanalzug und Inserts in eine neue Audiospur. So sparen Sie Rechenleistung oder halten einen Klangstand fest. Die Funktion gibt es nur im Manual-Modus.
+{{Render in Place rechnet eine Spur samt Kanalzug und Inserts in eine neue Audiospur.}{Render in Place rechnet eine Spur samt Klangmodulen in eine neue Audiospur. Die Funktion gehört zum Abo ([Abschnitt 1.4](#k1-4)).}} So sparen Sie Rechenleistung oder halten einen Klangstand fest. Die Funktion gibt es nur im Manual-Modus.
 
 1.  Rechtsklick auf den Spurkopf und **Render in Place...** wählen.
 2.  Im Fenster **Render in Place** einstellen:
@@ -1415,7 +1531,7 @@ Render in Place rechnet eine Spur samt Kanalzug und Inserts in eine neue Audiosp
     - **Quellspur:** **Inaktiv schalten** (Grundeinstellung), **Stummschalten** oder **Behalten**.
 3.  **Rendern** klicken.
 
-Die neue Spur entsteht direkt unter der Quellspur. Sie hat keine Rolle, keine Inserts und keine Klangmodule, denn der Klang steckt bereits in der Datei. Der Vorgang ist ein einziger Undo-Schritt.
+Die neue Spur entsteht direkt unter der Quellspur. {{Sie hat keine Rolle, keine Inserts und keine Klangmodule,}{Sie hat keine Rolle und keine Klangmodule,}} denn der Klang steckt bereits in der Datei. Der Vorgang ist ein einziger Undo-Schritt.
 
 | Rendern                       | Was gerechnet wird                             | Neue Spur                                                                                                         |
 |-------------------------------|------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
@@ -1435,7 +1551,7 @@ Der Lautheitsverlauf zeigt als eigene Bahn „LAUTHEIT“ unter den Spuren und B
 - Links stehen die integrierte Lautheit des ganzen Programms und der Zielwert des Lautheitsprofils.
 - Die grüne Linie zeigt den Zielwert, das grüne Band die Toleranz von 1 LU darüber und darunter. Die rote Linie liegt 5 LU über dem Ziel. Stellen, an denen die Kurzzeit-Lautheit darüber liegt, sind rot hinterlegt.
 
-## 13 Fernvertonung, virtuelle Kamera und Cue
+{{## 13 Fernvertonung, virtuelle Kamera und Cue
 
 Bei der Fernvertonung sitzt der Sprecher an einem anderen Ort und ist über einen Browser- oder Konferenzdienst verbunden. Dafür bringt voyzSESSION PRO ein eigenes virtuelles Audiogerät und eine virtuelle Kamera mit. Der Sprecher sieht Ihr Bild, hört Video und Regie und spricht direkt in Ihre Aufnahmespur.
 
@@ -1488,7 +1604,7 @@ Die Einstellungen gelten für den Mac, nicht für das Projekt, und bleiben nach 
 
 **Der Eintrag ist grau:** Der Grund steht dabei. Entweder fehlt der Treiber, er ist zu alt (nötig ist Desktop Video 16 oder neuer), oder es ist kein Gerät angeschlossen. Meldet die App „Ein anderes Programm benutzt das Videogerät.“, beenden Sie dort die Videoausgabe.
 
-## 14 Externe Steuerung: Stream Deck, Bedienpulte, OSC
+}{}}{{## 14 Externe Steuerung: Stream Deck, Bedienpulte, OSC
 
 voyzSESSION PRO lässt sich mit einem Elgato Stream Deck, einem Mackie-Control-Pult oder per OSC steuern. Das ist zum Beispiel nützlich, wenn ein Sprecher allein in der Kabine arbeitet.
 
@@ -1523,16 +1639,16 @@ Die Fader-Bank enthält zuerst die Spuren, dann Ihre Gruppen und AUX-Busse, die 
 - Über OSC sind Transport, Spurfunktionen (Arm, Solo, Mute, Automationsmodus, Polarität), Schnitt, Marken, Ansichten, Mono und Dim der Abhöre, **AUTO MIX**, Speichern, Export und Talkback erreichbar. Ein Export über OSC liefert immer das ganze Projekt ([Abschnitt 12.7](#k12-7)). An einer OSC-Konsole mit Fader-Bank liegen die VCA-Fader hinter den AUX-Bussen, mit Fader, Mute, Solo und Name.
 - **Konsolen-Anzeigen im Browser:** **Konsolen-Anzeigen (Web)** einschalten, mit **URLS KOPIEREN** die Adressen kopieren und auf einem Tablet oder zweiten Rechner im selben Netzwerk öffnen (Port 8422, mit Zugangsschlüssel in der Adresse). Die Verbindung ist unverschlüsselt: Wer den Netzwerkverkehr mitliest, sieht den Zugangsschlüssel und kann die Anzeigen ebenfalls öffnen. Projekt und Mischung lassen sich darüber nicht verändern, nur ansehen; die Touch-Kachel kann zusätzlich die Ansicht der Zeitleiste verschieben und zoomen.
 
-## 15 Einstellungen, Projekte, Speichern und Wiederherstellen
+}{}}## 15 Einstellungen, Projekte, Speichern und Wiederherstellen
 
-### 15.1 Einstellungen > Allgemein (Cmd+,)
+### 15.1 Einstellungen > Allgemein{{ (Cmd+,)}{}}
 
 | Zeile                | Funktion                                                                                                                                         |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | Sprache              | Automatisch (Systemsprache), Deutsch, English, Français, Español, Italiano, Português. Die Änderung wirkt beim nächsten Start.                   |
 | Lesesprache Prompter | Sprache, in der die Spracherkennung dem Text folgt                                                                                               |
 | Pegel-Check          | „Pegel-Check beim Start zeigen“ ein oder aus. In der Grundeinstellung aus.                                                                      |
-| Transkription        | „Aufnahmen automatisch transkribieren“ ein oder aus. In der Grundeinstellung aus: Dann transkribiert die App, sobald der Skript-Editor eingeblendet ist oder eine Funktion den Text braucht ([Abschnitt 5.2](#k5-2)). |
+| Transkription        | „Aufnahmen automatisch transkribieren“ ein oder aus. {{In der Grundeinstellung aus: Dann}{Braucht das Sprachmodell. In der Grundeinstellung aus: Dann}} transkribiert die App, sobald der Skript-Editor eingeblendet ist oder eine Funktion den Text braucht ([Abschnitt 5.2](#k5-2)). |
 | Sprache der Transkription | **Automatisch (erkennen)** oder eine feste Sprache. Gilt für Aufnahmen, die danach transkribiert werden. |
 | Hinweise             | „Hinweise wieder anzeigen“ blendet einmalige Hinweise erneut ein                                                                                 |
 | Projekt-Backups      | Wie viele frühere Fassungen der Projektdatei aufbewahrt werden: Aus, 3, 5, 10, 20 oder 50. In der Grundeinstellung 10 ([Abschnitt 15.4](#k15-4)) |
@@ -1541,17 +1657,20 @@ Direkt im Menü Einstellungen liegt der Schalter **Crossfade bei Überlappung** 
 
 ### 15.2 Einstellungen > Audio/Video (Knopf A/V...)
 
-Das Fenster ist in die Gruppen **AUDIOGERÄT**, **VIDEOHARDWARE**, **ROUTING**, **MONITORING UND AUFNAHME** und **STEUERUNG** gegliedert.
+Das Fenster ist in die Gruppen {{**AUDIOGERÄT**, **VIDEOHARDWARE**, **ROUTING**, **MONITORING UND AUFNAHME** und **STEUERUNG** gegliedert.}{**AUDIOGERÄT**, **ROUTING** und **MONITORING UND AUFNAHME** gegliedert.}}
 
-- **AUSGANG und EINGANG:** Ausgabe- und Eingabegerät, unabhängig voneinander wählbar, zum Beispiel ein USB-Mikrofon zusammen mit einem Interface.
-- **ABTASTRATE und PUFFERGRÖSSE:** Puffergröße von 32 bis 1024 Samples. Ein kleiner Puffer verkürzt die Verzögerung im Kopfhörer, erhöht aber die Rechenlast. Darunter steht die gemessene Gesamtverzögerung („Roundtrip ... ms“).
-- **VIDEOHARDWARE:** Bildausgabe über ein Videogerät von Blackmagic Design, mit **GERÄT**, **INHALT**, **FORMAT** und **BILDVERSATZ** ([Abschnitt 13.5](#k13-5)). Fehlt der Treiber, steht hier nur der Hinweis darauf.
-- **Direktes Hardware-Monitoring (Software-Monitor stumm):** eingeschaltet lassen, wenn Sie sich über das Interface abhören (Grundeinstellung). Die Software-Abhöre ist dann stumm, damit Sie sich nicht doppelt hören.
+{{- **AUSGANG und EINGANG:** Ausgabe- und Eingabegerät, unabhängig voneinander wählbar, zum Beispiel ein USB-Mikrofon zusammen mit einem Interface.
+}{- **AUSGANG und EINGANG:** Das Gerät bestimmt iPadOS. Ein angeschlossenes Interface, USB-Mikrofon oder ein Kopfhörer wird von selbst benutzt.
+}}- **ABTASTRATE und PUFFERGRÖSSE:** Puffergröße von 32 bis 1024 Samples. Ein kleiner Puffer verkürzt die Verzögerung im Kopfhörer, erhöht aber die Rechenlast. Darunter steht die gemessene Gesamtverzögerung („Roundtrip ... ms“).
+{{- **VIDEOHARDWARE:** Bildausgabe über ein Videogerät von Blackmagic Design, mit **GERÄT**, **INHALT**, **FORMAT** und **BILDVERSATZ** ([Abschnitt 13.5](#k13-5)). Fehlt der Treiber, steht hier nur der Hinweis darauf.
+}{}}- **Direktes Hardware-Monitoring (Software-Monitor stumm):** eingeschaltet lassen, wenn Sie sich über das Interface abhören (Grundeinstellung). Die Software-Abhöre ist dann stumm, damit Sie sich nicht doppelt hören.
 - **AUFNAHMEVERZÖGERUNG:** verschiebt neue Takes um einige Samples, falls das Interface sie versetzt aufzeichnet.
-- **Low-Latency-Monitoring - auf scharfen / abgehörten Spuren:** verkürzt die Verzögerung beim Abhören während der Aufnahme. Auf scharf geschalteten und abgehörten Spuren werden Plugins umgangen, sobald ihre Verzögerung zusammen den Wert **Grenze** übersteigt (0 bis 30 ms, Grundeinstellung 5 ms). Diese Plugins werden orange markiert. Außerdem fallen diese Spuren aus dem Latenzausgleich der Gruppen und AUX-Busse, damit ihr Eingang ohne zusätzliche Verzögerung zu hören ist. Der Export ist davon nicht betroffen. Nach jedem Start ist der Schalter aus. Den Wert **Grenze** merkt sich die App.
+{{- **Low-Latency-Monitoring - auf scharfen / abgehörten Spuren:** verkürzt die Verzögerung beim Abhören während der Aufnahme. Auf scharf geschalteten und abgehörten Spuren werden Plugins umgangen, sobald ihre Verzögerung zusammen den Wert **Grenze** übersteigt (0 bis 30 ms, Grundeinstellung 5 ms). Diese Plugins werden orange markiert. Außerdem fallen diese Spuren aus dem Latenzausgleich der Gruppen und AUX-Busse, damit ihr Eingang ohne zusätzliche Verzögerung zu hören ist. Der Export ist davon nicht betroffen. Nach jedem Start ist der Schalter aus. Den Wert **Grenze** merkt sich die App.
 - **Außerdem:** MCU-Pult, virtuelles Audiogerät, Konsolen-Anzeigen im Browser, OSC und virtuelle Kamera ([Kapitel 13](#k13) und 14).
 
-### 15.3 Projekteinstellungen (Knopf PROJEKT...)
+}{- **Low-Latency-Monitoring - auf scharfen / abgehörten Spuren:** verkürzt die Verzögerung beim Abhören während der Aufnahme. Scharf geschaltete und abgehörte Spuren fallen dann aus dem Latenzausgleich der Gruppen und AUX-Busse. Der Export ist davon nicht betroffen. Nach jedem Start ist der Schalter aus.
+
+}}### 15.3 Projekteinstellungen (Knopf PROJEKT...)
 
 Änderungen wirken sofort.
 
@@ -1563,17 +1682,29 @@ Das Fenster ist in die Gruppen **AUDIOGERÄT**, **VIDEOHARDWARE**, **ROUTING**, 
 
 ### 15.4 Speichern, Vorlagen, Wiederherstellen
 
-- Speichern mit Cmd+S, Speichern unter mit Cmd+Shift+S oder über den Knopf **DATEI**. Ein Projekt ist ein Ordner mit der Endung `.voyz`. Projekte aus Versionen bis 2.2.0 enden auf `.satkproj`; die App öffnet sie weiter und behält ihre Endung beim Speichern. Diese älteren Versionen können `.voyz` nicht öffnen. Aufnahmen werden direkt im Unterordner `audio` des gespeicherten Projekts abgelegt. Ein neues Projekt sollte deshalb vor der ersten Aufnahme gespeichert werden. Das Projekt merkt sich auch die Position des Abspielkopfs; beim nächsten Öffnen steht er wieder dort.
+- {{Speichern mit Cmd+S, Speichern unter mit Cmd+Shift+S oder über den Knopf **DATEI**. Ein Projekt ist ein Ordner mit der Endung `.voyz`.}{Speichern und Speichern unter finden Sie im Menü **DATEI**. Ein Projekt hat die Endung `.voyz` und liegt im Ordner `Projects` der App. In der App Dateien finden Sie ihn unter **Auf meinem iPad** \> **voyzSESSION PRO**. Projekte, die Sie dort hineinlegen, erscheinen unter **DATEI** \> **Projekt öffnen...**.}} Projekte aus Versionen bis 2.2.0 enden auf `.satkproj`; die App öffnet sie weiter und behält ihre Endung beim Speichern. Diese älteren Versionen können `.voyz` nicht öffnen. Aufnahmen werden direkt im Unterordner `audio` des gespeicherten Projekts abgelegt. Ein neues Projekt sollte deshalb vor der ersten Aufnahme gespeichert werden. Das Projekt merkt sich auch die Position des Abspielkopfs; beim nächsten Öffnen steht er wieder dort.
 - **Projekt-Backups:** Bei jedem Speichern legt die App die bisher gespeicherte Projektdatei im Unterordner `Backups` des Projekts ab. Das ist nur die Projektdatei, ohne Ton. Wie viele Backups bleiben, stellen Sie unter Einstellungen \> **Allgemein...** ein (Grundeinstellung 10). Ist die Zahl erreicht, fällt das älteste Backup weg.
 - **Zurück zu einer früheren Fassung:** Im Knopf **DATEI** öffnet **Zurück zur gespeicherten Fassung** das Projekt so, wie es zuletzt gespeichert wurde. Alle Änderungen seit dem letzten Speichern gehen dabei verloren, und das lässt sich nicht rückgängig machen. Unter **Zurück zu Backup** stehen die Backups mit Datum und Uhrzeit, das neueste zuerst. Das gewählte Backup wird geöffnet, das gespeicherte Projekt bleibt unverändert, bis Sie speichern. Danach wird es selbst zum Backup. Beide Befehle fragen vorher nach und sind nur bei einem gespeicherten Projekt verfügbar.
-- Cmd+S während eines **AUTO MIX** wird vorgemerkt und danach ausgeführt.
-- **Vorlagen:** **DATEI** \> **Aktuelles als Vorlage speichern...** speichert Spuren, Einstellungen, Inserts, Profil und Prompter-Text, aber keine Aufnahmen, kein Video, keine Kapitel und keine Marken. Von Hand eingestellte Werte der Klangmodule gehen mit, auch die des EQ. Was der AUTO MIX aus dem Ton berechnet hat, bleibt draußen, ebenso Wiedergabetempo und Shuffle. Neue Projekte legen Sie dann mit **DATEI** \> **Neu aus Vorlage** an. Zuspielspuren behalten in der Vorlage ihre Rolle und ihre Zuordnung zu den Tonspuren des Videos. Beim nächsten Videoimport füllt die App diese Spuren ([Abschnitt 3.4](#k3-4)). Auch das Exportziel wird in der Vorlage gespeichert.
-- **Automatische Sicherung:** Die App speichert bei Änderungen alle 30 Sekunden einen Wiederherstellungsstand. Nach einem Absturz bietet sie ihn beim nächsten Start an. **Wiederherstellen** öffnet diesen Stand, **Verwerfen** legt ihn in den Papierkorb. **Später** oder Esc lässt ihn liegen, und die App fragt beim nächsten Start erneut. Liegen mehrere Stände vor, zeigt ein Fenster alle mit Projektname und Uhrzeit, der neueste ist ausgewählt.
-- **Unterbrochene Aufnahme:** Wurde eine laufende Aufnahme durch einen Absturz unterbrochen, meldet die App beim nächsten Öffnen „Unterbrochene Aufnahme gefunden“. **Wiederherstellen** legt sie als Take an, **Verwerfen** legt die Dateien in den Papierkorb. **Später**, Esc oder das Schließen des Fensters lassen sie unverändert liegen, und die App fragt beim nächsten Öffnen erneut.
-- **Beenden:** Bei ungespeicherten Änderungen fragt die App, ob gespeichert, verworfen oder abgebrochen werden soll. Dieselbe Frage erscheint bei Neu und Öffnen.
-- **Sessions:** Das Feld mit dem Projektnamen in der Kopfleiste öffnet die Liste Ihrer Sessions. Jedes geöffnete Projekt kommt von selbst dazu, bis zu 100 Projekte. Ein Klick auf ein anderes Projekt speichert das offene und wechselt; mit Ctrl+Tab und Ctrl+Umschalt+Tab geht es zur nächsten und vorherigen Session. Neben jedem Projekt steht, ob es exportiert, seit dem Export geändert oder noch nicht exportiert ist. **Projekt zu Sessions hinzufügen...** nimmt ein Projekt auf, **Aus Sessions entfernen** nimmt es nur aus der Liste, die Dateien bleiben.
+{{- Cmd+S während eines **AUTO MIX** wird vorgemerkt und danach ausgeführt.}{- Speichern während eines **AUTO MIX** wird vorgemerkt und danach ausgeführt.}}
+- **Vorlagen:** **DATEI** \> **Aktuelles als Vorlage speichern...** {{speichert Spuren, Einstellungen, Inserts, Profil und Prompter-Text}{speichert Spuren, Einstellungen, Profil und Prompter-Text}}, aber keine Aufnahmen, kein Video, keine Kapitel und keine Marken. Von Hand eingestellte Werte der Klangmodule gehen mit, auch die des EQ. Was der AUTO MIX aus dem Ton berechnet hat, bleibt draußen, ebenso Wiedergabetempo und Shuffle. Neue Projekte legen Sie dann mit **DATEI** \> **Neu aus Vorlage** an. Zuspielspuren behalten in der Vorlage ihre Rolle und ihre Zuordnung zu den Tonspuren des Videos. Beim nächsten Videoimport füllt die App diese Spuren ([Abschnitt 3.4](#k3-4)). Auch das Exportziel wird in der Vorlage gespeichert.
+- **Automatische Sicherung:** Die App speichert bei Änderungen alle 30 Sekunden einen Wiederherstellungsstand. Nach einem Absturz bietet sie ihn beim nächsten Start an. **Wiederherstellen** öffnet diesen Stand, {{**Verwerfen** legt ihn in den Papierkorb. **Später** oder Esc lässt ihn liegen,}{**Verwerfen** löscht ihn. **Später** lässt ihn liegen,}} und die App fragt beim nächsten Start erneut. Liegen mehrere Stände vor, zeigt ein Fenster alle mit Projektname und Uhrzeit, der neueste ist ausgewählt.
+- **Unterbrochene Aufnahme:** Wurde eine laufende Aufnahme durch einen Absturz unterbrochen, meldet die App beim nächsten Öffnen „Unterbrochene Aufnahme gefunden“. **Wiederherstellen** legt sie als Take an, {{**Verwerfen** legt die Dateien in den Papierkorb. **Später**, Esc oder das Schließen des Fensters lassen sie unverändert liegen,}{**Verwerfen** entfernt die Dateien. **Später** oder das Schließen des Fensters lässt sie unverändert liegen,}} und die App fragt beim nächsten Öffnen erneut.
+{{- **Beenden:** Bei ungespeicherten Änderungen fragt die App, ob gespeichert, verworfen oder abgebrochen werden soll. Dieselbe Frage erscheint bei Neu und Öffnen.}{- **App verlassen:** Wechseln Sie zu einer anderen App, sichert voyzSESSION PRO den Stand von selbst. Auch wenn iPadOS die App inzwischen beendet hat, öffnet sie beim nächsten Start dasselbe Projekt, samt ungespeicherter Änderungen. Aufnahme und Wiedergabe laufen im Hintergrund weiter. Bei Neu und Öffnen fragt die App, ob ungespeicherte Änderungen gespeichert oder verworfen werden sollen.}}
+- **Sessions:** {{Das Feld mit dem Projektnamen in der Kopfleiste öffnet die Liste Ihrer Sessions.}{Das Listensymbol in der Kopfleiste öffnet die Liste Ihrer Sessions.}} Jedes geöffnete Projekt kommt von selbst dazu, bis zu 100 Projekte. Ein Klick auf ein anderes Projekt speichert das offene und wechselt{{; mit Ctrl+Tab und Ctrl+Umschalt+Tab geht es zur nächsten und vorherigen Session.}{.}} Neben jedem Projekt steht, ob es exportiert, seit dem Export geändert oder noch nicht exportiert ist. **Projekt zu Sessions hinzufügen...** nimmt ein Projekt auf, **Aus Sessions entfernen** nimmt es nur aus der Liste, die Dateien bleiben.
 
-### 15.5 Einstellungen > Tastaturbefehle (Alt+K)
+{{}{### 15.9 An den Mac übergeben
+
+Ein Projekt vom iPad lässt sich in voyzSESSION PRO auf dem Mac weiterbearbeiten, mit allen Spuren, Schnitten und Einstellungen. Die Übergabe braucht kein Abo auf dem iPad.
+
+1.  Wählen Sie **DATEI** \> **An den Mac übergeben...**. Die App speichert das Projekt und öffnet das Teilen-Fenster.
+2.  Wählen Sie den Weg, zum Beispiel AirDrop oder **In Dateien sichern** (iCloud Drive, USB-Stick).
+3.  Öffnen Sie das Projekt auf dem Mac in voyzSESSION PRO.
+
+Enthält das Projekt ein Video, geht es als zweite Datei mit. Lassen Sie Projekt und Video auf dem Mac im selben Ordner, dann findet die App das Video. Das Projekt auf dem iPad bleibt, wie es ist.
+
+Auf dem Mac muss eine aktuelle Fassung von voyzSESSION PRO installiert sein.
+
+}}### 15.5 Einstellungen > Tastaturbefehle (Alt+K)
 
 Unter Einstellungen \> **Tastaturbefehle...** belegen Sie die Tasten der App nach Ihren Wünschen. Das Fenster **Tastaturbefehle** listet die Befehle nach Bereichen geordnet, zum Beispiel Transport, Bearbeiten, Datei und Ansicht. Neben jedem Befehl stehen seine Tasten.
 
@@ -1588,7 +1719,7 @@ Die Belegung wird sofort gespeichert und gilt für alle Projekte. Eine Taste, di
 
 ### A Tastenkombinationen
 
-Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle...** (Alt+K) können Sie die Tasten ändern ([Abschnitt 15.5](#k15-5)). Tasten ohne Cmd, Alt oder Control wirken nicht, solange ein Textfeld aktiv ist.
+{{Die Tabelle zeigt die Werkseinstellung.}{Die Tasten gelten mit angeschlossener Tastatur. Die Tabelle zeigt die Werkseinstellung.}} Unter Einstellungen \> **Tastaturbefehle...** (Alt+K) können Sie die Tasten ändern ([Abschnitt 15.5](#k15-5)). Tasten ohne Cmd, Alt oder Control wirken nicht, solange ein Textfeld aktiv ist.
 
 | Bereich    | Taste                             | Funktion                                                     |
 |------------|-----------------------------------|--------------------------------------------------------------|
@@ -1627,9 +1758,9 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Projekt    | Cmd+S, Cmd+Shift+S                | Speichern, Speichern unter                                   |
 | Fenster    | Cmd+,                             | Einstellungen \> Allgemein                                   |
 | Fenster    | Alt+K                             | Einstellungen \> Tastaturbefehle                             |
-| Fenster    | Cmd+9                             | Videofenster                                                 |
+{{| Fenster    | Cmd+9                             | Videofenster                                                 |
 | Fenster    | Cmd+Shift+B                       | Kabinenfenster                                               |
-| Fenster    | Cmd+Shift+K                       | Kapitel                                                      |
+}{}}| Fenster    | Cmd+Shift+K                       | Kapitel                                                      |
 | Prompter   | Cmd+Plus, Cmd+Minus, Cmd+0        | Schriftgröße                                                 |
 | Hilfe      | Cmd+Shift+/                       | Benutzerhandbuch                                             |
 
@@ -1645,8 +1776,8 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Ducking                         | Automatisches Absenken von Musik oder Atmo, während gesprochen wird                  |
 | Fader                           | Schieberegler für die Lautstärke                                                     |
 | Gruppe                          | Sammelkanal, in den Spuren über ihren Ausgang laufen, zum Beispiel VOICE und IT |
-| Insert                          | Platz für ein Plugin im Kanalzug                                                     |
-| IT (Internationaler Ton)        | Alle Bestandteile außer dem Sprecher: O-Ton, Musik, Atmo, Effekte                    |
+{{| Insert                          | Platz für ein Plugin im Kanalzug                                                     |
+}{}}| IT (Internationaler Ton)        | Alle Bestandteile außer dem Sprecher: O-Ton, Musik, Atmo, Effekte                    |
 | Link                            | Verbindung von Spuren, deren Fader, Mute, Solo und Aufnahmebereitschaft gemeinsam reagieren |
 | LRA                             | Lautheitsumfang, also wie stark die Lautheit über das Programm schwankt             |
 | LUFS, LU                        | Maßeinheiten für die wahrgenommene Lautheit. -23 LUFS ist die Fernsehnorm in Europa. |
@@ -1659,11 +1790,11 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 | Rolle                           | Art des Inhalts einer Spur (Sprecher, Musik usw.), steuert die Automatik             |
 | Scharf schalten                 | Eine Spur für die Aufnahme vorbereiten                                               |
 | Send                            | Abzweig eines Signals auf einen AUX-Bus, zusätzlich zum Ausgang |
-| Sidechain                       | Fremdes Signal, auf das ein Plugin oder EQ-Band reagiert |
+| Sidechain                       | Fremdes Signal, {{auf das ein Plugin oder EQ-Band reagiert}{auf das ein EQ-Band reagiert}} |
 | Stem                            | Einzelner Bestandteil der Mischung als eigene Datei, zum Beispiel nur die Stimme     |
 | Sync-Punkt                      | Markierte Stelle in einem Take, die beim Verschieben und beim Platzieren per Spot maßgeblich ist |
 | Take, Region                    | Aufgenommenes oder importiertes Stück Audio auf einer Spur                           |
-| Regionen-Gruppe | Regionen, die zusammen ausgewählt und bearbeitet werden (Cmd+G) |
+| Regionen-Gruppe | Regionen, die zusammen ausgewählt und bearbeitet werden{{ (Cmd+G)}{}} |
 | True Peak (dBTP)                | Tatsächlicher höchster Spitzenwert des Signals                                       |
 | VCA                             | Fader ohne eigenes Audio, der die Lautstärke seiner Mitglieder gemeinsam verändert |
 
@@ -1671,32 +1802,34 @@ Die Tabelle zeigt die Werkseinstellung. Unter Einstellungen \> **Tastaturbefehle
 
 | Problem                                               | Lösung                                                                                                                                                                         |
 |-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Pegel-Check zeigt „Kein Signal“                       | Mikrofon im Pegel-Check und unter A/V... \> EINGANG prüfen. Außerdem prüfen, ob macOS den Mikrofonzugriff erlaubt (Systemeinstellungen \> Datenschutz & Sicherheit \> Mikrofon). |
+| Pegel-Check zeigt „Kein Signal“                       | {{Mikrofon im Pegel-Check und unter A/V... \> EINGANG prüfen. Außerdem prüfen, ob macOS den Mikrofonzugriff erlaubt (Systemeinstellungen \> Datenschutz & Sicherheit \> Mikrofon).}{Anschluss des Mikrofons und den Eingang im Spurkopf prüfen. Außerdem prüfen, ob iPadOS den Mikrofonzugriff erlaubt (Einstellungen \> Datenschutz & Sicherheit \> Mikrofon).}} |
 | REC startet keine Aufnahme                            | Eine Spur muss scharf geschaltet sein (R). Ohne scharfe Spur meldet die App „Keine Spur scharf“. Ein neues Projekt muss zuerst gespeichert werden.                             |
 | Die eigene Stimme ist doppelt oder hallig zu hören    | Die Stimme kommt über Interface und Software gleichzeitig. Unter A/V... Direktes Hardware-Monitoring einschalten oder am Interface den Direct Monitor ausschalten.               |
 | AUTO MIX startet nicht                                | Solo ausschalten, laufende Aufnahme beenden, in den Assist-Modus wechseln. Mindestens ein Take muss vorhanden sein.                                                            |
 | AUTO MIX leuchtet blau                                | Die gespeicherte Mischung passt nicht mehr zum Projekt. AUTO MIX erneut ausführen.                                                                                             |
 | Meldung, dass der Export übersteuern würde (Manual-Modus) | Master-Fader herunterziehen oder beim Export „Normalisieren“ aktivieren.                                                                                                       |
-| Ein Plugin fehlt in der Liste                         | Im Slot-Menü Plugins neu suchen... wählen. Instrumente werden grundsätzlich nicht angeboten.                                                                                            |
+{{| Ein Plugin fehlt in der Liste                         | Im Slot-Menü Plugins neu suchen... wählen. Instrumente werden grundsätzlich nicht angeboten.                                                                                            |
 | Ein Plugin bringt die App zum Absturz                 | Das Plugin kommt beim nächsten Start auf die Sperrliste. Nach einem Update des Plugins neu scannen.                                                                            |
-| Der Prompter folgt der Stimme nicht                   | Spracherkennung in macOS erlauben und die Diktierfunktion einschalten. Mit LANG die Sprache des Textes einstellen.                                                             |
+}{}}| Der Prompter folgt der Stimme nicht                   | {{Spracherkennung in macOS erlauben und die Diktierfunktion einschalten.}{Spracherkennung erlauben (Einstellungen \> Datenschutz & Sicherheit \> Spracherkennung) und die Diktierfunktion einschalten.}} Mit LANG die Sprache des Textes einstellen.                                                             |
 | Der Skript-Editor bleibt leer                         | Rolle der Spur prüfen: Nur Sprecher- und O-Ton-Spuren bekommen Text. Eine importierte Datei hat oft „Keine Rolle“, dann **O-Ton** wählen. Danach Transkribieren drücken, falls der Knopf erscheint ([Abschnitt 5.2](#k5-2)).                                                                                                              |
-| Die virtuelle Kamera erscheint nicht                  | Die App muss im Ordner Programme liegen. Erweiterung in den Systemeinstellungen freigeben, gegebenenfalls den Mac neu starten und die Kamera unter A/V... einschalten.         |
+{{| Die virtuelle Kamera erscheint nicht                  | Die App muss im Ordner Programme liegen. Erweiterung in den Systemeinstellungen freigeben, gegebenenfalls den Mac neu starten und die Kamera unter A/V... einschalten.         |
 | voyzSESSION Send oder Return fehlt                    | Treiber unter A/V... installieren und die App neu starten.                                                                                                                     |
 | Videohardware ist grau oder zeigt kein Bild | Der Grund steht dabei: Desktop Video (Version 16 oder neuer) installieren oder aktualisieren, seine Erweiterungen in den Systemeinstellungen einschalten, Gerät mit einem Thunderbolt-Kabel anschließen. Benutzt ein anderes Programm das Gerät, dort die Videoausgabe beenden ([Abschnitt 13.5](#k13-5)). |
-| Die Bildrate wird rot angezeigt                       | Video und Projekt haben unterschiedliche Bildraten. Unter PROJEKT... „Vom Video übernehmen“ wählen.                                                                            |
-| Export bricht ab: Ziel nicht erreichbar               | Server-Laufwerk verbinden oder im Export-Fenster unter Ziel einen anderen Ordner wählen. |
-| AAF-Import: Mediendateien nicht gefunden              | **Ordner wählen ...** klicken und den Ordner mit den Medien des Schnitts angeben. Die App sucht auch in Unterordnern. |
-| Ein Take lässt sich nicht verschieben | Seine Position ist gesperrt (Schloss vor dem Namen). Per Rechtsklick Position sperren abschalten. |
+}{| Das Sprachmodell lässt sich nicht laden | Internetverbindung prüfen. Auf dem iPad müssen etwa 720 MB frei sein. Dann erneut auf Transkribieren tippen. |
+| Ein Abo wird nicht erkannt | Einstellungen \> Abo... öffnen und Käufe wiederherstellen antippen. Das iPad muss mit dem Apple-Account angemeldet sein, der das Abo gekauft hat. |
+}}| Die Bildrate wird rot angezeigt                       | Video und Projekt haben unterschiedliche Bildraten. Unter PROJEKT... „Vom Video übernehmen“ wählen.                                                                            |
+| Export bricht ab: Ziel nicht erreichbar               | {{Server-Laufwerk verbinden oder im Export-Fenster unter Ziel einen anderen Ordner wählen.}{Im Export-Fenster unter Ziel den Ordner neu wählen oder „Bei jedem Export fragen“ einstellen.}} |
+{{| AAF-Import: Mediendateien nicht gefunden              | **Ordner wählen ...** klicken und den Ordner mit den Medien des Schnitts angeben. Die App sucht auch in Unterordnern. |
+}{}}| Ein Take lässt sich nicht verschieben | Seine Position ist gesperrt (Schloss vor dem Namen). Per Rechtsklick Position sperren abschalten. |
 | Zeit einfügen oder Löschen und nachrücken tut nichts | Zuerst einen Zeitbereich über die Spuren ziehen. Meldet die App gesperrte Regionen, deren Sperre aufheben. |
 | Einfügen fügt nicht alles ein | Unter der Zielspur fehlen Spuren für mehrspurigen Inhalt. Spuren anlegen oder weiter oben einfügen. |
 | Zur Originalzeit verschieben fehlt oder ist grau | Die Datei hat keinen BWF-Zeitstempel, oder der Zeitstempel liegt vor dem Startzeitcode des Projekts. Startzeitcode unter PROJEKT... prüfen. |
 | Reconform: Zeiten passen nicht zum Startzeitcode | Startzeitcode und Bildrate unter PROJEKT... an die Sequenz anpassen und Reconform erneut ausführen. |
 | Eine Spur ist nach dem Öffnen verschwunden | Sie ist ausgeblendet. Eine blaue Linie unter der Spur davor zeigt die Stelle. Rechtsklick auf einen Spurkopf, Alle Spuren zeigen. |
-| Eine Spur ist nach dem Löschen einer Gruppe stumm | Ihr Ausgang steht auf Kein Ausgang. Im Kanalzug unter AUSGANG ein neues Ziel wählen oder das Löschen mit Cmd+Z zurücknehmen. |
+| Eine Spur ist nach dem Löschen einer Gruppe stumm | Ihr Ausgang steht auf Kein Ausgang. Im Kanalzug unter AUSGANG ein neues Ziel wählen oder das Löschen {{mit Cmd+Z zurücknehmen}{mit Widerrufen zurücknehmen}}. |
 | Die App ist abgestürzt                                | Beim nächsten Start die Wiederherstellung wählen. Die App speichert bei Änderungen alle 30 Sekunden.                                                                             |
-| Der Support fragt nach dem Protokoll | Im App-Menü voyzSESSION PRO den Eintrag Protokoll im Finder zeigen wählen. Der Finder markiert die Datei `voyzSESSION.log`. |
-| Mehrere Regionen bewegen sich zusammen | Sie sind gruppiert (Kettenglieder vor dem Namen). Mit Cmd+Shift+G die Gruppe auflösen. |
+{{| Der Support fragt nach dem Protokoll | Im App-Menü voyzSESSION PRO den Eintrag Protokoll im Finder zeigen wählen. Der Finder markiert die Datei `voyzSESSION.log`. |
+}{}}| Mehrere Regionen bewegen sich zusammen | Sie sind gruppiert (Kettenglieder vor dem Namen). {{Mit Cmd+Shift+G die Gruppe auflösen.}{Mit Bearbeiten \> Gruppe auflösen trennen.}} |
 | Falsche Sprache der Oberfläche                        | Einstellungen \> Allgemein \> Sprache wählen und die App neu starten.                                                                                                          |
 
 ### D Marken

@@ -86,7 +86,7 @@ for _de_f, (_en_f, _de_p, _en_p, _t, _d) in sorted(EN.PAGES.items()):
         g["urls"][_l] = new_path(_l, _de_p)
         g["files"][_l] = new_file(_l, _de_f)
     GROUPS.append(g)
-PAIR_SLUGS = ("agb", "datenschutz", "impressum", "widerruf", "security", "open-source",
+PAIR_SLUGS = ("agb", "datenschutz", "impressum", "widerruf", "kuendigen", "widerrufen", "security", "open-source",
               "lizenzvertrag",
               # Dauerhaft abrufbare Fassungen des Lizenzvertrags. Erreichbar unter
               # /lizenzvertrag/r1, /r2 bzw. /lizenzvertrag-en/r1, /r2 (200-Rewrite in _redirects).

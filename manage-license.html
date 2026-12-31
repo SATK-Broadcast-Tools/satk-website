@@ -191,7 +191,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 <section class="section">
 
  <div class="banner banner-info" data-i18n="sub_note" style="margin-bottom:28px">
- <strong>Abo kündigen:</strong> voyzSESSION PRO ist ein Abo über Paddle. Den Kündigungslink findest du direkt in deiner Paddle-Bestätigungsmail. Solltest du sie nicht mehr haben, kommst du über das Käuferportal <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a> ans Ziel. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Hier verwaltest du nur Lizenz und Geräte, Abos werden nicht über pegelWERK gekündigt.
+ <strong>Abo kündigen:</strong> voyzSESSION PRO ist ein Abo über Paddle. Kündigen kannst du es unter <a href="/kuendigen">Vertrag kündigen</a> oder über den Link in deiner Bestätigungsmail von Paddle. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Auf dieser Seite verwaltest du nur Lizenz und Geräte.
  </div>
 
  <div id="errBanner" class="banner banner-error" style="display:none"></div>
@@ -271,7 +271,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <a href="/agb" data-i18n="f_terms">AGB</a>
  <a href="/lizenzvertrag" data-i18n="f_eula">Lizenzvertrag</a>
  <a href="/widerruf" data-i18n="f_refund">Widerruf</a>
- <a href="https://paddle.net" target="_blank" rel="noopener" data-i18n="f_cancel">Verträge hier kündigen</a>
+ <a href="/kuendigen" data-i18n="f_cancel">Verträge hier kündigen</a>
+ <a href="/widerrufen" data-i18n="f_withdraw">Vertrag widerrufen</a>
  <a href="/datenschutz" data-i18n="f_privacy">Datenschutz</a>
  <a href="/open-source">Open Source</a>
  <a href="/impressum" data-i18n="f_imprint_contact">Kontakt &amp; Impressum</a>
@@ -292,7 +293,7 @@ const i18n = {
  hero_eyebrow: 'Self-Service-Portal',
  hero_title: 'Lizenz verwalten',
  hero_tagline: 'Aktivierungs-Mail erneut senden, aktivierte Geräte einsehen, alles ohne Support-Anfrage.',
- sub_note: '<strong>Abo kündigen:</strong> voyzSESSION PRO ist ein Abo über Paddle. Den Kündigungslink findest du direkt in deiner Paddle-Bestätigungsmail. Solltest du sie nicht mehr haben, kommst du über das Käuferportal <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a> ans Ziel. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Hier verwaltest du nur Lizenz und Geräte, Abos werden nicht über pegelWERK gekündigt.',
+ sub_note: '<strong>Abo kündigen:</strong> voyzSESSION PRO ist ein Abo über Paddle. Kündigen kannst du es unter <a href="/kuendigen">Vertrag kündigen</a> oder über den Link in deiner Bestätigungsmail von Paddle. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Auf dieser Seite verwaltest du nur Lizenz und Geräte.',
  label_email: 'E-Mail-Adresse aus dem Kauf',
  hint_email: 'Genau die Adresse, an die deine Lizenz-Mail gesendet wurde.',
  label_license: 'Lizenz-ID',
@@ -317,7 +318,7 @@ const i18n = {
  btn_device_deactivate: 'Freigeben',
  device_offline: 'Ohne Internet freigeschaltet. Freigeben geht im Lizenzfenster dieses Macs, danach unter <a href="/offline">pegelwerk.com/offline</a>.',
  confirm_deactivate: 'Gerät "{name}" freigeben? Die Aktivierung wird vom Server entfernt, du kannst danach einen anderen Mac aktivieren. Die App auf diesem Gerät läuft bis zum nächsten Status-Check weiter.',
- f_shop: 'Shop', f_support: 'Support', f_terms: 'AGB', f_eula: 'Lizenzvertrag', f_cancel: 'Verträge hier kündigen', f_refund: 'Widerruf', f_imprint: 'Impressum', f_privacy: 'Datenschutz',
+ f_shop: 'Shop', f_support: 'Support', f_terms: 'AGB', f_eula: 'Lizenzvertrag', f_cancel: 'Verträge hier kündigen', f_withdraw: 'Vertrag widerrufen', f_refund: 'Widerruf', f_imprint: 'Impressum', f_privacy: 'Datenschutz',
  nav_mac: 'Mac Apps',
  nav_ios: 'iOS Apps',
  nav_info: 'Supportanfrage',
@@ -334,7 +335,7 @@ const i18n = {
  hero_eyebrow: 'Self-Service Portal',
  hero_title: 'Manage License',
  hero_tagline: 'Resend activation email, view activated devices, without contacting support.',
- sub_note: '<strong>Cancelling a subscription:</strong> voyzSESSION PRO is a subscription via Paddle. You will find the cancellation link directly in your Paddle confirmation email. If you no longer have it, the buyer portal <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a> will get you there. The voyzSESSION app for iPad is an App Store subscription, cancel it with Apple at <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. This page only manages your licence and devices, subscriptions are not cancelled via pegelWERK.',
+ sub_note: '<strong>Cancelling a subscription:</strong> voyzSESSION PRO is a subscription via Paddle. Cancel it on the page <a href="/kuendigen-en">Cancel a contract</a> or with the link in your confirmation email from Paddle. The voyzSESSION app for iPad is an App Store subscription, cancel it with Apple at <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. This page only manages your licence and devices.',
  label_email: 'Email address from your purchase',
  hint_email: 'Exactly the address your license mail was sent to.',
  label_license: 'License ID',
@@ -359,7 +360,7 @@ const i18n = {
  btn_device_deactivate: 'Release',
  device_offline: 'Activated without internet. Release it in the license window of that Mac, then at <a href="/offline">pegelwerk.com/offline</a>.',
  confirm_deactivate: 'Release device "{name}"? The activation will be removed from the server, you can then activate another Mac. The app on this device will keep running until the next status check.',
- f_shop: 'Shop', f_support: 'Support', f_terms: 'Terms', f_eula: 'Licence Agreement', f_cancel: 'Cancel contracts here', f_refund: 'Refund', f_imprint: 'Legal', f_privacy: 'Privacy',
+ f_shop: 'Shop', f_support: 'Support', f_terms: 'Terms', f_eula: 'Licence Agreement', f_cancel: 'Cancel contracts here', f_withdraw: 'Withdraw from contract', f_refund: 'Refund', f_imprint: 'Legal', f_privacy: 'Privacy',
  nav_mac: 'Mac Apps',
  nav_ios: 'iOS Apps',
  nav_info: 'Support',

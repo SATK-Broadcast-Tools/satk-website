@@ -334,7 +334,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="info-row">
  <div class="info-item">
  <h3 data-i18n="info_lic_h">Licença</h3>
- <p data-i18n="info_lic_p">Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual. Pagamento seguro via Paddle.</p>
+ <p data-i18n="info_lic_p">Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual, ou licença permanente em compra única. Pagamento seguro via Paddle.</p>
  </div>
  <div class="info-item">
  <h3>Updates</h3>
@@ -459,9 +459,9 @@ window.addEventListener('load', () => {
  // Kauf, nicht erst auf der Startseite.
  const buyParam = new URLSearchParams(window.location.search).get('buy');
  if (PADDLE_ENV !== 'disabled' && buyParam && PRICES[buyParam]) {
-   const pid = (typeof PRICES[buyParam] === 'string') ? PRICES[buyParam]
-             : PRICES[buyParam].month;   // overdub-Abo: Monat als Default
-   openCheckout(pid);
+   // voyzSESSION PRO hat mehrere Preise: die Auswahl steht auf der Mac-Seite derselben Sprache.
+   if (typeof PRICES[buyParam] === 'string') openCheckout(PRICES[buyParam]);
+   else window.location.replace(document.querySelector('a[data-i18n="nav_mac"]').href + '?buy=' + buyParam);
  }
 
  // Hinweis: Paddle.Initialize passiert nicht mehr hier, siehe ensurePaddle().
@@ -523,7 +523,7 @@ const i18n = {'pt-PT': {
 "store_iphone": "App para iPhone",
 "info_title": "Licença & suporte",
 "info_lic_h": "Licença",
-"info_lic_p": "Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual. Pagamento seguro via Paddle.",
+"info_lic_p": "Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual, ou licença permanente em compra única. Pagamento seguro via Paddle.",
 "info_upd_p": "Todas as atualizações menores são gratuitas. Atualizações maiores com preço de upgrade reduzido. A subscrição do voyzSESSION PRO inclui todas as atualizações.",
 "info_sup_p": "Suporte por e-mail diretamente do programador. Sem filas de espera, sem chatbots.",
 "nav_manage": "Licença",

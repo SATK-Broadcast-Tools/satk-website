@@ -339,7 +339,7 @@ DEAD_AUTOSET = re.compile(r"\n?try \{\n?\s*const saved = localStorage\.getItem\(
 # "RTW" ist ein Fremdhersteller und darf in den neuen Sprachen nicht stehen.
 LITERAL_NEW = {"RTW-Style": "Broadcast style"}
 JSONLD_NAME_EN = {"Startseite": "Home", "Abo jährlich": "Annual subscription",
-                  "Abo monatlich": "Monthly subscription"}
+                  "Abo monatlich": "Monthly subscription", "Dauerlizenz": "Perpetual licence"}
 
 
 def meta_content(s, sel):

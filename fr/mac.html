@@ -169,6 +169,8 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .card-price .cur{font-size:14px;color:var(--mu2);font-weight:400}
 .card-vat{font-size:9px;color:var(--mu);margin-bottom:12px}
 .od-plan{display:flex;width:fit-content;margin:0 auto 8px;border:1px solid var(--bd);border-radius:999px;overflow:hidden}
+.od-plan button[hidden]{display:none}
+.card-note{font-family:'Inter',sans-serif;font-size:12px;line-height:1.5;color:var(--tx);max-width:300px;margin:6px auto 8px}
 .od-plan button{border:0;padding:6px 18px;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.5px;cursor:pointer;background:transparent;color:var(--mu2);transition:all .15s}
 .od-plan button.active{background:var(--ac);color:#0a0a0b;font-weight:700}
 .early-badge{display:inline-block;font-family:'Arimo',sans-serif;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#0a0a0b;background:var(--ac);padding:3px 9px;border-radius:4px;margin-bottom:8px}
@@ -322,16 +324,18 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
 
  <div class="format-section">
  <div class="format-label" data-i18n="fmt_standalone_mac">Autonome · macOS</div>
- <div class="od-plan">
-   <button id="odSegMonth" type="button" class="active" onclick="setOdPlan('month')" data-i18n="od_seg_month">Mensuel</button>
-   <button id="odSegYear"  type="button" onclick="setOdPlan('year')" data-i18n="od_seg_year">Annuel</button>
+ <div class="od-plan" id="odPlan">
+   <button id="odSegMonth" type="button" onclick="setOdPlan('month')" data-i18n="od_seg_month">Mensuel</button>
+   <button id="odSegYear"  type="button" class="active" onclick="setOdPlan('year')" data-i18n="od_seg_year">Annuel</button>
+   <button id="odSegOnce"  type="button" onclick="setOdPlan('once')" data-i18n="od_seg_once" hidden>Achat unique</button>
  </div>
- <div class="card-price"><span id="odPrice">29,99</span> <span class="cur">€</span><span class="cur" id="odPer" data-i18n="od_per_month"> / mois</span></div>
- <div class="card-vat" id="odVat" data-i18n="od_vat_month">TVA incluse · résiliable chaque mois</div>
- <div class="card-offline" data-i18n="od_offline">Ordinateur sans Internet ? C’est possible avec l’abonnement annuel, pas avec l’abonnement mensuel.</div>
+ <div class="card-price"><span id="odPrice">299</span> <span class="cur">€</span><span class="cur" id="odPer" data-i18n="od_per_year"> / an</span></div>
+ <div class="card-vat" id="odVat" data-i18n="od_vat_year">TVA incluse · 2 mois offerts</div>
+ <div class="card-note" id="odNote" data-i18n="od_note_year">Après deux années payées, l’abonnement s’arrête de lui-même et la licence vous appartient.</div>
+ <div class="card-offline" data-i18n="od_offline">Ordinateur sans Internet ? C’est possible avec l’abonnement annuel et la licence perpétuelle, pas avec l’abonnement mensuel.</div>
  <div class="card-cta">
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.od)">Télécharger – essai gratuit de 7 jours</button>
- <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="odBuy()">ou achetez directement</button>
+ <button class="card-btn-link" id="odBuyBtn" data-i18n="od_buy_sub" onclick="odBuy()">ou s’abonner</button>
  <div class="card-claim" data-i18n="od_trial_claim">Essai sans e-mail · sans mot de passe</div>
  <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
@@ -401,6 +405,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="lic-dlg-box">
  <h3 id="licDlgTitle" data-i18n="lic_dlg_title">Avant l’achat</h3>
  <p data-lic="od" data-i18n-html="od_lic_note">Aucune adresse e-mail n’est nécessaire pour l’essai. Une licence achetée s’active avec l’adresse e-mail de l’achat (lien ou code par e-mail) ; elle couvre un Mac. L’app vérifie la licence en ligne au moins tous les 90 jours. Après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués ; après la fin de l’abonnement, l’export est bloqué. Ouvrir, lire et enregistrer de l’audio restent possibles. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
+ <p data-lic="od" data-i18n-html="od_lic_own"><b>Abonnement annuel :</b> après deux années entièrement payées, il s’arrête de lui-même et vous conservez la licence définitivement. <b>Licence perpétuelle :</b> elle couvre toutes les versions de la version majeure actuelle et toute nouvelle version majeure publiée dans les 12 mois. Ensuite, vous pouvez continuer à utiliser votre version sans limite de durée ; la mise à niveau est facultative.</p>
  <p data-lic="bm" hidden data-i18n-html="bm_lic_note">7 jours d’essai sans adresse e-mail, une fois par Mac. Une licence achetée couvre un Mac ; vous l’activez avec l’adresse e-mail de l’achat (lien ou code par e-mail). Après la période d’essai ou sans licence, la mesure de l’entrée est bloquée : l’app délivre du silence et un signal de rappel une fois par minute. L’app vérifie une licence achetée en ligne au moins tous les 90 jours. Si cette vérification manque, elle continue de mesurer et affiche un avis. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
  <p data-lic="lc" hidden data-i18n-html="lc_lic_note">7 jours d’essai sans adresse e-mail, une fois par Mac. Une licence achetée couvre un Mac ; vous l’activez avec l’adresse e-mail de l’achat (lien ou code par e-mail). Après la période d’essai ou sans licence, vous pouvez toujours mesurer des fichiers, mais plus les corriger. L’app vérifie une licence achetée en ligne au moins tous les 90 jours. Si cette vérification manque, la correction est bloquée jusqu’à ce qu’elle soit faite. Détails : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
  <div class="lic-dlg-btns">
@@ -415,7 +420,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="info-row">
  <div class="info-item">
  <h3 data-i18n="info_lic_h">Licence</h3>
- <p data-i18n="info_lic_p">Chaque licence est valable pour un ordinateur. loudness METER PRO et loudness CORRECT : paiement unique. voyzSESSION PRO : abonnement mensuel ou annuel. Paiement sécurisé via Paddle.</p>
+ <p data-i18n="info_lic_p">Chaque licence est valable pour un ordinateur. loudness METER PRO et loudness CORRECT : paiement unique. voyzSESSION PRO : abonnement mensuel ou annuel, ou licence perpétuelle en achat unique. Paiement sécurisé via Paddle.</p>
  <p class="info-sub" data-i18n-html="od_lic_short">Les trois programmes : essai sans e-mail, vérification en ligne au moins tous les 90 jours. Ce qui s’applique après l’essai ou l’abonnement : <a href="/lizenzvertrag-en">contrat de licence</a>.</p>
  </div>
  <div class="info-item">
@@ -484,35 +489,40 @@ const PADDLE_TOKEN = IS_LOCAL
 const PRICES = IS_LOCAL ? {
  // Sandbox-Price-IDs (localhost-Tests)
  bm: 'pri_01kqj02k8cwdj70b04ajthffqj',
- od: { month: 'pri_01kqj0fp74z9m4mg9y4z3xhbfp', year: 'pri_01kqj0fp74z9m4mg9y4z3xhbfp' },
+ od: { month: 'pri_01kqj0fp74z9m4mg9y4z3xhbfp', year: 'pri_01kqj0fp74z9m4mg9y4z3xhbfp', once: null },
  lc: 'pri_01kqj0qm3v1tv8e1s5tgv4j9q2'
 } : {
  // Live-Price-IDs (production)
  bm: 'pri_01kqwjjadxp4j7exrc841d7d8z',
- od: { month: 'pri_01kteb6z4rqwjttrqrxxd8befq', year: 'pri_01ktehrt96x9tf49gpavwbwvrm' }, // Abo 29,99/Monat · 299/Jahr
+ od: { month: 'pri_01kteb6z4rqwjttrqrxxd8befq', year: 'pri_01ktehrt96x9tf49gpavwbwvrm', once: null }, // Abo 29,99/Monat · 299/Jahr · einmalig 549 (null = noch nicht im Verkauf)
  lc: 'pri_01krh0f1r22tvq3702yfbm0ygk'
 };
 
-// overdub-Abo: Monat/Jahr-Umschalter auf der Karte.
-let odInterval = 'month';  // Default Monat (niedrigerer Einstiegspreis, psychologisch besser)
+// voyzSESSION PRO: Umschalter Monat / Jahr / Einmalkauf auf der Karte.
+// Der Einmalkauf erscheint erst, wenn seine Paddle-Preis-ID oben eingetragen ist (PRICES.od.once).
+const OD_PLANS = { month: '29,99', year: '299', once: '549' };
+let odInterval = 'year';
 function setOdPlan(plan) {
- odInterval = (plan === 'month') ? 'month' : 'year';
- var t = i18n[document.documentElement.lang] || i18n.de;
- var price = document.getElementById('odPrice');
- var per   = document.getElementById('odPer');
- var vat   = document.getElementById('odVat');
- var y = document.getElementById('odSegYear');
- var m = document.getElementById('odSegMonth');
- if (price) price.textContent = (odInterval === 'year') ? '299' : '29,99';
- if (per)   per.textContent   = (odInterval === 'year') ? t.od_per_year : t.od_per_month;
- if (vat)   vat.textContent   = (odInterval === 'year')
-                ? t.od_vat_year : t.od_vat_month;
- if (y && m) {
-   y.classList.toggle('active', odInterval === 'year');
-   m.classList.toggle('active', odInterval === 'month');
-   y.textContent = t.od_seg_year;
-   m.textContent = t.od_seg_month;
- }
+ odInterval = (plan === 'once' && !PRICES.od.once) || !OD_PLANS[plan] ? 'year' : plan;
+ const t = i18n[document.documentElement.lang] || i18n.de;
+ const show = (id, key) => {
+   const el = document.getElementById(id);
+   if (el) { el.setAttribute('data-i18n', key); el.textContent = t[key]; }
+ };
+ const price = document.getElementById('odPrice');
+ if (price) price.textContent = OD_PLANS[odInterval];
+ show('odPer',  'od_per_'  + odInterval);
+ show('odVat',  'od_vat_'  + odInterval);
+ show('odNote', 'od_note_' + odInterval);
+ show('odBuyBtn', odInterval === 'once' ? 'od_buy_once' : 'od_buy_sub');
+ [['odSegMonth', 'month'], ['odSegYear', 'year'], ['odSegOnce', 'once']].forEach(([id, p]) => {
+   const b = document.getElementById(id);
+   if (!b) return;
+   b.hidden = p === 'once' && !PRICES.od.once;
+   b.classList.toggle('active', p === odInterval);
+   b.setAttribute('aria-pressed', p === odInterval);
+   b.textContent = t['od_seg_' + p];
+ });
 }
 function odPriceId() {
  return (typeof PRICES.od === 'string') ? PRICES.od : PRICES.od[odInterval];
@@ -581,17 +591,13 @@ window.addEventListener('load', () => {
  document.querySelectorAll('.card-btn-link').forEach(el => { el.style.display = 'none'; });
  }
 
- // Direkt-Checkout via URL-Param: ?buy=od|bm|lc oeffnet sofort den
- // Paddle-Checkout des Produkts. Der In-App "Lizenz kaufen"-Button
- // (nach Trial-Ende) fuehrt direkt hierher -> der Kunde landet im
- // Kauf, nicht erst auf der Startseite.
+ // Kauf via URL-Param: ?buy=bm|lc oeffnet sofort die Lizenzbedingungen und dann den Paddle-Checkout.
+ // ?buy=od (Knopf "Lizenz kaufen" in der App) fuehrt zur Karte: dort waehlt der Kunde Monat, Jahr oder Einmalkauf.
  const buyParam = new URLSearchParams(window.location.search).get('buy');
- if (PADDLE_ENV !== 'disabled' && buyParam && PRICES[buyParam]) {
-   const pid = (typeof PRICES[buyParam] === 'string')
-             ? PRICES[buyParam]
-             : PRICES[buyParam][odInterval];   // overdub-Abo: aktuelles Intervall (Default Monat)
-   // Auch aus der App erst ueber die Lizenzbedingungen (wie der Knopf auf der Seite).
-   openLicDlg(buyParam, () => openCheckout(pid));
+ if (buyParam === 'od') {
+   document.getElementById('odPlan').scrollIntoView({ block: 'center' });
+ } else if (PADDLE_ENV !== 'disabled' && buyParam && PRICES[buyParam]) {
+   openLicDlg(buyParam, () => openCheckout(PRICES[buyParam]));
  }
 
  // overdub-Abo-Umschalter initialisieren (aktiver Zustand + Labels nach Sprache).
@@ -632,13 +638,22 @@ const i18n = {'fr': {
 "lic_dlg_title": "Avant l’achat",
 "lic_dlg_continue": "Continuer vers l’achat",
 "lic_dlg_cancel": "Annuler",
+"od_seg_once": "Achat unique",
+"od_vat_once": "TVA incluse · licence perpétuelle, sans abonnement",
+"od_per_once": " · achat unique",
+"od_note_month": "Toutes les mises à jour sont incluses tant que l’abonnement est actif.",
+"od_note_year": "Après deux années payées, l’abonnement s’arrête de lui-même et la licence vous appartient.",
+"od_note_once": "Toutes les mises à jour jusqu’à la version 2.99 sont incluses. Si la version 3.0 sort dans les 12 mois suivant l’achat, elle est comprise.",
+"od_buy_sub": "ou s’abonner",
+"od_buy_once": "ou acheter la licence perpétuelle",
+"od_lic_own": "<b>Abonnement annuel :</b> après deux années entièrement payées, il s’arrête de lui-même et vous conservez la licence définitivement. <b>Licence perpétuelle :</b> elle couvre toutes les versions de la version majeure actuelle et toute nouvelle version majeure publiée dans les 12 mois. Ensuite, vous pouvez continuer à utiliser votre version sans limite de durée ; la mise à niveau est facultative.",
 "od_seg_month": "Mensuel",
 "od_seg_year": "Annuel",
 "od_per_month": " / mois",
 "od_per_year": " / an",
 "od_vat_month": "TVA incluse · résiliable chaque mois",
 "od_vat_year": "TVA incluse · 2 mois offerts",
-"od_offline": "Ordinateur sans Internet ? C’est possible avec l’abonnement annuel, pas avec l’abonnement mensuel.",
+"od_offline": "Ordinateur sans Internet ? C’est possible avec l’abonnement annuel et la licence perpétuelle, pas avec l’abonnement mensuel.",
 "nav_info": "Demande d’assistance",
 "hero_sub": "Apps et plug-ins pour la production média professionnelle.",
 "bm_sub": "PPM · LUFS · True Peak · FFT · goniomètre · radar · intelligibilité · prévision",
@@ -677,7 +692,7 @@ const i18n = {'fr': {
 "store_iphone": "App iPhone",
 "info_title": "Licence & assistance",
 "info_lic_h": "Licence",
-"info_lic_p": "Chaque licence est valable pour un ordinateur. loudness METER PRO et loudness CORRECT : paiement unique. voyzSESSION PRO : abonnement mensuel ou annuel. Paiement sécurisé via Paddle.",
+"info_lic_p": "Chaque licence est valable pour un ordinateur. loudness METER PRO et loudness CORRECT : paiement unique. voyzSESSION PRO : abonnement mensuel ou annuel, ou licence perpétuelle en achat unique. Paiement sécurisé via Paddle.",
 "info_upd_p": "Toutes les mises à jour mineures sont gratuites. Mises à jour majeures à prix réduit. L’abonnement voyzSESSION PRO inclut toutes les mises à jour.",
 "info_sys_h": "Configuration requise voyzSESSION PRO",
 "info_sup_p": "Assistance par e-mail, directement auprès du développeur. Pas de file d’attente, pas de chatbot.",

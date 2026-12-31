@@ -899,8 +899,9 @@
  "Alle Updates enthalten, solange das Abo läuft.": "Todas as atualizações incluídas enquanto a subscrição estiver ativa.",
  "Nach zwei bezahlten Jahren endet das Abo von selbst, und die Lizenz gehört dir.": "Após dois anos pagos, a subscrição termina automaticamente e a licença é sua.",
  "Alle Updates bis 2.99 enthalten. Erscheint Version 3.0 innerhalb von 12 Monaten nach dem Kauf, gehört sie dazu.": "Inclui todas as atualizações até à 2.99. Se a versão 3.0 sair nos 12 meses seguintes à compra, também está incluída.",
- "oder Abo abschließen": "ou subscrever",
- "oder Dauerlizenz kaufen": "ou comprar a licença permanente",
+ "Abo abschließen": "Subscrever",
+ "Dauerlizenz kaufen": "Comprar a licença permanente",
  "<b>Jahresabo:</b> Nach zwei vollständig bezahlten Jahren endet es von selbst, und du behältst die Lizenz dauerhaft. <b>Dauerlizenz:</b> Sie gilt für alle Versionen der aktuellen Hauptversion und für jede neue Hauptversion, die innerhalb von 12 Monaten erscheint. Danach kannst du deine Version unbegrenzt weiter nutzen, ein Upgrade ist freiwillig.": "<b>Subscrição anual:</b> após dois anos totalmente pagos termina automaticamente e mantém a licença de forma permanente. <b>Licença permanente:</b> abrange todas as versões da versão principal atual e qualquer nova versão principal lançada no prazo de 12 meses. Depois pode continuar a usar a sua versão sem limite de tempo; a atualização é opcional.",
- "Dauerlizenz": "Licença permanente"
+ "Dauerlizenz": "Licença permanente",
+ "Jetzt kaufen": "Comprar agora"
 }

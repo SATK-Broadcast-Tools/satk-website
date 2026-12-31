@@ -179,6 +179,8 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
  padding:9px 24px;border-radius:5px;border:none;cursor:pointer;transition:all .25s;font-weight:500}
 .card-btn.buy{background:var(--ac);color:#0a0a0b}
 .card-btn.buy:hover{background:#6ecfb4;transform:scale(1.03)}
+.card-btn.order{background:transparent;color:var(--ac);border:1px solid var(--ac);width:100%;padding:10px 24px;font-size:11px;margin-bottom:8px}
+.card-btn.order:hover,.card-btn.order:focus-visible{background:var(--ac);color:#0a0a0b}
 .card-btn.trial{background:var(--ac);color:#0a0a0b;width:100%;padding:11px 24px}
 .card-btn.trial:hover{background:#6ecfb4;transform:scale(1.02)}
 .card-btn.soon{background:transparent;color:var(--mu);border:1px solid var(--bd);cursor:default}
@@ -334,8 +336,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="card-note" id="odNote" data-i18n="od_note_year">Après deux années payées, l’abonnement s’arrête de lui-même et la licence vous appartient.</div>
  <div class="card-offline" data-i18n="od_offline">Ordinateur sans Internet ? C’est possible avec l’abonnement annuel et la licence perpétuelle, pas avec l’abonnement mensuel.</div>
  <div class="card-cta">
+ <button class="card-btn order" onclick="odBuy()"><span id="odBuyLabel" data-i18n="od_buy_sub">S’abonner</span> · <span id="odBuyPrice">299</span> €<span id="odBuyPer" data-i18n="od_per_year"> / an</span></button>
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.od)">Télécharger – essai gratuit de 7 jours</button>
- <button class="card-btn-link" id="odBuyBtn" data-i18n="od_buy_sub" onclick="odBuy()">ou s’abonner</button>
  <div class="card-claim" data-i18n="od_trial_claim">Essai sans e-mail · sans mot de passe</div>
  <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
@@ -361,8 +363,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="card-price">69 <span class="cur">€</span><span class="cur" data-i18n="price_once"> · achat unique</span></div>
  <div class="card-vat" data-i18n="vat_incl">TVA incluse</div>
  <div class="card-cta">
+ <button class="card-btn order" onclick="macBuy('bm')"><span data-i18n="btn_buy_now">Acheter</span> · 69 €</button>
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.bm)">Télécharger – essai gratuit de 7 jours</button>
- <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="macBuy('bm')">ou achetez directement</button>
  <div class="card-claim" data-i18n="trial_claim">Sans compte · sans e-mail</div>
  <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
@@ -388,8 +390,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="card-price">69 <span class="cur">€</span><span class="cur" data-i18n="price_once"> · achat unique</span></div>
  <div class="card-vat" data-i18n="vat_incl">TVA incluse</div>
  <div class="card-cta">
+ <button class="card-btn order" onclick="macBuy('lc')"><span data-i18n="btn_buy_now">Acheter</span> · 69 €</button>
  <button class="card-btn trial" data-i18n="btn_trial" onclick="openTrial(TRIAL_URLS.lc)">Télécharger – essai gratuit de 7 jours</button>
- <button class="card-btn-link" data-i18n="btn_trial_buy" onclick="macBuy('lc')">ou achetez directement</button>
  <div class="card-claim" data-i18n="trial_claim">Sans compte · sans e-mail</div>
  <a class="card-terms" href="#info" data-i18n="lic_terms_link">Conditions de licence ›</a>
  </div>
@@ -511,10 +513,14 @@ function setOdPlan(plan) {
  };
  const price = document.getElementById('odPrice');
  if (price) price.textContent = OD_PLANS[odInterval];
+ const buyPrice = document.getElementById('odBuyPrice');
+ if (buyPrice) buyPrice.textContent = OD_PLANS[odInterval];
  show('odPer',  'od_per_'  + odInterval);
  show('odVat',  'od_vat_'  + odInterval);
  show('odNote', 'od_note_' + odInterval);
- show('odBuyBtn', odInterval === 'once' ? 'od_buy_once' : 'od_buy_sub');
+ show('odBuyLabel', odInterval === 'once' ? 'od_buy_once' : 'od_buy_sub');
+ show('odBuyPer', 'od_per_' + (odInterval === 'once' ? 'year' : odInterval));
+ document.getElementById('odBuyPer').hidden = odInterval === 'once';
  [['odSegMonth', 'month'], ['odSegYear', 'year'], ['odSegOnce', 'once']].forEach(([id, p]) => {
    const b = document.getElementById(id);
    if (!b) return;
@@ -588,7 +594,7 @@ window.addEventListener('load', () => {
  btn.textContent = fallback;
  });
  // Sekundaerer "oder direkt kaufen"-Link aus, solange Paddle disabled ist
- document.querySelectorAll('.card-btn-link').forEach(el => { el.style.display = 'none'; });
+ document.querySelectorAll('.card-btn-link, .card-btn.order').forEach(el => { el.style.display = 'none'; });
  }
 
  // Kauf via URL-Param: ?buy=bm|lc oeffnet sofort die Lizenzbedingungen und dann den Paddle-Checkout.
@@ -644,8 +650,8 @@ const i18n = {'fr': {
 "od_note_month": "Toutes les mises à jour sont incluses tant que l’abonnement est actif.",
 "od_note_year": "Après deux années payées, l’abonnement s’arrête de lui-même et la licence vous appartient.",
 "od_note_once": "Toutes les mises à jour jusqu’à la version 2.99 sont incluses. Si la version 3.0 sort dans les 12 mois suivant l’achat, elle est comprise.",
-"od_buy_sub": "ou s’abonner",
-"od_buy_once": "ou acheter la licence perpétuelle",
+"od_buy_sub": "S’abonner",
+"od_buy_once": "Acheter la licence perpétuelle",
 "od_lic_own": "<b>Abonnement annuel :</b> après deux années entièrement payées, il s’arrête de lui-même et vous conservez la licence définitivement. <b>Licence perpétuelle :</b> elle couvre toutes les versions de la version majeure actuelle et toute nouvelle version majeure publiée dans les 12 mois. Ensuite, vous pouvez continuer à utiliser votre version sans limite de durée ; la mise à niveau est facultative.",
 "od_seg_month": "Mensuel",
 "od_seg_year": "Annuel",
@@ -675,7 +681,7 @@ const i18n = {'fr': {
 "btn_soon": "Bientôt disponible",
 "btn_buy": "Acheter",
 "btn_trial": "Télécharger – essai gratuit de 7 jours",
-"btn_trial_buy": "ou achetez directement",
+"btn_buy_now": "Acheter",
 "trial_claim": "Sans compte · sans e-mail",
 "od_trial_claim": "Essai sans e-mail · sans mot de passe",
 "od_lic_note": "Aucune adresse e-mail n’est nécessaire pour l’essai. Une licence achetée s’active avec l’adresse e-mail de l’achat (lien ou code par e-mail) ; elle couvre un Mac. L’app vérifie la licence en ligne au moins tous les 90 jours. Après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués ; après la fin de l’abonnement, l’export est bloqué. Ouvrir, lire et enregistrer de l’audio restent possibles. Détails : <a href=\"/lizenzvertrag\">contrat de licence</a>.",

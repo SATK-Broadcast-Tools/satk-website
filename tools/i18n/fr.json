@@ -899,8 +899,9 @@
  "Alle Updates enthalten, solange das Abo läuft.": "Toutes les mises à jour sont incluses tant que l’abonnement est actif.",
  "Nach zwei bezahlten Jahren endet das Abo von selbst, und die Lizenz gehört dir.": "Après deux années payées, l’abonnement s’arrête de lui-même et la licence vous appartient.",
  "Alle Updates bis 2.99 enthalten. Erscheint Version 3.0 innerhalb von 12 Monaten nach dem Kauf, gehört sie dazu.": "Toutes les mises à jour jusqu’à la version 2.99 sont incluses. Si la version 3.0 sort dans les 12 mois suivant l’achat, elle est comprise.",
- "oder Abo abschließen": "ou s’abonner",
- "oder Dauerlizenz kaufen": "ou acheter la licence perpétuelle",
+ "Abo abschließen": "S’abonner",
+ "Dauerlizenz kaufen": "Acheter la licence perpétuelle",
  "<b>Jahresabo:</b> Nach zwei vollständig bezahlten Jahren endet es von selbst, und du behältst die Lizenz dauerhaft. <b>Dauerlizenz:</b> Sie gilt für alle Versionen der aktuellen Hauptversion und für jede neue Hauptversion, die innerhalb von 12 Monaten erscheint. Danach kannst du deine Version unbegrenzt weiter nutzen, ein Upgrade ist freiwillig.": "<b>Abonnement annuel :</b> après deux années entièrement payées, il s’arrête de lui-même et vous conservez la licence définitivement. <b>Licence perpétuelle :</b> elle couvre toutes les versions de la version majeure actuelle et toute nouvelle version majeure publiée dans les 12 mois. Ensuite, vous pouvez continuer à utiliser votre version sans limite de durée ; la mise à niveau est facultative.",
- "Dauerlizenz": "Licence perpétuelle"
+ "Dauerlizenz": "Licence perpétuelle",
+ "Jetzt kaufen": "Acheter"
 }

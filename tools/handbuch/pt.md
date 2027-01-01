@@ -254,7 +254,7 @@ Se trabalha frequentemente com a mesma distribuição de faixas, crie os projeto
 
 1.  Clique em **A/V...** na barra superior.
 2.  {{Em **SAÍDA**, escolha a saída dos auscultadores ou a sua interface e, em **ENTRADA**, o seu microfone.}{É o iPadOS que determina o dispositivo: se ligar uma interface ou um microfone USB, a app passa a usá-lo automaticamente. Numa interface com várias entradas, escolha a entrada no cabeçalho da faixa ([secção 4.1](#k4-1)).}}
-3.  Se se ouve diretamente através da interface (Direct Monitor no aparelho), deixe **Monitorização direta por hardware (silencia o monitor de software)** ligado. Sem essa possibilidade, desligue a opção. {{Nesse caso ouve-se através do software.}{Nesse caso ouve-se através da app. Para isso precisa de auscultadores, de preferência com fio, porque o Bluetooth atrasa o som. No altifalante do iPad haveria um apito (feedback), por isso a app mantém aí o microfone mudo.}}
+3.  Se se ouve diretamente através da interface (Direct Monitor no aparelho), deixe **Monitorização direta por hardware (silencia o monitor de software)** ligado. Sem essa possibilidade, desligue a opção. {{Nesse caso ouve-se através do software.}{Nesse caso ouve-se através da app. Para isso precisa de auscultadores, de preferência com fio, porque o Bluetooth atrasa o som. No altifalante do iPad haveria realimentação, por isso a app mantém aí o microfone mudo.}}
 
 Grave sempre com auscultadores. Na reprodução por altifalantes, o som do vídeo entra no microfone.
 

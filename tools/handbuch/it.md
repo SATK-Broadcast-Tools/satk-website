@@ -254,7 +254,7 @@ Se lavori spesso con la stessa disposizione delle tracce, crea i nuovi progetti 
 
 1.  Nella barra superiore fai clic su **A/V...**.
 2.  {{In **USCITA** scegli l'uscita cuffie o la tua interfaccia, in **INGRESSO** il tuo microfono.}{Il dispositivo lo stabilisce iPadOS: se colleghi un'interfaccia o un microfono USB, l'app lo usa automaticamente. Con un'interfaccia a più ingressi scegli l'ingresso nell'intestazione della traccia ([sezione 4.1](#k4-1)).}}
-3.  Se ti ascolti direttamente tramite l'interfaccia (Direct Monitor sul dispositivo), lascia attivo **Ascolto hardware diretto (monitor software muto)**. Se questa possibilità manca, disattiva l'opzione. {{In questo caso ti ascolti tramite il software.}{In questo caso ti ascolti tramite l'app. Per farlo ti servono le cuffie, meglio con cavo, perché il Bluetooth ritarda il suono. Con l'altoparlante dell'iPad si innescherebbe un fischio, perciò lì l'app lascia muto il microfono.}}
+3.  Se ti ascolti direttamente tramite l'interfaccia (Direct Monitor sul dispositivo), lascia attivo **Ascolto hardware diretto (monitor software muto)**. Se questa possibilità manca, disattiva l'opzione. {{In questo caso ti ascolti tramite il software.}{In questo caso ti ascolti tramite l'app. Per farlo ti servono le cuffie, meglio con cavo, perché il Bluetooth ritarda il suono. Con l'altoparlante dell'iPad ci sarebbe un feedback, perciò lì l'app lascia muto il microfono.}}
 
 Registra sempre con le cuffie. Con la riproduzione dagli altoparlanti l'audio del video finisce nel microfono.
 

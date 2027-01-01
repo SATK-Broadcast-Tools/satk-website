@@ -254,7 +254,7 @@ Wenn Sie häufig mit derselben Spuraufteilung arbeiten, legen Sie neue Projekte 
 
 1.  Klicken Sie in der Kopfleiste auf **A/V...**.
 2.  {{Wählen Sie unter **AUSGANG** Ihren Kopfhörerausgang bzw. Ihr Interface und unter **EINGANG** Ihr Mikrofon.}{Das Gerät bestimmt iPadOS: Schließen Sie ein Interface oder ein USB-Mikrofon an, benutzt die App es von selbst. Bei einem Interface mit mehreren Eingängen wählen Sie den Eingang im Spurkopf ([Abschnitt 4.1](#k4-1)).}}
-3.  Wenn Sie sich direkt über das Interface abhören (Direct Monitor am Gerät), lassen Sie **Direktes Hardware-Monitoring (Software-Monitor stumm)** eingeschaltet. {{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die Software.}{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die App. Dafür brauchen Sie einen Kopfhörer, am besten am Kabel, denn Bluetooth verzögert den Ton. Über den Lautsprecher des iPads würde es pfeifen, die App lässt das Mikrofon dort stumm.}}
+3.  Wenn Sie sich direkt über das Interface abhören (Direct Monitor am Gerät), lassen Sie **Direktes Hardware-Monitoring (Software-Monitor stumm)** eingeschaltet. {{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die Software.}{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die App. Dafür brauchen Sie einen Kopfhörer, am besten am Kabel, denn Bluetooth verzögert den Ton. Über den Lautsprecher des iPads käme es zur Rückkopplung, deshalb lässt die App das Mikrofon dort stumm.}}
 
 Nehmen Sie immer mit Kopfhörer auf. Bei Wiedergabe über Lautsprecher gelangt der Ton des Videos in das Mikrofon.
 

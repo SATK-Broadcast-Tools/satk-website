@@ -1,0 +1,110 @@
+{
+ "page": {
+  "version": "Pour iPad",
+  "start": [
+   "Créer et enregistrer un projet",
+   "Régler le niveau du micro",
+   "Premier enregistrement",
+   "Lancer AUTO MIX",
+   "Exporter"
+  ],
+  "desc": "Manuel de voyzSESSION PRO pour iPad."
+ },
+ "keep": [
+  "Clic chaque seconde",
+  "Un clic à chaque seconde",
+  "en fondu, sans clic",
+  "autour de chaque clic, pour les clics",
+  "le clic droit correspond"
+ ],
+ "finger": [
+  [
+   "Le clic droit",
+   "L'appui long"
+  ],
+  [
+   "\\ble clic droit",
+   "l'appui long"
+  ],
+  [
+   "\\bclic droit",
+   "appui long"
+  ],
+  [
+   "\\bClic droit",
+   "Appui long"
+  ],
+  [
+   "\\bdouble-cliquez sur",
+   "touchez deux fois"
+  ],
+  [
+   "\\bdouble-clic\\b",
+   "double appui"
+  ],
+  [
+   "\\bDouble-clic\\b",
+   "Double appui"
+  ],
+  [
+   "Tout autre clic annule",
+   "Un appui à un autre endroit annule"
+  ],
+  [
+   "\\b([Uu])n nouveau clic",
+   "\\1n nouvel appui"
+  ],
+  [
+   "par clic \\(",
+   "par un appui ("
+  ],
+  [
+   "\\bclic\\b",
+   "appui"
+  ],
+  [
+   "\\bClic\\b",
+   "Appui"
+  ],
+  [
+   "Cliquez dans la tranche( d'une piste)? sur",
+   "Dans la tranche\\1, touchez"
+  ],
+  [
+   "cliquez dans la tranche( d'une piste)? sur",
+   "dans la tranche\\1, touchez"
+  ],
+  [
+   "Cliquez sur la touche",
+   "Appuyez sur la touche"
+  ],
+  [
+   "cliquez sur la touche",
+   "appuyez sur la touche"
+  ],
+  [
+   "Cliquez sur",
+   "Touchez"
+  ],
+  [
+   "cliquez sur",
+   "touchez"
+  ],
+  [
+   "Cliquer sur",
+   "Toucher"
+  ],
+  [
+   "cliquer sur",
+   "toucher"
+  ],
+  [
+   "cliquer à nouveau sur",
+   "toucher à nouveau"
+  ],
+  [
+   "\\bcliqué(e?)\\b",
+   "touché\\1"
+  ]
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "page": {
+  "version": "For iPad",
+  "start": [
+   "Create and save a project",
+   "Set the microphone level",
+   "First recording",
+   "Start AUTO MIX",
+   "Export"
+  ],
+  "desc": "User guide for voyzSESSION PRO for iPad."
+ },
+ "keep": [
+  "Click every second",
+  "One click in every second",
+  "around each click, for",
+  "a right-click does the same"
+ ],
+ "finger": [
+  [
+   "right-click menu",
+   "context menu"
+  ],
+  [
+   "A right-click on",
+   "Touching and holding"
+  ],
+  [
+   "\\bWith a right-click",
+   "By touching and holding"
+  ],
+  [
+   "\\bwith a right-click",
+   "by touching and holding"
+  ],
+  [
+   "Right-clicking",
+   "Touching and holding"
+  ],
+  [
+   "\\bright-clicking",
+   "touching and holding"
+  ],
+  [
+   "Right-click",
+   "Touch and hold"
+  ],
+  [
+   "\\bright-click and choose",
+   "touch and hold it and choose"
+  ],
+  [
+   "\\bright-click",
+   "touch and hold"
+  ],
+  [
+   "ouble-clicking",
+   "ouble-tapping"
+  ],
+  [
+   "Double-click",
+   "Double-tap"
+  ],
+  [
+   "\\bdouble-click",
+   "double-tap"
+  ],
+  [
+   "(?<![-\\w])Clicking",
+   "Tapping"
+  ],
+  [
+   "(?<![-\\w])clicking",
+   "tapping"
+  ],
+  [
+   "(?<![-\\w])clicked",
+   "tapped"
+  ],
+  [
+   "(?<![-\\w])Click\\b",
+   "Tap"
+  ],
+  [
+   "(?<![-\\w])click\\b",
+   "tap"
+  ]
+ ]
+}

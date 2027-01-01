@@ -1,0 +1,93 @@
+{
+ "page": {
+  "version": "Para iPad",
+  "start": [
+   "Crear y guardar un proyecto",
+   "Ajustar el nivel del micrófono",
+   "Primera grabación",
+   "Iniciar AUTO MIX",
+   "Exportar"
+  ],
+  "desc": "Manual de voyzSESSION PRO para iPad."
+ },
+ "keep": [
+  "Clic cada segundo",
+  "Un clic en cada segundo",
+  "cada clic, para clics con cola",
+  "el clic derecho equivale"
+ ],
+ "finger": [
+  [
+   "menú del clic derecho",
+   "menú contextual"
+  ],
+  [
+   "\\b([Hh])az clic derecho",
+   "\\1az una pulsación larga"
+  ],
+  [
+   "\\b(Un|El) clic derecho",
+   "Una pulsación larga"
+  ],
+  [
+   "\\b(un|el) clic derecho",
+   "una pulsación larga"
+  ],
+  [
+   "Con clic derecho",
+   "Con una pulsación larga"
+  ],
+  [
+   "Clic derecho",
+   "Pulsación larga"
+  ],
+  [
+   "\\bclic derecho",
+   "pulsación larga"
+  ],
+  [
+   "Cualquier otro clic anula",
+   "Tocar en cualquier otro lugar anula"
+  ],
+  [
+   "doble clic en la palabra, cambia",
+   "toca dos veces la palabra, cambia"
+  ],
+  [
+   "Haz clic (en el channel strip(?: de una pista)?) en el campo",
+   "Toca \\1 el campo"
+  ],
+  [
+   "\\bhaz clic (en el channel strip(?: de una pista)?) en el campo",
+   "toca \\1 el campo"
+  ],
+  [
+   "en la que haces clic",
+   "que tocas"
+  ],
+  [
+   "Haz clic en",
+   "Toca"
+  ],
+  [
+   "\\bhaz clic en",
+   "toca"
+  ],
+  [
+   "\\bhacer clic en",
+   "tocar"
+  ],
+  [
+   "\\bhaces clic en",
+   "tocas"
+  ],
+  [
+   "\\bClic\\b",
+   "Toque"
+  ],
+  [
+   "\\bclic\\b",
+   "toque"
+  ]
+ ]
+}

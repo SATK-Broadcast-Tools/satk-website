@@ -1,0 +1,107 @@
+{
+ "page": {
+  "version": "Per iPad",
+  "start": [
+   "Creare e salvare un progetto",
+   "Regolare il livello del microfono",
+   "Prima registrazione",
+   "Avviare AUTO MIX",
+   "Esportare"
+  ],
+  "desc": "Manuale di voyzSESSION PRO per iPad."
+ },
+ "keep": [
+  "Clic ogni secondo",
+  "Un clic in ogni secondo",
+  "il clic destro corrisponde",
+  "senza clic.",
+  "De-Click rimuove clic",
+  "I clic trovati",
+  "numero di clic riparati",
+  "Quanti clic vengono rilevati",
+  "include anche clic più deboli",
+  "attorno a ogni clic, per clic con una coda"
+ ],
+ "finger": [
+  [
+   "menu del clic destro",
+   "menu contestuale"
+  ],
+  [
+   "Fai clic destro",
+   "Tieni premuto il dito"
+  ],
+  [
+   "\\bfai clic destro",
+   "tieni premuto il dito"
+  ],
+  [
+   "Clic destro (sull'intestazione della traccia) e scegli",
+   "Tieni premuto il dito \\1 e scegli"
+  ],
+  [
+   "\\bcon clic destro",
+   "con un tocco prolungato"
+  ],
+  [
+   "Clic destro",
+   "Tocco prolungato"
+  ],
+  [
+   "(\\*\\*In modalità Assist\\*\\*) clic destro",
+   "\\1 un tocco prolungato"
+  ],
+  [
+   "\\bclic destro",
+   "tocco prolungato"
+  ],
+  [
+   "\\bfai di nuovo clic su (?=\\*\\*)",
+   "tocca di nuovo "
+  ],
+  [
+   "Fai clic sul ",
+   "Tocca il "
+  ],
+  [
+   "\\bfai clic sul ",
+   "tocca il "
+  ],
+  [
+   "Fai clic sulla ",
+   "Tocca la "
+  ],
+  [
+   "\\bfai clic sulla ",
+   "tocca la "
+  ],
+  [
+   "Fai clic su ",
+   "Tocca "
+  ],
+  [
+   "\\bfai clic su ",
+   "tocca "
+  ],
+  [
+   "Doppio clic",
+   "Doppio tocco"
+  ],
+  [
+   "\\bdoppio clic\\b",
+   "doppio tocco"
+  ],
+  [
+   "\\b(Un|un|Un altro|un altro|Un nuovo|Un breve|Ogni|ogni|primo|solo|altro) clic\\b",
+   "\\1 tocco"
+  ],
+  [
+   "(?m)^\\| Clic su",
+   "| Tocco su"
+  ],
+  [
+   "\\bcliccat([aoie])\\b",
+   "toccat\\1"
+  ]
+ ]
+}

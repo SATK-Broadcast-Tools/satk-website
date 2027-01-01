@@ -320,7 +320,7 @@ Nach dem Import fasst ein Bericht zusammen, was übernommen wurde und was nicht.
 
 }{### 3.5 Hindenburg-Projekt importieren
 
-}}{{**Hindenburg-Projekt übernehmen:** }{}}Mit Datei \> **Hindenburg-Projekt importieren...** kommt ein Projekt aus Hindenburg (Datei `.nhsx`) auf demselben Weg in das offene Projekt.{{ Sie können die Datei auch in das Fenster ziehen.}{}}
+}}{{**Hindenburg-Projekt übernehmen:** }{}}Mit Datei \> **Hindenburg-Projekt importieren...** kommt ein Projekt aus Hindenburg (Datei `.nhsx`) {{auf demselben Weg }{}}in das offene Projekt.{{ Sie können die Datei auch in das Fenster ziehen.}{}}
 
 - Übernommen werden Spuren, Regionen mit Position, Länge und Namen, Blenden, stummgeschaltete Regionen und Spuren, Panorama, Regionsgruppen, der vorhandene Text mit Sprechern und die Ablage.
 - **Regionspegel und Spurlautstärke übernehmen** ist in der Grundeinstellung{{ aus, wie beim AAF.}{ aus.}} Eingeschaltet kommen Regionspegel, Pegelverläufe und die Spurlautstärke mit.
@@ -584,7 +584,7 @@ Beide Befehle sind je ein Undo-Schritt. Das Video rückt nicht mit, darauf weist
 {{Das Menü **Bearbeiten** in der Menüleiste enthält dieselben Befehle wie die Tasten. Menü und Tasten lösen dieselbe Funktion aus.}{Das Menü **Bearbeiten** öffnen Sie im Hauptmenü (drei Striche links oben).}}
 
 - **Widerrufen** und **Wiederholen** nennen den Schritt, um den es geht, zum Beispiel „Widerrufen: Region verschieben“. Schritte ohne eigenen Namen heißen „Bearbeitung“.
-- **Undo-Verlauf** listet die Schritte nummeriert auf, den neuesten oben. Ein Klick auf einen Eintrag nimmt alle Schritte bis einschließlich diesem zurück. Darunter stehen unter „Widerrufen - Klick wiederholt“ die zurückgenommenen Schritte. Ein Klick stellt sie bis zu diesem Eintrag wieder her.
+- **Undo-Verlauf** listet die Schritte nummeriert auf, den neuesten oben. Ein Klick auf einen Eintrag nimmt alle Schritte bis einschließlich diesem zurück. Darunter stehen unter „{{Widerrufen - Klick wiederholt}{Widerrufen - Antippen wiederholt}}“ die zurückgenommenen Schritte. Ein Klick stellt sie bis zu diesem Eintrag wieder her.
 - **Ausschneiden**, **Kopieren**, **Einfügen** und **Löschen** wirken wie in [Abschnitt 6.2](#k6-2) beschrieben. **Einfügen** ist grau, solange nichts kopiert wurde.
 - **Löschen und nachrücken** und **Zeit einfügen** sind nur bei gewähltem Zeitbereich aktiv ([Abschnitt 6.3](#k6-3)).
 - **Alles auswählen** wählt alle Takes.

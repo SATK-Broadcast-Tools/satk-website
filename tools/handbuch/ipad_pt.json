@@ -1,0 +1,76 @@
+{
+ "page": {
+  "version": "Para iPad",
+  "start": [
+   "Criar e guardar um projeto",
+   "Ajustar o nível do microfone",
+   "Primeira gravação",
+   "Iniciar o AUTO MIX",
+   "Exportar"
+  ],
+  "desc": "Manual do voyzSESSION PRO para iPad."
+ },
+ "keep": [
+  "Um clique por segundo",
+  "Um clique em cada segundo",
+  "em torno de cada clique, para"
+ ],
+ "finger": [
+  [
+   "Clicando com o botão direito",
+   "Com um toque longo"
+  ],
+  [
+   "\\bclicando com o botão direito",
+   "com um toque longo"
+  ],
+  [
+   "Clicar com o botão direito n([oa])",
+   "Manter o dedo sobre \\1"
+  ],
+  [
+   "\\bclicar com o botão direito n([oa])",
+   "manter o dedo sobre \\1"
+  ],
+  [
+   "(arcar palavras, )clicar com o botão direito",
+   "\\1manter o dedo sobre elas"
+  ],
+  [
+   "(No modo Assist\\*\\*, )clique com o botão direito",
+   "\\1um toque longo"
+  ],
+  [
+   "(C|c)lique (com o botão )?direito",
+   "\\1lique longo"
+  ],
+  [
+   "Com o botão direito",
+   "Com um toque longo"
+  ],
+  [
+   "\\bcom o botão direito",
+   "com um toque longo"
+  ],
+  [
+   "\\bclicad[oa]s?\\b",
+   "em que tocou"
+  ],
+  [
+   "\\bClicar\\b",
+   "Tocar"
+  ],
+  [
+   "\\bclicar\\b",
+   "tocar"
+  ],
+  [
+   "\\bClique\\b",
+   "Toque"
+  ],
+  [
+   "\\bclique\\b",
+   "toque"
+  ]
+ ]
+}

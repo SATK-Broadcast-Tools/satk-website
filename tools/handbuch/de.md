@@ -34,7 +34,7 @@ Auf Intel-Macs und bei weniger als 16 GB Arbeitsspeicher zeigt die App beim erst
 | Speicherplatz  | 5 GB frei                                  | Platz für das Projektmaterial, dazu etwa 720 MB für das Sprachmodell |
 | Audio          | Audio-Interface mit Mikrofon und Kopfhörer | Eingebautes Mikrofon oder USB-Mikrofon   |
 
-Das Sprachmodell braucht nur, wer transkribiert ([Abschnitt 5.2](#k5-2)). Die App läuft im Vollbild und in einem kleineren Fenster, quer und hochkant. Ist das Fenster klein, wird die ganze Oberfläche mit verkleinert. Am bequemsten arbeiten Sie im Querformat und im Vollbild.
+Das Sprachmodell braucht nur, wer transkribiert ([Abschnitt 5.2](#k5-2)). Die App läuft im Vollbild und im Querformat. Erlaubt Ihr iPadOS ein kleineres Fenster, wird die ganze Oberfläche mit verkleinert.
 
 }}{{### 1.3 Installation
 
@@ -244,7 +244,7 @@ Dieses Kapitel führt vom leeren Projekt bis zur ersten Aufnahme.
 ### 3.1 Projekt anlegen und speichern
 
 1.  Wählen Sie **DATEI** \> **Neues leeres Projekt** (Cmd+N). Für eine reine Sprecheraufnahme gibt es **Neues Projekt mit Sprecherspur**, für einen Podcast **Neu aus Vorlage** \> **Podcast (4 Spuren, -16 LUFS)**. Ein vorhandenes Projekt öffnen Sie mit Cmd+O.
-2.  Speichern Sie das Projekt sofort mit **DATEI** \> **Speichern...** (Cmd+S){{, am besten auf einer SSD mit ausreichend Platz.}{. Geben Sie ihm einen Namen. Projekte liegen auf dem iPad immer im Ordner `Projects` der App; in der App Dateien finden Sie ihn unter **Auf meinem iPad** \> **voyzSESSION PRO**.}}
+2.  Speichern Sie das Projekt sofort mit **DATEI** \> **Speichern...** (Cmd+S){{, am besten auf einer SSD mit ausreichend Platz.}{. Geben Sie ihm einen Namen. Projekte liegen auf dem iPad immer im Ordner `Projects` der App; in der App Dateien finden Sie ihn unter **Auf meinem iPad** \> **voyzSESSION**.}}
 
 Die App schreibt Aufnahmen direkt in den Projektordner. Bei einem noch nicht gespeicherten Projekt erscheint beim ersten Druck auf **REC** die Meldung „Aufnahme braucht einen Projektordner“.
 
@@ -254,7 +254,7 @@ Wenn Sie häufig mit derselben Spuraufteilung arbeiten, legen Sie neue Projekte 
 
 1.  Klicken Sie in der Kopfleiste auf **A/V...**.
 2.  {{Wählen Sie unter **AUSGANG** Ihren Kopfhörerausgang bzw. Ihr Interface und unter **EINGANG** Ihr Mikrofon.}{Das Gerät bestimmt iPadOS: Schließen Sie ein Interface oder ein USB-Mikrofon an, benutzt die App es von selbst. Bei einem Interface mit mehreren Eingängen wählen Sie den Eingang im Spurkopf ([Abschnitt 4.1](#k4-1)).}}
-3.  Wenn Sie sich direkt über das Interface abhören (Direct Monitor am Gerät), lassen Sie **Direktes Hardware-Monitoring (Software-Monitor stumm)** eingeschaltet. {{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die Software.}{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die App. Tun Sie das nur mit Kopfhörer am Kabel: Über den Lautsprecher pfeift es, und Bluetooth verzögert den Ton.}}
+3.  Wenn Sie sich direkt über das Interface abhören (Direct Monitor am Gerät), lassen Sie **Direktes Hardware-Monitoring (Software-Monitor stumm)** eingeschaltet. {{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die Software.}{Ohne diese Möglichkeit schalten Sie die Option aus. Dann hören Sie sich über die App. Dafür brauchen Sie einen Kopfhörer, am besten am Kabel, denn Bluetooth verzögert den Ton. Über den Lautsprecher des iPads würde es pfeifen, die App lässt das Mikrofon dort stumm.}}
 
 Nehmen Sie immer mit Kopfhörer auf. Bei Wiedergabe über Lautsprecher gelangt der Ton des Videos in das Mikrofon.
 
@@ -283,7 +283,7 @@ Im selben Fenster wählen Sie das Lautheitsprofil, also die Norm, für die Sie l
 3.  Bei MXF erstellt die App zunächst eine Abspielkopie (Proxy). Ein Fortschrittsbalken zeigt den Vorgang an. Beim nächsten Öffnen wird die Kopie wiederverwendet.
 }{1.  Tippen Sie auf **VIDEO LADEN** und wählen Sie die Datei, zum Beispiel aus iCloud Drive oder von einem USB-Stick.
 2.  Unterstützt werden MP4, MOV und M4V. MXF öffnet nur die Mac-Fassung.
-3.  Die App kopiert das Video in ihren eigenen Ordner. Bei großen Dateien dauert das einen Moment.
+3.  Die App kopiert das Video in ihren eigenen Ordner. Bei großen Dateien dauert das einen Moment. Die Kopie liegt in der App Dateien im Ordner `Videos` der App; brauchen Sie sie nicht mehr, löschen Sie sie dort.
 }}
 {{Hat das Video mehr als zwei Tonspuren, was bei MXF häufig vorkommt, erscheint}{Hat das Video mehr als zwei Tonspuren, erscheint}} das Fenster „Welche Tonspuren sollen ins Projekt?“:
 
@@ -410,7 +410,7 @@ Mit **V-PUNCH** setzen Sie nach einem Versprecher den Einstiegspunkt per Sprache
 2.  Sprechen Sie die letzten fehlerfreien Worte vor dem Versprecher.
 3.  Die App sucht diese Stelle, setzt den Einstieg in die Pause danach, spielt den Vorlauf ab und startet die Aufnahme. Ab dort sprechen Sie neu.
 
-{{Mit Shift+Klick auf **V-PUNCH** sprechen Sie zusätzlich}{Mit angeschlossener Tastatur geht mehr: Halten Sie Shift und tippen Sie auf **V-PUNCH**, sprechen Sie zusätzlich}} die ersten Worte nach dem Fehler. Dann wird nur der fehlerhafte Teil ersetzt, und das Original läuft danach weiter.
+{{Mit Shift+Klick auf **V-PUNCH** sprechen Sie zusätzlich}{Halten Sie **V-PUNCH** gedrückt, können Sie im Menü **Nur den Versprecher ersetzen (danach sagen, wie es weitergeht)** wählen. Sie sprechen dann zusätzlich}} die ersten Worte nach dem Fehler. Dann wird nur der fehlerhafte Teil ersetzt, und das Original läuft danach weiter.
 
 Voraussetzungen: Das Projekt ist gespeichert, der Prompter ist eingeblendet, der Transport steht, eine Sprecherspur ist scharf geschaltet, die Spracherkennung von {{macOS}{iPadOS}} ist erlaubt und der Take ist bereits transkribiert.
 
@@ -470,7 +470,7 @@ Während Sie sprechen, {{hört die Spracherkennung von macOS mit}{hört die Spra
 
 Der Skript-Editor zeigt das Transkript aller Sprecher- und O-Ton-Spuren, jede Spur in ihrer Farbe. {{Die Transkription läuft auf dem Mac selbst.}{Die Transkription läuft auf dem iPad selbst, Ihre Aufnahmen werden nirgendwohin geschickt.}} Sie startet, sobald der Skript-Editor eingeblendet ist, und erfasst dann auch jede neue Aufnahme. Ist er ausgeblendet, transkribiert die App nur, wenn eine Funktion den Text braucht (Voice Punch, **AUS TAKE** im Prompter) oder wenn unter Einstellungen \> Allgemein „Aufnahmen automatisch transkribieren“ eingeschaltet ist. Bringt ein importiertes Projekt schon ein Transkript mit ([Abschnitt 3.5](#k3-5)), öffnet sich der Skript-Editor von selbst.
 
-{{}{**Sprachmodell laden:** Zum Transkribieren braucht die App ein Sprachmodell. Beim ersten Mal fragt sie „Sprachmodell laden?“. **Laden** holt etwa 720 MB aus dem Internet, einmalig. Sie können dabei weiterarbeiten, und das Laden läuft auch weiter, wenn Sie die App wechseln. Danach arbeitet die Transkription ohne Internet.
+{{}{**Sprachmodell laden:** Zum Transkribieren braucht die App ein Sprachmodell. Beim ersten Mal fragt sie „Sprachmodell laden?“. **Laden** holt etwa 720 MB aus dem Internet, einmalig und am besten im WLAN. Sie können dabei weiterarbeiten, und das Laden läuft auch weiter, wenn Sie die App wechseln. Danach arbeitet die Transkription ohne Internet.
 
 }}**Importierte Interviews:** Eine importierte Audiodatei hat zunächst „Keine Rolle“, außer ihr Name enthält ein Kürzel wie „OT“. Ohne Rolle bekommt sie keinen Text. Wählen Sie an der Rollentaste im Spurkopf **O-Ton**, dann wird die Spur transkribiert ([Abschnitt 7.1](#k7-1)). Spuren mit anderen Rollen, etwa Musik, Effekte oder Atmo, bekommen keinen Text.
 
@@ -691,7 +691,7 @@ Ausblenden und Spurhöhe ändern nur die Ansicht und sind keine Undo-Schritte. A
 
 - **IMPORT** {{holt Dateien in die Ablage}{holt eine Datei in die Ablage}}, aber noch nicht auf eine Spur. Mögliche Formate sind WAV, BWF, AIFF, FLAC, OGG, MP3, M4A, AAC und CAF. Importierte Dateien behalten ihren Originalnamen.
 {{- **Vorhören:** Mauszeiger kurz auf einer Zeile ruhen lassen oder die Pfeiltasten benutzen. Die Leertaste startet und stoppt, Esc beendet.}{- **Vorhören:** Eine Zeile antippen. Noch einmal antippen hält an.}}
-- **Platzieren:** Ein Doppelklick legt die Datei am Abspielkopf auf die ausgewählte Spur. Alternativ ziehen Sie die Datei in die Zeitleiste.
+- **Platzieren:** Ein Doppelklick legt die Datei am Abspielkopf auf die ausgewählte Spur. {{Alternativ ziehen Sie die Datei in die Zeitleiste.}{Oder Sie ziehen die Datei mit dem Finger zur Seite und dann auf eine Spur. Senkrechtes Wischen rollt die Liste.}}
 - Regionen stehen eingerückt unter ihrer Datei. Ein Klick zeigt die Region in der Zeitleiste, beim Ziehen wird nur diese Region abgelegt.
 - **Per Rechtsklick:** Auf die ausgewählte Spur importieren{{, Im Finder zeigen,}{,}} Aus der Medienliste entfernen, Unbenutzte entfernen.
 
@@ -742,7 +742,7 @@ Einzelne Wörter oder ganze Abschnitte lassen sich durch einen Piepton ersetzen 
 
 **Wörter durch Beep ersetzen ...** sucht Wörter im Transkript. Geben Sie eines oder mehrere ein, durch Kommas getrennt. Die Liste zeigt alle Fundstellen mit Zeit und Umgebung, ein Klick auf eine Zeile springt dorthin. Ganze Wörter sind angehakt, Wortteile nicht. Erst der Knopf unten rechts ersetzt die angehakten Stellen. Der Befehl braucht ein Transkript ([Abschnitt 5.2](#k5-2)).
 
-Im Transkript steht an der ersetzten Stelle `[Beep]`, auch in exportierten Untertiteln und Texten.{{ In AAF und AES31 ist die ersetzte Stelle}{ Beim Export für andere Programme (AES31) ist die ersetzte Stelle}} in der mitgelieferten Tondatei still.
+Im Transkript steht an der ersetzten Stelle `[Beep]`, auch in exportierten Untertiteln und Texten.{{ In AAF und AES31 ist die ersetzte Stelle in der mitgelieferten Tondatei still.}{}}
 
 Beachten Sie zwei Punkte, wenn eine Stelle geheim bleiben soll:
 
@@ -806,7 +806,7 @@ Bei **Beitrag / Magazin**, **Podcast / Talk** und **Trailer / Promo** senkt der 
 
 Im Assist-Modus gehen die Fader danach um diesen Wert zurück, meist auf 0: Der Anteil steckt jetzt in der Mischart, und der AUTO MIX rechnet ihn ein. Im Manual-Modus bleiben die Fader stehen; die eigene Mischart wirkt beim nächsten AUTO MIX im Assist-Modus.
 
-Eigene Mischarten stehen unter **Eigene Mischarten** in der Liste der Taste neben **AUTO MIX** und unter **PROJEKT...** in der Zeile **Mischart**. Die Taste zeigt dann ihren Namen. Das Projekt speichert eine Kopie der Werte und klingt deshalb auch {{auf einem anderen Rechner gleich}{auf einem anderen Gerät gleich}}.{{ **Eigene Mischarten im Finder zeigen** öffnet den Ordner mit den Dateien; von dort können Sie sie an einen anderen Rechner weitergeben oder löschen.}{}} Speichern Sie unter einem vorhandenen Namen, fragt die App, ob sie ihn ersetzen soll.
+Eigene Mischarten stehen unter **Eigene Mischarten** in der Liste der Taste neben **AUTO MIX** und unter **PROJEKT...** in der Zeile **Mischart**. Die Taste zeigt dann ihren Namen. Das Projekt speichert eine Kopie der Werte und klingt deshalb auch {{auf einem anderen Rechner gleich}{auf einem anderen Gerät gleich}}.{{ **Eigene Mischarten im Finder zeigen** öffnet den Ordner mit den Dateien; von dort können Sie sie an einen anderen Rechner weitergeben oder löschen.}{ **Eigene Mischart löschen** im selben Menü entfernt eine Mischart wieder.}} Speichern Sie unter einem vorhandenen Namen, fragt die App, ob sie ihn ersetzen soll.
 
 Projekte, die mit den früheren Profilen Trailer, Doku, Sport, Podcast oder Hörbuch gespeichert wurden, öffnen mit dem passenden Lautheitsprofil und der passenden Mischart.
 
@@ -1075,7 +1075,7 @@ Die Beschriftungen der Regler, Schalter, Reiter und Gruppen sind in jeder Sprach
 
 **Im Assist-Modus** öffnet Rechtsklick auf die Taste im Kanalzug \> **Ansehen...** das Modul gesperrt. Die Regler sind abgedunkelt und zeigen die Werte, mit denen die Abhöre rechnet. Unter dem Modul steht „Vom **AUTO MIX** eingestellt“ und „Assist: nur ansehen“. Der Knopf **Im Manual bearbeiten** wechselt in den Manual-Modus und gibt das Modul frei. Für EQ und COMP auf Gruppen und Master lautet der Hinweis „Gruppen und Master: wirkt nur im Manual“.
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR und REVERB): Der Knopf zeigt den Namen des Presets, dem die Einstellung entspricht. Nach einer Änderung steht ein Sternchen dahinter. Das Menü enthält die Werks-Presets nach Kategorien, {{außerdem „Eigene“, „Preset speichern...“ und „Preset-Ordner zeigen“. Eigene Presets liegen unter `~/Library/Application Support/voyzSESSION/Presets/`.}{außerdem „Eigene“ und „Preset speichern...“.}} Im Assist-Modus lassen sich Presets nicht laden. Der Kompressor hat ein eigenes Preset-Menü (siehe [9.6](#k9-6)), NR und DE-BREATH haben keine Presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR und REVERB): Der Knopf zeigt den Namen des Presets, dem die Einstellung entspricht. Nach einer Änderung steht ein Sternchen dahinter. Das Menü enthält die Werks-Presets nach Kategorien, {{außerdem „Eigene“, „Preset speichern...“ und „Preset-Ordner zeigen“. Eigene Presets liegen unter `~/Library/Application Support/voyzSESSION/Presets/`.}{außerdem „Eigene“ und „Preset speichern...“. Ein eigenes Preset entfernen Sie dort mit „Preset löschen“.}} Im Assist-Modus lassen sich Presets nicht laden. Der Kompressor hat ein eigenes Preset-Menü (siehe [9.6](#k9-6)), NR und DE-BREATH haben keine Presets.
 
 ### 9.1 REPR: Restauration (De-Click und De-Plosive)
 
@@ -1366,7 +1366,7 @@ Das Export-Fenster ist in Gruppen gegliedert: **NAME UND ZIEL**, **BEREICH**, **
 
 {{**Ziel:** In der Zeile **Ziel** des Export-Fensters wählen Sie „Bei jedem Export fragen“, eines der zuletzt benutzten Ziele oder **Ordner wählen ...**, zum Beispiel einen Ordner auf einem Server. Das Ziel wird im Projekt gespeichert und damit auch in Vorlagen. Ist es beim Export nicht erreichbar, etwa weil das Server-Laufwerk nicht verbunden ist, oder fehlen Schreibrechte, bricht der Export mit einer Meldung ab, statt die Dateien an einem anderen Ort abzulegen. Im Fenster steht dann „Ziel nicht erreichbar - ist der Server verbunden?“.
 
-}{**Ziel:** In der Zeile **Ziel** des Export-Fensters wählen Sie „Bei jedem Export fragen“ oder **Ordner wählen ...**, zum Beispiel einen Ordner in iCloud Drive, auf einem USB-Stick oder im Ordner der App. iPadOS erlaubt den Zugriff auf einen Ordner außerhalb der App nur, bis Sie die App beenden. Danach steht im Fenster, dass das Ziel nicht erreichbar ist; wählen Sie den Ordner dann neu. Mit „Bei jedem Export fragen“ passiert das nicht. Das Ziel wird im Projekt gespeichert.
+}{**Ziel:** In der Zeile **Ziel** des Export-Fensters wählen Sie „Bei jedem Export fragen“ oder **Ordner wählen ...**, zum Beispiel einen Ordner in iCloud Drive, auf einem USB-Stick oder im Ordner der App. Die App merkt sich den Ordner auch nach einem Neustart. Ist er nicht mehr erreichbar, etwa weil der USB-Stick fehlt, steht das im Fenster; stecken Sie ihn an oder wählen Sie den Ordner neu. Das Ziel wird im Projekt gespeichert.
 
 }}Im Zielordner entsteht ein Unterordner mit dem Liefernamen. Die Dateien heißen zum Beispiel `Beitrag_2026-11-19_v1_mix.wav` und `Beitrag_2026-11-19_v1_voice.wav`. Bei jedem weiteren Export steigt die Versionsnummer (v2, v3 usw.).
 
@@ -1392,7 +1392,7 @@ WAV-Dateien erhalten einen Zeitstempel nach dem BWF-Standard, ausgehend vom Star
 
 **Jede Spur einzeln:** Die Dateien liegen im selben Lieferordner und tragen die Spurnummer und den Spurnamen, zum Beispiel `Beitrag_2026-12-04_v1_01_Sprecher.wav`. Alle Dateien sind gleich lang und beginnen am Anfang der Zeitleiste. Sie lassen sich deshalb in einem anderen Programm direkt untereinander anlegen. Die Spurdateien werden nicht begrenzt. Liegt eine Spur über 0 dBFS, meldet die App nach dem Export, dass Spurdateien übersteuern. Wählen Sie dann beim Sprecher-Stem WAV mit 32 Bit Float.
 
-Die Schnittliste für andere DAWs steht in der Gruppe **FÜR ANDERE PROGRAMME** ([Abschnitt 12.8](#k12-8)).
+{{Die Schnittliste für andere DAWs steht in der Gruppe **FÜR ANDERE PROGRAMME** ([Abschnitt 12.8](#k12-8)).}{Die Musikmeldung steht in der Gruppe **FÜR ANDERE PROGRAMME** ([Abschnitt 12.8](#k12-8)).}}
 
 ### 12.3 Normalisieren
 
@@ -1448,7 +1448,7 @@ Statt des ganzen Projekts können Sie den Bereich im Lineal exportieren ([Abschn
 
 Ist kein Bereich gesetzt, lautet der Haken „Nur ein Bereich (zuerst einen Bereich im Lineal setzen)“ und lässt sich nicht wählen.
 
-- Ein Bereich liefert nur Ton. {{Video, MXF, Schnittliste und AAF sind dann gesperrt,}{Video und Schnittliste sind dann gesperrt,}} weil sie das ganze Projekt beschreiben.
+- Ein Bereich liefert nur Ton. {{Video, MXF, Schnittliste und AAF sind dann gesperrt, weil sie das ganze Projekt beschreiben.}{Das Video ist dann gesperrt, weil es das ganze Projekt braucht.}}
 - Geschnitten wird die fertige Mischung, also genau das, was Sie an dieser Stelle hören, einschließlich eines Nachhalls, der vor dem Bereich beginnt. Über das Bereichsende hinaus klingt nichts aus.
 - Die Lautheit und das Normalisieren beziehen sich auf das ganze Programm, nicht auf den Ausschnitt. Die Meldung nach dem Export weist darauf hin.
 - Der Name von Mischung und Sprecher-Stem enthält den Bereich, zum Beispiel `_range-10h00m05s-10h00m35s`. So sieht eine Teillieferung nie wie die vollständige aus.
@@ -1456,15 +1456,16 @@ Ist kein Bereich gesetzt, lautet der Haken „Nur ein Bereich (zuerst einen Bere
 
 {{Ein Export über Stream Deck oder OSC liefert immer das ganze Projekt, auch wenn im Lineal ein Bereich gesetzt ist.
 
-}{}}{{### 12.8 Für andere Programme: Schnittliste, AAF und Musikmeldung}{### 12.8 Für andere Programme: Schnittliste und Musikmeldung}}
+}{}}{{### 12.8 Für andere Programme: Schnittliste, AAF und Musikmeldung}{### 12.8 Für andere Programme: Musikmeldung und Cart-Daten}}
 
 In der Gruppe **FÜR ANDERE PROGRAMME** wählen Sie Beilagen zur Lieferung.
 
 | Haken                                          | Ergebnis                                                                           | Voraussetzung                     |
 |------------------------------------------------|------------------------------------------------------------------------------------|-----------------------------------|
-| Schnittliste für andere DAWs (AES31, .adl)     | Schnittliste zum Öffnen des Projekts in einer anderen DAW                          | Projekt gespeichert, kein Bereich |
+{{| Schnittliste für andere DAWs (AES31, .adl)     | Schnittliste zum Öffnen des Projekts in einer anderen DAW                          | Projekt gespeichert, kein Bereich |
 | Musikmeldung (CSV und PDF)                     | Liste aller Musikstellen als Tabelle (CSV) und als PDF                             | mindestens eine Musikstelle       |
-{{| Projekt für andere DAWs mit Medien (AAF, .aaf) | AAF-Datei mit allen Spuren und Regionen samt einem Ordner mit Kopien der Audiodateien | Projekt gespeichert, kein Bereich |
+}{| Musikmeldung (CSV)                             | Liste aller Musikstellen als Tabelle (CSV)                                         | mindestens eine Musikstelle       |
+}}{{| Projekt für andere DAWs mit Medien (AAF, .aaf) | AAF-Datei mit allen Spuren und Regionen samt einem Ordner mit Kopien der Audiodateien | Projekt gespeichert, kein Bereich |
 }{}}| Cart-Daten für die Sendeautomation (in der WAV der Mischung) | Cart-Daten in der WAV-Datei der Mischung {{| **Audio-Mix** als WAV oder MP2 (.wav) |}{| **Audio-Mix** als WAV |}}
 
 {{**Projekt mit Medien (AAF):** Es entstehen die Datei `<Name>.aaf` und daneben der Ordner `<Name>_AAF_Media` mit Kopien der verwendeten Audiodateien. Das AAF verweist auf diese Kopien, der Lieferordner ist also vollständig.
@@ -1493,7 +1494,7 @@ Nicht im AAF sind Fader, Pan, Automation, Plugins und die eingebaute Bearbeitung
 
 Die Angaben {{liest die App beim Import einer Audiodatei und beim AAF-Import aus der Datei,}{liest die App beim Import einer Audiodatei aus der Datei,}} zum Beispiel aus den ID3-Angaben einer MP3 oder den Angaben einer M4A-, AIFF- oder WAV-Datei. Sie bleiben an der Region, auch wenn die Datei im Projekt in ein anderes Format umgewandelt wurde. Spätere Änderungen an der Originaldatei erreichen das Projekt nicht.
 
-Es entstehen `<Name>_music_report.csv` und `<Name>_music_report.pdf`. Die CSV-Datei verwendet Semikolons und öffnet sich in gängigen Tabellenprogrammen mit korrekten Umlauten. Das PDF im Querformat A4 nennt oben die Zahl der Musikstellen und ihre Gesamtdauer, zum Beispiel „Musikstellen: 4, zusammen 3:12“. Die Musikmeldung braucht kein gespeichertes Projekt. Bei einem Bereich ([Abschnitt 12.7](#k12-7)) enthält sie nur die Stellen im Bereich, auf den Bereich gekürzt. Enthält das Projekt keine Musik, wird keine Datei geschrieben, und die Meldung nach dem Export sagt das.
+{{Es entstehen `<Name>_music_report.csv` und `<Name>_music_report.pdf`. Die CSV-Datei verwendet Semikolons und öffnet sich in gängigen Tabellenprogrammen mit korrekten Umlauten. Das PDF im Querformat A4 nennt oben die Zahl der Musikstellen und ihre Gesamtdauer, zum Beispiel „Musikstellen: 4, zusammen 3:12“. }{Es entsteht `<Name>_music_report.csv`. Die Datei verwendet Semikolons und öffnet sich in gängigen Tabellenprogrammen mit korrekten Umlauten. Eine Fassung als PDF schreibt die Mac-App. }}Die Musikmeldung braucht kein gespeichertes Projekt. Bei einem Bereich ([Abschnitt 12.7](#k12-7)) enthält sie nur die Stellen im Bereich, auf den Bereich gekürzt. Enthält das Projekt keine Musik, wird keine Datei geschrieben, und die Meldung nach dem Export sagt das.
 
 **Cart-Daten für die Sendeautomation:** Viele Sendeautomationen lesen Titel, Kennung und Sendezeitraum direkt aus der WAV-Datei (Cart Chunk nach AES46). Die Angaben tragen Sie unter **PROJEKT...** \> SENDEAUTOMATION (CART) ein ([Abschnitt 15.3](#k15-3)). Mit dem Haken stehen sie in der Datei der Mischung, nicht in den Stems. Marken mit einer Cart-Kennung ([Abschnitt 4.5](#k4-5)) gehen als Zeitmarken mit, höchstens acht. Die Meldung nach dem Export nennt sie.
 
@@ -1682,11 +1683,11 @@ Das Fenster ist in die Gruppen {{**AUDIOGERÄT**, **VIDEOHARDWARE**, **ROUTING**
 
 ### 15.4 Speichern, Vorlagen, Wiederherstellen
 
-- {{Speichern mit Cmd+S, Speichern unter mit Cmd+Shift+S oder über den Knopf **DATEI**. Ein Projekt ist ein Ordner mit der Endung `.voyz`.}{Speichern und Speichern unter finden Sie im Menü **DATEI**. Ein Projekt hat die Endung `.voyz` und liegt im Ordner `Projects` der App. In der App Dateien finden Sie ihn unter **Auf meinem iPad** \> **voyzSESSION PRO**. Projekte, die Sie dort hineinlegen, erscheinen unter **DATEI** \> **Projekt öffnen...**.}} Projekte aus Versionen bis 2.2.0 enden auf `.satkproj`; die App öffnet sie weiter und behält ihre Endung beim Speichern. Diese älteren Versionen können `.voyz` nicht öffnen. Aufnahmen werden direkt im Unterordner `audio` des gespeicherten Projekts abgelegt. Ein neues Projekt sollte deshalb vor der ersten Aufnahme gespeichert werden. Das Projekt merkt sich auch die Position des Abspielkopfs; beim nächsten Öffnen steht er wieder dort.
+- {{Speichern mit Cmd+S, Speichern unter mit Cmd+Shift+S oder über den Knopf **DATEI**. Ein Projekt ist ein Ordner mit der Endung `.voyz`.}{Speichern und Speichern unter finden Sie im Menü **DATEI**. Ein Projekt hat die Endung `.voyz` und liegt im Ordner `Projects` der App. In der App Dateien finden Sie ihn unter **Auf meinem iPad** \> **voyzSESSION**. Projekte, die Sie dort hineinlegen, erscheinen unter **DATEI** \> **Projekt öffnen...**.}} Projekte aus Versionen bis 2.2.0 enden auf `.satkproj`; die App öffnet sie weiter und behält ihre Endung beim Speichern. Diese älteren Versionen können `.voyz` nicht öffnen. Aufnahmen werden direkt im Unterordner `audio` des gespeicherten Projekts abgelegt. Ein neues Projekt sollte deshalb vor der ersten Aufnahme gespeichert werden. Das Projekt merkt sich auch die Position des Abspielkopfs; beim nächsten Öffnen steht er wieder dort.
 - **Projekt-Backups:** Bei jedem Speichern legt die App die bisher gespeicherte Projektdatei im Unterordner `Backups` des Projekts ab. Das ist nur die Projektdatei, ohne Ton. Wie viele Backups bleiben, stellen Sie unter Einstellungen \> **Allgemein...** ein (Grundeinstellung 10). Ist die Zahl erreicht, fällt das älteste Backup weg.
 - **Zurück zu einer früheren Fassung:** Im Knopf **DATEI** öffnet **Zurück zur gespeicherten Fassung** das Projekt so, wie es zuletzt gespeichert wurde. Alle Änderungen seit dem letzten Speichern gehen dabei verloren, und das lässt sich nicht rückgängig machen. Unter **Zurück zu Backup** stehen die Backups mit Datum und Uhrzeit, das neueste zuerst. Das gewählte Backup wird geöffnet, das gespeicherte Projekt bleibt unverändert, bis Sie speichern. Danach wird es selbst zum Backup. Beide Befehle fragen vorher nach und sind nur bei einem gespeicherten Projekt verfügbar.
 {{- Cmd+S während eines **AUTO MIX** wird vorgemerkt und danach ausgeführt.}{- Speichern während eines **AUTO MIX** wird vorgemerkt und danach ausgeführt.}}
-- **Vorlagen:** **DATEI** \> **Aktuelles als Vorlage speichern...** {{speichert Spuren, Einstellungen, Inserts, Profil und Prompter-Text}{speichert Spuren, Einstellungen, Profil und Prompter-Text}}, aber keine Aufnahmen, kein Video, keine Kapitel und keine Marken. Von Hand eingestellte Werte der Klangmodule gehen mit, auch die des EQ. Was der AUTO MIX aus dem Ton berechnet hat, bleibt draußen, ebenso Wiedergabetempo und Shuffle. Neue Projekte legen Sie dann mit **DATEI** \> **Neu aus Vorlage** an. Zuspielspuren behalten in der Vorlage ihre Rolle und ihre Zuordnung zu den Tonspuren des Videos. Beim nächsten Videoimport füllt die App diese Spuren ([Abschnitt 3.4](#k3-4)). Auch das Exportziel wird in der Vorlage gespeichert.
+- **Vorlagen:** **DATEI** \> **Aktuelles als Vorlage speichern...** {{speichert Spuren, Einstellungen, Inserts, Profil und Prompter-Text}{speichert Spuren, Einstellungen, Profil und Prompter-Text}}, aber keine Aufnahmen, kein Video, keine Kapitel und keine Marken. Von Hand eingestellte Werte der Klangmodule gehen mit, auch die des EQ. Was der AUTO MIX aus dem Ton berechnet hat, bleibt draußen, ebenso Wiedergabetempo und Shuffle. Neue Projekte legen Sie dann mit **DATEI** \> **Neu aus Vorlage** an. Zuspielspuren behalten in der Vorlage ihre Rolle und ihre Zuordnung zu den Tonspuren des Videos. Beim nächsten Videoimport füllt die App diese Spuren ([Abschnitt 3.4](#k3-4)). Auch das Exportziel wird in der Vorlage gespeichert.{{}{ Eine eigene Vorlage entfernen Sie mit **DATEI** \> **Vorlage löschen**.}}
 - **Automatische Sicherung:** Die App speichert bei Änderungen alle 30 Sekunden einen Wiederherstellungsstand. Nach einem Absturz bietet sie ihn beim nächsten Start an. **Wiederherstellen** öffnet diesen Stand, {{**Verwerfen** legt ihn in den Papierkorb. **Später** oder Esc lässt ihn liegen,}{**Verwerfen** löscht ihn. **Später** lässt ihn liegen,}} und die App fragt beim nächsten Start erneut. Liegen mehrere Stände vor, zeigt ein Fenster alle mit Projektname und Uhrzeit, der neueste ist ausgewählt.
 - **Unterbrochene Aufnahme:** Wurde eine laufende Aufnahme durch einen Absturz unterbrochen, meldet die App beim nächsten Öffnen „Unterbrochene Aufnahme gefunden“. **Wiederherstellen** legt sie als Take an, {{**Verwerfen** legt die Dateien in den Papierkorb. **Später**, Esc oder das Schließen des Fensters lassen sie unverändert liegen,}{**Verwerfen** entfernt die Dateien. **Später** oder das Schließen des Fensters lässt sie unverändert liegen,}} und die App fragt beim nächsten Öffnen erneut.
 {{- **Beenden:** Bei ungespeicherten Änderungen fragt die App, ob gespeichert, verworfen oder abgebrochen werden soll. Dieselbe Frage erscheint bei Neu und Öffnen.}{- **App verlassen:** Wechseln Sie zu einer anderen App, sichert voyzSESSION PRO den Stand von selbst. Auch wenn iPadOS die App inzwischen beendet hat, öffnet sie beim nächsten Start dasselbe Projekt, samt ungespeicherter Änderungen. Aufnahme und Wiedergabe laufen im Hintergrund weiter. Bei Neu und Öffnen fragt die App, ob ungespeicherte Änderungen gespeichert oder verworfen werden sollen.}}

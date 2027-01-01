@@ -34,7 +34,7 @@ En los Mac con Intel y con menos de 16 GB de memoria, la app muestra una sola ve
 | Almacenamiento | 5 GB libres | Espacio para el material del proyecto, más unos 720 MB para el modelo de voz |
 | Audio | Interfaz de audio con micrófono y auriculares | Micrófono integrado o micrófono USB |
 
-El modelo de voz solo lo necesitas para transcribir ([sección 5.2](#k5-2)). La app funciona a pantalla completa y en una ventana más pequeña, en horizontal y en vertical. Si la ventana es pequeña, toda la interfaz se reduce con ella. Lo más cómodo es trabajar en horizontal y a pantalla completa.
+El modelo de voz solo lo necesitas para transcribir ([sección 5.2](#k5-2)). La app funciona a pantalla completa y en horizontal. Si tu iPadOS permite una ventana más pequeña, toda la interfaz se reduce con ella.
 
 }}{{### 1.3 Instalación
 
@@ -245,7 +245,7 @@ Este capítulo te lleva del proyecto vacío a la primera grabación.
 ### 3.1 Crear y guardar un proyecto
 
 1.  Elige **ARCHIVO** \> **Nuevo proyecto vacío** (Cmd+N). Para grabar solo una voz está **Nuevo proyecto con pista de voz**; para un podcast, **Nuevo desde plantilla** \> **Podcast (4 pistas, -16 LUFS)**. Cmd+O abre un proyecto existente.
-2.  Guarda el proyecto enseguida con **ARCHIVO** \> **Guardar...** (Cmd+S){{, preferiblemente en un SSD con espacio suficiente.}{. Ponle un nombre. En el iPad, los proyectos están siempre en la carpeta `Projects` de la app; en la app Archivos la encuentras en **En mi iPad** \> **voyzSESSION PRO**.}}
+2.  Guarda el proyecto enseguida con **ARCHIVO** \> **Guardar...** (Cmd+S){{, preferiblemente en un SSD con espacio suficiente.}{. Ponle un nombre. En el iPad, los proyectos están siempre en la carpeta `Projects` de la app; en la app Archivos la encuentras en **En mi iPad** \> **voyzSESSION**.}}
 
 La app escribe las grabaciones directamente en la carpeta del proyecto. Si el proyecto aún no se ha guardado, la primera vez que pulses **REC** aparece el mensaje "La grabación necesita una carpeta de proyecto".
 
@@ -255,7 +255,7 @@ Si trabajas a menudo con la misma distribución de pistas, crea los proyectos nu
 
 1.  Haz clic en **A/V...** en la barra superior.
 2.  {{En **SALIDA**, elige tu salida de auriculares o tu interfaz y, en **ENTRADA**, tu micrófono.}{El dispositivo lo determina iPadOS: si conectas una interfaz o un micrófono USB, la app lo usa automáticamente. Si la interfaz tiene varias entradas, eliges la entrada en la cabecera de pista ([sección 4.1](#k4-1)).}}
-3.  Si te escuchas directamente a través de la interfaz (Direct Monitor en el aparato), deja activada la opción **Monitorización directa por hardware (silencia el monitor de software)**. Si no dispones de esa posibilidad, desactívala. Entonces te escuchas {{a través del software.}{a través de la app. Hazlo solo con auriculares de cable: por el altavoz se produce un acople, y Bluetooth retrasa el sonido.}}
+3.  Si te escuchas directamente a través de la interfaz (Direct Monitor en el aparato), deja activada la opción **Monitorización directa por hardware (silencia el monitor de software)**. Si no dispones de esa posibilidad, desactívala. Entonces te escuchas {{a través del software.}{a través de la app. Para ello necesitas auriculares, mejor con cable, porque Bluetooth retrasa el sonido. Por el altavoz del iPad se produciría un acople, así que ahí la app deja el micrófono en silencio.}}
 
 Graba siempre con auriculares. Si reproduces por altavoces, el sonido del vídeo entra en el micrófono.
 
@@ -283,7 +283,7 @@ En la misma ventana eliges el perfil de sonoridad, es decir, la norma para la qu
 3.  Con un MXF, la app crea primero una copia de reproducción (proxy). Una barra de progreso muestra el proceso. La próxima vez que lo abras se reutiliza la copia.
 }{1.  Toca **ABRIR VÍDEO** y elige el archivo, por ejemplo de iCloud Drive o de una memoria USB.
 2.  Se admiten MP4, MOV y M4V. Los archivos MXF solo los abre la versión para Mac.
-3.  La app copia el vídeo en su propia carpeta. Con archivos grandes, esto tarda un momento.
+3.  La app copia el vídeo en su propia carpeta. Con archivos grandes, esto tarda un momento. La copia está en la app Archivos, en la carpeta `Videos` de la app; si ya no la necesitas, elimínala allí.
 }}
 Si el vídeo tiene más de dos pistas de audio{{, algo frecuente en MXF,}{,}} aparece la ventana "¿Qué pistas de audio quieres?":
 
@@ -410,7 +410,7 @@ Con **V-PUNCH** fijas mediante la voz el punto de entrada tras una equivocación
 2.  Di las últimas palabras correctas antes de la equivocación.
 3.  La app busca ese punto, coloca la entrada en la pausa siguiente, reproduce el pre-roll e inicia la grabación. A partir de ahí vuelves a locutar.
 
-{{Con Shift+clic en **V-PUNCH** dices además}{Con un teclado conectado puedes hacer más: mantén pulsada la tecla Shift, toca **V-PUNCH** y di además}} las primeras palabras después del error. Entonces solo se sustituye la parte errónea, y el original continúa a continuación.
+{{Con Shift+clic en **V-PUNCH** dices además}{Si mantienes pulsado **V-PUNCH**, puedes elegir en el menú **Reemplazar solo el error (di después cómo sigue)**. Entonces dices además}} las primeras palabras después del error. Entonces solo se sustituye la parte errónea, y el original continúa a continuación.
 
 Requisitos: el proyecto está guardado, el prompter está visible, el transporte está parado, hay una pista de voz armada, el reconocimiento de voz de {{macOS}{iPadOS}} está permitido y la toma ya está transcrita.
 
@@ -470,7 +470,7 @@ Mientras hablas, {{el reconocimiento de voz de macOS}{el reconocimiento de voz d
 
 El editor de guion muestra la transcripción de todas las pistas de voz y de sonido directo, cada pista en su color. La transcripción se realiza {{en el propio Mac.}{en el propio iPad; tus grabaciones no se envían a ningún sitio.}} Empieza en cuanto el editor de guion está visible y abarca entonces también cada grabación nueva. Mientras está oculto, la app solo transcribe cuando una función necesita el texto (Voice Punch, **DE LA TOMA** en el prompter) o cuando está activado "Transcribir grabaciones automáticamente" en Ajustes \> General. Si un proyecto importado ya contiene una transcripción ([sección 3.5](#k3-5)), el editor de guion se abre solo.
 
-{{}{**Cargar el modelo de voz:** para transcribir, la app necesita un modelo de voz. La primera vez pregunta "¿Cargar el modelo de voz?". **Cargar** descarga unos 720 MB de Internet, una sola vez. Mientras tanto puedes seguir trabajando, y la descarga continúa aunque cambies de app. Después, la transcripción funciona sin Internet.
+{{}{**Cargar el modelo de voz:** para transcribir, la app necesita un modelo de voz. La primera vez pregunta "¿Cargar el modelo de voz?". **Cargar** descarga unos 720 MB de Internet, una sola vez y preferiblemente por wifi. Mientras tanto puedes seguir trabajando, y la descarga continúa aunque cambies de app. Después, la transcripción funciona sin Internet.
 
 }}**Entrevistas importadas:** un archivo de audio importado tiene al principio "Sin rol", salvo que su nombre contenga una abreviatura como "OT" o "DX". Sin rol no se transcribe. Elige **Sonido directo** con el botón de rol de la cabecera de pista y la pista se transcribe ([sección 7.1](#k7-1)). Las pistas con otros roles, como música, efectos o ambiente, no se transcriben.
 
@@ -689,7 +689,7 @@ Ocultar y la altura de pista solo cambian la vista y no son pasos de deshacer. L
 
 - **IMPORT** {{trae archivos}{trae un archivo}} a la bandeja, pero todavía no a una pista. Los formatos posibles son WAV, BWF, AIFF, FLAC, OGG, MP3, M4A, AAC y CAF. Los archivos importados conservan su nombre original.
 {{- **Preescucha:** deja el puntero del ratón un momento sobre una fila o usa las teclas de flecha. La barra espaciadora inicia y detiene; Esc termina.}{- **Preescucha:** toca una fila. Otro toque la detiene.}}
-- **Colocar:** un doble clic coloca el archivo en el cursor de reproducción de la pista seleccionada. También puedes arrastrar el archivo a la línea de tiempo.
+- **Colocar:** un doble clic coloca el archivo en el cursor de reproducción de la pista seleccionada. {{También puedes arrastrar el archivo a la línea de tiempo.}{O arrastra el archivo con el dedo hacia un lado y después a una pista. Al deslizar en vertical se desplaza la lista.}}
 - Las regiones aparecen sangradas debajo de su archivo. Un clic muestra la región en la línea de tiempo; al arrastrar se coloca solo esa región.
 - **Con clic derecho:** Importar a la pista seleccionada,{{ Mostrar en el Finder,}{}} Quitar de la lista de medios, Quitar material sin usar.
 
@@ -740,7 +740,7 @@ Puedes sustituir palabras sueltas o pasajes enteros por un pitido o reproducirlo
 
 **Tapar palabras con pitido...** busca palabras en la transcripción. Escribe una o varias, separadas por comas. La lista muestra todas las coincidencias con su tiempo y su contexto; un clic en una línea salta a ese punto. Las palabras completas están marcadas, las partes de palabras no. Solo el botón de abajo a la derecha sustituye los pasajes marcados. El comando necesita una transcripción ([sección 5.2](#k5-2)).
 
-En la transcripción, un pasaje con pitido aparece como `[Beep]`, también en los subtítulos y textos exportados. {{En AAF y AES31,}{Al exportar para otros programas (AES31),}} el pasaje sustituido queda en silencio en el archivo de audio incluido.
+En la transcripción, un pasaje con pitido aparece como `[Beep]`, también en los subtítulos y textos exportados.{{ En AAF y AES31, el pasaje sustituido queda en silencio en el archivo de audio incluido.}{}}
 
 Ten en cuenta dos puntos si un pasaje debe permanecer en secreto:
 
@@ -804,7 +804,7 @@ Con **Reportaje / magacín**, **Podcast / tertulia** y **Tráiler / promo**, AUT
 
 En el modo Assist, los faders retroceden después ese valor, normalmente hasta 0: esa parte está ahora en el estilo de mezcla y AUTO MIX la aplica. En el modo Manual los faders se quedan donde están; el estilo de mezcla propio se aplica en el próximo AUTO MIX en el modo Assist.
 
-Los estilos de mezcla propios aparecen en **Estilos de mezcla propios** en la lista del botón junto a **AUTO MIX** y en **PROYECTO...**, en la fila **Estilo de mezcla**. El botón muestra entonces el nombre del estilo elegido. El proyecto guarda una copia de los valores y por eso suena igual {{en otro ordenador. **Mostrar estilos de mezcla propios en el Finder** abre la carpeta con los archivos; desde ahí puedes pasarlos a otro ordenador o eliminarlos.}{en otro dispositivo.}} Si guardas con un nombre que ya existe, la app pregunta si debe reemplazarlo.
+Los estilos de mezcla propios aparecen en **Estilos de mezcla propios** en la lista del botón junto a **AUTO MIX** y en **PROYECTO...**, en la fila **Estilo de mezcla**. El botón muestra entonces el nombre del estilo elegido. El proyecto guarda una copia de los valores y por eso suena igual {{en otro ordenador. **Mostrar estilos de mezcla propios en el Finder** abre la carpeta con los archivos; desde ahí puedes pasarlos a otro ordenador o eliminarlos.}{en otro dispositivo. **Eliminar estilo de mezcla propio** en el mismo menú vuelve a quitar un estilo.}} Si guardas con un nombre que ya existe, la app pregunta si debe reemplazarlo.
 
 Los proyectos guardados con los antiguos perfiles Trailer, Documental, Deportes, Podcast o Audiolibro se abren con el perfil de sonoridad y el estilo de mezcla correspondientes.
 
@@ -1072,7 +1072,7 @@ Los rótulos de los controles, conmutadores, pestañas y grupos están en inglé
 
 **En el modo Assist**, clic derecho en el botón del channel strip \> **Ver...** abre el módulo bloqueado. Los controles aparecen oscurecidos y muestran los valores con los que calcula la escucha. Bajo el módulo aparece "Ajustado por **AUTO MIX**" y "Assist: solo ver". El botón **Editar en Manual** pasa al modo Manual y desbloquea el módulo. Para EQ y COMP en grupos y máster, el aviso dice "Grupos y máster: solo funciona en modo Manual".
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR y REVERB): el botón muestra el nombre del preset al que corresponde el ajuste. Tras un cambio aparece un asterisco detrás. El menú contiene los presets de fábrica por categorías, además de "Propios"{{, "Guardar preset..." y "Mostrar carpeta de presets". Los presets propios están en `~/Library/Application Support/voyzSESSION/Presets/`.}{ y "Guardar preset...".}} En el modo Assist no se pueden cargar presets. El compresor tiene su propio menú de presets (ver [9.6](#k9-6)); NR y DE-BREATH no tienen presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR y REVERB): el botón muestra el nombre del preset al que corresponde el ajuste. Tras un cambio aparece un asterisco detrás. El menú contiene los presets de fábrica por categorías, además de "Propios"{{, "Guardar preset..." y "Mostrar carpeta de presets". Los presets propios están en `~/Library/Application Support/voyzSESSION/Presets/`.}{ y "Guardar preset...". Allí quitas un preset propio con **Eliminar preset**.}} En el modo Assist no se pueden cargar presets. El compresor tiene su propio menú de presets (ver [9.6](#k9-6)); NR y DE-BREATH no tienen presets.
 
 ### 9.1 REPR: restauración (De-Click y De-Plosive)
 
@@ -1363,7 +1363,7 @@ La ventana de exportación está dividida en grupos: **NOMBRE Y DESTINO**, **RAN
 
 {{**Destino:** en la fila **Destino** de la ventana de exportación eliges "Preguntar en cada exportación", uno de los destinos usados recientemente o **Elegir carpeta...**, por ejemplo una carpeta en un servidor. El destino se guarda en el proyecto y, con ello, también en las plantillas. Si al exportar no es accesible, por ejemplo porque la unidad del servidor no está conectada, o faltan permisos de escritura, la exportación se cancela con un mensaje en lugar de dejar los archivos en otro lugar. La ventana muestra entonces "Destino no accesible - ¿está conectado el servidor?".
 
-}{**Destino:** en la fila **Destino** de la ventana de exportación eliges "Preguntar en cada exportación" o **Elegir carpeta...**, por ejemplo una carpeta en iCloud Drive, en una memoria USB o en la carpeta de la app. iPadOS solo permite acceder a una carpeta fuera de la app hasta que cierras la app. Después, la ventana indica que el destino no es accesible; en ese caso, vuelve a elegir la carpeta. Con "Preguntar en cada exportación" esto no ocurre. El destino se guarda en el proyecto.
+}{**Destino:** en la fila **Destino** de la ventana de exportación eliges "Preguntar en cada exportación" o **Elegir carpeta...**, por ejemplo una carpeta en iCloud Drive, en una memoria USB o en la carpeta de la app. La app recuerda la carpeta incluso después de reiniciarla. Si ya no es accesible, por ejemplo porque falta la memoria USB, la ventana lo indica; conéctala o vuelve a elegir la carpeta. El destino se guarda en el proyecto.
 
 }}En la carpeta de destino se crea una subcarpeta con el nombre de la entrega. Los archivos se llaman, por ejemplo, `Beitrag_2026-11-19_v1_mix.wav` y `Beitrag_2026-11-19_v1_voice.wav`. Con cada exportación adicional sube el número de versión (v2, v3, etc.).
 
@@ -1389,7 +1389,7 @@ Los archivos WAV reciben una marca de tiempo según el estándar BWF, a partir d
 
 **Cada pista por separado:** los archivos están en la misma carpeta de entrega y llevan el número y el nombre de la pista, por ejemplo `Beitrag_2026-12-04_v1_01_Sprecher.wav`. Todos los archivos tienen la misma duración y empiezan al principio de la línea de tiempo. Por eso se pueden colocar directamente uno debajo de otro en otro programa. Los archivos de pista no se limitan. Si una pista supera 0 dBFS, la app avisa tras la exportación de que hay archivos de pista que saturan. Elige entonces para el stem de voz WAV de 32 bits float.
 
-La lista de edición para otras DAW está en el grupo **PARA OTROS PROGRAMAS** ([sección 12.8](#k12-8)).
+{{La lista de edición para otras DAW está en el grupo **PARA OTROS PROGRAMAS** ([sección 12.8](#k12-8)).}{El informe de música está en el grupo **PARA OTROS PROGRAMAS** ([sección 12.8](#k12-8)).}}
 
 ### 12.3 Normalizar
 
@@ -1445,7 +1445,7 @@ En lugar de todo el proyecto puedes exportar el rango de la regla ([sección 4.3
 
 Si no hay ningún rango definido, la casilla dice "Solo un rango (define primero un rango en la regla)" y no se puede elegir.
 
-- Un rango solo entrega audio. {{El vídeo, el MXF, la lista de edición y el AAF quedan}{El vídeo y la lista de edición quedan}} bloqueados, porque describen todo el proyecto.
+- Un rango solo entrega audio. {{El vídeo, el MXF, la lista de edición y el AAF quedan bloqueados, porque describen todo el proyecto.}{El vídeo queda entonces bloqueado, porque necesita todo el proyecto.}}
 - Se corta la mezcla terminada, es decir, exactamente lo que oyes en ese punto, incluida una cola de reverberación que empiece antes del rango. Más allá del final del rango no se extingue nada.
 - La sonoridad y la normalización se refieren a todo el programa, no al fragmento. El mensaje tras la exportación lo indica.
 - El nombre de la mezcla y del stem de voz incluye el rango, por ejemplo `_range-10h00m05s-10h00m35s`. Así una entrega parcial nunca parece la completa.
@@ -1453,15 +1453,16 @@ Si no hay ningún rango definido, la casilla dice "Solo un rango (define primero
 
 {{Una exportación desde Stream Deck u OSC entrega siempre todo el proyecto, aunque haya un rango definido en la regla.
 
-}{}}### 12.8 Para otros programas: lista de edición{{, AAF e informe}{ e informe}} de música
+}{}}{{### 12.8 Para otros programas: lista de edición, AAF e informe de música}{### 12.8 Para otros programas: informe de música y datos cart}}
 
 En el grupo **PARA OTROS PROGRAMAS** eliges los complementos de la entrega.
 
 | Casilla | Resultado | Requisito |
 |---|---|---|
-| Lista de edición para otras DAW (AES31, .adl) | Lista de edición para abrir el proyecto en otra DAW | Proyecto guardado, sin rango |
+{{| Lista de edición para otras DAW (AES31, .adl) | Lista de edición para abrir el proyecto en otra DAW | Proyecto guardado, sin rango |
 | Informe de música (CSV y PDF) | Lista de todos los pasajes musicales como tabla (CSV) y como PDF | Al menos un pasaje musical |
-{{| Proyecto para otras DAW con medios (AAF, .aaf) | Archivo AAF con todas las pistas y regiones, junto con una carpeta con copias de los archivos de audio | Proyecto guardado, sin rango |
+}{| Informe de música (CSV) | Lista de todos los pasajes musicales como tabla (CSV) | Al menos un pasaje musical |
+}}{{| Proyecto para otras DAW con medios (AAF, .aaf) | Archivo AAF con todas las pistas y regiones, junto con una carpeta con copias de los archivos de audio | Proyecto guardado, sin rango |
 }{}}| Datos cart para la automatización radiofónica (en el WAV de la mezcla) | Datos cart en el archivo WAV de la mezcla | **Mezcla de audio** como WAV{{ o MP2 (.wav)}{}} |
 
 {{**Proyecto con medios (AAF):** se crean el archivo `<Nombre>.aaf` y, al lado, la carpeta `<Nombre>_AAF_Media` con copias de los archivos de audio utilizados. El AAF remite a esas copias, así que la carpeta de entrega está completa.
@@ -1490,7 +1491,7 @@ El AAF no incluye faders, pan, automatización, plug-ins ni el procesamiento int
 
 La app lee los datos del archivo al importar un archivo de audio{{ y al importar un AAF}{}}, por ejemplo de las etiquetas ID3 de un MP3 o de los datos de un archivo M4A, AIFF o WAV. Se quedan en la región aunque el archivo se haya convertido a otro formato dentro del proyecto. Los cambios posteriores en el archivo original no llegan al proyecto.
 
-Se crean `<Nombre>_music_report.csv` y `<Nombre>_music_report.pdf`. El archivo CSV usa punto y coma y se abre en las hojas de cálculo habituales con los acentos correctos. El PDF, en A4 apaisado, indica arriba el número de pasajes musicales y su duración total, por ejemplo "Pasajes musicales: 4, total 3:12". El informe de música no necesita un proyecto guardado. Con un rango ([sección 12.7](#k12-7)) solo contiene los pasajes del rango, recortados al rango. Si el proyecto no contiene música, no se escribe ningún archivo, y el mensaje tras la exportación lo indica.
+{{Se crean `<Nombre>_music_report.csv` y `<Nombre>_music_report.pdf`. El archivo CSV usa punto y coma y se abre en las hojas de cálculo habituales con los acentos correctos. El PDF, en A4 apaisado, indica arriba el número de pasajes musicales y su duración total, por ejemplo "Pasajes musicales: 4, total 3:12". }{Se crea `<Nombre>_music_report.csv`. El archivo usa punto y coma y se abre en las hojas de cálculo habituales con los acentos correctos. La versión en PDF la escribe la app para Mac. }}El informe de música no necesita un proyecto guardado. Con un rango ([sección 12.7](#k12-7)) solo contiene los pasajes del rango, recortados al rango. Si el proyecto no contiene música, no se escribe ningún archivo, y el mensaje tras la exportación lo indica.
 
 **Datos cart para la automatización radiofónica:** muchos sistemas de automatización radiofónica leen el título, el identificador y el periodo de emisión directamente del archivo WAV (cart chunk según AES46). Introduce los datos en **PROYECTO...** \> AUTOMATIZACIÓN RADIOFÓNICA (CART) ([sección 15.3](#k15-3)). Con la casilla activada se escriben en el archivo de la mezcla, no en los stems. Los marcadores con un identificador cart ([sección 4.5](#k4-5)) se añaden como marcas de tiempo, ocho como máximo. El mensaje tras la exportación las indica.
 
@@ -1679,11 +1680,11 @@ Los cambios se aplican de inmediato.
 
 ### 15.4 Guardar, plantillas, recuperar
 
-- {{Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.voyz`.}{Guardar y guardar como están en el menú **ARCHIVO**. Un proyecto tiene la extensión `.voyz` y está en la carpeta `Projects` de la app. En la app Archivos la encuentras en **En mi iPad** \> **voyzSESSION PRO**. Los proyectos que pongas ahí aparecen en **ARCHIVO** \> **Abrir proyecto...**.}} Los proyectos de versiones hasta la 2.2.0 terminan en `.satkproj`; la app sigue abriéndolos y conserva su extensión al guardar. Esas versiones anteriores no pueden abrir `.voyz`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación. El proyecto recuerda también la posición del cursor de reproducción; la próxima vez que lo abras estará en el mismo sitio.
+- {{Guardar con Cmd+S, guardar como con Cmd+Shift+S o mediante el botón **ARCHIVO**. Un proyecto es una carpeta con la extensión `.voyz`.}{Guardar y guardar como están en el menú **ARCHIVO**. Un proyecto tiene la extensión `.voyz` y está en la carpeta `Projects` de la app. En la app Archivos la encuentras en **En mi iPad** \> **voyzSESSION**. Los proyectos que pongas ahí aparecen en **ARCHIVO** \> **Abrir proyecto...**.}} Los proyectos de versiones hasta la 2.2.0 terminan en `.satkproj`; la app sigue abriéndolos y conserva su extensión al guardar. Esas versiones anteriores no pueden abrir `.voyz`. Las grabaciones se guardan directamente en la subcarpeta `audio` del proyecto guardado. Por eso, un proyecto nuevo debería guardarse antes de la primera grabación. El proyecto recuerda también la posición del cursor de reproducción; la próxima vez que lo abras estará en el mismo sitio.
 - **Copias de seguridad del proyecto:** cada vez que guardas, la app deposita el archivo del proyecto guardado hasta entonces en la subcarpeta `Backups` del proyecto. Es solo el archivo del proyecto, sin audio. Cuántas copias se conservan lo ajustas en Ajustes \> **General...** (por defecto, 10). Al alcanzar ese número, se descarta la copia más antigua.
 - **Volver a una versión anterior:** en el botón **ARCHIVO**, **Volver a la versión guardada** abre el proyecto tal como se guardó por última vez. Se pierden todos los cambios desde el último guardado, y esto no se puede deshacer. En **Volver a una copia de seguridad** aparecen las copias con fecha y hora, la más reciente primero. Se abre la copia elegida; el proyecto guardado no cambia hasta que guardes. Después, él mismo pasa a ser una copia de seguridad. Ambos comandos piden confirmación antes y solo están disponibles con un proyecto guardado.
 - {{Cmd+S}{Guardar}} durante un **AUTO MIX** queda anotado y se ejecuta después.
-- **Plantillas:** **ARCHIVO** \> **Guardar el actual como plantilla...** guarda las pistas, los ajustes,{{ los inserts,}{}} el perfil y el texto del prompter, pero no las grabaciones, el vídeo, los capítulos ni los marcadores. Los valores de los módulos de sonido ajustados a mano se incluyen, también los del EQ. Lo que AUTO MIX ha calculado a partir del audio queda fuera, igual que la velocidad de reproducción y el modo Shuffle. Los proyectos nuevos los creas después con **ARCHIVO** \> **Nuevo desde plantilla**. En la plantilla, las pistas de reproducción conservan su rol y su asignación a las pistas de audio del vídeo. En la siguiente importación de vídeo, la app rellena esas pistas ([sección 3.4](#k3-4)). La plantilla guarda también el destino de exportación.
+- **Plantillas:** **ARCHIVO** \> **Guardar el actual como plantilla...** guarda las pistas, los ajustes,{{ los inserts,}{}} el perfil y el texto del prompter, pero no las grabaciones, el vídeo, los capítulos ni los marcadores. Los valores de los módulos de sonido ajustados a mano se incluyen, también los del EQ. Lo que AUTO MIX ha calculado a partir del audio queda fuera, igual que la velocidad de reproducción y el modo Shuffle. Los proyectos nuevos los creas después con **ARCHIVO** \> **Nuevo desde plantilla**. En la plantilla, las pistas de reproducción conservan su rol y su asignación a las pistas de audio del vídeo. En la siguiente importación de vídeo, la app rellena esas pistas ([sección 3.4](#k3-4)). La plantilla guarda también el destino de exportación.{{}{ Una plantilla propia la quitas con **ARCHIVO** \> **Eliminar plantilla**.}}
 - **Copia de seguridad automática:** cuando hay cambios, la app guarda cada 30 segundos un estado de recuperación. Tras un cierre inesperado, lo ofrece en el siguiente inicio. **Restaurar** abre ese estado, **Descartar** {{lo mueve a la papelera. **Más tarde** o Esc lo deja}{lo elimina. **Más tarde** lo deja}} donde está, y la app vuelve a preguntar en el siguiente inicio. Si hay varios estados, una sola ventana los muestra todos con el nombre del proyecto y la hora; el más reciente está seleccionado.
 - **Grabación interrumpida:** si un cierre inesperado interrumpió una grabación en curso, la próxima vez que abras el proyecto la app muestra "Se encontró una grabación interrumpida". **Restaurar** la crea como toma, **Descartar** {{mueve los archivos a la papelera. **Más tarde**, Esc o cerrar}{elimina los archivos. **Más tarde** o cerrar}} la ventana la dejan como está, y la app vuelve a preguntar la próxima vez que lo abras.
 {{- **Salir:** si hay cambios sin guardar, la app pregunta si se deben guardar, descartar o cancelar. La misma pregunta aparece con Nuevo y Abrir.}{- **Salir de la app:** si cambias a otra app, voyzSESSION PRO guarda el estado automáticamente. Aunque iPadOS haya cerrado la app entretanto, en el siguiente inicio se abre el mismo proyecto, con los cambios sin guardar. La grabación y la reproducción continúan en segundo plano. Con Nuevo y Abrir, la app pregunta si los cambios sin guardar se deben guardar o descartar.}}

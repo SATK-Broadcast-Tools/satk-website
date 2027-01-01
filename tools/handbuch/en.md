@@ -34,7 +34,7 @@ On Intel Macs and with less than 16 GB of memory, the app shows a one-time hardw
 | Storage         | 5 GB free                                        | Space for the project material, plus about 720 MB for the speech model |
 | Audio           | Audio interface with microphone and headphones   | Built-in microphone or USB microphone         |
 
-You only need the speech model if you transcribe ([Section 5.2](#k5-2)). The app runs in full screen and in a smaller window, in landscape and portrait. In a small window, the whole interface shrinks with it. Working is most comfortable in landscape and full screen.
+You only need the speech model if you transcribe ([Section 5.2](#k5-2)). The app runs in full screen and in landscape. If your iPadOS allows a smaller window, the whole interface shrinks with it.
 
 }}{{### 1.3 Installation
 
@@ -244,7 +244,7 @@ This chapter takes you from an empty project to your first recording.
 ### 3.1 Creating and saving a project
 
 1.  Choose **FILE** \> **New empty project** (Cmd+N). For a plain voice recording there is **New project with voice track**, for a podcast **New from template** \> **Podcast (4 tracks, -16 LUFS)**. Cmd+O opens an existing project.
-2.  Save the project right away with **FILE** \> **Save...** (Cmd+S){{, preferably on an SSD with enough space.}{. Give it a name. On the iPad, projects are always stored in the app's `Projects` folder; in the Files app you find it under **On My iPad** \> **voyzSESSION PRO**.}}
+2.  Save the project right away with **FILE** \> **Save...** (Cmd+S){{, preferably on an SSD with enough space.}{. Give it a name. On the iPad, projects are always stored in the app's `Projects` folder; in the Files app you find it under **On My iPad** \> **voyzSESSION**.}}
 
 The app writes recordings directly into the project folder. With a project that has not been saved yet, the first press of **REC** shows the message "Recording needs a project folder".
 
@@ -254,7 +254,7 @@ If you often work with the same track layout, create new projects with **FILE** 
 
 1.  Click **A/V...** in the header bar.
 2.  {{Under **OUTPUT**, select your headphone output or your interface, and under **INPUT** your microphone.}{iPadOS determines the device: if you connect an interface or a USB microphone, the app uses it automatically. With an interface that has several inputs, you choose the input in the track header ([Section 4.1](#k4-1)).}}
-3.  If you monitor yourself directly through the interface (direct monitor on the device), leave **Direct hardware monitoring (mute software monitor)** switched on. Without this option on your device, switch the setting off. {{You then hear yourself through the software.}{You then hear yourself through the app. Do this only with wired headphones: the speaker causes feedback, and Bluetooth delays the sound.}}
+3.  If you monitor yourself directly through the interface (direct monitor on the device), leave **Direct hardware monitoring (mute software monitor)** switched on. Without this option on your device, switch the setting off. {{You then hear yourself through the software.}{You then hear yourself through the app. For this you need headphones, preferably wired ones, because Bluetooth delays the sound. Through the iPad's speaker you would get feedback, so the app keeps the microphone silent there.}}
 
 Always record with headphones. When playing back through speakers, the sound of the video gets into the microphone.
 
@@ -282,7 +282,7 @@ In the same window you select the loudness profile, that is, the standard you de
 3.  For MXF, the app first creates a playback copy (proxy). A progress bar shows the operation. The next time you open the file, the copy is reused.
 }{1.  Tap **OPEN VIDEO** and choose the file, for example from iCloud Drive or a USB stick.
 2.  MP4, MOV and M4V are supported. Only the Mac version opens MXF.
-3.  The app copies the video into its own folder. With large files this takes a moment.
+3.  The app copies the video into its own folder. With large files this takes a moment. The copy is in the app's `Videos` folder in the Files app; if you no longer need it, delete it there.
 }}
 If the video has more than two audio tracks{{, which is common with MXF, the}{, the}} "Which audio tracks do you want?" window appears:
 
@@ -409,7 +409,7 @@ With **V-PUNCH** you set the entry point after a slip of the tongue by speech:
 2.  Speak the last error-free words before the slip.
 3.  The app searches for this spot, sets the entry point in the pause after it, plays the pre-roll and starts recording. From there you speak again.
 
-{{With Shift-click on **V-PUNCH** you additionally speak}{With a keyboard connected you can do more: if you hold Shift and tap **V-PUNCH**, you additionally speak}} the first words after the mistake. Then only the faulty part is replaced, and the original continues after it.
+{{With Shift-click on **V-PUNCH** you additionally speak}{If you touch and hold **V-PUNCH**, you can choose **Replace only the mistake (say what follows)** in the menu. You then additionally speak}} the first words after the mistake. Then only the faulty part is replaced, and the original continues after it.
 
 Requirements: the project is saved, the prompter is shown, the transport is stopped, a voice track is armed, {{macOS}{iPadOS}} speech recognition is allowed and the take has already been transcribed.
 
@@ -469,7 +469,7 @@ While you speak, {{macOS speech recognition listens}{iPadOS speech recognition l
 
 The Script Editor shows the transcript of all voice and production sound tracks, each track in its color. {{Transcription runs on the Mac itself.}{Transcription runs on the iPad itself, and your recordings are not sent anywhere.}} It starts as soon as the Script Editor is shown and then also covers every new recording. While it is hidden, the app only transcribes when a function needs the text (Voice Punch, **FROM TAKE** in the prompter) or when "Transcribe recordings automatically" is switched on under Settings \> General. If an imported project already contains a transcript ([Section 3.5](#k3-5)), the Script Editor opens by itself.
 
-{{}{**Loading the speech model:** To transcribe, the app needs a speech model. The first time, it asks "Load speech model?". **Load** downloads about 720 MB from the internet, once only. You can keep working meanwhile, and the download also continues when you switch to another app. After that, transcription works without internet.
+{{}{**Loading the speech model:** To transcribe, the app needs a speech model. The first time, it asks "Load speech model?". **Load** downloads about 720 MB from the internet, once only and preferably over Wi-Fi. You can keep working meanwhile, and the download also continues when you switch to another app. After that, transcription works without internet.
 
 }}**Imported interviews:** An imported audio file initially has "No role", unless its name contains a marker such as "OT" or "DX". Without a role it gets no text. Choose **Production sound** with the role button in the track header, and the track is transcribed ([Section 7.1](#k7-1)). Tracks with other roles, such as music, effects or atmosphere, get no text.
 
@@ -690,7 +690,7 @@ Hiding and track height only change the view and are not undo steps. All four se
 
 - **IMPORT** {{brings files into the bin}{brings a file into the bin}}, but not yet onto a track. Possible formats are WAV, BWF, AIFF, FLAC, OGG, MP3, M4A, AAC and CAF. Imported files keep their original name.
 {{- **Previewing:** Rest the mouse pointer on a row for a moment or use the arrow keys. The space bar starts and stops, Esc ends.}{- **Previewing:** Tap a row. Tap it again to stop.}}
-- **Placing:** A double-click puts the file on the selected track at the playhead. Alternatively, drag the file into the timeline.
+- **Placing:** A double-click puts the file on the selected track at the playhead. {{Alternatively, drag the file into the timeline.}{Or drag the file sideways with your finger and then onto a track. Swiping up or down scrolls the list.}}
 - Regions are listed indented under their file. A click shows the region in the timeline; when dragging, only this region is placed.
 - **Right-click:** Import to the selected track,{{ Show in Finder,}{}} Remove from media list, Remove unused.
 
@@ -741,7 +741,7 @@ Single words or whole passages can be replaced with a beep or played back with a
 
 **Bleep words...** searches for words in the transcript. Enter one or more, separated by commas. The list shows every match with its time and surrounding text; clicking a line jumps there. Whole words are ticked, parts of words are not. Only the button at the bottom right replaces the ticked passages. The command needs a transcript ([Section 5.2](#k5-2)).
 
-In the transcript, a bleeped passage reads `[Beep]`, also in exported subtitles and texts. {{In AAF and AES31,}{In the export for other programs (AES31),}} the replaced passage is silent in the audio file that is included.
+In the transcript, a bleeped passage reads `[Beep]`, also in exported subtitles and texts.{{ In AAF and AES31, the replaced passage is silent in the audio file that is included.}{}}
 
 Keep two points in mind if a passage must stay secret:
 
@@ -805,7 +805,7 @@ With **Report / magazine**, **Podcast / talk** and **Trailer / promo**, the AUTO
 
 In Assist mode the faders then go back by that value, usually to 0: that amount is now part of the mix style, and AUTO MIX applies it. In Manual mode the faders stay where they are; your own mix style takes effect at the next AUTO MIX in Assist mode.
 
-Your own mix styles are listed under **Own mix styles** in the list of the button next to **AUTO MIX** and under **PROJECT...** in the **Mix style** row. The button then shows the name of the selected style. The project stores a copy of the values, so it sounds the same {{on another computer. **Show own mix styles in Finder** opens the folder with the files; from there you can pass them on to another computer or delete them.}{on another device.}} If you save under an existing name, the app asks whether to replace it.
+Your own mix styles are listed under **Own mix styles** in the list of the button next to **AUTO MIX** and under **PROJECT...** in the **Mix style** row. The button then shows the name of the selected style. The project stores a copy of the values, so it sounds the same {{on another computer. **Show own mix styles in Finder** opens the folder with the files; from there you can pass them on to another computer or delete them.}{on another device. **Delete own mix style** in the same menu removes a mix style again.}} If you save under an existing name, the app asks whether to replace it.
 
 Projects saved with the earlier profiles Trailer, Documentary, Sports, Podcast or Audiobook open with the matching loudness profile and the matching mix style.
 
@@ -1073,7 +1073,7 @@ The labels of the controls, switches, tabs and groups are in English in every la
 
 **In Assist mode**, right-clicking the button in the channel strip \> **View...** opens the module locked. The controls are dimmed and show the values that monitoring uses. Below the module it says "Set by **AUTO MIX**" and "Assist: view only". The **Edit in Manual** button switches to Manual mode and unlocks the module. For EQ and COMP on groups and the master, the hint reads "Groups and master: works in Manual mode only".
 
-**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR and REVERB): The button shows the name of the preset that the setting corresponds to. After a change an asterisk follows it. The menu contains the factory presets by category, {{plus "User", "Save preset..." and "Show preset folder". User presets are stored in `~/Library/Application Support/voyzSESSION/Presets/`.}{plus "User" and "Save preset...".}} Presets cannot be loaded in Assist mode. The compressor has its own preset menu (see [9.6](#k9-6)), NR and DE-BREATH have no presets.
+**Presets** (EQ, DE-ESS, TAME, SATURATE, REPAIR and REVERB): The button shows the name of the preset that the setting corresponds to. After a change an asterisk follows it. The menu contains the factory presets by category, {{plus "User", "Save preset..." and "Show preset folder". User presets are stored in `~/Library/Application Support/voyzSESSION/Presets/`.}{plus "User" and "Save preset...". You remove one of your own presets there with **Delete preset**.}} Presets cannot be loaded in Assist mode. The compressor has its own preset menu (see [9.6](#k9-6)), NR and DE-BREATH have no presets.
 
 ### 9.1 REPR: Restoration (De-Click and De-Plosive)
 
@@ -1364,7 +1364,7 @@ The export window is divided into groups: **NAME AND DESTINATION**, **RANGE**, *
 
 {{**Destination:** In the **Destination** row of the export window you choose "Ask at every export", one of the recently used destinations or **Choose folder...**, for example a folder on a server. The destination is saved in the project and therefore also in templates. If it cannot be reached at export time, for example because the server drive is not connected, or if write permissions are missing, the export stops with a message instead of putting the files somewhere else. The window then shows "Destination not reachable - is the server connected?".
 
-}{**Destination:** In the **Destination** row of the export window you choose "Ask at every export" or **Choose folder...**, for example a folder in iCloud Drive, on a USB stick or in the app's own folder. iPadOS allows access to a folder outside the app only until you quit the app. After that, the window says that the destination is not reachable; choose the folder again. With "Ask at every export" this does not happen. The destination is saved in the project.
+}{**Destination:** In the **Destination** row of the export window you choose "Ask at every export" or **Choose folder...**, for example a folder in iCloud Drive, on a USB stick or in the app's own folder. The app remembers the folder even after a restart. If it can no longer be reached, for example because the USB stick is missing, the window says so; plug it in or choose the folder again. The destination is saved in the project.
 
 }}A subfolder with the delivery name is created in the destination folder. The files are named, for example, `Beitrag_2026-11-19_v1_mix.wav` and `Beitrag_2026-11-19_v1_voice.wav`. With each further export the version number increases (v2, v3 and so on).
 
@@ -1390,7 +1390,7 @@ WAV files get a timestamp according to the BWF standard, based on the start time
 
 **Every track individually:** The files are in the same delivery folder and carry the track number and track name, for example `Report_2026-12-04_v1_01_Voice.wav`. All files have the same length and start at the beginning of the timeline. You can therefore line them up directly in another program. The track files are not limited. If a track goes above 0 dBFS, the app reports after the export that track files are clipping. In that case choose WAV with 32-bit float for the voice stem.
 
-The edit list for other DAWs is in the **FOR OTHER PROGRAMS** group ([Section 12.8](#k12-8)).
+{{The edit list for other DAWs is in the **FOR OTHER PROGRAMS** group ([Section 12.8](#k12-8)).}{The music report is in the **FOR OTHER PROGRAMS** group ([Section 12.8](#k12-8)).}}
 
 ### 12.3 Normalizing
 
@@ -1446,7 +1446,7 @@ Instead of the whole project you can export the range in the ruler ([Section 4.3
 
 If no range is set, the box reads "Only a range (set a range in the ruler first)" and cannot be selected.
 
-- A range delivers audio only. {{Video, MXF, edit list and AAF are then locked,}{Video and edit list are then locked,}} because they describe the whole project.
+- A range delivers audio only. {{Video, MXF, edit list and AAF are then locked, because they describe the whole project.}{The video is then locked, because it needs the whole project.}}
 - The finished mix is cut, that is exactly what you hear at this point, including a reverb tail that begins before the range. Nothing rings out beyond the end of the range.
 - Loudness and normalization refer to the whole program, not to the excerpt. The message after the export points this out.
 - The name of the mix and the voice stem contains the range, for example `_range-10h00m05s-10h00m35s`. So a partial delivery never looks like the complete one.
@@ -1454,15 +1454,16 @@ If no range is set, the box reads "Only a range (set a range in the ruler first)
 
 {{An export via Stream Deck or OSC always delivers the whole project, even if a range is set in the ruler.
 
-}{}}{{### 12.8 For other programs: edit list, AAF and music report}{### 12.8 For other programs: edit list and music report}}
+}{}}{{### 12.8 For other programs: edit list, AAF and music report}{### 12.8 For other programs: music report and cart data}}
 
 In the **FOR OTHER PROGRAMS** group you choose additions to the delivery.
 
 | Check box                                      | Result                                                                             | Requirement                       |
 |------------------------------------------------|------------------------------------------------------------------------------------|-----------------------------------|
-| Edit list for other DAWs (AES31, .adl)         | Edit list for opening the project in another DAW                                   | Project saved, no range           |
+{{| Edit list for other DAWs (AES31, .adl)         | Edit list for opening the project in another DAW                                   | Project saved, no range           |
 | Music report (CSV and PDF)                     | List of all music cues as a table (CSV) and as a PDF                               | At least one music cue            |
-{{| Project for other DAWs with media (AAF, .aaf)  | AAF file with all tracks and regions plus a folder with copies of the audio files    | Project saved, no range           |
+}{| Music report (CSV)                             | List of all music cues as a table (CSV)                                            | At least one music cue            |
+}}{{| Project for other DAWs with media (AAF, .aaf)  | AAF file with all tracks and regions plus a folder with copies of the audio files    | Project saved, no range           |
 }{}}| Cart data for radio automation (in the WAV of the mix) | Cart data in the WAV file of the mix | **Audio mix** {{as WAV or MP2 (.wav)}{as WAV}} |
 
 {{**Project with media (AAF):** The file `<Name>.aaf` is created, and next to it the folder `<Name>_AAF_Media` with copies of the audio files used. The AAF points to these copies, so the delivery folder is complete.
@@ -1491,7 +1492,7 @@ Not included in the AAF are faders, pan, automation, plugins and the built-in pr
 
 The app reads the information from the file {{when importing an audio file and when importing an AAF,}{when importing an audio file,}} for example from the ID3 tags of an MP3 or the tags of an M4A, AIFF or WAV file. It stays with the region, even if the file was converted to a different format in the project. Later changes to the original file do not reach the project.
 
-The files `<Name>_music_report.csv` and `<Name>_music_report.pdf` are created. The CSV file uses semicolons and opens in common spreadsheet programs with correct special characters. At the top, the PDF in A4 landscape names the number of music cues and their total duration, for example "Music cues: 4, total 3:12". The music report does not need a saved project. With a range ([Section 12.7](#k12-7)) it only contains the cues in the range, shortened to the range. If the project contains no music, no file is written, and the message after the export says so.
+{{The files `<Name>_music_report.csv` and `<Name>_music_report.pdf` are created. The CSV file uses semicolons and opens in common spreadsheet programs with correct special characters. At the top, the PDF in A4 landscape names the number of music cues and their total duration, for example "Music cues: 4, total 3:12". }{The file `<Name>_music_report.csv` is created. It uses semicolons and opens in common spreadsheet programs with correct special characters. The Mac app writes a PDF version. }}The music report does not need a saved project. With a range ([Section 12.7](#k12-7)) it only contains the cues in the range, shortened to the range. If the project contains no music, no file is written, and the message after the export says so.
 
 **Cart data for radio automation:** Many radio automation systems read title, ID and air dates directly from the WAV file (cart chunk according to AES46). Enter the details under **PROJECT...** \> RADIO AUTOMATION (CART) ([Section 15.3](#k15-3)). With the checkbox on, they are written into the file of the mix, not into the stems. Markers with a cart ID ([Section 4.5](#k4-5)) go along as timers, eight at most. The message after the export lists them.
 
@@ -1679,11 +1680,11 @@ Changes take effect immediately.
 
 ### 15.4 Saving, templates, recovery
 
-- {{Save with Cmd+S, Save as with Cmd+Shift+S or with the **FILE** button. A project is a folder with the extension `.voyz`.}{Save and Save as are in the **FILE** menu. A project has the extension `.voyz` and is stored in the app's `Projects` folder. In the Files app you find it under **On My iPad** \> **voyzSESSION PRO**. Projects you put there appear under **FILE** \> **Open project...**.}} Projects from versions up to 2.2.0 end in `.satkproj`; the app still opens them and keeps their extension when saving. Those older versions cannot open `.voyz`. Recordings are stored directly in the `audio` subfolder of the saved project. A new project should therefore be saved before the first recording. The project also remembers the position of the playhead; the next time you open it, the playhead is back in the same place.
+- {{Save with Cmd+S, Save as with Cmd+Shift+S or with the **FILE** button. A project is a folder with the extension `.voyz`.}{Save and Save as are in the **FILE** menu. A project has the extension `.voyz` and is stored in the app's `Projects` folder. In the Files app you find it under **On My iPad** \> **voyzSESSION**. Projects you put there appear under **FILE** \> **Open project...**.}} Projects from versions up to 2.2.0 end in `.satkproj`; the app still opens them and keeps their extension when saving. Those older versions cannot open `.voyz`. Recordings are stored directly in the `audio` subfolder of the saved project. A new project should therefore be saved before the first recording. The project also remembers the position of the playhead; the next time you open it, the playhead is back in the same place.
 - **Project backups:** Each time you save, the app places the previously saved project file in the `Backups` subfolder of the project. This is only the project file, without audio. You set how many backups are kept under Settings \> **General...** (default 10). When that number is reached, the oldest backup is dropped.
 - **Going back to an earlier version:** In the **FILE** button, **Revert to saved** opens the project as it was last saved. All changes since the last save are lost, and this cannot be undone. Under **Revert to backup** are the backups with date and time, the newest first. The chosen backup is opened, and the saved project stays unchanged until you save. After that it becomes a backup itself. Both commands ask for confirmation first and are only available for a saved project.
 - {{Cmd+S during an **AUTO MIX**}{Saving during an **AUTO MIX**}} is queued and carried out afterwards.
-- **Templates:** **FILE** \> **Save current as template...** saves tracks, settings,{{ inserts,}{}} profile and prompter text, but no recordings, no video, no chapters and no markers. Sound module values you set by hand are included, those of the EQ too. What the AUTO MIX calculated from the audio is left out, as are playback speed and shuffle. You then create new projects with **FILE** \> **New from template**. In the template, playback tracks keep their role and their assignment to the audio tracks of the video. At the next video import, the app fills these tracks ([Section 3.4](#k3-4)). The export destination is also saved in the template.
+- **Templates:** **FILE** \> **Save current as template...** saves tracks, settings,{{ inserts,}{}} profile and prompter text, but no recordings, no video, no chapters and no markers. Sound module values you set by hand are included, those of the EQ too. What the AUTO MIX calculated from the audio is left out, as are playback speed and shuffle. You then create new projects with **FILE** \> **New from template**. In the template, playback tracks keep their role and their assignment to the audio tracks of the video. At the next video import, the app fills these tracks ([Section 3.4](#k3-4)). The export destination is also saved in the template.{{}{ You remove one of your own templates with **FILE** \> **Delete template**.}}
 - **Automatic backup:** When there are changes, the app saves a recovery state every 30 seconds. After a crash, it offers this state at the next start. **Restore** opens it, {{**Discard** moves it to the Trash. **Later** or Esc leaves it in place,}{**Discard** deletes it. **Later** leaves it in place,}} and the app asks again at the next start. If there are several states, one window lists them all with project name and time; the newest is selected.
 - **Interrupted recording:** If a running recording was interrupted by a crash, the app reports "Interrupted recording found" the next time it opens. **Restore** creates a take from it, {{**Discard** moves the files to the Trash. **Later**, Esc or closing the window leave it unchanged,}{**Discard** removes the files. **Later** or closing the window leaves them unchanged,}} and the app asks again the next time it opens.
 {{- **Quitting:** If there are unsaved changes, the app asks whether to save, discard or cancel. The same question appears with New and Open.}{- **Leaving the app:** When you switch to another app, voyzSESSION PRO saves the current state by itself. Even if iPadOS has quit the app in the meantime, it opens the same project at the next start, including unsaved changes. Recording and playback continue in the background. With New and Open, the app asks whether to save or discard unsaved changes.}}

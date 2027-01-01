@@ -83,6 +83,14 @@
  "availability": "https://schema.org/InStock",
  "category": "Subscription",
  "url": "https://pegelwerk.com/mac"
+ },
+ {
+ "@type": "Offer",
+ "name": "Licence perpétuelle",
+ "price": "549.00",
+ "priceCurrency": "EUR",
+ "availability": "https://schema.org/InStock",
+ "url": "https://pegelwerk.com/mac"
  }
  ],
  "publisher": {
@@ -490,7 +498,6 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="nav-links">
  <a href="/fr/voyzsession-handbuch/" data-i18n="nav_manual">Manuel</a>
  <a href="/fr/support" data-i18n="nav_info">Demande d’assistance</a>
- <a href="/manage-license" data-i18n="nav_manage">Licence</a>
  <!--LANG-MENU--><div class="lm"><button type="button" class="lm-btn" aria-expanded="false" aria-controls="lm-list"><span class="lm-flag lm-flag-fr" aria-hidden="true"></span><span class="lm-code">FR</span><span class="lm-sr"> – Langue : Français</span><svg class="lm-chev" aria-hidden="true" width="9" height="6" viewBox="0 0 12 8" fill="currentColor"><path d="M6 8L0 0h12z"/></svg></button><ul class="lm-list" id="lm-list" hidden><li><a href="/voyzsession" lang="de" hreflang="de" data-lang="de"><span class="lm-flag lm-flag-de" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Deutsch</span></span></a></li><li><a href="/voyzsession-en" lang="en" hreflang="en" data-lang="en"><span class="lm-flag lm-flag-en" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">English</span></span></a></li><li><a href="/fr/voyzsession" lang="fr" hreflang="fr" data-lang="fr" aria-current="true"><span class="lm-flag lm-flag-fr" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Français</span></span></a></li><li><a href="/es/voyzsession" lang="es" hreflang="es" data-lang="es"><span class="lm-flag lm-flag-es" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Español</span></span></a></li><li><a href="/it/voyzsession" lang="it" hreflang="it" data-lang="it"><span class="lm-flag lm-flag-it" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Italiano</span></span></a></li><li><a href="/pt/voyzsession" lang="pt-PT" hreflang="pt" data-lang="pt"><span class="lm-flag lm-flag-pt" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Português</span></span></a></li></ul></div><!--/LANG-MENU-->
  </div>
 </nav>
@@ -989,7 +996,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="band-row"><dt>Audio Export</dt><dd data-i18n="s_exp">WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF) · mono · chapitres pour MP3, Podcasting 2.0 et YouTube · données Cart pour l’automation radio (AES46)</dd></div>
  <div class="band-row"><dt>Subtitles</dt><dd>SubRip (.srt) · WebVTT (.vtt)</dd></div>
  <div class="band-row"><dt>Projects</dt><dd data-i18n="s_proj">Sessions avec état de livraison · sauvegarde à chaque enregistrement · modèles de session · neuf chutiers, et des favoris pour tous les projets</dd></div>
- <div class="band-row"><dt>Licence</dt><dd data-i18n-html="s_lic">Abonnement via Paddle · essai sans e-mail · activation avec l’adresse e-mail de l’achat (lien ou code) · une licence par Mac · vérification en ligne au moins tous les 90 jours, Mac sans Internet par fichier (licence perpétuelle, abonnement annuel) ; après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués, après la fin de l’abonnement l’export · <a href="/lizenzvertrag-en">Contrat de licence</a></dd></div>
+ <div class="band-row"><dt>Licence</dt><dd data-i18n-html="s_lic">Abonnement ou licence perpétuelle via Paddle · essai sans e-mail · activation avec l’adresse e-mail de l’achat (lien ou code) · une licence par Mac · vérification en ligne au moins tous les 90 jours, Mac sans Internet par fichier (licence perpétuelle, abonnement annuel) ; après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués, après la fin de l’abonnement l’export · <a href="/lizenzvertrag-en">Contrat de licence</a></dd></div>
  <div class="band-row"><dt>macOS</dt><dd data-i18n="s_mac">14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)</dd></div>
  <div class="band-row"><dt>iPad</dt><dd data-i18n-html="s_ipad">Produit distinct : <a href="/fr/voyzsession-ios">voyzSESSION pour iPad</a>, iPadOS 16 ou ultérieur, également avec prompteur</dd></div>
  </dl>
@@ -1028,7 +1035,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <a href="/agb-en" data-i18n="f_terms">CGV</a>
  <a href="/lizenzvertrag-en" data-i18n="f_eula">Contrat de licence</a>
  <a href="/widerruf-en" data-i18n="f_refund">Rétractation</a>
- <a href="https://paddle.net" target="_blank" rel="noopener" data-i18n="f_cancel">Résilier les contrats ici</a>
+ <a href="/kuendigen-en" data-i18n="f_cancel">Résilier les contrats ici</a>
+ <a href="/widerrufen-en" data-i18n="f_withdraw">Se rétracter du contrat</a>
  <a href="/datenschutz-en" data-i18n="f_privacy">Confidentialité</a>
  <a href="/open-source-en">Open Source</a>
  <a href="/impressum-en" data-i18n="f_imprint_contact">Contact &amp; mentions légales</a>
@@ -1334,7 +1342,7 @@ const i18n = {'fr': {
 "s_mxf": "Jusqu’à 16 pistes son en affectation libre (RDD 9 et AS-10 : jusqu’à 8), feuille d’affectation, groupes et AUX comme pistes son à part, le M&E de la source est conservé · EBU R128 · US ATSC · ARD/ZDF HDF01a · ARIB RDD9 · CST AS-10",
 "s_exp": "WAV · AIFF · FLAC · AAC (.m4a) · MP3 · MP2 · Opus · AES31 (ADL) · 44,1 / 48 / 88,2 / 96 kHz · 16 bits, 24 bits, 32 bits flottant · mix, stems par groupe et AUX, chaque piste séparément · export d’une plage · file d’export · relevé musical (CSV, PDF) · mono · chapitres pour MP3, Podcasting 2.0 et YouTube · données Cart pour l’automation radio (AES46)",
 "s_proj": "Sessions avec état de livraison · sauvegarde à chaque enregistrement · modèles de session · neuf chutiers, et des favoris pour tous les projets",
-"s_lic": "Abonnement via Paddle · essai sans e-mail · activation avec l’adresse e-mail de l’achat (lien ou code) · une licence par Mac · vérification en ligne au moins tous les 90 jours, Mac sans Internet par fichier (licence perpétuelle, abonnement annuel) ; après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués, après la fin de l’abonnement l’export · <a href=\"/lizenzvertrag\">Contrat de licence</a>",
+"s_lic": "Abonnement ou licence perpétuelle via Paddle · essai sans e-mail · activation avec l’adresse e-mail de l’achat (lien ou code) · une licence par Mac · vérification en ligne au moins tous les 90 jours, Mac sans Internet par fichier (licence perpétuelle, abonnement annuel) ; après la période d’essai, ou sans vérification à temps, la sauvegarde et l’export sont bloqués, après la fin de l’abonnement l’export · <a href=\"/lizenzvertrag\">Contrat de licence</a>",
 "s_mac": "14 Sonoma ou plus récent · Recommandé : Mac avec puce Apple (M1 ou plus récente), nettement plus rapide qu’Intel · au moins 16 Go de mémoire (32 Go pour les longs projets avec vidéo 4K)",
 "s_ipad": "Produit distinct : <a href=\"/voyzsession-ios\">voyzSESSION pour iPad</a>, iPadOS 16 ou ultérieur, également avec prompteur",
 "c_label": "Ce qu’il n’est pas",
@@ -1360,6 +1368,7 @@ const i18n = {'fr': {
 "f_terms": "CGV",
 "f_eula": "Contrat de licence",
 "f_cancel": "Résilier les contrats ici",
+"f_withdraw": "Se rétracter du contrat",
 "f_refund": "Rétractation",
 "f_col_products": "Produits",
 "f_col_support": "Assistance",

@@ -13,14 +13,14 @@
 <script src="/lang-menu.js?v=4" defer></script>
 <!--/LANG-HEAD-->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>pegelWERK Lizenz verwalten - Self-Service</title>
-<meta name="description" content="Self-Service-Portal für pegelWERK-Lizenzen. Aktivierungs-Mail erneut senden, aktive Geräte einsehen, Geräte freigeben.">
+<title>Lizenz verwalten, pegelWERK</title>
+<meta name="description" content="Alten Mac freigeben und deine pegelWERK Lizenz auf einem neuen Mac nutzen.">
 <meta name="robots" content="noindex,follow">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="pegelWERK Lizenz verwalten">
-<meta property="og:description" content="Self-Service-Portal für pegelWERK-Lizenzen.">
+<meta property="og:description" content="Alten Mac freigeben und die Lizenz auf einem neuen nutzen.">
 <meta property="og:url" content="https://pegelwerk.com/manage-license">
 <meta property="og:site_name" content="pegelWERK">
 <meta property="og:locale" content="de_DE">
@@ -64,6 +64,12 @@ nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-co
 .section{max-width:720px;margin:0 auto;padding:32px 32px 0}
 
 /* Form */
+.form-h{font-family:'Arimo',sans-serif;font-size:19px;font-weight:700;color:var(--tx);margin-bottom:8px}
+.form-p{font-size:13px;line-height:1.65;color:var(--mu2);margin-bottom:26px;text-wrap:pretty}
+.more h2{font-family:'Arimo',sans-serif;font-size:17px;font-weight:700;color:var(--tx);margin:30px 0 8px}
+.more p{font-size:13px;line-height:1.7;color:var(--mu2);text-wrap:pretty}
+.more a{color:var(--ac);text-decoration:none}
+.more a:hover{text-decoration:underline}
 .form-wrap{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:36px 36px;margin-bottom:32px}
 .form-label{display:block;font-family:'Arimo',sans-serif;font-size:10px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--ac);margin-bottom:8px}
 .form-row{margin-bottom:22px}
@@ -177,28 +183,24 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="nav-links">
  <a href="/support" data-i18n="nav_info">Supportanfrage</a>
- <a href="/manage-license" data-i18n="nav_manage">Lizenz</a>
  <!--LANG-MENU--><div class="lm" data-inpage data-labels='{"de": "Sprache", "en": "Language"}'><button type="button" class="lm-btn" aria-expanded="false" aria-controls="lm-list"><span class="lm-flag lm-flag-de" aria-hidden="true"></span><span class="lm-code">DE</span><span class="lm-sr"> – Sprache: Deutsch</span><svg class="lm-chev" aria-hidden="true" width="9" height="6" viewBox="0 0 12 8" fill="currentColor"><path d="M6 8L0 0h12z"/></svg></button><ul class="lm-list" id="lm-list" hidden><li><a href="/manage-license" lang="de" hreflang="de" data-lang="de" aria-current="true"><span class="lm-flag lm-flag-de" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Deutsch</span></span></a></li><li><a href="/manage-license" lang="en" hreflang="en" data-lang="en"><span class="lm-flag lm-flag-en" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">English</span></span></a></li><li><a href="/manage-license" lang="fr" hreflang="en" data-lang="fr"><span class="lm-flag lm-flag-fr" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Français</span><small>page en anglais</small></span></a></li><li><a href="/manage-license" lang="es" hreflang="en" data-lang="es"><span class="lm-flag lm-flag-es" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Español</span><small>página en inglés</small></span></a></li><li><a href="/manage-license" lang="it" hreflang="en" data-lang="it"><span class="lm-flag lm-flag-it" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Italiano</span><small>pagina in inglese</small></span></a></li><li><a href="/manage-license" lang="pt-PT" hreflang="en" data-lang="pt"><span class="lm-flag lm-flag-pt" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Português</span><small>página em inglês</small></span></a></li></ul></div><!--/LANG-MENU-->
  </div>
 </nav>
 
 <section class="page-hero">
- <div class="page-eyebrow" data-i18n="hero_eyebrow">Self-Service-Portal</div>
  <h1 data-i18n="hero_title">Lizenz verwalten</h1>
- <p class="tagline" data-i18n="hero_tagline">Aktivierungs-Mail erneut senden, aktivierte Geräte einsehen oder freigeben, alles ohne Support-Anfrage.</p>
+ <p class="tagline" data-i18n="hero_tagline">Gib deinen alten Mac frei und nutze die Lizenz auf einem neuen.</p>
 </section>
 
 <section class="section">
-
- <div class="banner banner-info" data-i18n="sub_note" style="margin-bottom:28px">
- <strong>Abo kündigen:</strong> voyzSESSION PRO ist ein Abo über Paddle. Den Kündigungslink findest du direkt in deiner Paddle-Bestätigungsmail. Solltest du sie nicht mehr haben, kommst du über das Käuferportal <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a> ans Ziel. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Hier verwaltest du nur Lizenz und Geräte, Abos werden nicht über pegelWERK gekündigt.
- </div>
 
  <div id="errBanner" class="banner banner-error" style="display:none"></div>
  <div id="okBanner" class="banner banner-success" style="display:none"></div>
 
  <!-- Lookup-Form (initial sichtbar) -->
  <form class="form-wrap" id="lookupForm">
+ <h2 class="form-h" data-i18n="form_h">Alten Mac freigeben</h2>
+ <p class="form-p" data-i18n="form_p">Hast du den Mac noch, melde dich einfach dort in der App ab. Ist er defekt, verkauft oder weg, gibst du ihn hier frei.</p>
  <div class="form-row">
  <label class="form-label" for="email" data-i18n="label_email">E-Mail-Adresse aus dem Kauf</label>
  <input class="form-input" type="email" id="email" name="email" required autocomplete="email">
@@ -210,7 +212,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="form-hint" data-i18n="hint_license">Beginnt mit <code>lic_</code>, steht in der Lizenz-Mail.</div>
  </div>
  <div class="form-actions">
- <button class="btn btn-primary" type="submit" id="btnLookup" data-i18n="btn_lookup">Lizenz anzeigen</button>
+ <button class="btn btn-primary" type="submit" id="btnLookup" data-i18n="btn_lookup">Macs anzeigen</button>
  </div>
  </form>
 
@@ -230,7 +232,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="meta-value" id="resEdition">-</div>
  </div>
  <div class="meta-item">
- <div class="meta-label" data-i18n="meta_max">Max. Geräte</div>
+ <div class="meta-label" data-i18n="meta_max">Erlaubte Macs</div>
  <div class="meta-value" id="resMax">-</div>
  </div>
  <div class="meta-item">
@@ -239,13 +241,20 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  </div>
 
- <div class="devices-h" data-i18n="devices_h">Aktivierte Geräte</div>
+ <div class="devices-h" data-i18n="devices_h">Angemeldete Macs</div>
  <div id="devicesList"></div>
 
  <div class="form-actions" style="margin-top:28px">
- <button class="btn btn-primary" type="button" id="btnResend" data-i18n="btn_resend">Aktivierungs-Mail erneut senden</button>
+ <button class="btn btn-secondary" type="button" id="btnResend" data-i18n="btn_resend">Lizenz-Mail erneut senden</button>
  <button class="btn btn-secondary" type="button" id="btnNew" data-i18n="btn_new">Andere Lizenz</button>
  </div>
+ </div>
+
+ <div class="more">
+ <h2 data-i18n="lost_h">Lizenz-Mail nicht mehr da?</h2>
+ <p data-i18n="lost_p">Schreib uns von der E-Mail-Adresse, mit der du gekauft hast: <a href="mailto:info@pegelwerk.com">info@pegelwerk.com</a>. Zum Anmelden in der App brauchst du die Lizenz-ID nicht, dort reicht die E-Mail-Adresse aus dem Kauf.</p>
+ <h2 data-i18n="sub_h">Abo kündigen</h2>
+ <p data-i18n="sub_note">voyzSESSION PRO ist ein Abo über Paddle. Kündigen kannst du es unter <a href="/kuendigen">Vertrag kündigen</a> oder über den Link in deiner Bestätigungsmail von Paddle. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Auf dieser Seite verwaltest du nur Lizenz und Geräte.</p>
  </div>
 
 </section>
@@ -270,8 +279,9 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <a href="/security" data-i18n="f_security">Security</a>
  <a href="/agb" data-i18n="f_terms">AGB</a>
  <a href="/lizenzvertrag" data-i18n="f_eula">Lizenzvertrag</a>
- <a href="/widerruf" data-i18n="f_refund">Widerruf</a>
- <a href="https://paddle.net" target="_blank" rel="noopener" data-i18n="f_cancel">Verträge hier kündigen</a>
+ <a href="/widerruf" data-i18n="f_refund">Widerrufsbelehrung</a>
+ <a href="/kuendigen" data-i18n="f_cancel">Verträge hier kündigen</a>
+ <a href="/widerrufen" data-i18n="f_withdraw">Vertrag widerrufen</a>
  <a href="/datenschutz" data-i18n="f_privacy">Datenschutz</a>
  <a href="/open-source">Open Source</a>
  <a href="/impressum" data-i18n="f_imprint_contact">Kontakt &amp; Impressum</a>
@@ -289,35 +299,40 @@ const WORKER = 'https://satk-license-worker.weathered-lake-eea9.workers.dev';
 const i18n = {
  de: {
  nav_shop: 'Shop', nav_support: 'Support', nav_back: 'Zurück zum Shop',
- hero_eyebrow: 'Self-Service-Portal',
  hero_title: 'Lizenz verwalten',
- hero_tagline: 'Aktivierungs-Mail erneut senden, aktivierte Geräte einsehen, alles ohne Support-Anfrage.',
- sub_note: '<strong>Abo kündigen:</strong> voyzSESSION PRO ist ein Abo über Paddle. Den Kündigungslink findest du direkt in deiner Paddle-Bestätigungsmail. Solltest du sie nicht mehr haben, kommst du über das Käuferportal <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a> ans Ziel. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Hier verwaltest du nur Lizenz und Geräte, Abos werden nicht über pegelWERK gekündigt.',
+ hero_tagline: 'Gib deinen alten Mac frei und nutze die Lizenz auf einem neuen.',
+ sub_note: 'voyzSESSION PRO ist ein Abo über Paddle. Kündigen kannst du es unter <a href="/kuendigen">Vertrag kündigen</a> oder über den Link in deiner Bestätigungsmail von Paddle. Die voyzSESSION App für iPad läuft als App-Store-Abo, das kündigst du bei Apple unter <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. Auf dieser Seite verwaltest du nur Lizenz und Geräte.',
+ form_h: 'Alten Mac freigeben',
+ form_p: 'Hast du den Mac noch, melde dich einfach dort in der App ab. Ist er defekt, verkauft oder weg, gibst du ihn hier frei.',
+ lost_h: 'Lizenz-Mail nicht mehr da?',
+ lost_p: 'Schreib uns von der E-Mail-Adresse, mit der du gekauft hast: <a href="mailto:info@pegelwerk.com">info@pegelwerk.com</a>. Zum Anmelden in der App brauchst du die Lizenz-ID nicht, dort reicht die E-Mail-Adresse aus dem Kauf.',
+ sub_h: 'Abo kündigen',
  label_email: 'E-Mail-Adresse aus dem Kauf',
  hint_email: 'Genau die Adresse, an die deine Lizenz-Mail gesendet wurde.',
  label_license: 'Lizenz-ID',
  hint_license: 'Beginnt mit <code>lic_</code>, steht in der Lizenz-Mail.',
- btn_lookup: 'Lizenz anzeigen',
- btn_resend: 'Aktivierungs-Mail erneut senden',
+ btn_lookup: 'Macs anzeigen',
+ btn_resend: 'Lizenz-Mail erneut senden',
  btn_new: 'Andere Lizenz',
- meta_edition: 'Edition', meta_max: 'Max. Geräte', meta_issued: 'Ausgestellt',
- devices_h: 'Aktivierte Geräte',
+ meta_edition: 'Edition', meta_max: 'Erlaubte Macs', meta_issued: 'Ausgestellt',
+ devices_h: 'Angemeldete Macs',
  err_not_found: 'Lizenz-ID und E-Mail passen nicht zusammen. Bitte beide Felder genau aus deiner Lizenz-Mail übernehmen.',
  err_format: 'E-Mail oder Lizenz-ID hat ein ungültiges Format.',
- err_revoked: 'Diese Lizenz wurde widerrufen (Refund oder Chargeback).',
+ err_revoked: 'Diese Lizenz ist gesperrt, zum Beispiel nach einer Erstattung.',
  err_rate_limit: 'Zu viele Anfragen, versuche es in {min} Minuten erneut.',
  err_email: 'Mail-Versand fehlgeschlagen. Bitte später nochmal probieren oder info@pegelwerk.com kontaktieren.',
+ err_signin: 'Für diese Testlizenz gibt es keine Lizenz-Mail. Melde dich in der App mit deiner E-Mail-Adresse an.',
  err_network: 'Verbindung zum Server fehlgeschlagen. Bitte Internet-Verbindung prüfen.',
- err_deactivate: 'Gerät konnte nicht freigegeben werden. Bitte später probieren.',
- ok_resend: '✓ Aktivierungs-Mail erneut versendet an {email}. Schau auch im Spam-Ordner nach (neue Domain, Reputation baut sich noch auf).',
- ok_deactivate: '✓ Gerät "{name}" freigegeben. Slot ist wieder verfügbar, du kannst die App jetzt auf einem anderen Mac aktivieren.',
- status_active: 'Aktiv', status_revoked: 'Widerrufen',
- devices_empty: 'Noch keine Geräte aktiviert, klicke den "Mit einem Klick aktivieren"-Button in der Lizenz-Mail.',
+ err_deactivate: 'Der Mac konnte nicht freigegeben werden. Bitte versuche es später noch einmal.',
+ ok_resend: '✓ Lizenz-Mail gesendet an {email}. Schau auch im Spam-Ordner nach.',
+ ok_deactivate: '✓ „{name}“ ist freigegeben. Melde dich jetzt auf dem neuen Mac in der App mit der E-Mail-Adresse aus dem Kauf an.',
+ status_active: 'Aktiv', status_revoked: 'Gesperrt',
+ devices_empty: 'Die Lizenz ist auf keinem Mac angemeldet. Du kannst sie jetzt in der App auf deinem Mac aktivieren.',
  device_lastseen: 'Zuletzt aktiv',
  btn_device_deactivate: 'Freigeben',
  device_offline: 'Ohne Internet freigeschaltet. Freigeben geht im Lizenzfenster dieses Macs, danach unter <a href="/offline">pegelwerk.com/offline</a>.',
- confirm_deactivate: 'Gerät "{name}" freigeben? Die Aktivierung wird vom Server entfernt, du kannst danach einen anderen Mac aktivieren. Die App auf diesem Gerät läuft bis zum nächsten Status-Check weiter.',
- f_shop: 'Shop', f_support: 'Support', f_terms: 'AGB', f_eula: 'Lizenzvertrag', f_cancel: 'Verträge hier kündigen', f_refund: 'Widerruf', f_imprint: 'Impressum', f_privacy: 'Datenschutz',
+ confirm_deactivate: '„{name}“ freigeben? Danach kannst du die Lizenz auf einem anderen Mac nutzen. Auf diesem Mac läuft die App nur noch bis zur nächsten Lizenzprüfung.',
+ f_shop: 'Shop', f_support: 'Support', f_terms: 'AGB', f_eula: 'Lizenzvertrag', f_cancel: 'Verträge hier kündigen', f_withdraw: 'Vertrag widerrufen', f_refund: 'Widerrufsbelehrung', f_imprint: 'Impressum', f_privacy: 'Datenschutz',
  nav_mac: 'Mac Apps',
  nav_ios: 'iOS Apps',
  nav_info: 'Supportanfrage',
@@ -331,35 +346,40 @@ const i18n = {
  },
  en: {
  nav_shop: 'Shop', nav_support: 'Support', nav_back: 'Back to Shop',
- hero_eyebrow: 'Self-Service Portal',
  hero_title: 'Manage License',
- hero_tagline: 'Resend activation email, view activated devices, without contacting support.',
- sub_note: '<strong>Cancelling a subscription:</strong> voyzSESSION PRO is a subscription via Paddle. You will find the cancellation link directly in your Paddle confirmation email. If you no longer have it, the buyer portal <a href="https://paddle.net" target="_blank" rel="noopener">paddle.net</a> will get you there. The voyzSESSION app for iPad is an App Store subscription, cancel it with Apple at <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. This page only manages your licence and devices, subscriptions are not cancelled via pegelWERK.',
+ hero_tagline: 'Release your old Mac and use the license on a new one.',
+ sub_note: 'voyzSESSION PRO is a subscription via Paddle. Cancel it on the page <a href="/kuendigen-en">Cancel a contract</a> or with the link in your confirmation email from Paddle. The voyzSESSION app for iPad is an App Store subscription, cancel it with Apple at <a href="https://apps.apple.com/account/subscriptions" target="_blank" rel="noopener">apps.apple.com/account/subscriptions</a>. This page only manages your licence and devices.',
+ form_h: 'Release your old Mac',
+ form_p: 'If you still have the Mac, simply sign out in the app there. If it is broken, sold or gone, release it here.',
+ lost_h: 'Lost your license mail?',
+ lost_p: 'Write to us from the email address you used for the purchase: <a href="mailto:info@pegelwerk.com">info@pegelwerk.com</a>. You do not need the license ID to sign in to the app, the email address from your purchase is enough.',
+ sub_h: 'Cancel a subscription',
  label_email: 'Email address from your purchase',
  hint_email: 'Exactly the address your license mail was sent to.',
  label_license: 'License ID',
  hint_license: 'Starts with <code>lic_</code>, taken from your license mail.',
- btn_lookup: 'Show license',
- btn_resend: 'Resend activation email',
+ btn_lookup: 'Show Macs',
+ btn_resend: 'Resend license mail',
  btn_new: 'Different license',
- meta_edition: 'Edition', meta_max: 'Max devices', meta_issued: 'Issued',
- devices_h: 'Activated devices',
+ meta_edition: 'Edition', meta_max: 'Macs allowed', meta_issued: 'Issued',
+ devices_h: 'Signed-in Macs',
  err_not_found: 'License ID and email do not match. Please copy both fields exactly from your license mail.',
  err_format: 'Email or license ID has invalid format.',
- err_revoked: 'This license has been revoked (refund or chargeback).',
+ err_revoked: 'This license is blocked, for example after a refund.',
  err_rate_limit: 'Too many requests, please try again in {min} minutes.',
  err_email: 'Sending the email failed. Please try later or contact info@pegelwerk.com.',
+ err_signin: 'There is no license mail for this test license. Sign in to the app with your email address.',
  err_network: 'Connection to server failed. Please check your internet.',
- err_deactivate: 'Could not release device. Please try again later.',
- ok_resend: '✓ Activation email resent to {email}. Check the spam folder too (we are a new domain still building reputation).',
- ok_deactivate: '✓ Device "{name}" released. The slot is free, you can now activate the app on another Mac.',
- status_active: 'Active', status_revoked: 'Revoked',
- devices_empty: 'No devices activated yet, click the "Activate with one click" button in the license mail.',
+ err_deactivate: 'The Mac could not be released. Please try again later.',
+ ok_resend: '✓ License mail sent to {email}. Please check your spam folder too.',
+ ok_deactivate: '✓ “{name}” has been released. Now sign in to the app on your new Mac with the email address from your purchase.',
+ status_active: 'Active', status_revoked: 'Blocked',
+ devices_empty: 'This license is not signed in on any Mac. You can now activate it in the app on your Mac.',
  device_lastseen: 'Last seen',
  btn_device_deactivate: 'Release',
  device_offline: 'Activated without internet. Release it in the license window of that Mac, then at <a href="/offline">pegelwerk.com/offline</a>.',
- confirm_deactivate: 'Release device "{name}"? The activation will be removed from the server, you can then activate another Mac. The app on this device will keep running until the next status check.',
- f_shop: 'Shop', f_support: 'Support', f_terms: 'Terms', f_eula: 'Licence Agreement', f_cancel: 'Cancel contracts here', f_refund: 'Refund', f_imprint: 'Legal', f_privacy: 'Privacy',
+ confirm_deactivate: 'Release “{name}”? You can then use the license on another Mac. On this Mac the app only keeps running until the next license check.',
+ f_shop: 'Shop', f_support: 'Support', f_terms: 'Terms', f_eula: 'Licence Agreement', f_cancel: 'Cancel contracts here', f_withdraw: 'Withdraw from contract', f_refund: 'Refund', f_imprint: 'Legal', f_privacy: 'Privacy',
  nav_mac: 'Mac Apps',
  nav_ios: 'iOS Apps',
  nav_info: 'Support',
@@ -520,6 +540,8 @@ document.getElementById('btnResend').addEventListener('click', async () => {
  showError(t.err_rate_limit.replace('{min}', min));
  } else if (r.status === 403 && data.reason === 'revoked') {
  showError(t.err_revoked);
+ } else if (r.status === 409) {
+ showError(t.err_signin);
  } else if (r.status === 404) {
  showError(t.err_not_found);
  } else if (!r.ok || !data.ok) {

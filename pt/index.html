@@ -291,7 +291,6 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  </div>
  <div class="nav-links">
  <a href="/pt/support" data-i18n="nav_info">Pedido de suporte</a>
- <a href="/manage-license" data-i18n="nav_manage">Licença</a>
  <!--LANG-MENU--><div class="lm"><button type="button" class="lm-btn" aria-expanded="false" aria-controls="lm-list"><span class="lm-flag lm-flag-pt" aria-hidden="true"></span><span class="lm-code">PT</span><span class="lm-sr"> – Idioma: Português</span><svg class="lm-chev" aria-hidden="true" width="9" height="6" viewBox="0 0 12 8" fill="currentColor"><path d="M6 8L0 0h12z"/></svg></button><ul class="lm-list" id="lm-list" hidden><li><a href="/" lang="de" hreflang="de" data-lang="de"><span class="lm-flag lm-flag-de" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Deutsch</span></span></a></li><li><a href="/en" lang="en" hreflang="en" data-lang="en"><span class="lm-flag lm-flag-en" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">English</span></span></a></li><li><a href="/fr/" lang="fr" hreflang="fr" data-lang="fr"><span class="lm-flag lm-flag-fr" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Français</span></span></a></li><li><a href="/es/" lang="es" hreflang="es" data-lang="es"><span class="lm-flag lm-flag-es" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Español</span></span></a></li><li><a href="/it/" lang="it" hreflang="it" data-lang="it"><span class="lm-flag lm-flag-it" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Italiano</span></span></a></li><li><a href="/pt/" lang="pt-PT" hreflang="pt" data-lang="pt" aria-current="true"><span class="lm-flag lm-flag-pt" aria-hidden="true"></span><span class="lm-txt"><span class="lm-name">Português</span></span></a></li></ul></div><!--/LANG-MENU-->
  </div>
 </nav>
@@ -334,7 +333,7 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <div class="info-row">
  <div class="info-item">
  <h3 data-i18n="info_lic_h">Licença</h3>
- <p data-i18n="info_lic_p">Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual. Pagamento seguro via Paddle.</p>
+ <p data-i18n="info_lic_p">Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual, ou licença permanente em compra única. Pagamento seguro via Paddle.</p>
  </div>
  <div class="info-item">
  <h3>Updates</h3>
@@ -368,7 +367,8 @@ h1,h2,h3,h4,h5,p,li{text-wrap:balance}
  <a href="/agb-en" data-i18n="f_terms">Termos e Condições</a>
  <a href="/lizenzvertrag-en" data-i18n="f_eula">Contrato de licença</a>
  <a href="/widerruf-en" data-i18n="f_refund">Direito de livre resolução</a>
- <a href="https://paddle.net" target="_blank" rel="noopener" data-i18n="f_cancel">Cancelar contratos aqui</a>
+ <a href="/kuendigen-en" data-i18n="f_cancel">Cancelar contratos aqui</a>
+ <a href="/widerrufen-en" data-i18n="f_withdraw">Exercer a livre resolução</a>
  <a href="/datenschutz-en" data-i18n="f_privacy">Privacidade</a>
  <a href="/open-source-en">Open Source</a>
  <a href="/impressum-en" data-i18n="f_imprint_contact">Contacto &amp; informações legais</a>
@@ -459,9 +459,9 @@ window.addEventListener('load', () => {
  // Kauf, nicht erst auf der Startseite.
  const buyParam = new URLSearchParams(window.location.search).get('buy');
  if (PADDLE_ENV !== 'disabled' && buyParam && PRICES[buyParam]) {
-   const pid = (typeof PRICES[buyParam] === 'string') ? PRICES[buyParam]
-             : PRICES[buyParam].month;   // overdub-Abo: Monat als Default
-   openCheckout(pid);
+   // voyzSESSION PRO hat mehrere Preise: die Auswahl steht auf der Mac-Seite derselben Sprache.
+   if (typeof PRICES[buyParam] === 'string') openCheckout(PRICES[buyParam]);
+   else window.location.replace(document.querySelector('a[data-i18n="nav_mac"]').href + '?buy=' + buyParam);
  }
 
  // Hinweis: Paddle.Initialize passiert nicht mehr hier, siehe ensurePaddle().
@@ -523,7 +523,7 @@ const i18n = {'pt-PT': {
 "store_iphone": "App para iPhone",
 "info_title": "Licença & suporte",
 "info_lic_h": "Licença",
-"info_lic_p": "Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual. Pagamento seguro via Paddle.",
+"info_lic_p": "Cada licença vale para um computador. loudness METER PRO e loudness CORRECT: pagamento único. voyzSESSION PRO: subscrição mensal ou anual, ou licença permanente em compra única. Pagamento seguro via Paddle.",
 "info_upd_p": "Todas as atualizações menores são gratuitas. Atualizações maiores com preço de upgrade reduzido. A subscrição do voyzSESSION PRO inclui todas as atualizações.",
 "info_sup_p": "Suporte por e-mail diretamente do programador. Sem filas de espera, sem chatbots.",
 "nav_manage": "Licença",
@@ -535,6 +535,7 @@ const i18n = {'pt-PT': {
 "f_terms": "Termos e Condições",
 "f_eula": "Contrato de licença",
 "f_cancel": "Cancelar contratos aqui",
+"f_withdraw": "Exercer a livre resolução",
 "f_refund": "Direito de livre resolução",
 "nav_mac": "Apps para Mac",
 "nav_ios": "Apps para iOS",

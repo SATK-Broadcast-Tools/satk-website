@@ -59,6 +59,10 @@
 /videos.html /videos 301
 /widerruf.html /widerruf 301
 /widerruf-en.html /widerruf-en 301
+/kuendigen.html /kuendigen 301
+/kuendigen-en.html /kuendigen-en 301
+/widerrufen.html /widerrufen 301
+/widerrufen-en.html /widerrufen-en 301
 
 # Pretty-URL → .html-File rewrites passieren AUTOMATISCH bei CF Pages
 # wenn die Datei `<name>.html` existiert. Kein expliziter Redirect nötig.

@@ -85,7 +85,7 @@ DE = {
   ],
   "box_h": "Auf einen Blick",
   "box": [("System", "macOS 14 oder neuer, empfohlen ab M1 und 16 GB"),
-          ("Preis", "29,99 EUR im Monat oder 299 EUR im Jahr, inkl. MwSt."),
+          ("Preis", "Abo 29,99 EUR im Monat oder 299 EUR im Jahr, Dauerlizenz 549 EUR, inkl. MwSt."),
           ("Testen", "Vollversion, 7 Tage, ohne Konto und ohne E-Mail-Adresse"),
           ("Sprachen", "Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch"),
           ("Bezug", "pegelwerk.com")],
@@ -106,7 +106,7 @@ DE = {
    ("Umfang", "Bis zu 32 Spuren, dazu Gruppen und AUX-Busse &middot; AU- und VST3-Plugins"),
    ("System", "macOS 14 Sonoma oder neuer &middot; empfohlen: Apple-Prozessor (M1 oder neuer), 16 GB, für lange "
               "4K-Projekte 32 GB &middot; Intel-Macs mit AVX2 und FMA: lauffähig, rechnen aber deutlich länger"),
-   ("Preis", "Abo 29,99 EUR im Monat oder 299 EUR im Jahr, jeweils inkl. MwSt."),
+   ("Preis", "Abo 29,99 EUR im Monat oder 299 EUR im Jahr (nach zwei bezahlten Jahren gehört die Lizenz dem Kunden) &middot; Dauerlizenz 549 EUR &middot; jeweils inkl. MwSt."),
    ("Testversion", "Vollversion für 7 Tage, ohne Konto und ohne E-Mail-Adresse &middot; längere Testlizenz für "
                    "Redaktionen auf Anfrage"),
    ("Datenschutz", "Mischung, Rauschunterdrückung und Transkription rechnen lokal, Projekte werden nicht hochgeladen. Online "
@@ -197,7 +197,6 @@ DE = {
   "limits": [
    "Kein Programm für Musikproduktion: kein MIDI, keine virtuellen Instrumente, keine Notation.",
    "Nur für den Mac. Für das iPad gibt es eine eigene App mit kleinerem Umfang, eine Windows-Fassung gibt es nicht.",
-   "Nur im Abo erhältlich, derzeit nicht als Einmalkauf.",
    "Die Wortzeiten im Script Editor dienen der Orientierung. Sehr enge Schnitte sollte man nachhören.",
   ],
   "faq_h": "Häufige Fragen",
@@ -231,7 +230,7 @@ DE = {
   ],
   "avail_h": "Verfügbarkeit",
   "avail": "Ab sofort auf pegelwerk.com, für Bestandskunden kostenlos. Das Abo kostet 29,99 EUR im Monat oder 299 EUR im "
-           "Jahr, jeweils inklusive Mehrwertsteuer.",
+           "Jahr, die Dauerlizenz 549 EUR, jeweils inklusive Mehrwertsteuer.",
   "what_h": "Was ist voyzSESSION PRO?",
   "what": "Eine DAW für Broadcast und Podcast auf dem Mac. Sie vereint Aufnahme gegen Bild und Skript, Schnitt in Zeitleiste "
           "und Transkript, Klangbearbeitung, einen AUTO MIX mit Analyse jeder Stimme und den Export bis zum sendefertigen MXF. "
@@ -310,7 +309,7 @@ EN = {
   ],
   "box_h": "At a glance",
   "box": [("System", "macOS 14 or later, M1 or newer and 16 GB recommended"),
-          ("Price", "EUR 29.99 per month or EUR 299 per year, incl. VAT"),
+          ("Price", "Subscription EUR 29.99 per month or EUR 299 per year, perpetual licence EUR 549, incl. VAT"),
           ("Trial", "Full version, 7 days, no account and no e-mail address"),
           ("Languages", "German, English, French, Spanish, Italian, Portuguese"),
           ("Available at", "pegelwerk.com")],
@@ -330,7 +329,7 @@ EN = {
    ("Scale", "Up to 32 tracks, plus groups and AUX buses &middot; AU and VST3 plugins"),
    ("System", "macOS 14 Sonoma or later &middot; recommended: Apple silicon (M1 or newer), 16 GB, 32 GB for long 4K projects &middot; "
               "Intel Macs with AVX2 and FMA: supported, but processing takes considerably longer"),
-   ("Price", "Subscription EUR 29.99 per month or EUR 299 per year, VAT included"),
+   ("Price", "Subscription EUR 29.99 per month or EUR 299 per year (after two paid years the customer owns the licence) &middot; perpetual licence EUR 549 &middot; VAT included"),
    ("Trial", "Full version for 7 days, no account and no e-mail address &middot; longer test licence for editorial teams on request"),
    ("Privacy", "Mixing, noise reduction and transcription run locally, projects are not uploaded. The licence and update "
                "checks go online. The prompter uses macOS speech recognition; where that is not available on the Mac "
@@ -417,7 +416,6 @@ EN = {
   "limits": [
    "Not a program for music production: no MIDI, no virtual instruments, no notation.",
    "Mac only. There is a separate iPad app with a smaller feature set; there is no Windows version.",
-   "Available by subscription only, currently not as a one-time purchase.",
    "Word timings in the Script Editor are for orientation. Check very tight edits by ear.",
   ],
   "faq_h": "Frequently asked questions",
@@ -450,7 +448,7 @@ EN = {
   ],
   "avail_h": "Availability",
   "avail": "Available now at pegelwerk.com, free for existing customers. The subscription costs EUR 29.99 per month or EUR 299 "
-           "per year, VAT included.",
+           "per year, a perpetual licence EUR 549, VAT included.",
   "what_h": "What is voyzSESSION PRO?",
   "what": "A DAW for broadcast and podcast on the Mac. It combines recording against picture and script, editing in timeline and "
           "transcript, sound processing, an AUTO MIX that analyses every voice, and export up to broadcast-ready MXF. The "

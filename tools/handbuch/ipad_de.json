@@ -1,0 +1,146 @@
+{
+ "page": {
+  "version": "Für iPad",
+  "start": [
+   "Projekt anlegen und speichern",
+   "Mikrofon einpegeln",
+   "Erste Aufnahme",
+   "AUTO MIX starten",
+   "Exportieren"
+  ],
+  "desc": "Handbuch zu voyzSESSION PRO für iPad."
+ },
+ "keep": [
+  "Klick jede Sekunde",
+  "Ein Klick in jeder Sekunde",
+  "Klick wiederholt",
+  "jeden Klick, für",
+  "entspricht der Rechtsklick"
+ ],
+ "finger": [
+  [
+   "Rechtsklick-Menü",
+   "Kontextmenü"
+  ],
+  [
+   "(Mit|Per)( einem)? Rechtsklick",
+   "Durch langes Tippen"
+  ],
+  [
+   "\\b(mit|per)( einem)? Rechtsklick",
+   "durch langes Tippen"
+  ],
+  [
+   "(Ein|Der) Rechtsklick",
+   "Langes Tippen"
+  ],
+  [
+   "\\b(ein|der) Rechtsklick",
+   "langes Tippen"
+  ],
+  [
+   "(?<=[a-zäöüß] )Rechtsklick",
+   "langes Tippen"
+  ],
+  [
+   "Rechtsklick",
+   "Langes Tippen"
+  ],
+  [
+   "Per Doppelklick",
+   "Durch Doppeltippen"
+  ],
+  [
+   "\\bper Doppelklick",
+   "durch Doppeltippen"
+  ],
+  [
+   "\\b(Ein )?Doppelklick",
+   "Doppeltippen"
+  ],
+  [
+   "\\bein Doppeltippen",
+   "Doppeltippen"
+  ],
+  [
+   "Ein (weiterer|erneuter) Klick",
+   "Erneutes Tippen"
+  ],
+  [
+   "\\bein (weiterer|erneuter) Klick",
+   "erneutes Tippen"
+  ],
+  [
+   "Ein kurzer Klick",
+   "Kurzes Tippen"
+  ],
+  [
+   "Jeder andere Klick hebt",
+   "Tippen an einer anderen Stelle hebt"
+  ],
+  [
+   "\\bmit jedem Klick",
+   "mit jedem Tippen"
+  ],
+  [
+   "Jeder Klick",
+   "Jedes Tippen"
+  ],
+  [
+   "\\bder erste Klick",
+   "das erste Tippen"
+  ],
+  [
+   "Nach einem Klick",
+   "Nach dem Antippen"
+  ],
+  [
+   "\\bper Klick",
+   "durch Antippen"
+  ],
+  [
+   "\\b(Ein |ein )?Klick (?=auf|in|ohne)",
+   "Tippen "
+  ],
+  [
+   "\\bEin Klick",
+   "Antippen"
+  ],
+  [
+   "\\bein Klick",
+   "Antippen"
+  ],
+  [
+   "Klicken Sie (?=\\*\\*|die Taste)",
+   "Tippen Sie auf "
+  ],
+  [
+   "klicken Sie (?=\\*\\*|die Taste)",
+   "tippen Sie auf "
+  ],
+  [
+   "Klicken Sie",
+   "Tippen Sie"
+  ],
+  [
+   "\\bklicken Sie",
+   "tippen Sie"
+  ],
+  [
+   "\\bklicken auf",
+   "tippen auf"
+  ],
+  [
+   "((?:\\bauf|Auf) (?:\\*\\*[^*\\n]+\\*\\*|(?:den|die|das) [^*.,\\n]+)) klicken",
+   "\\1 tippen"
+  ],
+  [
+   "\\bklicken",
+   "antippen"
+  ],
+  [
+   "angeklickt",
+   "angetippt"
+  ]
+ ]
+}
